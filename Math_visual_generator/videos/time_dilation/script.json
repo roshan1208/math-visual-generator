@@ -1,0 +1,242 @@
+{
+ "title": "Why moving clocks run slow",
+ "scene_class": "TimeDilation",
+ "output": "time_dilation.mp4",
+ "rate": "-8%",
+ "bpm": 70.5,
+ "key_shift": 0,
+ "caption_italic": [],
+ "caption_subs": {},
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 0.8,
+   "lead": 0.0,
+   "text": "Your watch and my watch tick at the same rate. [0.4] That's so obvious, nobody ever checks. [0.6] But something is checking it right now. [0.3] Right above your head."
+  },
+  {
+   "id": "problem",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Fifteen kilometers up, cosmic rays smash into the air, and create tiny particles called muons. [0.3] A muon lives for about two millionths of a second. [0.4] Then it's gone."
+  },
+  {
+   "id": "impossible",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Even at the speed of light, that's enough time to fly about six hundred and sixty meters. [0.4] Not fifteen kilometers. [0.3] Six hundred and sixty meters. [0.6] Like a runner who can only run one lap, [0.2] finishing a marathon."
+  },
+  {
+   "id": "question",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "And yet, every second, dozens of them pass straight through your body. [0.7] How?"
+  },
+  {
+   "id": "wonder",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "Think about it. [1.2] They can't live any longer. [0.4] Nothing can go faster than light. [0.5] So something in this story has to give.",
+   "hit": "Think"
+  },
+  {
+   "id": "turn",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "And what gives... [0.5] is time itself.",
+   "hit": "time"
+  },
+  {
+   "id": "clock",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "To see how, let's build the simplest clock there is. [0.3] A flash of light, bouncing between two mirrors. [0.4] Up, [0.2] and back. [0.4] That's one tick."
+  },
+  {
+   "id": "rule",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "Now the strangest rule in physics. [0.4] Throw a ball forward from a moving train, and it goes faster: the train's speed adds on. [0.5] But light doesn't do that. [0.4] From the train or from the ground, light always moves at exactly the same speed. [0.3] Every experiment ever done agrees."
+  },
+  {
+   "id": "moving",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "So put our clock on a fast spaceship, [0.3] and watch it fly past. [0.6] While the light climbs to the top mirror, [0.3] the mirror moves forward. [0.5] So from where you stand, [0.2] the light travels on a slant. [0.5] A longer path."
+  },
+  {
+   "id": "why",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Longer path. [0.3] Same speed. [0.5] So every tick takes longer. [0.4] The clock isn't broken. Everything on board slows the same way: the engines, the heartbeats, the thoughts. [0.4] On the ship, nothing feels different at all."
+  },
+  {
+   "id": "derive",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "How much slower? [0.5] The tick is a right triangle. [0.3] The light's slanted path is the long side. [0.3] The ship's motion is the bottom. [0.3] The tick at rest is the height. [0.5] Pythagoras does the rest."
+  },
+  {
+   "id": "speeds",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "At half light speed, the clock is only fifteen percent slow. [0.4] At ninety percent, it's over twice as slow. [0.4] At ninety-nine percent, [0.2] seven times. [0.5] And the closer you get to light, the more it runs away."
+  },
+  {
+   "id": "back",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "Now back to our muon. [0.3] It flies at ninety-nine point eight percent of light speed. [0.4] So its clock runs about sixteen times slow.",
+   "hit": "muon"
+  },
+  {
+   "id": "reveal",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Its two millionths of a second [0.3] become thirty-five. [0.5] Enough to cross over ten kilometers. [0.4] Enough to reach the ground.",
+   "hit": "thirty-five"
+  },
+  {
+   "id": "twist",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "But wait. [0.4] From the muon's point of view, its own clock is perfectly normal. [0.3] So how does it explain making it? [1.0] For the muon, the distance shrinks. [0.4] Fifteen kilometers of air, [0.2] squashed to under one.",
+   "hit": "wait"
+  },
+  {
+   "id": "agree",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "Two different stories. [0.3] One clock runs slow, or the road gets shorter. [0.4] And both give exactly the same answer. [0.4] The muon reaches the ground.",
+   "hit": "Two"
+  },
+  {
+   "id": "proof",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "And this isn't just about particles. [0.3] GPS satellites move fast enough that their clocks fall behind by about seven microseconds every day. [0.4] Left uncorrected, that alone would add up to errors of about two kilometers a day. [0.4] Your phone's map works because engineers correct for it."
+  },
+  {
+   "id": "finale",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "So your watch and mine don't tick at the same rate. [0.5] They never have. [0.6] The faster you move through space, [0.3] the slower you move through time. [0.6] At our speeds it's tiny, [0.2] but it's always there. [0.8] And the muons passing through you right now... [0.6] are the proof.",
+   "tail": 5.0
+  }
+ ],
+ "structure": "steady",
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 1.992,
+    "loop": [
+     1.992,
+     29.23
+    ],
+    "gain": 0.4
+   },
+   {
+    "src": 1.992,
+    "gain": 0.0,
+    "fade": 1.6
+   },
+   {
+    "src": 100.72,
+    "loop": [
+     53.06,
+     134.76
+    ],
+    "gain": 1.0
+   },
+   {
+    "src": 134.76,
+    "loop": [
+     134.76,
+     151.78
+    ],
+    "gain": 0.4,
+    "fade": 1.2
+   },
+   {
+    "src": 250.5,
+    "loop": [
+     250.5,
+     284.55
+    ],
+    "gain": 1.0
+   },
+   {
+    "src": 134.76,
+    "loop": [
+     134.76,
+     151.78
+    ],
+    "gain": 0.4,
+    "fade": 1.0
+   },
+   {
+    "end_at": 298.16,
+    "gain": 1.0
+   }
+  ]
+ },
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#160C1C",
+   "INK": "#F2E8F5",
+   "DIM": "#9A87A6",
+   "GRID": "#26162F",
+   "AXIS": "#4A2E5A",
+   "AMBER": "#FF5FA8",
+   "ICE": "#B49BFF",
+   "ROSE": "#FF8E6B",
+   "LIME": "#8CE7C4"
+  },
+  "math_font": "Baskerville Old Face",
+  "mono_font": "Tahoma",
+  "bg_texture": "grid",
+  "bg_inner": [
+   42,
+   20,
+   54
+  ],
+  "bg_outer": [
+   9,
+   4,
+   12
+  ],
+  "bg_center": [
+   0.42,
+   0.43
+  ],
+  "bg_spread": 0.81,
+  "dust": false,
+  "camera_drift": 0.5,
+  "bg_grid": [
+   16,
+   10,
+   19
+  ]
+ },
+ "grade": {
+  "bloom": 0.55,
+  "threshold": 0.38,
+  "vignette": 0.5,
+  "grain": 4,
+  "eq": ""
+ },
+ "captions": {
+  "font": "Segoe UI Semibold",
+  "size": 52,
+  "pop": 112,
+  "highlight": "#FF5FA8",
+  "color": "#F2E8F5",
+  "outline": "#160C1C"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/seguisb.ttf"
+ ],
+ "music": "../../music/Reflective Realm Retreat - Our last moments.mp3"
+}

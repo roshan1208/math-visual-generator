@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional hosted Fal image/TTS/LLM adapters.
+fal-client==1.0.0

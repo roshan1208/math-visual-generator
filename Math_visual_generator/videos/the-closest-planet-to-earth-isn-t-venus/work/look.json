@@ -1,0 +1,16 @@
+{
+ "id": "the-closest-planet-to-earth-isn-t-venus",
+ "palette": "radar",
+ "fonts": "jakarta",
+ "bg": "topo",
+ "text": "slam",
+ "chapter": "numeral",
+ "hud": "bracket",
+ "title": "sweep",
+ "trans": "glide",
+ "lean": "story",
+ "cold": "contradiction",
+ "music": "Patrick Patrikios - Glory Be.mp3",
+ "wash": 0.09,
+ "grain": 0.055
+}

@@ -1,0 +1,512 @@
+{
+ "title": "The Closest Planet to Earth Isn't Venus",
+ "title_options": [
+  "The Closest Planet to Earth Isn't Venus",
+  "Mercury Is Everyone's Closest Planet (Even Neptune's)",
+  "Venus Isn't Our Nearest Neighbour. On Average, Mercury Is.",
+  "The Sun-Hugger Rule"
+ ],
+ "thumbnail": {
+  "concept": "Our own 3D frame: Earth with two distance lines, a long one to Venus behind the Sun (red), a short one to Mercury (gold). No faces.",
+  "text": "NOT VENUS"
+ },
+ "promise": "By the end you'll know in what sense Venus is our closest planet, why Mercury is closer on average, and why Mercury is every planet's nearest neighbour.",
+ "topic": "Which planet is closest to Earth: Venus by closest approach, Mercury by time-averaged distance (Stockman, Monroe & Cordner, Physics Today 2019)",
+ "minutes_target": 7,
+ "words": 1088,
+ "est_minutes": 7.3,
+ "series": "Deep Signal",
+ "aspect": "16:9",
+ "author": "hand-written, pending user approval",
+ "sections": [
+  {
+   "title": "Cold open",
+   "beats": [
+    {
+     "text": "Ask anyone which planet is closest to Earth. They'll say Venus. On average, they're wrong. It's Mercury.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Earth, Venus, Mercury, Mars orbiting; distance lines from Earth.",
+      "tag": "Closest planet?",
+      "scene": "cp_inner"
+     }
+    },
+    {
+     "text": "That sounds like a trick. Mercury is the smallest planet, tucked right up against the Sun. Venus is the one that swings past us like a neighbour leaning over the fence.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Venus sweeps through inferior conjunction; Venus line glows.",
+      "tag": "The usual answer: Venus",
+      "scene": "cp_inner",
+      "mode": "venus_pass"
+     }
+    },
+    {
+     "text": "But it isn't a trick. It's a question most of us answer slightly wrong, and fixing it changes the answer for every planet in the solar system.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "bigword",
+      "note": "Words: CLOSEST ≠ CLOSEST",
+      "tag": "Not a trick"
+     }
+    },
+    {
+     "text": "By the end, you'll see why the smallest, fastest planet is everybody's nearest neighbour. Even Neptune's.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Fast fly-out across all eight orbits; Mercury pulses.",
+      "tag": "Everybody's neighbour",
+      "scene": "cp_grid",
+      "mode": "teaser"
+     }
+    }
+   ]
+  },
+  {
+   "title": "The case for Venus",
+   "beats": [
+    {
+     "text": "First, the case for Venus, because it's a strong one. Its orbit is the nearest to ours. Earth sits about a hundred and fifty million kilometres from the Sun. Venus sits about a hundred and eight million.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Orbit rings labelled 149.6 / 108.2 million km (NASA).",
+      "tag": "Nearest orbit: Venus",
+      "scene": "cp_inner",
+      "mode": "orbits"
+     }
+    },
+    {
+     "text": "Subtract one from the other, and the gap between the two orbits is about forty-one million kilometres. That's the number textbooks usually reach for.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Bracket between Venus and Earth rings.",
+      "tag": "Orbit gap ≈ 41 million km",
+      "scene": "cp_inner",
+      "mode": "gap"
+     }
+    },
+    {
+     "text": "And Venus really does come closer than any other planet. When it passes between us and the Sun, at what astronomers call inferior conjunction, it can be only about forty million kilometres away. No planet ever gets nearer.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Freeze at inferior conjunction, readout in million km.",
+      "tag": "Venus at its closest: ≈40 million km",
+      "scene": "cp_inner",
+      "mode": "venus_close"
+     }
+    },
+    {
+     "text": "Mars has its moments too. At a good opposition, like the one in 2003, it came within about fifty-six million kilometres. In a poor year, it gets no closer than about a hundred million.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Mars at opposition, perihelic vs aphelic markers.",
+      "tag": "Mars at its closest: 56–101 million km",
+      "scene": "cp_inner",
+      "mode": "mars_opp"
+     }
+    },
+    {
+     "text": "Mercury never manages anything like that. Its best is around eighty million kilometres, about twice as far as Venus at its closest.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Mercury at its closest: ≈80 million km",
+      "scene": "cp_inner",
+      "mode": "mercury_close"
+     }
+    },
+    {
+     "text": "So if closest means the closest approach, or the nearest orbit, Venus wins, fair and square. Anyone who says Venus is right about that.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "compare",
+      "note": "CLOSEST APPROACH: Venus · NEAREST ORBIT: Venus",
+      "tag": "Venus wins two ways"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Planets don't stay put",
+   "beats": [
+    {
+     "text": "The catch is that planets don't stay at their closest. They keep moving. And when most people ask which planet is closest, they really mean something simpler. On a typical day, which one is nearest?",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Time runs; lines stretch and shrink.",
+      "tag": "Planets don't stay put",
+      "scene": "cp_inner",
+      "mode": "drift"
+     }
+    },
+    {
+     "text": "Watch Venus over time. It laps the Sun every two hundred and twenty-five days, and Earth every three hundred and sixty-five. Venus pulls ahead, swings round the far side, and for months it sits beyond the Sun.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Earth fixed at top; Venus moves to superior conjunction.",
+      "tag": "Venus drifts away",
+      "scene": "cp_venus_far",
+      "mode": "drift"
+     }
+    },
+    {
+     "text": "At its farthest, it's on the opposite side of the Sun from us, about two hundred and sixty million kilometres away. That's far beyond the Sun itself.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Line from Earth through Sun to Venus; Sun-distance marker for comparison.",
+      "tag": "Venus at its farthest: ≈260 million km",
+      "scene": "cp_venus_far"
+     }
+    },
+    {
+     "text": "And that isn't rare. Run the orbits forward for ten thousand years, and Venus is farther from Earth than the Sun is on about six days in every ten.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Arc shading where Venus > 1 AU.",
+      "tag": "Beyond the Sun: ~6 days in 10",
+      "scene": "cp_venus_far",
+      "mode": "clock"
+     }
+    },
+    {
+     "text": "It takes about a year and seven months for Venus to come back round to our side. For most of that time, it's nowhere near us.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "584 days to return",
+      "scene": "cp_venus_far",
+      "mode": "lap"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Hugging the Sun",
+   "beats": [
+    {
+     "text": "Now look at Mercury. Its orbit is tiny, only about fifty-eight million kilometres from the Sun, and it races round in eighty-eight days.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Mercury: an 88-day orbit",
+      "scene": "cp_hug"
+     }
+    },
+    {
+     "text": "Because it never strays far from the Sun, it never strays far from anyone. On our side of the Sun, it's fairly close. On the far side, it's still only a little beyond the Sun.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Mercury's whole orbit as a tight halo around the Sun.",
+      "tag": "Never far from the Sun",
+      "scene": "cp_hug",
+      "mode": "band"
+     }
+    },
+    {
+     "text": "Its distance from us swings between about eighty and two hundred and twenty million kilometres. Venus swings between about forty and two hundred and sixty. Venus has the better best day. Mercury has far fewer bad ones.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Two range bars from Earth: Mercury 82–217, Venus 40–260 (million km).",
+      "tag": "A narrow swing beats a low point",
+      "scene": "cp_hug",
+      "mode": "ranges"
+     }
+    },
+    {
+     "text": "Think of two friends. One lives across town, but now and then visits the house next door. The other lives right in the town centre. Wherever you happen to be, the one in the centre is usually closer.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "bigword",
+      "note": "Words: NEXT DOOR, SOMETIMES / CENTRE OF TOWN, ALWAYS",
+      "tag": "The friend in the centre"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Doing the average properly",
+   "beats": [
+    {
+     "text": "This was worked out in 2019, in a commentary in Physics Today called \"Venus is not Earth's closest neighbor\", by Tom Stockman, Gabriel Monroe and Samuel Cordner.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "document",
+      "note": "Document card: title + three author names. Real wording only.",
+      "tag": "Physics Today, March 2019"
+     }
+    },
+    {
+     "text": "Their tool is called the point-circle method. Treat the orbits as flat, circular rings around the Sun. Pick a point on one ring, and average its distance to every point on the other ring.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Fan of lines from one point on Earth's ring to every point on Venus's ring.",
+      "tag": "The point-circle method",
+      "scene": "cp_pcm"
+     }
+    },
+    {
+     "text": "Because the rings are symmetrical, that one average stands in for every moment in time. It comes out as one tidy formula, and it puts Venus at an average of 1.14 astronomical units from Earth. One unit is the distance from Earth to the Sun.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Venus: 1.14 AU on average",
+      "scene": "cp_pcm",
+      "mode": "venus"
+     }
+    },
+    {
+     "text": "Mercury comes out at 1.04. Closer. Mars, for comparison, averages about 1.7.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Mercury: 1.04 AU",
+      "scene": "cp_pcm",
+      "mode": "mercury"
+     }
+    },
+    {
+     "text": "They didn't rely on the formula alone. They also simulated all eight planets, day by day, for ten thousand years, and the averages matched the formula to within one percent.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Running-average readouts start.",
+      "tag": "10,000 years, day by day",
+      "scene": "cp_inner",
+      "mode": "race"
+     }
+    },
+    {
+     "text": "Here's that idea in motion. A line from Earth to each planet, and a running average for each one. At first the numbers jump around. Give it a few years, and they settle down. Mercury slides under Venus, and stays there.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Readouts converge on 1.04 / 1.14 / 1.70 AU. TIME SPED UP · DISTANCES TO SCALE (AU).",
+      "tag": "Mercury overtakes Venus",
+      "scene": "cp_inner",
+      "mode": "race"
+     }
+    },
+    {
+     "text": "Counting days tells the same story. Over those ten thousand years, Mercury was Earth's nearest planet nearly half the time, Venus a bit over a third, and Mars about one day in six.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Top-down orbits above a timeline strip coloured by nearest planet; tallies 47% / 37% / 16%.",
+      "tag": "Nearest to Earth, day by day",
+      "scene": "cp_strip"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Everybody's nearest neighbour",
+   "beats": [
+    {
+     "text": "Now run the same numbers from somewhere else. From Mars, the closest planet on average is Mercury. From Jupiter, Saturn and Uranus, it's Mercury again.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "8x8 grid; row by row, nearest-on-average cell lights up.",
+      "tag": "Everybody's nearest neighbour",
+      "scene": "cp_grid"
+     }
+    },
+    {
+     "text": "The paper puts it plainly: Mercury is the closest neighbour, on average, to each of the other seven planets in the solar system.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "document",
+      "note": "Highlight exact quote: 'Mercury is the closest neighbor, on average, to each of the other seven planets in the solar system.'",
+      "tag": "Each of the other seven"
+     }
+    },
+    {
+     "text": "That includes Neptune, four and a half billion kilometres out. From there, the inner planets are all dots circling close to the Sun, and every one of them is about thirty astronomical units away.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Pull out to Neptune; four lines inward, nearly equal.",
+      "tag": "Even Neptune's",
+      "scene": "cp_neptune"
+     }
+    },
+    {
+     "text": "The one hugging the Sun most tightly wanders the least, so its average comes out lowest: 30.071 for Mercury, against 30.074 for Venus. A tiny difference, but a real one.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Readouts real (own 10,000-yr ephemeris run, matches PCM).",
+      "tag": "30.071 vs 30.074 AU",
+      "scene": "cp_neptune",
+      "mode": "zoom"
+     }
+    }
+   ]
+  },
+  {
+   "title": "The Sun-hugger rule",
+   "beats": [
+    {
+     "text": "The authors turned this into a general rule. For orbits that are roughly circular, share the same centre and lie in the same plane, the average distance between two bodies shrinks as the inner orbit shrinks.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Inner ring shrinks; average-distance readout to outer body falls.",
+      "tag": "The Sun-hugger rule",
+      "scene": "cp_rule"
+     }
+    },
+    {
+     "text": "So whatever orbits closest to the Sun is, on average, closest to everything else. They even gave it a nickname, the whirly-dirly corollary, after an episode of Rick and Morty.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Innermost = nearest on average",
+      "scene": "cp_rule",
+      "mode": "shrink"
+     }
+    },
+    {
+     "text": "It's a rule about averages, not about any single day. And it has limits. Very stretched or steeply tilted orbits can bend it. Pluto's orbit is both, and the authors note the rule works less neatly there, although Mercury still comes out as Pluto's nearest planet.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Pluto's eccentric, 17°-tilted orbit added.",
+      "tag": "Caveat: stretched, tilted orbits",
+      "scene": "cp_rule",
+      "mode": "caveat"
+     }
+    },
+    {
+     "text": "And one fun edge case. Which planet is closest to Mercury itself, on average? It's Venus. The innermost planet can't be its own neighbour.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Mercury row lights Venus cell.",
+      "tag": "Mercury's nearest: Venus",
+      "scene": "cp_grid",
+      "mode": "mercury_row"
+     }
+    }
+   ]
+  },
+  {
+   "title": "",
+   "beats": [
+    {
+     "text": "So which planet is closest to Earth? It depends on the question. Closest approach, or nearest orbit: Venus. On an ordinary day, over the long run: Mercury.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "compare",
+      "note": "CLOSEST APPROACH / NEAREST ORBIT: Venus · AVERAGE DISTANCE: Mercury",
+      "tag": "It depends on the question"
+     }
+    },
+    {
+     "text": "Venus is the neighbour who sometimes leans over the fence. Mercury is the one who never leaves the centre of town. And from anywhere in the solar system, that turns out to matter more.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Slow pull-out over all orbits; Mercury's ring glows; fade.",
+      "tag": "",
+      "scene": "cp_grid",
+      "mode": "outro"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Mercury is on average closest to Earth (1.04 AU vs Venus 1.14 AU, PCM); point-circle method; 10,000-year PyEphem simulation within 1% of PCM; Mercury closest on average to each of the other seven planets, including Neptune; whirly-dirly corollary; Pluto caveat",
+   "source": "Physics Today, Venus is not Earth's closest neighbor (Stockman, Monroe & Cordner, March 2019); doi:10.1063/PT.6.3.20190312a",
+   "url": "https://physicstoday.aip.org/opinion/venus-is-not-earths-closest-neighbor"
+  },
+  {
+   "claim": "Semi-major axes 57.9 / 108.2 / 149.6 / 228.0 million km; periods 88.0 / 224.7 / 365.2 / 687.0 d; Venus synodic period 583.9 d; min/max distance from Earth: Venus 38.2 / 261.0, Mercury 77.3 / 221.9, Mars 54.6 / 401.4 million km (theoretical extremes)",
+   "source": "NASA NSSDCA Planetary Fact Sheets (index updated 13 Nov 2026)",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  },
+  {
+   "claim": "Earth's nearest planet ~47% Mercury, ~36-37% Venus, ~16-17% Mars of the time; the answer depends on the definition",
+   "source": "Live Science, 'Which planet is closest to Earth? (Hint: There's more than 1 right answer.)'",
+   "url": "https://www.livescience.com/space/planets/which-planet-is-closest-to-earth-hint-theres-more-than-1-right-answer"
+  },
+  {
+   "claim": "PCM averages 1.038 AU (Mercury) and 1.136 AU (Venus), corrected formula",
+   "source": "Wolfram Demonstrations, 'Venus Is Not the Earth's Closest Planetary Neighbor'",
+   "url": "https://demonstrations.wolfram.com/VenusIsNotTheEarthsClosestPlanetaryNeighbor/"
+  },
+  {
+   "claim": "Own check, 10,000-yr daily Keplerian run (JPL J2000 elements): Earth-Mercury 1.039, Earth-Venus 1.136, Earth-Mars 1.701 AU; nearest 46.8 / 36.8 / 16.4 % of days; Venus > 1 AU on 62% of days; Venus inferior conjunctions 39.5-43.4 million km; Mercury closest 82 million km; Mars oppositions 55.8-101.4 million km; from Neptune: Mercury 30.071 vs Venus 30.074 AU; Mercury's own nearest on average is Venus (0.78 AU)",
+   "source": "own arithmetic (sim.py), consistent with the paper and NASA",
+   "url": ""
+  },
+  {
+   "claim": "Mars closest approach of Aug 2003 ≈ 55.76 million km",
+   "source": "NASA Science, Mars: Closest Encounter (Hubble, 27 Aug 2003: 55.76 million km)",
+   "url": "https://science.nasa.gov/missions/hubble/mars-closest-encounter/"
+  },
+  {
+   "claim": "Venus at closest ~38-40 million km, at farthest ~261 million km",
+   "source": "NASA NSSDCA Venus Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+  }
+ ]
+}

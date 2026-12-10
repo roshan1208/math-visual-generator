@@ -1,0 +1,21 @@
+{
+ "title": "The Closest Planet to Earth Isn't Venus",
+ "title_options": [
+  "The Closest Planet to Earth Isn't Venus",
+  "Mercury Is Everyone's Closest Planet (Even Neptune's)",
+  "Venus Isn't Our Nearest Neighbour. On Average, Mercury Is.",
+  "The Sun-Hugger Rule"
+ ],
+ "series": "Deep Signal",
+ "next_episode": {
+  "title": "Why Pluto Was Never Really a Planet",
+  "hook": "Pluto's demotion wasn't a vote about size. It was about one rule most people have never heard.",
+  "topic": "Explain the 2006 IAU definition of a planet, specifically the 'cleared its orbital neighborhood' criterion. Cover Eris's 2005 discovery and why it forced the issue, how Pluto's mass compares with the other bodies in its orbital zone (Stern-Levison planetary discriminant), and the ongoing scientific debate over the definition (e.g., Stern and Grundy's geophysical definition). Use primary sources: IAU 2006 Resolution B5/B6, Soter 2006, and NASA New Horizons findings."
+ },
+ "description": "By the end you'll know in what sense Venus is our closest planet, why Mercury is closer on average, and why Mercury is every planet's nearest neighbour.\n\nCHAPTERS\n0:00 Intro\n0:36 The case for Venus\n1:44 Planets don't stay put\n2:39 Hugging the Sun\n3:29 Doing the average properly\n4:57 Everybody's nearest neighbour\n5:44 The Sun-hugger rule\n\nSOURCES\n- Tom Stockman, Gabriel Monroe & Samuel Cordner, \"Venus is not Earth's closest neighbor\", Physics Today, 12 March 2019: https://physicstoday.aip.org/opinion/venus-is-not-earths-closest-neighbor\n- NASA NSSDCA Planetary Fact Sheets (index updated 13 Nov 2026): https://nssdc.gsfc.nasa.gov/planetary/factsheet/\n- Live Science, 'Which planet is closest to Earth? (Hint: There's more than 1 right answer.): https://www.livescience.com/space/planets/which-planet-is-closest-to-earth-hint-theres-more-than-1-right-answer\n- Wolfram Demonstrations, 'Venus Is Not the Earth's Closest Planetary Neighbor': https://demonstrations.wolfram.com/VenusIsNotTheEarthsClosestPlanetaryNeighbor/\n- NASA Science, Mars: Closest Encounter (27 Aug 2003): https://science.nasa.gov/missions/hubble/mars-closest-encounter/\n- NASA NSSDCA Venus Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\n- Orbit animations, running averages and the distance table: our own calculation from NASA/JPL mean orbital elements (10,000-year daily run), consistent with the paper.\n\nIMAGE & FOOTAGE CREDITS\n- NASA/JPL-Caltech\n- Pluto (end card): NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute\n- 3D animations: made by the channel\n\nNASA imagery is used for information purposes and does not imply NASA endorsement.\nDisclosure: narration is AI-generated; research, script and editing are by the channel.",
+ "altered_or_synthetic_content": true,
+ "captions_file": "captions.srt",
+ "end_screen": "Last 16 s: place the NEXT EPISODE video element over the left frame, a playlist over the right frame, add Subscribe.",
+ "pinned_comment": "Next episode: Why Pluto Was Never Really a Planet. Which part surprised you most?",
+ "note": "Set 'Altered or synthetic content' = YES (AI voice). Upload captions.srt as English subtitles."
+}

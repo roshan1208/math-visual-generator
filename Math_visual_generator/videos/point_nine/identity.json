@@ -1,0 +1,101 @@
+{
+ "identity": {
+  "palette": "navy_cyan",
+  "texture": "paper",
+  "fonts": "Constantia / Corbel",
+  "captions": "trebuchet_caps",
+  "transition": "iris",
+  "camera": "travelling",
+  "hits": "light",
+  "structure": "steady",
+  "opening": 0,
+  "ending": 0,
+  "grade": 1,
+  "story": "myth_buster",
+  "narration": "awe",
+  "voice": "kokoro:af_heart",
+  "music": "Vibe Tracks - Invisible.mp3",
+  "trailer": "stack"
+ },
+ "brief": {
+  "camera": "Lay the story out on one wide canvas and let the camera travel across it from idea to idea (long lateral pans); each section is a place you arrive at.",
+  "hits": "hit(sparks=False): a soft flash and ring only; calm and premium.",
+  "transitions": "Default transition: iris, closing on the point 1 (2-4 per video). Swapped from shutter: the steady structure (long-form) put shutter/wipe_up/wipe/none at 5 shared axes with an earlier video; iris also fits the topic (closing in on one point).",
+  "structure": "Steady solver (\"structure\": \"steady\"): hit words land on bar cuts. Part 0 is silent so the voice is alone until \"Exactly\" (keeps the cold-open feel).",
+  "opening": "Payoff-first cold open: show the impossible end image for 2 s, then snap back to the start.",
+  "ending": "Seamless loop: the last frame is the first frame.",
+  "story": "Story shape: myth_buster. Narration style: awe. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats."
+ },
+ "script_patch": {
+  "voice": "kokoro:af_heart",
+  "style": {
+   "palette": {
+    "BG": "#0B1220",
+    "INK": "#E8ECF4",
+    "DIM": "#7F8BA3",
+    "GRID": "#16213A",
+    "AXIS": "#2A3A5C",
+    "AMBER": "#4FD1FF",
+    "ICE": "#9FB7FF",
+    "ROSE": "#FF6B8B",
+    "LIME": "#B5F06A"
+   },
+   "math_font": "Constantia",
+   "mono_font": "Corbel",
+   "bg_texture": "paper",
+   "bg_inner": [
+    20,
+    32,
+    58
+   ],
+   "bg_outer": [
+    5,
+    8,
+    16
+   ],
+   "bg_center": [
+    0.49,
+    0.49
+   ],
+   "bg_spread": 0.88,
+   "dust": false,
+   "camera_drift": 0.5,
+   "bg_grid": [
+    11,
+    15,
+    26
+   ],
+   "transition": "iris"
+  },
+  "grade": {
+   "bloom": 0.22,
+   "threshold": 0.62,
+   "vignette": 0.62,
+   "grain": 6,
+   "eq": "eq=saturation=1.06"
+  },
+  "captions": {
+   "font": "Trebuchet MS",
+   "bold": -1,
+   "size": 44,
+   "upper": true,
+   "spacing": 1.5,
+   "pop": 112,
+   "highlight": "#4FD1FF",
+   "color": "#E8ECF4",
+   "outline": "#0B1220",
+   "num_color": "#9FB7FF"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/trebucbd.ttf",
+   "C:/Windows/Fonts/trebuc.ttf"
+  ],
+  "music": "../../music/Vibe Tracks - Invisible.mp3",
+  "trailer": {
+   "layout": "stack"
+  },
+  "structure": "steady"
+ }
+}

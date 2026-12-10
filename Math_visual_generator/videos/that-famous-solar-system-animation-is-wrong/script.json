@@ -1,0 +1,402 @@
+{
+ "title": "That Famous Solar System Animation Is Wrong",
+ "title_options": [
+  "That Famous Solar System Animation Is Wrong",
+  "The Sun Isn't a Comet (That Viral Video Is Wrong)",
+  "We've Lapped the Galaxy 20 Times. Not Like That.",
+  "The Solar System Vortex, Fixed"
+ ],
+ "thumbnail": {
+  "concept": "Split frame: left, our rebuilt glowing vortex cone with a red X; right, the tilted true orbit plane on a stretched path with a gold tick. No faces, no original footage.",
+  "text": "NOT A VORTEX"
+ },
+ "promise": "By the end you'll know what the viral solar-system vortex gets right, the four things it gets wrong, and what our real path through the galaxy looks like.",
+ "topic": "That famous solar system vortex animation is wrong: what the real motion of the Sun and planets through the Milky Way looks like",
+ "minutes_target": 7,
+ "words": 787,
+ "est_minutes": 5.2,
+ "series": "Deep Signal",
+ "aspect": "16:9",
+ "author": "hand-written, pending user approval",
+ "sections": [
+  {
+   "title": "Cold open",
+   "beats": [
+    {
+     "text": "You've probably seen this animation. The Sun flying through space like a comet, the planets spiralling behind it in a vortex.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Our own generic rebuild: Sun streaking, planets in a trailing cone. Corner label 'THE VIRAL VERSION'.",
+      "tag": "The famous vortex",
+      "scene": "vortex_viral"
+     }
+    },
+    {
+     "text": "It went viral in 2012, and it's still being reposted today. And astronomers say it gets the most important part wrong.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Slow pull back on the vortex.",
+      "tag": "Viral since 2012",
+      "scene": "vortex_viral",
+      "mode": "pullback"
+     }
+    },
+    {
+     "text": "Not the spiral. The spiral is real. What's wrong is where the planets sit, which way they face, and what's supposedly pulling on them.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "bigword",
+      "note": "Words: SPIRAL ✓ then CONE ✗",
+      "tag": "The spiral is real"
+     }
+    },
+    {
+     "text": "By the end, you'll see the motion as it actually is, and how many laps of the galaxy we've completed since Earth was born.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Fast fly-out to the galactic disk, Sun marker.",
+      "tag": "",
+      "scene": "galaxy_teaser",
+      "mode": "teaser"
+     }
+    }
+   ]
+  },
+  {
+   "title": "It depends who is watching",
+   "beats": [
+    {
+     "text": "Start with the version from school. The Sun sits still in the middle. Earth goes round it once a year, at about thirty kilometres every second.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Classic heliocentric view, HelioSim style. Readout 'SUN-CENTRED FRAME'.",
+      "tag": "Earth: 29.8 km/s",
+      "scene": "frame_sun"
+     }
+    },
+    {
+     "text": "That picture isn't wrong. It just picks a point of view: the Sun's. Every description of motion does that. Motion is always measured against something.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Motion is relative",
+      "scene": "frame_sun"
+     }
+    },
+    {
+     "text": "On a train, the coffee on your table is standing still. To someone on the platform, it's doing a hundred kilometres an hour. Both of them are right.",
+     "visual": {
+      "kind": "footage",
+      "query": "train interior window passing landscape",
+      "template": "",
+      "note": "",
+      "tag": ""
+     }
+    },
+    {
+     "text": "Now switch to the galaxy's point of view. The Sun isn't still at all. It's orbiting the centre of the Milky Way, about twenty-seven thousand light-years away, at roughly two hundred and thirty kilometres a second.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Readouts '≈27,000 ly to centre', '≈230 km/s'.",
+      "tag": "Sun: ≈230 km/s",
+      "scene": "galaxy_orbit"
+     }
+    },
+    {
+     "text": "Add the two motions together, and every planet's path becomes a long, stretched spiral. So the animation's basic idea is fair. In the galaxy's frame, the planets really do trace helix-like paths.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Camera detaches from the Sun; trails appear behind each planet.",
+      "tag": "The helix is real",
+      "scene": "frame_switch"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Four things it gets wrong",
+   "beats": [
+    {
+     "text": "The trouble is everything layered on top of that idea. Four things, specifically.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "list",
+      "note": "1 drag, 2 face-on, 3 trailing, 4 comet",
+      "tag": "Four errors"
+     }
+    },
+    {
+     "text": "One. The Sun isn't dragging the planets behind it. Nothing is towing anything. The planets already move with the Sun, at the same two hundred and thirty kilometres a second. They inherited that motion from the cloud they all formed from.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Viral version freezes; cone gets struck through. Label 'NO TOWING'.",
+      "tag": "1 · Nothing is towing",
+      "scene": "vortex_viral",
+      "mode": "strike"
+     }
+    },
+    {
+     "text": "Gravity bends each planet's path around the Sun, but there's no air out there to sweep them backwards into a cone. A real vortex needs drag and friction. Space doesn't supply either.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "1 · No drag in space",
+      "scene": "vortex_viral",
+      "mode": "strike"
+     }
+    },
+    {
+     "text": "Two. The orbits don't face the direction of travel square-on, like the thread of a screw. The plane the planets orbit in is tilted about sixty degrees to the disk of the galaxy, so the whole system travels at a slant, not nose-first like a drill.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Galactic plane grid + ecliptic disc, angle arc 60°, velocity arrow.",
+      "tag": "2 · Tilted ≈60°",
+      "scene": "tilt"
+     }
+    },
+    {
+     "text": "Three. Because of that slant, the planets don't trail behind. Each one spends part of its orbit ahead of the Sun and part behind it, swapping places, lap after lap. Earth leads for half the year and lags for the other half.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Plane through the Sun perpendicular to travel; Earth marked AHEAD / BEHIND as it crosses.",
+      "tag": "3 · Ahead, then behind",
+      "scene": "lead_lag"
+     }
+    },
+    {
+     "text": "You can see it in the numbers. When Earth's orbit carries it partly forward, its speed through the galaxy goes up. Six months later, it goes down. The swing is around thirty kilometres a second from top to bottom.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "chart",
+      "note": "Sine curve over 12 months of Earth speed through the galaxy, ≈215 to ≈245 km/s.",
+      "tag": "±15 km/s"
+     }
+    },
+    {
+     "text": "Four. The Sun is not a comet. A comet's tail is gas and dust blown off by sunlight and the solar wind. Planets aren't a tail. They're a family of worlds in free fall around the same star.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Split: comet with ion tail / Sun with planets on all sides.",
+      "tag": "4 · Not a comet",
+      "scene": "comet_vs_sun"
+     }
+    }
+   ]
+  },
+  {
+   "title": "The real picture",
+   "beats": [
+    {
+     "text": "So here's the motion as astronomers actually measure it.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "chapter",
+      "note": "",
+      "tag": "The real picture"
+     }
+    },
+    {
+     "text": "Zoom all the way out. The Sun sits a little over halfway from the centre to the edge of the disk, swinging round at about two hundred and thirty kilometres a second. Even at that speed, one lap takes around two hundred and thirty million years. A galactic year.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Readout 'TIME SPED UP'.",
+      "tag": "One lap ≈ 230 million years",
+      "scene": "galaxy_orbit"
+     }
+    },
+    {
+     "text": "Zoom back in, and the spiral is real, but stretched. In the year it takes Earth to go round once, the Sun moves forward about forty-eight times the distance between Earth and the Sun. Drawn honestly, each loop is a lazy wiggle on a long, almost straight road.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "True-proportion helix: pitch 48 × radius 1. Readout 'TRUE PROPORTIONS'.",
+      "tag": "Stretched: 48 AU per loop",
+      "scene": "helix_true"
+     }
+    },
+    {
+     "text": "And the road isn't flat. As it orbits, the Sun also bobs up and down through the galaxy's disk, like a horse on a carousel. One full up-and-down takes something like sixty to ninety million years.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Side view of disk, sinusoidal Sun path, vertical exaggeration readout.",
+      "tag": "Bobbing through the disk",
+      "scene": "bob"
+     }
+    },
+    {
+     "text": "Right now we're about seventy light-years above the middle of the disk, and still heading north.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "≈70 light-years above",
+      "scene": "bob",
+      "mode": "here"
+     }
+    },
+    {
+     "text": "There's one more, smaller motion. Compared with the stars around us, the Sun drifts toward the constellation Hercules, near the bright star Vega, at well under twenty kilometres a second. Astronomers call that point in the sky the solar apex.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Sky dome, Hercules stick figure, Vega labelled, neighbour stars with relative arrows.",
+      "tag": "Drifting toward Hercules",
+      "scene": "apex"
+     }
+    },
+    {
+     "text": "Put it together. A tilted family of planets, falling around a star that rides a gentle wave around the galaxy, drifting slightly against its neighbours. No cone. No tail. No vortex.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Left: 'THE VIRAL VERSION'. Right: 'AS MEASURED'.",
+      "tag": "No cone. No tail. No vortex.",
+      "scene": "side_by_side"
+     }
+    }
+   ]
+  },
+  {
+   "title": "",
+   "beats": [
+    {
+     "text": "Earth is about four and a half billion years old. At one lap every two hundred and thirty million years, that's roughly twenty trips around the Milky Way.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "stat",
+      "note": "Counter 0→20, subline 'laps since Earth formed'.",
+      "tag": "≈20 laps"
+     }
+    },
+    {
+     "text": "One galactic year ago, the first dinosaurs were only just appearing.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Ghost trail of one full lap.",
+      "tag": "One galactic year ago",
+      "scene": "galaxy_orbit",
+      "mode": "laps"
+     }
+    },
+    {
+     "text": "The animation got one thing right. We are never sitting still. It just isn't a whirlpool. It's a long, slanted, quiet fall around the galaxy, and you're on it right now.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Final slow pull-out to the stretched path, fade.",
+      "tag": "",
+      "scene": "helix_true",
+      "mode": "outro"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Sun's speed around the Galactic Centre ~230 km/s (measurements range ~220-242)",
+   "source": "Wikipedia, Galactic year; Harvard CfA, Moving around the Milky Way (242 km/s)",
+   "url": "https://en.wikipedia.org/wiki/Galactic_year"
+  },
+  {
+   "claim": "Galactic year ~225-250 Myr (newer VERA maser estimate ~219 Myr)",
+   "source": "Wikipedia, Galactic year; NRAO Ask an Astronomer (~225 Myr)",
+   "url": "https://en.wikipedia.org/wiki/Galactic_year"
+  },
+  {
+   "claim": "Ecliptic inclined ~60° (60.2°) to the galactic plane",
+   "source": "Wikipedia, Ecliptic",
+   "url": "https://en.wikipedia.org/wiki/Ecliptic"
+  },
+  {
+   "claim": "Sun's height above midplane 20.8 ± 0.3 pc (~68 ly)",
+   "source": "Bennett & Bovy 2019, MNRAS 482, 1417 (Gaia DR2)",
+   "url": "https://arxiv.org/abs/1809.03507"
+  },
+  {
+   "claim": "Vertical oscillation period ~64 Myr (estimates ~60-95 Myr); amplitude ~70-100 pc",
+   "source": "Plait 2013 (64 Myr); Radcliffe-wave analysis 2024 (95 Myr); review (66 Myr, ~80 pc)",
+   "url": "https://arxiv.org/pdf/0905.3919"
+  },
+  {
+   "claim": "Solar apex toward Hercules near Vega; classic ~20 km/s, modern 13-18 km/s vs LSR",
+   "source": "Wikipedia, Solar apex; Schönrich, Binney & Dehnen 2010 (U,V,W)=(11.1,12.24,7.25) km/s",
+   "url": "https://en.wikipedia.org/wiki/Solar_apex"
+  },
+  {
+   "claim": "Earth's mean orbital velocity 29.78 km/s",
+   "source": "NASA NSSDC Earth Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+  },
+  {
+   "claim": "Distance to Galactic Centre 8.18-8.28 kpc ≈ 26,700-27,000 ly",
+   "source": "GRAVITY Collaboration 2019 (A&A 625, L10) and 2021",
+   "url": "https://arxiv.org/abs/1904.05721"
+  },
+  {
+   "claim": "Direction of Galactic orbital motion toward Cygnus (l≈90°)",
+   "source": "Astronomy magazine, In which direction does the Sun move through the Milky Way?",
+   "url": "https://www.astronomy.com/science/in-which-direction-does-the-sun-move-through-the-milky-way/"
+  },
+  {
+   "claim": "Viral 'helical model' animation published 25 Aug 2012",
+   "source": "YouTube listing / creator site",
+   "url": "https://www.youtube.com/watch?v=0jHsq36_NTU"
+  },
+  {
+   "claim": "Critique: helix fine, vortex wrong; 60° tilt; planets sometimes ahead, sometimes behind; vortex needs drag/friction",
+   "source": "No, Our Solar System is NOT a Vortex (Phil Plait, Bad Astronomy, 4 Mar 2013)",
+   "url": "https://www.syfy.com/syfy-wire/no-our-solar-system-not-vortex"
+  },
+  {
+   "claim": "Critique: \"the planets trace helical paths ... perfectly correct\"; tilted ~60° to the disc",
+   "source": "And Yet It Moves, but not like that (Rhys Taylor, 2014)",
+   "url": "https://astrorhysy.blogspot.com/2013/12/and-yet-it-moves-but-not-like-that.html"
+  },
+  {
+   "claim": "Derived: Sun moves 230 km/s x 1 yr = 7.26e9 km = 48.5 AU per Earth orbit; travel direction (l=90,b=0) is ~60° out of the ecliptic (ecliptic pole at l=96.4°, b=29.8°), so Earth's in-plane velocity projects ±15 km/s onto it",
+   "source": "own arithmetic from the figures above",
+   "url": ""
+  }
+ ]
+}

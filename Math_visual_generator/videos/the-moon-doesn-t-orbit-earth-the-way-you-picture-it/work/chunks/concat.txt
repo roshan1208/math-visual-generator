@@ -1,0 +1,5 @@
+file 'C:/Users/RY38682/Documents/Personal/Learning/shorts-factory/Longform_generator/output/the-moon-doesn-t-orbit-earth-the-way-you-picture-it/work/chunks/c000_2e4302af37.mp4'
+file 'C:/Users/RY38682/Documents/Personal/Learning/shorts-factory/Longform_generator/output/the-moon-doesn-t-orbit-earth-the-way-you-picture-it/work/chunks/c001_1f1b279251.mp4'
+file 'C:/Users/RY38682/Documents/Personal/Learning/shorts-factory/Longform_generator/output/the-moon-doesn-t-orbit-earth-the-way-you-picture-it/work/chunks/c002_9ca7edd576.mp4'
+file 'C:/Users/RY38682/Documents/Personal/Learning/shorts-factory/Longform_generator/output/the-moon-doesn-t-orbit-earth-the-way-you-picture-it/work/chunks/c003_8355facfe5.mp4'
+file 'C:/Users/RY38682/Documents/Personal/Learning/shorts-factory/Longform_generator/output/the-moon-doesn-t-orbit-earth-the-way-you-picture-it/work/chunks/c004_44d93f43e6.mp4'

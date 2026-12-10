@@ -1,0 +1,96 @@
+{
+ "identity": {
+  "palette": "ember",
+  "texture": "plain",
+  "fonts": "Century Gothic / Century Gothic",
+  "captions": "verdana_box_caps",
+  "transition": "shutter",
+  "camera": "locked",
+  "hits": "light",
+  "structure": "classic",
+  "opening": 3,
+  "ending": 0,
+  "grade": 1,
+  "story": "thought_experiment",
+  "narration": "coach",
+  "voice": "kokoro:am_michael",
+  "music": "Vibe Tracks - Faith.mp3"
+ },
+ "brief": {
+  "camera": "Composed, mostly still frames like an editorial illustration: drift 0, a move only at act changes, cuts instead of glides. Let the objects do the moving.",
+  "hits": "hit(sparks=False): a soft flash and ring only; calm and premium.",
+  "transitions": "Default transition: shutter (2-4 per video). (Changed from wipe_up: identity check, too close to sunflower/fourier_draw.)",
+  "structure": "Classic solver: pre-drop → drop → suspense → reveal → finale.",
+  "opening": "An extreme close-up of a detail that pulls out to reveal what it is. (Changed from 4 after user feedback: the counter-first open felt sudden; the jar close-up with a '?' pulls out as the counter arrives.)",
+  "ending": "Seamless loop: the last frame is the first frame.",
+  "story": "Story shape: thought_experiment. Narration style: coach. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#120C0A",
+    "INK": "#F3E9E1",
+    "DIM": "#9C8578",
+    "GRID": "#241812",
+    "AXIS": "#4A3226",
+    "AMBER": "#FF8A3D",
+    "ICE": "#FFD08A",
+    "ROSE": "#E2483D",
+    "LIME": "#C9D66B"
+   },
+   "math_font": "Century Gothic",
+   "mono_font": "Century Gothic",
+   "bg_texture": "plain",
+   "bg_inner": [
+    40,
+    23,
+    16
+   ],
+   "bg_outer": [
+    8,
+    5,
+    4
+   ],
+   "bg_center": [
+    0.54,
+    0.43
+   ],
+   "bg_spread": 0.74,
+   "dust": true,
+   "camera_drift": 0.0,
+   "bg_grid": [
+    18,
+    12,
+    8
+   ],
+   "transition": "shutter"
+  },
+  "grade": {
+   "bloom": 0.22,
+   "threshold": 0.62,
+   "vignette": 0.62,
+   "grain": 6,
+   "eq": "eq=saturation=1.06"
+  },
+  "captions": {
+   "font": "Verdana",
+   "bold": -1,
+   "size": 40,
+   "upper": true,
+   "box": true,
+   "pop": 106,
+   "outline_w": 7,
+   "highlight": "#FF8A3D",
+   "color": "#F3E9E1",
+   "outline": "#120C0A",
+   "num_color": "#FFD08A"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/verdanab.ttf"
+  ],
+  "music": "../../music/Vibe Tracks - Faith.mp3"
+ }
+}

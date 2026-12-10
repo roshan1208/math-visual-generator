@@ -1,0 +1,210 @@
+[
+ {
+  "video": "voyager-1-and-the-one-light-day-milestone-how-a-spacecraft",
+  "look": {
+   "palette": "classic",
+   "fonts": "classic",
+   "bg": "nebula",
+   "text": "rise",
+   "chapter": "numeral",
+   "hud": "panel",
+   "title": "sweep",
+   "trans": "classic"
+  },
+  "at": "2026-12-05"
+ },
+ {
+  "video": "the-only-antenna-on-earth-that-can-talk-to-voyager-2",
+  "look": {
+   "palette": "classic",
+   "fonts": "classic",
+   "bg": "nebula",
+   "text": "rise",
+   "chapter": "numeral",
+   "hud": "panel",
+   "title": "sweep",
+   "trans": "classic"
+  },
+  "at": "2026-12-05"
+ },
+ {
+  "video": "hubble-s-flawed-mirror-how-a-2-micron-mistake-nearly-ended",
+  "look": {
+   "id": "hubble-s-flawed-mirror-how-a-2-micron-mistake-nearly-ended",
+   "palette": "aurora",
+   "fonts": "condensed",
+   "bg": "blueprint",
+   "text": "track",
+   "chapter": "slate",
+   "hud": "bracket",
+   "title": "split",
+   "trans": "punch",
+   "lean": "maps",
+   "cold": "startling_fact",
+   "music": "Tiny Shell - Blue Deer, Nyles Lannon.mp3",
+   "wash": 0.09,
+   "grain": 0.055
+  },
+  "at": "2026-12-05T23:08:01"
+ },
+ {
+  "video": "the-pale-blue-dot-why-nasa-almost-never-took-the-most",
+  "look": {
+   "id": "the-pale-blue-dot-why-nasa-almost-never-took-the-most",
+   "palette": "signal",
+   "fonts": "grotesk",
+   "bg": "film",
+   "text": "slam",
+   "chapter": "band",
+   "hud": "line",
+   "title": "iris",
+   "trans": "archival",
+   "lean": "data",
+   "cold": "mid_scene",
+   "music": "Patrick Patrikios - Glory Be.mp3",
+   "wash": 0.09,
+   "grain": 0.085
+  },
+  "at": "2026-12-05T23:08:01"
+ },
+ {
+  "video": "pioneer-10-s-last-signal-and-the-pioneer-anomaly-the",
+  "look": {
+   "id": "pioneer-10-s-last-signal-and-the-pioneer-anomaly-the",
+   "palette": "glacier",
+   "fonts": "archivo",
+   "bg": "topo",
+   "text": "clip",
+   "chapter": "side",
+   "hud": "panel",
+   "title": "type",
+   "trans": "data",
+   "lean": "story",
+   "cold": "what_if",
+   "music": "Tiny Shell - Blue Deer, Nyles Lannon.mp3",
+   "wash": 0.09,
+   "grain": 0.055
+  },
+  "at": "2026-12-05T23:08:01"
+ },
+ {
+  "video": "the-voyager-golden-record-what-humanity-chose-to-tell",
+  "look": {
+   "id": "the-voyager-golden-record-what-humanity-chose-to-tell",
+   "palette": "solar",
+   "fonts": "jakarta",
+   "bg": "nebula",
+   "text": "track",
+   "chapter": "slate",
+   "hud": "bracket",
+   "title": "sweep",
+   "trans": "glide",
+   "lean": "archive",
+   "cold": "contradiction",
+   "music": "Patrick Patrikios - Glory Be.mp3",
+   "wash": 0.09,
+   "grain": 0.055
+  },
+  "at": "2026-12-05T23:08:01"
+ },
+ {
+  "video": "new-horizons-and-pluto-the-spacecraft-that-went-silent-ten",
+  "look": {
+   "id": "new-horizons-and-pluto-the-spacecraft-that-went-silent-ten",
+   "palette": "ember",
+   "fonts": "classic",
+   "bg": "blueprint",
+   "text": "slam",
+   "chapter": "numeral",
+   "hud": "line",
+   "title": "split",
+   "trans": "classic",
+   "lean": "mechanism",
+   "cold": "ticking_clock",
+   "music": "Tiny Shell - Blue Deer, Nyles Lannon.mp3",
+   "wash": 0.09,
+   "grain": 0.055
+  },
+  "at": "2026-12-05T23:08:01"
+ },
+ {
+  "video": "nasa-s-nancy-grace-roman-space-telescope-just-sent-its",
+  "look": {
+   "id": "nasa-s-nancy-grace-roman-space-telescope-just-sent-its",
+   "palette": "classic",
+   "fonts": "condensed",
+   "bg": "scan",
+   "text": "rise",
+   "chapter": "band",
+   "hud": "pill",
+   "title": "iris",
+   "trans": "archival",
+   "lean": "maps",
+   "cold": "startling_fact",
+   "music": "Patrick Patrikios - Glory Be.mp3",
+   "wash": 0.0,
+   "grain": 0.05
+  },
+  "at": "2026-12-09T11:49:36"
+ },
+ {
+  "video": "that-famous-solar-system-animation-is-wrong",
+  "look": {
+   "id": "that-famous-solar-system-animation-is-wrong",
+   "palette": "glacier",
+   "fonts": "archivo",
+   "bg": "film",
+   "text": "track",
+   "chapter": "side",
+   "hud": "panel",
+   "title": "type",
+   "trans": "punch",
+   "lean": "data",
+   "cold": "mid_scene",
+   "music": "Tiny Shell - Blue Deer, Nyles Lannon.mp3",
+   "wash": 0.09,
+   "grain": 0.085
+  },
+  "at": "2026-12-09T19:26:52"
+ },
+ {
+  "video": "the-closest-planet-to-earth-isn-t-venus",
+  "look": {
+   "id": "the-closest-planet-to-earth-isn-t-venus",
+   "palette": "radar",
+   "fonts": "jakarta",
+   "bg": "topo",
+   "text": "slam",
+   "chapter": "numeral",
+   "hud": "bracket",
+   "title": "sweep",
+   "trans": "glide",
+   "lean": "story",
+   "cold": "contradiction",
+   "music": "Patrick Patrikios - Glory Be.mp3",
+   "wash": 0.09,
+   "grain": 0.055
+  },
+  "at": "2026-12-09T21:33:04"
+ },
+ {
+  "video": "the-moon-doesn-t-orbit-earth-the-way-you-picture-it",
+  "look": {
+   "id": "the-moon-doesn-t-orbit-earth-the-way-you-picture-it",
+   "palette": "aurora",
+   "fonts": "classic",
+   "bg": "nebula",
+   "text": "rise",
+   "chapter": "slate",
+   "hud": "pill",
+   "title": "split",
+   "trans": "classic",
+   "lean": "archive",
+   "cold": "what_if",
+   "music": "Tiny Shell - Blue Deer, Nyles Lannon.mp3",
+   "wash": 0.09,
+   "grain": 0.055
+  },
+  "at": "2026-12-10T00:23:39"
+ }
+]

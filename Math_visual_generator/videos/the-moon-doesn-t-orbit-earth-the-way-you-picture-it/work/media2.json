@@ -1,0 +1,54 @@
+{
+ "17:1": {
+  "id": "wikimedia:84073",
+  "kind": "photo",
+  "source": "wikimedia",
+  "path": "C:\\Users\\RY38682\\Documents\\Personal\\Learning\\shorts-factory\\library\\media\\wikimedia\\84073.jpg",
+  "duration": null,
+  "credit": "Phillip Leonian [1] from New York World-Telegram & Sun.[2] (public domain)",
+  "license": "Public domain",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Isaac.Asimov01.jpg",
+  "title": "Isaac.Asimov01.jpg. Dr. Isaac Asimov, head-and-shoulders portrait, facing slightly right. Published in 1965, this photo also appears on the jacket of the Doubleday first edition of Nine Tomorrows so date of creation can be no later than 1959.",
+  "desc": null,
+  "start_hint": null
+ },
+ "18:0": {
+  "id": "nasa:S92-52043",
+  "kind": "photo",
+  "source": "nasa",
+  "path": "C:\\Users\\RY38682\\Documents\\Personal\\Learning\\shorts-factory\\library\\media\\nasa\\S92-52043.jpg",
+  "duration": null,
+  "credit": "NASA (JSC)",
+  "license": "Public domain (NASA)",
+  "page_url": "https://images.nasa.gov/details/S92-52043",
+  "title": "Galileo view of Moon orbiting the Earth taken from 3.9 million miles. Eight days after its encounter with the Earth, the Galileo spacecraft was able to look back and capture this remarkable view of the Moon in orbit about the Earth, taken from a distance of about 6.2 million kilometers (3.9 million miles). The picture was constructed from images taken through the viol",
+  "desc": null,
+  "start_hint": null
+ },
+ "25:0": {
+  "id": "wikimedia:144969660",
+  "kind": "photo",
+  "source": "wikimedia",
+  "path": "C:\\Users\\RY38682\\Documents\\Personal\\Learning\\shorts-factory\\library\\media\\wikimedia\\144969660.jpg",
+  "duration": null,
+  "credit": "NASA (public domain)",
+  "license": "Public domain",
+  "page_url": "https://commons.wikimedia.org/wiki/File:ALSEP_AS14-67-9386_(cropped).jpg",
+  "title": "ALSEP AS14-67-9386 (cropped).jpg. Apollo 14's LRRR.\nA close-up view of the laser ranging retro reflector (LR3) which the Apollo 14 astronauts deployed on the moon during their lunar surface extravehicular activity (EVA). While astronauts Alan B. Shepard Jr., commander, and Edgar D. M",
+  "desc": null,
+  "start_hint": null
+ },
+ "29:1": {
+  "id": "nasa:GSFC_20171208_Archive_e001861",
+  "kind": "photo",
+  "source": "nasa",
+  "path": "C:\\Users\\RY38682\\Documents\\Personal\\Learning\\shorts-factory\\library\\media\\nasa\\GSFC_20171208_Archive_e001861.jpg",
+  "duration": null,
+  "credit": "NASA (GSFC)",
+  "license": "Public domain (NASA)",
+  "page_url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001861",
+  "title": "Full Moon. Full Moon. Rises at sunset, high in the sky around midnight. Visible all night.  This marks the first time that accurate shadows at this level of detail are possible in such a computer simulation. The shadows are based on the global elevation map being developed from measurements by the Lunar Orbite",
+  "desc": null,
+  "start_hint": null
+ }
+}

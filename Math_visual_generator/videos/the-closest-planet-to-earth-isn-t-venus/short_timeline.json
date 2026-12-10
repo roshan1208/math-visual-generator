@@ -1,0 +1,771 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 1384,
+ "scenes": [
+  {
+   "id": "s000",
+   "type": "three",
+   "from": 0,
+   "dur": 188,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "cp_inner",
+    "tag": "Closest planet?",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s001",
+   "type": "three",
+   "from": 188,
+   "dur": 276,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "cp_venus_far",
+    "tag": "Then it drifts away",
+    "mode": "drift",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s002",
+   "type": "three",
+   "from": 464,
+   "dur": 122,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "cp_hug",
+    "tag": "Never far from the Sun",
+    "mode": "band",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s003",
+   "type": "three",
+   "from": 586,
+   "dur": 270,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "cp_inner",
+    "tag": "Mercury overtakes Venus",
+    "mode": "race_fast",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s004",
+   "type": "three",
+   "from": 856,
+   "dur": 207,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "cp_grid",
+    "tag": "Everybody's neighbour",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s005",
+   "type": "three",
+   "from": 1063,
+   "dur": 321,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "cp_rule",
+    "tag": "The Sun-hugger rule",
+    "mode": "shrink",
+    "t0": 0
+   }
+  }
+ ],
+ "captions": [
+  {
+   "from": 10,
+   "to": 44,
+   "words": [
+    {
+     "w": "Ask",
+     "f": 10
+    },
+    {
+     "w": "anyone",
+     "f": 26
+    },
+    {
+     "w": "which",
+     "f": 36
+    }
+   ]
+  },
+  {
+   "from": 44,
+   "to": 69,
+   "words": [
+    {
+     "w": "planet",
+     "f": 44
+    },
+    {
+     "w": "is",
+     "f": 54
+    },
+    {
+     "w": "closest",
+     "f": 60
+    }
+   ]
+  },
+  {
+   "from": 69,
+   "to": 94,
+   "words": [
+    {
+     "w": "to",
+     "f": 69
+    },
+    {
+     "w": "Earth.",
+     "f": 76
+    }
+   ]
+  },
+  {
+   "from": 94,
+   "to": 128,
+   "words": [
+    {
+     "w": "They'll",
+     "f": 94
+    },
+    {
+     "w": "say",
+     "f": 99
+    },
+    {
+     "w": "Venus.",
+     "f": 104
+    }
+   ]
+  },
+  {
+   "from": 128,
+   "to": 146,
+   "words": [
+    {
+     "w": "On",
+     "f": 128
+    },
+    {
+     "w": "average,",
+     "f": 133
+    }
+   ]
+  },
+  {
+   "from": 146,
+   "to": 182,
+   "words": [
+    {
+     "w": "they're",
+     "f": 146
+    },
+    {
+     "w": "wrong.",
+     "f": 156
+    }
+   ]
+  },
+  {
+   "from": 188,
+   "to": 219,
+   "words": [
+    {
+     "w": "Venus",
+     "f": 188
+    },
+    {
+     "w": "does",
+     "f": 204
+    },
+    {
+     "w": "get",
+     "f": 213
+    }
+   ]
+  },
+  {
+   "from": 219,
+   "to": 246,
+   "words": [
+    {
+     "w": "closest,",
+     "f": 219
+    }
+   ]
+  },
+  {
+   "from": 246,
+   "to": 276,
+   "words": [
+    {
+     "w": "about",
+     "f": 246
+    },
+    {
+     "w": "forty",
+     "f": 252
+    },
+    {
+     "w": "million",
+     "f": 266
+    }
+   ]
+  },
+  {
+   "from": 276,
+   "to": 309,
+   "words": [
+    {
+     "w": "kilometres.",
+     "f": 276
+    }
+   ]
+  },
+  {
+   "from": 309,
+   "to": 326,
+   "words": [
+    {
+     "w": "But",
+     "f": 309
+    },
+    {
+     "w": "then",
+     "f": 316
+    },
+    {
+     "w": "it",
+     "f": 321
+    }
+   ]
+  },
+  {
+   "from": 326,
+   "to": 345,
+   "words": [
+    {
+     "w": "swings",
+     "f": 326
+    },
+    {
+     "w": "to",
+     "f": 334
+    },
+    {
+     "w": "the",
+     "f": 342
+    }
+   ]
+  },
+  {
+   "from": 345,
+   "to": 367,
+   "words": [
+    {
+     "w": "far",
+     "f": 345
+    },
+    {
+     "w": "side",
+     "f": 352
+    },
+    {
+     "w": "of",
+     "f": 363
+    }
+   ]
+  },
+  {
+   "from": 367,
+   "to": 378,
+   "words": [
+    {
+     "w": "the",
+     "f": 367
+    },
+    {
+     "w": "Sun,",
+     "f": 370
+    }
+   ]
+  },
+  {
+   "from": 378,
+   "to": 402,
+   "words": [
+    {
+     "w": "two",
+     "f": 378
+    },
+    {
+     "w": "hundred",
+     "f": 384
+    },
+    {
+     "w": "and",
+     "f": 396
+    }
+   ]
+  },
+  {
+   "from": 402,
+   "to": 459,
+   "words": [
+    {
+     "w": "sixty",
+     "f": 402
+    },
+    {
+     "w": "million",
+     "f": 411
+    },
+    {
+     "w": "away.",
+     "f": 430
+    }
+   ]
+  },
+  {
+   "from": 464,
+   "to": 502,
+   "words": [
+    {
+     "w": "Mercury",
+     "f": 464
+    },
+    {
+     "w": "hugs",
+     "f": 485
+    },
+    {
+     "w": "the",
+     "f": 494
+    }
+   ]
+  },
+  {
+   "from": 502,
+   "to": 510,
+   "words": [
+    {
+     "w": "Sun,",
+     "f": 502
+    }
+   ]
+  },
+  {
+   "from": 510,
+   "to": 533,
+   "words": [
+    {
+     "w": "so",
+     "f": 510
+    },
+    {
+     "w": "it",
+     "f": 523
+    },
+    {
+     "w": "never",
+     "f": 526
+    }
+   ]
+  },
+  {
+   "from": 533,
+   "to": 553,
+   "words": [
+    {
+     "w": "gets",
+     "f": 533
+    },
+    {
+     "w": "far",
+     "f": 538
+    },
+    {
+     "w": "from",
+     "f": 547
+    }
+   ]
+  },
+  {
+   "from": 553,
+   "to": 581,
+   "words": [
+    {
+     "w": "anyone.",
+     "f": 553
+    }
+   ]
+  },
+  {
+   "from": 586,
+   "to": 618,
+   "words": [
+    {
+     "w": "Track",
+     "f": 586
+    },
+    {
+     "w": "the",
+     "f": 600
+    },
+    {
+     "w": "averages",
+     "f": 606
+    }
+   ]
+  },
+  {
+   "from": 618,
+   "to": 637,
+   "words": [
+    {
+     "w": "over",
+     "f": 618
+    },
+    {
+     "w": "time,",
+     "f": 628
+    }
+   ]
+  },
+  {
+   "from": 637,
+   "to": 674,
+   "words": [
+    {
+     "w": "and",
+     "f": 637
+    },
+    {
+     "w": "Mercury",
+     "f": 649
+    },
+    {
+     "w": "slides",
+     "f": 658
+    }
+   ]
+  },
+  {
+   "from": 674,
+   "to": 692,
+   "words": [
+    {
+     "w": "under",
+     "f": 674
+    },
+    {
+     "w": "Venus:",
+     "f": 684
+    }
+   ]
+  },
+  {
+   "from": 692,
+   "to": 787,
+   "words": [
+    {
+     "w": "1.04",
+     "f": 692
+    },
+    {
+     "w": "astronomical",
+     "f": 744
+    },
+    {
+     "w": "units",
+     "f": 776
+    }
+   ]
+  },
+  {
+   "from": 787,
+   "to": 850,
+   "words": [
+    {
+     "w": "against",
+     "f": 787
+    },
+    {
+     "w": "1.14.",
+     "f": 793
+    }
+   ]
+  },
+  {
+   "from": 856,
+   "to": 878,
+   "words": [
+    {
+     "w": "And",
+     "f": 856
+    },
+    {
+     "w": "it's",
+     "f": 868
+    },
+    {
+     "w": "not",
+     "f": 874
+    }
+   ]
+  },
+  {
+   "from": 878,
+   "to": 907,
+   "words": [
+    {
+     "w": "just",
+     "f": 878
+    },
+    {
+     "w": "us.",
+     "f": 886
+    }
+   ]
+  },
+  {
+   "from": 907,
+   "to": 930,
+   "words": [
+    {
+     "w": "On",
+     "f": 907
+    },
+    {
+     "w": "average,",
+     "f": 909
+    }
+   ]
+  },
+  {
+   "from": 930,
+   "to": 949,
+   "words": [
+    {
+     "w": "Mercury",
+     "f": 930
+    },
+    {
+     "w": "is",
+     "f": 936
+    },
+    {
+     "w": "the",
+     "f": 945
+    }
+   ]
+  },
+  {
+   "from": 949,
+   "to": 979,
+   "words": [
+    {
+     "w": "closest",
+     "f": 949
+    },
+    {
+     "w": "planet",
+     "f": 961
+    },
+    {
+     "w": "to",
+     "f": 972
+    }
+   ]
+  },
+  {
+   "from": 979,
+   "to": 1018,
+   "words": [
+    {
+     "w": "every",
+     "f": 979
+    },
+    {
+     "w": "other",
+     "f": 987
+    },
+    {
+     "w": "planet.",
+     "f": 993
+    }
+   ]
+  },
+  {
+   "from": 1018,
+   "to": 1058,
+   "words": [
+    {
+     "w": "Even",
+     "f": 1018
+    },
+    {
+     "w": "Neptune.",
+     "f": 1026
+    }
+   ]
+  },
+  {
+   "from": 1063,
+   "to": 1104,
+   "words": [
+    {
+     "w": "Whatever",
+     "f": 1063
+    },
+    {
+     "w": "orbits",
+     "f": 1080
+    },
+    {
+     "w": "closest",
+     "f": 1094
+    }
+   ]
+  },
+  {
+   "from": 1104,
+   "to": 1120,
+   "words": [
+    {
+     "w": "to",
+     "f": 1104
+    },
+    {
+     "w": "the",
+     "f": 1111
+    },
+    {
+     "w": "Sun",
+     "f": 1114
+    }
+   ]
+  },
+  {
+   "from": 1120,
+   "to": 1140,
+   "words": [
+    {
+     "w": "is,",
+     "f": 1120
+    }
+   ]
+  },
+  {
+   "from": 1140,
+   "to": 1165,
+   "words": [
+    {
+     "w": "on",
+     "f": 1140
+    },
+    {
+     "w": "average,",
+     "f": 1143
+    }
+   ]
+  },
+  {
+   "from": 1165,
+   "to": 1215,
+   "words": [
+    {
+     "w": "closest",
+     "f": 1165
+    },
+    {
+     "w": "to",
+     "f": 1173
+    },
+    {
+     "w": "everything.",
+     "f": 1180
+    }
+   ]
+  },
+  {
+   "from": 1215,
+   "to": 1242,
+   "words": [
+    {
+     "w": "Venus",
+     "f": 1215
+    },
+    {
+     "w": "wins",
+     "f": 1221
+    },
+    {
+     "w": "on",
+     "f": 1232
+    }
+   ]
+  },
+  {
+   "from": 1242,
+   "to": 1288,
+   "words": [
+    {
+     "w": "closest",
+     "f": 1242
+    },
+    {
+     "w": "approach.",
+     "f": 1253
+    }
+   ]
+  },
+  {
+   "from": 1288,
+   "to": 1312,
+   "words": [
+    {
+     "w": "Mercury",
+     "f": 1288
+    },
+    {
+     "w": "wins",
+     "f": 1294
+    },
+    {
+     "w": "on",
+     "f": 1305
+    }
+   ]
+  },
+  {
+   "from": 1312,
+   "to": 1342,
+   "words": [
+    {
+     "w": "average.",
+     "f": 1312
+    }
+   ]
+  }
+ ],
+ "grain": 0.05
+}

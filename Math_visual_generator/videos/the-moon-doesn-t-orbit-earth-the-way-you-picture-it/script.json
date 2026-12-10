@@ -1,0 +1,471 @@
+{
+ "title": "The Moon Doesn't Orbit Earth the Way You Picture It",
+ "title_options": [
+  "The Moon Doesn't Orbit Earth the Way You Picture It",
+  "The Moon Never Loops",
+  "The Moon's Real Path Around the Sun",
+  "Why the Moon Never Goes Backward"
+ ],
+ "thumbnail": {
+  "concept": "Our own 3D frame: the loopy 'common picture' struck in red beside the true near-circular path in gold. No faces.",
+  "text": "IT NEVER LOOPS"
+ },
+ "promise": "By the end you'll know why the Moon's path around the Sun never loops, why it always bends toward the Sun, and why the Moon still orbits Earth.",
+ "topic": "The Moon's heliocentric path is convex (never loops): reference frames, 30 vs 1 km/s, Sun/Earth pull ≈2.2, Hill sphere, barycentre, double-planet debate",
+ "minutes_target": 7,
+ "words": 1033,
+ "est_minutes": 6.9,
+ "series": "Deep Signal",
+ "aspect": "16:9",
+ "author": "hand-written, pending user approval",
+ "sections": [
+  {
+   "title": "Cold open",
+   "beats": [
+    {
+     "text": "Picture the Moon going around the Earth while the Earth goes around the Sun. Most of us see a spiral: the Moon tracing little loops along Earth's path.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Our own loopy spirograph, labelled THE COMMON PICTURE · NOT TO SCALE.",
+      "tag": "The common picture",
+      "scene": "mp_spiral"
+     }
+    },
+    {
+     "text": "The Moon never makes those loops. Not once. Its path around the Sun is always curving toward the Sun.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Spiral struck out; true path fades in underneath.",
+      "tag": "It never loops",
+      "scene": "mp_spiral",
+      "mode": "strike"
+     }
+    },
+    {
+     "text": "This isn't a story about textbooks getting it wrong. The Moon really does orbit the Earth. But the shape of its journey depends on where you watch from.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Same Moon, two views",
+      "scene": "mp_frames",
+      "mode": "teaser"
+     }
+    },
+    {
+     "text": "By the end, you'll see the real path at true scale, and exactly how much you have to stretch the picture before those loops appear.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "The real path, to scale",
+      "scene": "mp_compare",
+      "mode": "teaser"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Two ways to watch",
+   "beats": [
+    {
+     "text": "Start where the familiar picture is right. Hold the Earth still, and the Moon circles it about three hundred and eighty-four thousand kilometres away, once every twenty-seven days.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Earth-centred frame; readout 384,400 km · 27.3 d · TIME SPED UP.",
+      "tag": "Earth's view: a circle",
+      "scene": "mp_frames",
+      "mode": "earth"
+     }
+    },
+    {
+     "text": "In Earth's frame of reference, that circle is completely correct. Now let Earth move the way it really does, around the Sun, and watch the same orbit from the Sun's point of view.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Circle morphs into the Sun-centred path.",
+      "tag": "Switch to the Sun's frame",
+      "scene": "mp_frames",
+      "mode": "switch"
+     }
+    },
+    {
+     "text": "The circle gets dragged along Earth's path, so fast that it never closes. What's left looks almost exactly like Earth's own orbit, with a faint ripple.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Sun's view: no circle",
+      "scene": "mp_frames",
+      "mode": "sun"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Thirty against one",
+   "beats": [
+    {
+     "text": "The reason is speed. Earth races around the Sun at about thirty kilometres a second. The Moon goes around the Earth at only about one kilometre a second.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Arrow lengths to scale; NASA fact-sheet values 29.78 / 1.022 km/s.",
+      "tag": "30 km/s vs 1 km/s",
+      "scene": "mp_velocity"
+     }
+    },
+    {
+     "text": "To make a loop, the Moon would have to move backward at some point, against the direction we're all travelling. But even at new moon, when its own motion points straight backward, it only takes one kilometre a second off thirty.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "New moon: ≈29 km/s",
+      "scene": "mp_velocity",
+      "mode": "new"
+     }
+    },
+    {
+     "text": "Two weeks later, at full moon, it adds that kilometre instead. So the Moon never runs backward. Relative to the Sun, it just speeds up and slows down, between roughly twenty-nine and thirty-one kilometres a second, every month.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Full moon: ≈31 km/s",
+      "scene": "mp_velocity",
+      "mode": "full"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Always bending toward the Sun",
+   "beats": [
+    {
+     "text": "There's a stronger claim too. The path doesn't just avoid loops. It bends toward the Sun everywhere, with no stretch that curves the other way. That comes down to a tug of war.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Always bending toward the Sun",
+      "scene": "mp_curve"
+     }
+    },
+    {
+     "text": "The Sun is about three hundred and thirty thousand times heavier than the Earth, and about three hundred and ninety times farther from the Moon. Run the numbers, and the Sun pulls on the Moon about twice as hard as the Earth does.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Two force arrows on the Moon, to scale. Ratio 1.9–2.4 over the orbit, ≈2.2 at mean distance.",
+      "tag": "Sun's pull ≈ 2× Earth's",
+      "scene": "mp_curve",
+      "mode": "forces"
+     }
+    },
+    {
+     "text": "Even at new moon, when the Earth pulls the Moon away from the Sun, the Sun still wins. The overall pull always leans sunward, so the path always curves sunward. Mathematicians call a curve like that convex.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Net pull: always sunward",
+      "scene": "mp_curve",
+      "mode": "newmoon"
+     }
+    },
+    {
+     "text": "Here's that bend measured along the path. It tightens and relaxes through the month, but it never once changes direction.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Curvature readout along the path; stays positive.",
+      "tag": "The bend never flips",
+      "scene": "mp_curve",
+      "mode": "readout"
+     }
+    },
+    {
+     "text": "Now look at true scale. This is Earth's whole orbit. Zoom in about four hundred times before the Moon's distance even shows up: two paths gently weaving around each other, the Moon outside Earth's path at full moon, inside it at new moon.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Scale readout counts up; DISTANCES TO SCALE · TIME SPED UP.",
+      "tag": "True scale: zoom ×400",
+      "scene": "mp_truepath",
+      "mode": "zoom"
+     }
+    }
+   ]
+  },
+  {
+   "title": "So who does the Moon orbit?",
+   "beats": [
+    {
+     "text": "So does the Moon really orbit the Sun instead? No. The Sun pulls on the Earth almost exactly as hard, kilogram for kilogram, as it pulls on the Moon, so it carries the pair along together. What matters is the small difference between those pulls.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "The Sun pulls both",
+      "scene": "mp_hill"
+     }
+    },
+    {
+     "text": "That difference sets a zone around each planet called its Hill sphere, where the planet's own grip wins. Earth's reaches out about one and a half million kilometres. The Moon sits at about three hundred and eighty-four thousand, well inside. It's firmly bound to us.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Hill sphere ≈ 1.5 million km",
+      "scene": "mp_hill",
+      "mode": "sphere"
+     }
+    },
+    {
+     "text": "Still, that tug of war has fuelled a long-running debate. In 1975, Isaac Asimov pointed out that the Sun wins it for our Moon, unlike for the other big moons, and argued that Earth and Moon are better described as a double planet.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "kinetic",
+      "note": "Kinetic: A DOUBLE PLANET? kicker 'Isaac Asimov, 1975'. No invented quote.",
+      "tag": "A double planet?"
+     }
+    },
+    {
+     "text": "Most astronomers don't go that far. The Moon has only about one eighty-first of Earth's mass, and the usual test for a double planet is that the balance point between the two lies outside both bodies. Ours doesn't. There's no official definition, so the argument carries on.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "compare",
+      "note": "FOR: Sun's pull wins · AGAINST: mass 1/81, barycentre inside Earth. Verdict: no official definition.",
+      "tag": "The case against"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Earth wobbles too",
+   "beats": [
+    {
+     "text": "That balance point is called the barycentre, and both bodies circle it. It sits about four thousand seven hundred kilometres from Earth's centre, roughly three quarters of the way to the surface, still deep inside the planet.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Earth cutaway, radius 6,371 km; marker at 4,671 km.",
+      "tag": "Barycentre: ≈4,700 km from centre",
+      "scene": "mp_bary"
+     }
+    },
+    {
+     "text": "So the Earth itself wobbles, swinging around that point once a month. Strictly speaking, it's the barycentre that follows the smooth path around the Sun. The Earth and the Moon weave around it.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Earth wobbles too",
+      "scene": "mp_bary",
+      "mode": "wobble"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Tilted, and late",
+   "beats": [
+    {
+     "text": "Two more things the flat picture hides. The Moon's orbit is tilted about five degrees to Earth's orbit around the Sun.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Tilted ≈5°",
+      "scene": "mp_tilt"
+     }
+    },
+    {
+     "text": "So at most new moons, the Moon slips just above or below the Sun as we see it. An eclipse needs a new or full moon close to one of the two points where the orbits cross. That's why we don't get one every month.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Why eclipses are rare",
+      "scene": "mp_tilt",
+      "mode": "nodes"
+     }
+    },
+    {
+     "text": "And the month comes in two lengths. The Moon finishes one lap against the stars in twenty-seven point three days. But the Earth has moved along meanwhile, so the Moon needs about two more days to line up with the Sun again: twenty-nine point five days, new moon to new moon.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "27.3 vs 29.5 days",
+      "scene": "mp_months"
+     }
+    },
+    {
+     "text": "That longer month sets the rhythm of the path's ripple. The bend tightens and relaxes once per new moon, a little over twelve times a year.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "≈12.4 ripples a year",
+      "scene": "mp_months",
+      "mode": "count"
+     }
+    },
+    {
+     "text": "And the Moon is slowly leaving. Laser pulses bounced off reflectors left on the surface show it drifting away about three point eight centimetres a year, roughly as fast as your fingernails grow.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "stat",
+      "note": "stat giant 3.8 cm/yr; context 'lunar laser ranging (NASA)'.",
+      "tag": "+3.8 cm a year"
+     }
+    }
+   ]
+  },
+  {
+   "title": "The picture, corrected",
+   "beats": [
+    {
+     "text": "So here they are side by side. On the left, the common picture, with its loops. On the right, the real path, at true scale.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "Common picture vs real path",
+      "scene": "mp_compare"
+     }
+    },
+    {
+     "text": "Here's where the loops come from. Stretch the Moon's distance on screen and keep its timing, and its speed stretches too. Past about two times, the path starts to dent inward. Past about thirty, the Moon outruns the Earth backward, and the loops appear.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "Live readout MOON DISTANCE ×N · NOT TO SCALE; ×2.2 dents, ×29 loops (own check).",
+      "tag": "Moon distance ×30: loops",
+      "scene": "mp_compare",
+      "mode": "stretch"
+     }
+    },
+    {
+     "text": "At true scale, the path is almost a perfect circle around the Sun. Draw it on a page and you'd never see the ripple.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "True scale: a near-circle",
+      "scene": "mp_compare",
+      "mode": "true"
+     }
+    }
+   ]
+  },
+  {
+   "title": "",
+   "beats": [
+    {
+     "text": "So does the Moon orbit the Earth? Yes. Seen from the Earth, it's a circle. Seen from the Sun, it's a path that never loops and always bends inward.",
+     "visual": {
+      "kind": "graphic",
+      "query": "",
+      "template": "compare",
+      "note": "EARTH'S FRAME: a circle · SUN'S FRAME: never loops, always convex.",
+      "tag": "Both are true"
+     }
+    },
+    {
+     "text": "Same Moon, same motion. The only thing that changed is where we stood to watch.",
+     "visual": {
+      "kind": "3d",
+      "query": "",
+      "template": "",
+      "note": "",
+      "tag": "",
+      "scene": "mp_frames",
+      "mode": "outro"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Moon: semi-major axis 384,400 km; mean orbital velocity 1.022 km/s (min 0.970, max 1.082); sidereal period 27.3217 d; synodic period 29.53 d; inclination to ecliptic 5.145°; mass 0.07346e24 kg; recession 3.8 cm/yr",
+   "source": "NASA NSSDCA, Moon Fact Sheet (Williams, updated 11 Jan 2024)",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+  },
+  {
+   "claim": "Earth: mean orbital velocity 29.78 km/s (29.29–30.29); volumetric mean radius 6,371 km; mass 5.9722e24 kg",
+   "source": "NASA NSSDCA, Earth Fact Sheet (Williams, updated 15 Nov 2024)",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+  },
+  {
+   "claim": "The Moon's orbit around the Sun is convex: the Sun's pull on the Moon exceeds Earth's, so the net force always points to the Sun's side",
+   "source": "National University of Singapore, The Orbit of the Moon around the Sun is Convex! (Helmer Aslaksen)",
+   "url": "https://www.math.nus.edu.sg/aslaksen/teaching/convex.html"
+  },
+  {
+   "claim": "Convexity proof (journal)",
+   "source": "The College Mathematics Journal, The Sun, the Moon, and Convexity (Noah Brannen, 2001), vol. 32 no. 4",
+   "url": ""
+  },
+  {
+   "claim": "Earth's Hill sphere ≈1.5 million km; Moon at ~400,000 km is well inside; the Sun's pull on the Moon is more than twice Earth's but it pulls both; 'always-convex pattern'",
+   "source": "Discover, The Moon that went up a Hill but came down a planet (Phil Plait, 29 Sep 2008)",
+   "url": "https://www.discovermagazine.com/the-moon-that-went-up-a-hill-but-came-down-a-planet-20889"
+  },
+  {
+   "claim": "Asimov's tug-of-war argument (1975, 'Just Mooning Around'); Earth–Moon double planet is a minority view; Moon/Earth mass ratio 0.0123 (≈1/81); common definition needs the barycentre outside both bodies (Stern 1992); IAU has no definition",
+   "source": "Wikipedia, Double planet (accessed Dec 2026)",
+   "url": "https://en.wikipedia.org/wiki/Double_planet"
+  },
+  {
+   "claim": "Earth–Moon barycentre ≈4,671 km from Earth's centre (≈73% of its radius), inside Earth",
+   "source": "Wikipedia, Orbit of the Moon; own arithmetic from NASA fact-sheet masses (384,400 × 0.07346/6.0457 = 4,671 km)",
+   "url": "https://en.wikipedia.org/wiki/Orbit_of_the_Moon"
+  },
+  {
+   "claim": "Lunar laser ranging: Moon recedes ~3.8 cm/yr",
+   "source": "NASA JPL, The Apollo Experiment That Keeps On Giving (JPL, 24 Jul 2019)",
+   "url": "https://www.jpl.nasa.gov/news/the-apollo-experiment-that-keeps-on-giving/"
+  },
+  {
+   "claim": "Own checks (Sun–Earth–Moon N-body, 2 yr): Moon's speed relative to the Sun 28.2–31.4 km/s; curvature never changes sign; Sun/Earth pull ratio 1.92–2.43 (mean 2.18); 1 AU = 389 Moon distances; Hill radius 1.497 million km; 12.37 synodic months/yr; circular model: distance ×2.2 loses convexity, ×29 gives loops; Sun/Earth mass 333,000",
+   "source": "own arithmetic (moon.py), consistent with NASA fact sheets",
+   "url": ""
+  }
+ ]
+}

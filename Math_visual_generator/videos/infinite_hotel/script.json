@@ -1,0 +1,249 @@
+{
+ "title": "The hotel that's full, and still has room",
+ "scene_class": "InfiniteHotel",
+ "output": "infinite_hotel.mp4",
+ "rate": "-8%",
+ "bpm": 91.0,
+ "key_shift": 0,
+ "caption_italic": [],
+ "caption_subs": {},
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 0.8,
+   "lead": 0.0,
+   "text": "Picture an ordinary hotel. Every room is full. [0.4] A guest walks in, and the manager says: sorry. No vacancy. [0.6] Fair enough."
+  },
+  {
+   "id": "infinite",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Now picture a hotel with infinitely many rooms. Room one, room two, room three, on and on, forever. [0.4] And every single room is full."
+  },
+  {
+   "id": "question",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "Then a new guest walks in. [0.5] Can they get a *room*?"
+  },
+  {
+   "id": "wonder",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "Think about it for a second. [1.4] Nobody is checking out. There's no empty room anywhere. And you can't send the new guest to the last room, [0.3] because there is no last *room*.",
+   "hit": "Think"
+  },
+  {
+   "id": "smile",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "It sounds impossible. But the manager just smiles, and says: [0.4] no problem.",
+   "hit": "problem"
+  },
+  {
+   "id": "trick",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Here's the move. Everyone, please step one door up. Room one goes to room two. Room two goes to room three. Room one hundred goes to one hundred and one."
+  },
+  {
+   "id": "why",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "In a normal hotel, this fails. The guest in the last room has nowhere to go. [0.4] But here, there is no last room. Every guest always finds a next door. [0.5] And room one is now *empty*."
+  },
+  {
+   "id": "crowd",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "Ten new guests? Everyone moves up ten. A million? Up a million. Any finite crowd, no matter how big, fits."
+  },
+  {
+   "id": "bus",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "Then the real problem arrives. A bus, with infinitely many passengers. [0.5] Moving everyone up won't work now. They'd have to move up infinitely far, and that's not a room number."
+  },
+  {
+   "id": "double",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "So the manager tries something cleverer. Everyone, double your room number. One goes to two. Two goes to four. Three goes to six. [0.4] Every guest is now in an even room. Which means every odd room is free. [0.3] Infinitely many of them: one for every *passenger*."
+  },
+  {
+   "id": "buses",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Infinitely many buses, each one full? There's a trick for that too. By now, it feels like this hotel can take anything. [0.4] Infinity is infinity... right?"
+  },
+  {
+   "id": "notquite",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Not quite. [0.7] There's one bus this hotel can *never* fit.",
+   "hit": "Not"
+  },
+  {
+   "id": "names",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "On this bus, every passenger's name is a string of zeros and ones that never ends. Zero, one, one, zero, and so on, forever. And the bus holds every possible name. Any pattern you could ever write, there's a passenger with it."
+  },
+  {
+   "id": "attempt",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Suppose the manager somehow gives them all rooms. Write the list. Room one's guest, room two's, room three's, forever."
+  },
+  {
+   "id": "diagonal",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Now watch. We'll build one new name. Take guest one's first digit, and flip it. Zero becomes one. Guest two's second digit: flip it. Guest three's third: flip it. [0.3] All the way down the list."
+  },
+  {
+   "id": "check",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "Is this new name on the list? [0.7] It can't be guest one. It differs in the first digit. It can't be guest two. It differs in the second. It can't be any guest at all, because it differs from every one of them, somewhere."
+  },
+  {
+   "id": "reveal",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "But it's a string of zeros and ones, so this passenger was on the bus. [0.5] And they have no room.",
+   "hit": "room"
+  },
+  {
+   "id": "reshuffle",
+   "gap": 1.4,
+   "lead": 0.4,
+   "text": "Reorder the list any way you like, and the same trick finds someone new left outside. It's not a bad manager. [0.4] No list can ever hold them all."
+  },
+  {
+   "id": "sizes",
+   "gap": 1.5,
+   "lead": 0.4,
+   "text": "So infinity isn't one thing. The counting numbers, one, two, three, are one size. Exactly enough to fill this hotel. Endless strings of zeros and ones are a bigger size. Too big for any list."
+  },
+  {
+   "id": "finale",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "Mathematicians call them countable, and uncountable. [0.6] And it all starts with a hotel that's always full, [0.3] and somehow always has room... [0.5] for almost *everyone*.",
+   "hit": "Mathematicians",
+   "tail": 5.0
+  }
+ ],
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#EDE6D8",
+   "INK": "#1E1B16",
+   "DIM": "#7A7163",
+   "GRID": "#DCD3C2",
+   "AXIS": "#B9AE99",
+   "AMBER": "#C2410C",
+   "ICE": "#0F766E",
+   "ROSE": "#B91C1C",
+   "LIME": "#4D7C0F"
+  },
+  "math_font": "Century Gothic",
+  "mono_font": "Century Gothic",
+  "bg_texture": "paper",
+  "bg_inner": [
+   246,
+   240,
+   228
+  ],
+  "bg_outer": [
+   212,
+   202,
+   184
+  ],
+  "bg_center": [
+   0.46,
+   0.41
+  ],
+  "bg_spread": 0.71,
+  "dust": false,
+  "camera_drift": 0.6,
+  "bg_grid": [
+   -4,
+   -4,
+   -4
+  ],
+  "transition": "dip"
+ },
+ "grade": {
+  "bloom": 0.15,
+  "threshold": 0.7,
+  "vignette": 0.25,
+  "grain": 8,
+  "eq": "eq=saturation=0.9"
+ },
+ "captions": {
+  "font": "Century Gothic",
+  "bold": -1,
+  "size": 44,
+  "upper": true,
+  "spacing": 2.5,
+  "pop": 110,
+  "highlight": "#C2410C",
+  "color": "#FFFFFF",
+  "outline": "#111111"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/GOTHICB.TTF",
+  "C:/Windows/Fonts/GOTHIC.TTF"
+ ],
+ "music": "../../music/Aakash Gandhi - The Rising.mp3",
+ "structure": "steady",
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 1.978,
+    "loop": [
+     1.978,
+     20.44
+    ],
+    "gain": 0.45
+   },
+   {
+    "src": 1.978,
+    "gain": 0.0,
+    "fade": 1.6
+   },
+   {
+    "src": 20.44,
+    "loop": [
+     30.989,
+     115.386
+    ],
+    "gain": 1.0
+   },
+   {
+    "src": 118.024,
+    "loop": [
+     118.024,
+     136.485
+    ],
+    "gain": 0.4,
+    "fade": 1.2
+   },
+   {
+    "src": 136.485,
+    "loop": [
+     136.485,
+     168.134
+    ],
+    "gain": 1.0
+   },
+   {
+    "end_at": 170.772,
+    "gain": 1.0
+   }
+  ]
+ }
+}

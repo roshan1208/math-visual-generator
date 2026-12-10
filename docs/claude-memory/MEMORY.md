@@ -1,0 +1,15 @@
+# Memory Index
+
+- [shorts-factory platform decisions](shorts-factory-platform-decisions.md) — Instagram = manual post only; live captions via local faster-whisper; quality over cost
+- [poetry pipeline](poetry-pipeline.md) — Poetry_generator: Hindi poetry shorts; PD poets only; kokoro hf voices; whisper unusable for Hindi (Urdu script) → canonical captions
+- [ask before touching production](ask-before-touching-production.md) — "use this" is direction-ambiguous; confirm target before modifying production folders or finished videos
+- [reel-generator upgrade](reel-generator-upgrade.md) — quality-upgrade plan/progress for Reel_generator (audio mix + grade done; render speed, templates, thumbnail port next)
+- [gita pipeline](gita-pipeline.md) — Gita_generator: shloka on-screen (Devanagari over real manuscripts), English-only af_nicole narration, original-paraphrase copyright rule, Devanagari-font PIL gotcha
+- [math visual pipeline](math-visual-pipeline.md) — math/physics series: core/ engine, 3D shots (three/ + shot3d.py), Final 15 v2 #18–32 (2026-12-10) with 2D/3D, experts+general audience; PROMPTS.md
+- [LLM cost](llm-cost.md) — claude -p harness overhead ~35x, stale CLI aliases, per-step model tiers; run `claude update`
+- [long-form pipeline v2](longform-pipeline.md) — Remotion studio engine + shared media library; portable Node + --use-system-ca; Kokoro fp32
+- [math series variety](math-series-variety.md) — every video differs (look/voice/music/captions/structure); hand off builds to fresh chats to save cost
+- [math series storytelling](math-series-storytelling.md) — script is key: familiar problem → wonder pause → why; ~2.4 w/s; sparse music; long-form OK
+- [math series: content first](math-series-content-first.md) — script quality #1 (SCRIPT_GUIDE + gate, user approves scripts); only am_michael + af_heart voices
+- [long-form 3D scenes](longform-3d-scenes.md) — studio 'three' scene type, lock_3d, threesheet stills, lf_shortcut vertical cut; QA director picks; EP3 MoonPath lessons
+- [math series: opening build-up](math-series-opening-buildup.md) — no sudden full-diagram open: hero close-up + '?', challenge line, HUD appears as narrated, opening audio designed

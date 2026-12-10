@@ -1,0 +1,26 @@
+[
+ {
+  "name": "A",
+  "t": 8.1,
+  "scrim": false,
+  "text": "JUMP|*IN?*",
+  "box": [
+   0.03,
+   0.22,
+   0.36,
+   0.68
+  ]
+ },
+ {
+  "name": "B",
+  "t": 284.5,
+  "scrim": true,
+  "text": "ANY TUNNEL.|*SAME TIME*",
+  "box": [
+   0.04,
+   0.18,
+   0.5,
+   0.62
+  ]
+ }
+]

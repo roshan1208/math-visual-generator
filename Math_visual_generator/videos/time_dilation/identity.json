@@ -1,0 +1,90 @@
+{
+ "identity": {
+  "palette": "plum",
+  "texture": "grid",
+  "fonts": "Baskerville Old Face / Tahoma",
+  "captions": "segoe",
+  "transition": "none",
+  "camera": "travelling",
+  "hits": "ring",
+  "structure": "steady",
+  "opening": 1,
+  "ending": 0,
+  "grade": 0,
+  "story": "myth_buster",
+  "narration": "coach",
+  "voice": "kokoro:am_michael",
+  "music": "Reflective Realm Retreat - Our last moments.mp3"
+ },
+ "brief": {
+  "camera": "Lay the story out on one wide canvas and let the camera travel across it from idea to idea (long lateral pans); each section is a place you arrive at.",
+  "hits": "hit(sparks=False, flash=False): crisp shockwave rings only, plus punch.",
+  "transitions": "Hard cuts only, motivated by motion (match cuts).",
+  "structure": "Override (user decision, HANDOFF): structure steady with per-part music gains, like infinite_hotel v2; voice am_michael repeated deliberately; music swapped because The Universe has no build/breakdown.",
+  "opening": "A question typed on screen word by word, then answered by an object appearing.",
+  "ending": "Seamless loop: the last frame is the first frame.",
+  "story": "Story shape: myth_buster. Narration style: coach. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate. Script was approved by the user before assignment (SCRIPT_V2.md), so its spine stands as written.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#160C1C",
+    "INK": "#F2E8F5",
+    "DIM": "#9A87A6",
+    "GRID": "#26162F",
+    "AXIS": "#4A2E5A",
+    "AMBER": "#FF5FA8",
+    "ICE": "#B49BFF",
+    "ROSE": "#FF8E6B",
+    "LIME": "#8CE7C4"
+   },
+   "math_font": "Baskerville Old Face",
+   "mono_font": "Tahoma",
+   "bg_texture": "grid",
+   "bg_inner": [
+    42,
+    20,
+    54
+   ],
+   "bg_outer": [
+    9,
+    4,
+    12
+   ],
+   "bg_center": [
+    0.42,
+    0.43
+   ],
+   "bg_spread": 0.81,
+   "dust": false,
+   "camera_drift": 0.5,
+   "bg_grid": [
+    16,
+    10,
+    19
+   ]
+  },
+  "grade": {
+   "bloom": 0.55,
+   "threshold": 0.38,
+   "vignette": 0.5,
+   "grain": 4,
+   "eq": ""
+  },
+  "captions": {
+   "font": "Segoe UI Semibold",
+   "size": 52,
+   "pop": 112,
+   "highlight": "#FF5FA8",
+   "color": "#F2E8F5",
+   "outline": "#160C1C"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/seguisb.ttf"
+  ],
+  "music": "../../music/Reflective Realm Retreat - Our last moments.mp3"
+ }
+}

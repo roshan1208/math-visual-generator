@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-08-20T19:26:31.609720+00:00",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "09c3375186f4688e810f5904bede21087ce955c1e193cb5c16fdd352edbbb21f",
+      "size_bytes": 116
+    },
+    {
+      "path": ".env.example",
+      "sha256": "b47f1271cb1f6ab41c934b9bc1897d16e2ae41512413f24c55d5576b99dc1b26",
+      "size_bytes": 187
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "99152814e540ed48cc105ccb2818c83c3278656ee63e1f908c2398b62e4acbe8",
+      "size_bytes": 1068
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "35e000b6baa7f5cbadec74f7ee9aa5c14b3d02c1b708ab411a38d3b606d7a210",
+      "size_bytes": 642
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "62df194aee8ad8bde84e84652b7553bd721cb395f5ee65333a258d1cad2dd185",
+      "size_bytes": 3559
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "9fb03b20700ce1136a63496f46224296c93017a617641683d97d7c8f692d3879",
+      "size_bytes": 597
+    },
+    {
+      "path": "README.md",
+      "sha256": "14e7a4e8048b9488200bfe9c7be31486615cd0b2f3f8c335a349675383661b05",
+      "size_bytes": 16597
+    },
+    {
+      "path": "assets/fonts/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "assets/fonts/README.md",
+      "sha256": "2d00b7bcc61388f32e7cc66ce35929a811e517e88e77bfdc10a9127419eb8cd0",
+      "size_bytes": 308
+    },
+    {
+      "path": "assets/music/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "assets/music/README.md",
+      "sha256": "c29caf4f6063710905f7edb6e6611ce9a430b86b5565eefd419b4b7b727506da",
+      "size_bytes": 722
+    },
+    {
+      "path": "assets/music/example.license.json",
+      "sha256": "abce1650a2862414355fd606e5d4e4bf00a662166fd731b6449bb374b6cac0de",
+      "size_bytes": 273
+    },
+    {
+      "path": "config.yaml",
+      "sha256": "005dcb45620c0ed6f2e341611f7d91f515fe408dd54932d46f1a268f10d9933a",
+      "size_bytes": 3929
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "b99b66b8df3a73035d0047b9af9379084ebbafcd38d6467251a9e1cd7f450112",
+      "size_bytes": 334
+    },
+    {
+      "path": "reel.bat",
+      "sha256": "6f5de6175c1155c5b46126dfdded59a4a1065db6c60f848648063c4695650dc5",
+      "size_bytes": 380
+    },
+    {
+      "path": "reel.py",
+      "sha256": "a83fed82ff08ae9956707431810e42916ed09b61151c31a0eca36ab7ce9a86b1",
+      "size_bytes": 11841
+    },
+    {
+      "path": "reel_generator/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "reel_generator/animations.py",
+      "sha256": "b4cd5cec6fa2a09d75e7a54541b22eafdfe779af48a42c08ed6b44aec0d39472",
+      "size_bytes": 41808
+    },
+    {
+      "path": "reel_generator/assemble.py",
+      "sha256": "99fbfdd9a151c9e17ccc2ef8aa08cc23e8177390ae7a1875406346bd2ee4d6b2",
+      "size_bytes": 20178
+    },
+    {
+      "path": "reel_generator/audio_master.py",
+      "sha256": "6af25253a41c5f420743135675f86c75733fb804991c6e07acdc804d0a377100",
+      "size_bytes": 10626
+    },
+    {
+      "path": "reel_generator/captions.py",
+      "sha256": "c0d1132566eef6098509feeb2ed3c217947bf90ad27a99b2b29a6a3b9d67258d",
+      "size_bytes": 14636
+    },
+    {
+      "path": "reel_generator/claude_cli.py",
+      "sha256": "0f801eb1ff03f941349fe8c22c1bbeac0328f507d097c733d18cbfffae3dae65",
+      "size_bytes": 11328
+    },
+    {
+      "path": "reel_generator/config.py",
+      "sha256": "4ea9977292dceb3e8e7f1fb2bf605e0d43019804ee8a59ab2896db4f648e98f1",
+      "size_bytes": 8406
+    },
+    {
+      "path": "reel_generator/hero_renderer.py",
+      "sha256": "84243bc3db66e3fe8c251c68094d5413b5e93bd7bd46381aee10185f32ce2019",
+      "size_bytes": 8182
+    },
+    {
+      "path": "reel_generator/provenance.py",
+      "sha256": "376588f4f2b0bbb9b640609e90c46b7cff95d0c14aa4e22a2b19eccf84d6484c",
+      "size_bytes": 5445
+    },
+    {
+      "path": "reel_generator/publish.py",
+      "sha256": "fa10e80ca10036cf55abcf043b553b9cacea6aa8db17b4bf02087ac4d70906db",
+      "size_bytes": 9659
+    },
+    {
+      "path": "reel_generator/qc.py",
+      "sha256": "93953ea099fa322b484bf1ed05097bd57cf302ab01151f61beabc5b0319a9484",
+      "size_bytes": 14105
+    },
+    {
+      "path": "reel_generator/script_gen.py",
+      "sha256": "a143cfbb2f201d9bbf376939ee4f377b70fa71352c7cb85e4ed6b2d5ce0ffebc",
+      "size_bytes": 43171
+    },
+    {
+      "path": "reel_generator/sfx.py",
+      "sha256": "06311eb1ead3d9d24d28c8248856677ef5fabf2a3b4e415e7b667ea3437c76ab",
+      "size_bytes": 5320
+    },
+    {
+      "path": "reel_generator/visuals.py",
+      "sha256": "5d3bc31c91cef4266cc19aadc996933326be4966a8a97423bb512a0698ad60f6",
+      "size_bytes": 24225
+    },
+    {
+      "path": "reel_generator/voice.py",
+      "sha256": "f8cd3cf16cf8f038c2abe6926895ecc3a7473a3f05c905c6b022dc8973311fa5",
+      "size_bytes": 12523
+    },
+    {
+      "path": "requirements-dev.txt",
+      "sha256": "ebc319f05921f7d8d196fb93e7e47ffabc2cdda3dbd7e261d76a8fbc5ea099c8",
+      "size_bytes": 34
+    },
+    {
+      "path": "requirements-hosted.txt",
+      "sha256": "e45be0fd4f5a81721e7230e040f88b0c60b8c93e495bc25cabe1d9e4f647f6ad",
+      "size_bytes": 84
+    },
+    {
+      "path": "requirements-ml.txt",
+      "sha256": "862f7a30f79ab8409831181d802d740d05eb448b4657f57faaf221643c5dd4d8",
+      "size_bytes": 311
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "991e75c67715de0fa9a383aab0d0bed5310d1abf4369fe01a75e634aa7b259fd",
+      "size_bytes": 406
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha256": "568cefc4964ff34be59410508c7926a8758c0ae5d7f5a43c95452eeac550b67a",
+      "size_bytes": 35
+    },
+    {
+      "path": "scripts/package_release.py",
+      "sha256": "8a7bd04d6202298da4cd8ce780d79c3b9cac6e3304f2df21d79d5e6c0403ef4f",
+      "size_bytes": 4152
+    },
+    {
+      "path": "scripts/scan_secrets.py",
+      "sha256": "b3158aea65ca536ac1fcad90d07973e28bcea2dddbd1fa3b963bb6781e6cbaf9",
+      "size_bytes": 3923
+    },
+    {
+      "path": "scripts/smoke_test.py",
+      "sha256": "da3762cc24c285fe77d96cd863205460c47bb494dfc77ec54579c69b40dc66dd",
+      "size_bytes": 6287
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha256": "bffac7a38ce1a965e05d019fac60106f8d1eeef1767215db4085a08435c3b280",
+      "size_bytes": 579
+    },
+    {
+      "path": "tests/test_assemble.py",
+      "sha256": "5dbe5207910b6fb9b10fcdda66a6dfe1b6a070fa981c496e07f264a928889a66",
+      "size_bytes": 449
+    },
+    {
+      "path": "tests/test_captions.py",
+      "sha256": "0595e6a2b640f7e7a9220b28095869152e8e875a64924f0a14f05c49e462a8d3",
+      "size_bytes": 2195
+    },
+    {
+      "path": "tests/test_claude_cli.py",
+      "sha256": "d7763415540dca407804064dba1933695c56fec6c8cd00ce5d554cdd06476cee",
+      "size_bytes": 1936
+    },
+    {
+      "path": "tests/test_config.py",
+      "sha256": "96c01ce12ea2eecee95050dbdb484b7153a18818213f15880b4a9be4770ff114",
+      "size_bytes": 513
+    },
+    {
+      "path": "tests/test_publish.py",
+      "sha256": "5dd687e4867746e7c79b6f6e9d9a9445b4062033879feb0f42dc39bcea3b7ada",
+      "size_bytes": 1620
+    },
+    {
+      "path": "tests/test_script_schema.py",
+      "sha256": "9231dda979f66f59b8eb54a66e034c5309ccd43a526723f5c99d430846bd5f80",
+      "size_bytes": 2049
+    },
+    {
+      "path": "tests/test_security_and_release.py",
+      "sha256": "3723d51bd2346a112a333bc31d395fb4d140edf843c2613e874ea824f151c8a2",
+      "size_bytes": 1636
+    },
+    {
+      "path": "tests/test_sfx.py",
+      "sha256": "b720d5a042fd682657f262d80ecb5ac5573fc029d6f8d2c69e22768068c853fa",
+      "size_bytes": 917
+    }
+  ]
+}

@@ -1,0 +1,926 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "durationInFrames": 13092,
+ "scenes": [
+  {
+   "id": "s0000",
+   "type": "three",
+   "from": 0,
+   "dur": 207,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "cp_inner",
+    "tag": "Closest planet?",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0001",
+   "type": "three",
+   "from": 207,
+   "dur": 326,
+   "transition": "whip",
+   "bg": "space",
+   "props": {
+    "scene": "cp_inner",
+    "tag": "The usual answer: Venus",
+    "mode": "venus_pass",
+    "t0": 6.9
+   }
+  },
+  {
+   "id": "s0002",
+   "type": "kinetic",
+   "from": 533,
+   "dur": 76,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "style": "stack",
+    "lines": [
+     "NOT A TRICK"
+    ],
+    "accentWords": [
+     "TRICK"
+    ],
+    "kicker": "BUT",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0003",
+   "type": "kinetic",
+   "from": 609,
+   "dur": 185,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "style": "stack",
+    "lines": [
+     "CLOSEST",
+     "≠ CLOSEST"
+    ],
+    "accentWords": [
+     "≠"
+    ],
+    "kicker": "Two different questions",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0004",
+   "type": "three",
+   "from": 794,
+   "dur": 211,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "cp_grid",
+    "tag": "Everybody's neighbour",
+    "mode": "teaser",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0005",
+   "type": "title",
+   "from": 1005,
+   "dur": 102,
+   "transition": "flash",
+   "bg": "space",
+   "props": {
+    "series": "Deep Signal",
+    "title": "The Closest Planet to Earth Isn't Venus",
+    "media": {
+     "src": "m/nasa_bc65a29b16fa.jpg",
+     "kind": "photo",
+     "credit": "NASA/JPL-Caltech"
+    }
+   }
+  },
+  {
+   "id": "s0006",
+   "type": "three",
+   "from": 1107,
+   "dur": 384,
+   "transition": "fade",
+   "bg": "paper",
+   "props": {
+    "scene": "cp_inner",
+    "tag": "Nearest orbit: Venus",
+    "mode": "orbits",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0007",
+   "type": "three",
+   "from": 1491,
+   "dur": 278,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "scene": "cp_inner",
+    "tag": "Orbit gap ≈ 41 million km",
+    "mode": "gap",
+    "t0": 12.8
+   }
+  },
+  {
+   "id": "s0008",
+   "type": "three",
+   "from": 1769,
+   "dur": 436,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "scene": "cp_inner",
+    "tag": "Venus at its closest: ≈40 million km",
+    "mode": "venus_close",
+    "t0": 22.067
+   }
+  },
+  {
+   "id": "s0009",
+   "type": "three",
+   "from": 2205,
+   "dur": 382,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "scene": "cp_inner",
+    "tag": "Mars at its closest: 56–101 million km",
+    "mode": "mars_opp",
+    "t0": 36.6
+   }
+  },
+  {
+   "id": "s0010",
+   "type": "three",
+   "from": 2587,
+   "dur": 273,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "scene": "cp_inner",
+    "tag": "Mercury at its closest: ≈80 million km",
+    "mode": "mercury_close",
+    "t0": 49.333
+   }
+  },
+  {
+   "id": "s0011",
+   "type": "kinetic",
+   "from": 2860,
+   "dur": 86,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "style": "question",
+    "lines": [
+     "So who wins 'closest'?"
+    ],
+    "kicker": "Closest approach or nearest orbit?",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0012",
+   "type": "compare",
+   "from": 2946,
+   "dur": 107,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "left": {
+     "title": "Closest approach",
+     "sub": "≈ 40 million km",
+     "value": "Venus"
+    },
+    "right": {
+     "title": "Nearest orbit",
+     "sub": "41 million km gap",
+     "value": "Venus"
+    },
+    "verdict": "Venus wins both",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0013",
+   "type": "media",
+   "from": 3053,
+   "dur": 92,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "frame": "letterbox",
+    "move": "rise",
+    "tag": "VENUS WINS",
+    "sub": "On those two definitions",
+    "media": {
+     "src": "m/nasa_bc65a29b16fa.jpg",
+     "kind": "photo",
+     "credit": "NASA/JPL-Caltech"
+    },
+    "lock": true,
+    "grade": "warm"
+   }
+  },
+  {
+   "id": "s0014",
+   "type": "chapter",
+   "from": 3145,
+   "dur": 78,
+   "transition": "zoom",
+   "bg": "grid",
+   "props": {
+    "number": 2,
+    "title": "Planets don't stay put",
+    "chapters": [
+     "The case for Venus",
+     "Planets don't stay put",
+     "Hugging the Sun",
+     "Doing the average properly",
+     "Everybody's nearest neighbour",
+     "The Sun-hugger rule"
+    ],
+    "kicker": "Chapter"
+   }
+  },
+  {
+   "id": "s0015",
+   "type": "three",
+   "from": 3223,
+   "dur": 363,
+   "transition": "fade",
+   "bg": "grid",
+   "props": {
+    "scene": "cp_inner",
+    "tag": "Planets don't stay put",
+    "mode": "drift",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0016",
+   "type": "three",
+   "from": 3586,
+   "dur": 402,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "cp_venus_far",
+    "tag": "Venus drifts away",
+    "mode": "drift",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0017",
+   "type": "three",
+   "from": 3988,
+   "dur": 283,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "cp_venus_far",
+    "tag": "Venus at its farthest: ≈260 million km",
+    "t0": 13.4
+   }
+  },
+  {
+   "id": "s0018",
+   "type": "three",
+   "from": 4271,
+   "dur": 287,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "cp_venus_far",
+    "tag": "Beyond the Sun: ~6 days in 10",
+    "mode": "clock",
+    "t0": 22.833
+   }
+  },
+  {
+   "id": "s0019",
+   "type": "three",
+   "from": 4558,
+   "dur": 240,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "cp_venus_far",
+    "tag": "584 days to return",
+    "mode": "lap",
+    "t0": 32.4
+   }
+  },
+  {
+   "id": "s0020",
+   "type": "chapter",
+   "from": 4798,
+   "dur": 78,
+   "transition": "dip",
+   "bg": "ink",
+   "props": {
+    "number": 3,
+    "title": "Hugging the Sun",
+    "chapters": [
+     "The case for Venus",
+     "Planets don't stay put",
+     "Hugging the Sun",
+     "Doing the average properly",
+     "Everybody's nearest neighbour",
+     "The Sun-hugger rule"
+    ],
+    "kicker": "Chapter"
+   }
+  },
+  {
+   "id": "s0021",
+   "type": "three",
+   "from": 4876,
+   "dur": 283,
+   "transition": "fade",
+   "bg": "ink",
+   "props": {
+    "scene": "cp_hug",
+    "tag": "Mercury: an 88-day orbit",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0022",
+   "type": "three",
+   "from": 5159,
+   "dur": 329,
+   "transition": "cut",
+   "bg": "ink",
+   "props": {
+    "scene": "cp_hug",
+    "tag": "Never far from the Sun",
+    "mode": "band",
+    "t0": 9.433
+   }
+  },
+  {
+   "id": "s0023",
+   "type": "three",
+   "from": 5488,
+   "dur": 414,
+   "transition": "wipe",
+   "bg": "ink",
+   "props": {
+    "scene": "cp_hug",
+    "tag": "A narrow swing beats a low point",
+    "mode": "ranges",
+    "t0": 20.4
+   }
+  },
+  {
+   "id": "s0024",
+   "type": "diagram",
+   "from": 5902,
+   "dur": 182,
+   "transition": "cut",
+   "bg": "ink",
+   "props": {
+    "style": "hub",
+    "title": "Two friends",
+    "nodes": [
+     {
+      "label": "Across town, visits next door",
+      "icon": "map-pin"
+     },
+     {
+      "label": "Lives in the town centre",
+      "icon": "building-2"
+     }
+    ],
+    "center": {
+     "label": "You",
+     "icon": "user"
+    },
+    "lock": true
+   }
+  },
+  {
+   "id": "s0025",
+   "type": "kinetic",
+   "from": 6084,
+   "dur": 205,
+   "transition": "cut",
+   "bg": "ink",
+   "props": {
+    "style": "stack",
+    "lines": [
+     "THE CENTRE",
+     "IS USUALLY",
+     "CLOSER"
+    ],
+    "text": "",
+    "accentWords": [
+     "CLOSER"
+    ],
+    "kicker": "On average",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0026",
+   "type": "chapter",
+   "from": 6289,
+   "dur": 78,
+   "transition": "zoom",
+   "bg": "light",
+   "props": {
+    "number": 4,
+    "title": "Doing the average properly",
+    "chapters": [
+     "The case for Venus",
+     "Planets don't stay put",
+     "Hugging the Sun",
+     "Doing the average properly",
+     "Everybody's nearest neighbour",
+     "The Sun-hugger rule"
+    ],
+    "kicker": "Chapter"
+   }
+  },
+  {
+   "id": "s0027",
+   "type": "kinetic",
+   "from": 6367,
+   "dur": 131,
+   "transition": "fade",
+   "bg": "light",
+   "props": {
+    "style": "reveal",
+    "accentWords": [
+     "2019",
+     "Physics Today"
+    ],
+    "kicker": "The paper",
+    "lock": true,
+    "words": [
+     {
+      "w": "This",
+      "t": 0.0
+     },
+     {
+      "w": "was",
+      "t": 0.4
+     },
+     {
+      "w": "worked",
+      "t": 0.58
+     },
+     {
+      "w": "out",
+      "t": 0.86
+     },
+     {
+      "w": "in",
+      "t": 1.04
+     },
+     {
+      "w": "2019,",
+      "t": 1.22
+     },
+     {
+      "w": "in",
+      "t": 2.18
+     },
+     {
+      "w": "a",
+      "t": 2.82
+     },
+     {
+      "w": "commentary",
+      "t": 2.9
+     },
+     {
+      "w": "in",
+      "t": 3.36
+     },
+     {
+      "w": "Physics",
+      "t": 3.68
+     },
+     {
+      "w": "Today",
+      "t": 3.96
+     }
+    ]
+   }
+  },
+  {
+   "id": "s0028",
+   "type": "document",
+   "from": 6498,
+   "dur": 226,
+   "transition": "cut",
+   "bg": "light",
+   "props": {
+    "style": "web",
+    "highlight": "Venus is not Earth's closest neighbor",
+    "stamp": "Physics Today",
+    "note": "Tom Stockman, Gabriel Monroe & Samuel Cordner · March 2019",
+    "lock": true,
+    "date": "12 Mar 2019",
+    "source": "Physics Today",
+    "title": "Venus is not Earth's closest neighbor (Stockman, Monroe & Cordner, March 2019)",
+    "url": "physicstoday.aip.org/opinion/venus-is-not-earths-closest-nei"
+   }
+  },
+  {
+   "id": "s0029",
+   "type": "three",
+   "from": 6724,
+   "dur": 348,
+   "transition": "wipe",
+   "bg": "light",
+   "props": {
+    "scene": "cp_pcm",
+    "tag": "The point-circle method",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0030",
+   "type": "three",
+   "from": 7072,
+   "dur": 498,
+   "transition": "cut",
+   "bg": "light",
+   "props": {
+    "scene": "cp_pcm",
+    "tag": "Venus: 1.14 AU on average",
+    "mode": "venus",
+    "t0": 11.6
+   }
+  },
+  {
+   "id": "s0031",
+   "type": "three",
+   "from": 7570,
+   "dur": 224,
+   "transition": "cut",
+   "bg": "light",
+   "props": {
+    "scene": "cp_pcm",
+    "tag": "Mercury: 1.04 AU",
+    "mode": "mercury",
+    "t0": 28.2
+   }
+  },
+  {
+   "id": "s0032",
+   "type": "three",
+   "from": 7794,
+   "dur": 335,
+   "transition": "cut",
+   "bg": "light",
+   "props": {
+    "scene": "cp_inner",
+    "tag": "10,000 years, day by day",
+    "mode": "race",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0033",
+   "type": "three",
+   "from": 8129,
+   "dur": 414,
+   "transition": "cut",
+   "bg": "light",
+   "props": {
+    "scene": "cp_inner",
+    "tag": "Mercury overtakes Venus",
+    "mode": "race",
+    "t0": 11.167
+   }
+  },
+  {
+   "id": "s0034",
+   "type": "three",
+   "from": 8543,
+   "dur": 371,
+   "transition": "cut",
+   "bg": "light",
+   "props": {
+    "scene": "cp_strip",
+    "tag": "Nearest to Earth, day by day",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0035",
+   "type": "chapter",
+   "from": 8914,
+   "dur": 78,
+   "transition": "dip",
+   "bg": "ink",
+   "props": {
+    "number": 5,
+    "title": "Everybody's nearest neighbour",
+    "chapters": [
+     "The case for Venus",
+     "Planets don't stay put",
+     "Hugging the Sun",
+     "Doing the average properly",
+     "Everybody's nearest neighbour",
+     "The Sun-hugger rule"
+    ],
+    "kicker": "Chapter"
+   }
+  },
+  {
+   "id": "s0036",
+   "type": "three",
+   "from": 8992,
+   "dur": 309,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "cp_grid",
+    "tag": "Everybody's nearest neighbour",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0037",
+   "type": "document",
+   "from": 9301,
+   "dur": 111,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "style": "web",
+    "highlight": "Mercury is the closest neighbor, on average, to each of the other seven planets in the solar system.",
+    "stamp": "Physics Today",
+    "note": "Physics Today, March 2019",
+    "lock": true,
+    "date": "12 Mar 2019",
+    "source": "Physics Today",
+    "title": "Venus is not Earth's closest neighbor (Stockman, Monroe & Cordner, March 2019)",
+    "url": "physicstoday.aip.org/opinion/venus-is-not-earths-closest-nei"
+   }
+  },
+  {
+   "id": "s0038",
+   "type": "kinetic",
+   "from": 9412,
+   "dur": 136,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "style": "reveal",
+    "accentWords": [
+     "Mercury",
+     "closest",
+     "seven"
+    ],
+    "kicker": "The paper's claim",
+    "lock": true,
+    "words": [
+     {
+      "w": "on",
+      "t": 0.0
+     },
+     {
+      "w": "average,",
+      "t": 0.48
+     },
+     {
+      "w": "to",
+      "t": 0.86
+     },
+     {
+      "w": "each",
+      "t": 1.38
+     },
+     {
+      "w": "of",
+      "t": 1.62
+     },
+     {
+      "w": "the",
+      "t": 1.74
+     },
+     {
+      "w": "other",
+      "t": 1.88
+     },
+     {
+      "w": "seven",
+      "t": 2.04
+     },
+     {
+      "w": "planets",
+      "t": 2.38
+     },
+     {
+      "w": "in",
+      "t": 2.78
+     },
+     {
+      "w": "the",
+      "t": 3.02
+     },
+     {
+      "w": "solar",
+      "t": 3.12
+     },
+     {
+      "w": "system.",
+      "t": 3.36
+     }
+    ]
+   }
+  },
+  {
+   "id": "s0039",
+   "type": "three",
+   "from": 9548,
+   "dur": 365,
+   "transition": "zoom",
+   "bg": "space",
+   "props": {
+    "scene": "cp_neptune",
+    "tag": "Even Neptune's",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0040",
+   "type": "three",
+   "from": 9913,
+   "dur": 422,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "cp_neptune",
+    "tag": "30.071 vs 30.074 AU",
+    "mode": "zoom",
+    "t0": 12.167
+   }
+  },
+  {
+   "id": "s0041",
+   "type": "chapter",
+   "from": 10335,
+   "dur": 78,
+   "transition": "zoom",
+   "bg": "grid",
+   "props": {
+    "number": 6,
+    "title": "The Sun-hugger rule",
+    "chapters": [
+     "The case for Venus",
+     "Planets don't stay put",
+     "Hugging the Sun",
+     "Doing the average properly",
+     "Everybody's nearest neighbour",
+     "The Sun-hugger rule"
+    ],
+    "kicker": "Chapter"
+   }
+  },
+  {
+   "id": "s0042",
+   "type": "three",
+   "from": 10413,
+   "dur": 382,
+   "transition": "fade",
+   "bg": "grid",
+   "props": {
+    "scene": "cp_rule",
+    "tag": "The Sun-hugger rule",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0043",
+   "type": "three",
+   "from": 10795,
+   "dur": 349,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "cp_rule",
+    "tag": "Innermost = nearest on average",
+    "mode": "shrink",
+    "t0": 12.733
+   }
+  },
+  {
+   "id": "s0044",
+   "type": "three",
+   "from": 11144,
+   "dur": 501,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "cp_rule",
+    "tag": "Caveat: stretched, tilted orbits",
+    "mode": "caveat",
+    "t0": 24.366
+   }
+  },
+  {
+   "id": "s0045",
+   "type": "three",
+   "from": 11645,
+   "dur": 289,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "cp_grid",
+    "tag": "Mercury's nearest: Venus",
+    "mode": "mercury_row",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0046",
+   "type": "compare",
+   "from": 11934,
+   "dur": 121,
+   "transition": "fade",
+   "bg": "paper",
+   "props": {
+    "left": {
+     "title": "Closest approach · nearest orbit",
+     "sub": "Venus",
+     "value": "Venus"
+    },
+    "right": {
+     "title": "Average distance",
+     "sub": "Mercury",
+     "value": "Mercury"
+    },
+    "verdict": "It depends on the question",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0047",
+   "type": "stat",
+   "from": 12055,
+   "dur": 205,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "style": "ring",
+    "value": 47,
+    "suffix": "%",
+    "label": "of the time, Mercury is Earth's nearest planet",
+    "context": "Live Science",
+    "max": 100,
+    "lock": true
+   }
+  },
+  {
+   "id": "s0048",
+   "type": "three",
+   "from": 12260,
+   "dur": 351,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "scene": "cp_grid",
+    "tag": "",
+    "mode": "outro",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0049",
+   "type": "end",
+   "from": 12611,
+   "dur": 480,
+   "transition": "dip",
+   "bg": "space",
+   "props": {
+    "series": "Deep Signal",
+    "nextTitle": "Why Pluto Was Never Really a Planet",
+    "nextHook": "Pluto's demotion wasn't a vote about size. It was about one rule most people have never heard.",
+    "media": {
+     "src": "m/wikimedia_effd17231288.jpg",
+     "kind": "photo",
+     "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Inst (public domain)"
+    }
+   }
+  }
+ ],
+ "counters": [],
+ "grain": 0.055,
+ "look": {}
+}

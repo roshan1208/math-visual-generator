@@ -1,0 +1,232 @@
+{
+ "title": "Every shuffle you've made has never happened before",
+ "scene_class": "CardShuffle",
+ "output": "card_shuffle.mp4",
+ "voice": "kokoro:am_michael",
+ "rate": "-8%",
+ "music": "../../music/Cheel - Sunday Rain.mp3",
+ "bpm": 90,
+ "key_shift": 0,
+ "structure": "steady",
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 2.0,
+    "loop": [
+     2.0,
+     12.667
+    ],
+    "gain": 0.5
+   },
+   {
+    "src": 2.0,
+    "gain": 0.0,
+    "fade": 1.6
+   },
+   {
+    "src": 20.667,
+    "loop": [
+     20.667,
+     52.667
+    ],
+    "gain": 1.0
+   },
+   {
+    "src": 74.0,
+    "loop": [
+     74.0,
+     106.0
+    ],
+    "gain": 1.0
+   },
+   {
+    "src": 55.333,
+    "loop": [
+     55.333,
+     71.333
+    ],
+    "gain": 0.6,
+    "fade": 1.0
+   },
+   {
+    "src": 74.0,
+    "loop": [
+     74.0,
+     106.0
+    ],
+    "gain": 1.0
+   },
+   {
+    "end_at": 143.333,
+    "gain": 1.0
+   }
+  ]
+ },
+ "style": {
+  "palette": {
+   "BG": "#0A2219",
+   "INK": "#F4EBDD",
+   "DIM": "#86A898",
+   "GRID": "#123528",
+   "AXIS": "#2E5A47",
+   "AMBER": "#E9C46A",
+   "ICE": "#8FD3C1",
+   "ROSE": "#D9534F",
+   "LIME": "#A7D676"
+  },
+  "math_font": "Palatino Linotype",
+  "mono_font": "Bahnschrift",
+  "bg_texture": "felt",
+  "bg_inner": [
+   24,
+   78,
+   57
+  ],
+  "bg_outer": [
+   4,
+   20,
+   14
+  ],
+  "bg_center": [
+   0.5,
+   0.42
+  ],
+  "bg_spread": 0.85,
+  "dust": false,
+  "camera_drift": 1.0,
+  "transition": "wipe"
+ },
+ "grade": {
+  "bloom": 0.22,
+  "threshold": 0.62,
+  "vignette": 0.62,
+  "grain": 6,
+  "eq": "eq=saturation=1.06"
+ },
+ "captions": {
+  "font": "Trebuchet MS",
+  "bold": -1,
+  "size": 44,
+  "upper": true,
+  "color": "#F4EBDD",
+  "highlight": "#E9C46A",
+  "outline": "#04140E",
+  "outline_w": 2.6,
+  "shadow": 0.8,
+  "margin_v": 30,
+  "spacing": 1.5,
+  "num_color": "#8FD3C1",
+  "pop": 112,
+  "fade_in": 90
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/trebucbd.ttf",
+  "C:/Windows/Fonts/trebuc.ttf"
+ ],
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 0.8,
+   "lead": 0.0,
+   "text": "Pick up a deck of cards, and give it a good shuffle. [0.5] Now look at the order in your hands. Here's a strange question: has any deck, anywhere, ever been in exactly this order before?"
+  },
+  {
+   "id": "guess",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "People have been shuffling cards for over five hundred years. Billions of people. Every casino, every kitchen table, every game night. [0.4] Surely, by now, every order has come up. Probably many times."
+  },
+  {
+   "id": "wonder",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "Think about it for a second. [1.2] How many different orders can fifty-two cards even be in? A million? [0.3] A billion?",
+   "hit": "Think"
+  },
+  {
+   "id": "answer",
+   "gap": 1.4,
+   "lead": 0.4,
+   "text": "Here's the answer. The order you're holding has almost certainly never existed before. [0.5] Not in any casino. Not in any game. Not once, in all of history.",
+   "hit": "never"
+  },
+  {
+   "id": "count",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "To see why, let's count. The top card can be any of the fifty-two. [0.3] Now, for each of those, the second card can be any of the fifty-one that are left."
+  },
+  {
+   "id": "why",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "That's not fifty-two plus fifty-one. Every first card opens fifty-one new branches, so the choices multiply. Fifty-two times fifty-one: already two thousand, six hundred and fifty-two ways. [0.3] For just two cards."
+  },
+  {
+   "id": "five",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Third card: times fifty. Fourth: times forty-nine. By the fifth card, it's over three hundred million."
+  },
+  {
+   "id": "all",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Keep going, all the way down the deck, multiplying every time. [0.5] And you get a number with sixty-eight digits.",
+   "hit": "sixty-eight"
+  },
+  {
+   "id": "name",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "Fifty-two factorial. Mathematicians even have a name for it: eighty unvigintillion. [0.4] Which helps nobody. So let's feel it instead."
+  },
+  {
+   "id": "everyone",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "Imagine every person on Earth shuffling a deck, once every second, since the Big Bang. That's over a billion billion billion shuffles."
+  },
+  {
+   "id": "fraction",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Sounds like a lot. [0.4] But next to all the possible orders, it's nothing. Less than a trillionth, of a trillionth, of a trillionth of them."
+  },
+  {
+   "id": "bigger",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "Okay. Let's go bigger. Much bigger. Give every star in the universe a billion planets. Put eight billion people on each one. All shuffling, every second, since the Big Bang.",
+   "hit": "bigger"
+  },
+  {
+   "id": "still",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Still... [0.6] not even one in a hundred million of the orders.",
+   "hit": "Still"
+  },
+  {
+   "id": "repeat",
+   "gap": 1.4,
+   "lead": 0.4,
+   "text": "So, back to our question. Has a shuffled deck ever repeated? Even with everyone on Earth shuffling since the Big Bang, the chance of any two decks ever matching is less than one in ten trillion."
+  },
+  {
+   "id": "catch",
+   "gap": 1.4,
+   "lead": 0.4,
+   "text": "One catch. The shuffle has to be a real one. A brand new deck, shuffled once, is still mostly in order. It takes about seven riffle shuffles to truly mix it.",
+   "hit": "catch"
+  },
+  {
+   "id": "finale",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "After that, every deal is a first. [0.4] So go on. Shuffle again. [0.6] You just made history.",
+   "tail": 4.5
+  }
+ ]
+}

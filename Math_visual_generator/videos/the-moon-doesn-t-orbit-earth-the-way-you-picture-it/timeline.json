@@ -1,0 +1,837 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "durationInFrames": 11881,
+ "scenes": [
+  {
+   "id": "s0000",
+   "type": "three",
+   "from": 0,
+   "dur": 273,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "mp_spiral",
+    "tag": "The common picture",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0001",
+   "type": "three",
+   "from": 273,
+   "dur": 206,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "mp_spiral",
+    "tag": "It never loops",
+    "mode": "strike",
+    "t0": 9.1
+   }
+  },
+  {
+   "id": "s0002",
+   "type": "three",
+   "from": 479,
+   "dur": 273,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "mp_frames",
+    "tag": "Same Moon, two views",
+    "mode": "teaser",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0003",
+   "type": "three",
+   "from": 752,
+   "dur": 243,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "mp_compare",
+    "tag": "The real path, to scale",
+    "mode": "teaser",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0004",
+   "type": "title",
+   "from": 995,
+   "dur": 102,
+   "transition": "flash",
+   "bg": "space",
+   "props": {
+    "series": "Deep Signal",
+    "title": "The Moon Doesn't Orbit Earth the Way You Picture It",
+    "media": {
+     "src": "m/nasa_234772552dbc.jpg",
+     "kind": "photo",
+     "credit": "NASA (JSC)"
+    }
+   }
+  },
+  {
+   "id": "s0005",
+   "type": "three",
+   "from": 1097,
+   "dur": 324,
+   "transition": "fade",
+   "bg": "grid",
+   "props": {
+    "scene": "mp_frames",
+    "tag": "Earth's view: a circle",
+    "mode": "earth",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0006",
+   "type": "three",
+   "from": 1421,
+   "dur": 336,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "mp_frames",
+    "tag": "Switch to the Sun's frame",
+    "mode": "switch",
+    "t0": 10.8
+   }
+  },
+  {
+   "id": "s0007",
+   "type": "three",
+   "from": 1757,
+   "dur": 300,
+   "transition": "zoom",
+   "bg": "grid",
+   "props": {
+    "scene": "mp_frames",
+    "tag": "Sun's view: no circle",
+    "mode": "sun",
+    "t0": 22.0
+   }
+  },
+  {
+   "id": "s0008",
+   "type": "chapter",
+   "from": 2057,
+   "dur": 78,
+   "transition": "zoom",
+   "bg": "ink",
+   "props": {
+    "number": 2,
+    "title": "Thirty against one",
+    "chapters": [
+     "Two ways to watch",
+     "Thirty against one",
+     "Always bending toward the Sun",
+     "So who does the Moon orbit?",
+     "Earth wobbles too",
+     "Tilted, and late",
+     "The picture, corrected"
+    ],
+    "kicker": "Chapter"
+   }
+  },
+  {
+   "id": "s0009",
+   "type": "three",
+   "from": 2135,
+   "dur": 308,
+   "transition": "fade",
+   "bg": "ink",
+   "props": {
+    "scene": "mp_velocity",
+    "tag": "30 km/s vs 1 km/s",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0010",
+   "type": "three",
+   "from": 2443,
+   "dur": 396,
+   "transition": "cut",
+   "bg": "ink",
+   "props": {
+    "scene": "mp_velocity",
+    "tag": "New moon: ≈29 km/s",
+    "mode": "new",
+    "t0": 10.267
+   }
+  },
+  {
+   "id": "s0011",
+   "type": "three",
+   "from": 2839,
+   "dur": 441,
+   "transition": "cut",
+   "bg": "ink",
+   "props": {
+    "scene": "mp_velocity",
+    "tag": "Full moon: ≈31 km/s",
+    "mode": "full",
+    "t0": 23.467
+   }
+  },
+  {
+   "id": "s0012",
+   "type": "chapter",
+   "from": 3280,
+   "dur": 78,
+   "transition": "dip",
+   "bg": "grid",
+   "props": {
+    "number": 3,
+    "title": "Always bending toward the Sun",
+    "chapters": [
+     "Two ways to watch",
+     "Thirty against one",
+     "Always bending toward the Sun",
+     "So who does the Moon orbit?",
+     "Earth wobbles too",
+     "Tilted, and late",
+     "The picture, corrected"
+    ],
+    "kicker": "Chapter"
+   }
+  },
+  {
+   "id": "s0013",
+   "type": "three",
+   "from": 3358,
+   "dur": 330,
+   "transition": "fade",
+   "bg": "grid",
+   "props": {
+    "scene": "mp_curve",
+    "tag": "Always bending toward the Sun",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0014",
+   "type": "three",
+   "from": 3688,
+   "dur": 402,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "mp_curve",
+    "tag": "Sun's pull ≈ 2× Earth's",
+    "mode": "forces",
+    "t0": 11.0
+   }
+  },
+  {
+   "id": "s0015",
+   "type": "three",
+   "from": 4090,
+   "dur": 413,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "mp_curve",
+    "tag": "Net pull: always sunward",
+    "mode": "newmoon",
+    "t0": 24.4
+   }
+  },
+  {
+   "id": "s0016",
+   "type": "three",
+   "from": 4503,
+   "dur": 230,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "mp_curve",
+    "tag": "The bend never flips",
+    "mode": "readout",
+    "t0": 38.167
+   }
+  },
+  {
+   "id": "s0017",
+   "type": "three",
+   "from": 4733,
+   "dur": 456,
+   "transition": "zoom",
+   "bg": "grid",
+   "props": {
+    "scene": "mp_truepath",
+    "tag": "True scale: zoom ×400",
+    "mode": "zoom",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0018",
+   "type": "chapter",
+   "from": 5189,
+   "dur": 78,
+   "transition": "zoom",
+   "bg": "paper",
+   "props": {
+    "number": 4,
+    "title": "So who does the Moon orbit?",
+    "chapters": [
+     "Two ways to watch",
+     "Thirty against one",
+     "Always bending toward the Sun",
+     "So who does the Moon orbit?",
+     "Earth wobbles too",
+     "Tilted, and late",
+     "The picture, corrected"
+    ],
+    "kicker": "Chapter"
+   }
+  },
+  {
+   "id": "s0019",
+   "type": "three",
+   "from": 5267,
+   "dur": 477,
+   "transition": "fade",
+   "bg": "paper",
+   "props": {
+    "scene": "mp_hill",
+    "tag": "The Sun pulls both",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0020",
+   "type": "three",
+   "from": 5744,
+   "dur": 476,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "scene": "mp_hill",
+    "tag": "Hill sphere ≈ 1.5 million km",
+    "mode": "sphere",
+    "t0": 15.9
+   }
+  },
+  {
+   "id": "s0021",
+   "type": "kinetic",
+   "from": 6220,
+   "dur": 119,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "style": "stack",
+    "lines": [
+     "A TUG OF WAR",
+     "A LONG DEBATE"
+    ],
+    "text": "Still, that tug of war has fuelled a long-running debate.",
+    "accentWords": [
+     "DEBATE"
+    ],
+    "kicker": "STILL",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0022",
+   "type": "media",
+   "from": 6339,
+   "dur": 223,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "frame": "polaroid",
+    "move": "push",
+    "tag": "ASIMOV'S ARGUMENT",
+    "sub": "The Sun wins the tug of war for our Moon",
+    "stamp": "1975",
+    "media": {
+     "src": "m/wikimedia_28673f8fe595.jpg",
+     "kind": "photo",
+     "credit": "Phillip Leonian [1] from New York World-Telegram & Sun.[2] (public domain)"
+    },
+    "lock": true,
+    "grade": "archival",
+    "caption": "ASIMOV'S ARGUMENT"
+   }
+  },
+  {
+   "id": "s0023",
+   "type": "kinetic",
+   "from": 6563,
+   "dur": 126,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "style": "reveal",
+    "lines": [],
+    "accentWords": [
+     "double",
+     "planet"
+    ],
+    "kicker": "THE ARGUMENT",
+    "lock": true,
+    "words": [
+     {
+      "w": "argued",
+      "t": 0.0
+     },
+     {
+      "w": "that",
+      "t": 0.32
+     },
+     {
+      "w": "Earth",
+      "t": 0.56
+     },
+     {
+      "w": "and",
+      "t": 0.82
+     },
+     {
+      "w": "Moon",
+      "t": 1.04
+     },
+     {
+      "w": "are",
+      "t": 1.22
+     },
+     {
+      "w": "better",
+      "t": 1.5
+     },
+     {
+      "w": "described",
+      "t": 1.78
+     },
+     {
+      "w": "as",
+      "t": 2.26
+     },
+     {
+      "w": "a",
+      "t": 2.64
+     },
+     {
+      "w": "double",
+      "t": 2.76
+     },
+     {
+      "w": "planet.",
+      "t": 2.96
+     }
+    ]
+   }
+  },
+  {
+   "id": "s0024",
+   "type": "media",
+   "from": 6689,
+   "dur": 85,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "frame": "full",
+    "move": "panR",
+    "tag": "MOST SAY NO",
+    "media": {
+     "src": "m/nasa_234772552dbc.jpg",
+     "kind": "photo",
+     "credit": "NASA (JSC)"
+    },
+    "lock": true,
+    "grade": "archival"
+   }
+  },
+  {
+   "id": "s0025",
+   "type": "stat",
+   "from": 6774,
+   "dur": 105,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "style": "giant",
+    "value": 81,
+    "prefix": "1/",
+    "suffix": "",
+    "decimals": 0,
+    "label": "The Moon's mass compared with Earth's",
+    "context": "Moon/Earth mass ratio 0.0123",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0026",
+   "type": "document",
+   "from": 6879,
+   "dur": 350,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "style": "web",
+    "highlight": "some scientists view the Earth–Moon system as a double planet as well, though this is a minority view",
+    "stamp": "MINORITY VIEW",
+    "lock": true,
+    "source": "Wikipedia",
+    "title": "Wikipedia, Double planet (accessed Dec 2026)",
+    "url": "en.wikipedia.org/wiki/Double_planet",
+    "date": ""
+   }
+  },
+  {
+   "id": "s0027",
+   "type": "chapter",
+   "from": 7229,
+   "dur": 78,
+   "transition": "dip",
+   "bg": "light",
+   "props": {
+    "number": 5,
+    "title": "Earth wobbles too",
+    "chapters": [
+     "Two ways to watch",
+     "Thirty against one",
+     "Always bending toward the Sun",
+     "So who does the Moon orbit?",
+     "Earth wobbles too",
+     "Tilted, and late",
+     "The picture, corrected"
+    ],
+    "kicker": "Chapter"
+   }
+  },
+  {
+   "id": "s0028",
+   "type": "three",
+   "from": 7307,
+   "dur": 402,
+   "transition": "fade",
+   "bg": "light",
+   "props": {
+    "scene": "mp_bary",
+    "tag": "Barycentre: ≈4,700 km from centre",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0029",
+   "type": "three",
+   "from": 7709,
+   "dur": 367,
+   "transition": "cut",
+   "bg": "light",
+   "props": {
+    "scene": "mp_bary",
+    "tag": "Earth wobbles too",
+    "mode": "wobble",
+    "t0": 13.4
+   }
+  },
+  {
+   "id": "s0030",
+   "type": "chapter",
+   "from": 8076,
+   "dur": 78,
+   "transition": "zoom",
+   "bg": "ink",
+   "props": {
+    "number": 6,
+    "title": "Tilted, and late",
+    "chapters": [
+     "Two ways to watch",
+     "Thirty against one",
+     "Always bending toward the Sun",
+     "So who does the Moon orbit?",
+     "Earth wobbles too",
+     "Tilted, and late",
+     "The picture, corrected"
+    ],
+    "kicker": "Chapter"
+   }
+  },
+  {
+   "id": "s0031",
+   "type": "three",
+   "from": 8154,
+   "dur": 229,
+   "transition": "fade",
+   "bg": "ink",
+   "props": {
+    "scene": "mp_tilt",
+    "tag": "Tilted ≈5°",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0032",
+   "type": "three",
+   "from": 8383,
+   "dur": 394,
+   "transition": "cut",
+   "bg": "ink",
+   "props": {
+    "scene": "mp_tilt",
+    "tag": "Why eclipses are rare",
+    "mode": "nodes",
+    "t0": 7.633
+   }
+  },
+  {
+   "id": "s0033",
+   "type": "three",
+   "from": 8777,
+   "dur": 500,
+   "transition": "cut",
+   "bg": "ink",
+   "props": {
+    "scene": "mp_months",
+    "tag": "27.3 vs 29.5 days",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0034",
+   "type": "three",
+   "from": 9277,
+   "dur": 264,
+   "transition": "cut",
+   "bg": "ink",
+   "props": {
+    "scene": "mp_months",
+    "tag": "≈12.4 ripples a year",
+    "mode": "count",
+    "t0": 16.667
+   }
+  },
+  {
+   "id": "s0035",
+   "type": "media",
+   "from": 9541,
+   "dur": 45,
+   "transition": "fade",
+   "bg": "ink",
+   "props": {
+    "frame": "monitor",
+    "move": "push",
+    "tag": "LEFT BEHIND ON THE MOON",
+    "stamp": "MOON · APOLLO",
+    "media": {
+     "src": "m/wikimedia_0c878996db1c.jpg",
+     "kind": "photo",
+     "credit": "NASA (public domain)"
+    },
+    "lock": true,
+    "grade": "cool",
+    "caption": ""
+   }
+  },
+  {
+   "id": "s0036",
+   "type": "document",
+   "from": 9586,
+   "dur": 163,
+   "transition": "cut",
+   "bg": "ink",
+   "props": {
+    "style": "web",
+    "highlight": "lunar laser ranging has accurately shown that the distance between the two increases by 1.5 inches (3.8 centimeters) a year",
+    "stamp": "NASA JPL",
+    "lock": true,
+    "source": "NASA JPL",
+    "title": "NASA JPL, The Apollo Experiment That Keeps On Giving (JPL, 24 Jul 2019)",
+    "url": "jpl.nasa.gov/news/the-apollo-experiment-that-keeps-on-giving",
+    "date": ""
+   }
+  },
+  {
+   "id": "s0037",
+   "type": "stat",
+   "from": 9749,
+   "dur": 179,
+   "transition": "cut",
+   "bg": "ink",
+   "props": {
+    "style": "giant",
+    "value": 3.8,
+    "suffix": " cm/yr",
+    "decimals": 1,
+    "label": "Moon drifting away",
+    "context": "NASA JPL, lunar laser ranging",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0038",
+   "type": "chapter",
+   "from": 9928,
+   "dur": 78,
+   "transition": "dip",
+   "bg": "paper",
+   "props": {
+    "number": 7,
+    "title": "The picture, corrected",
+    "chapters": [
+     "Two ways to watch",
+     "Thirty against one",
+     "Always bending toward the Sun",
+     "So who does the Moon orbit?",
+     "Earth wobbles too",
+     "Tilted, and late",
+     "The picture, corrected"
+    ],
+    "kicker": "Chapter"
+   }
+  },
+  {
+   "id": "s0039",
+   "type": "three",
+   "from": 10006,
+   "dur": 238,
+   "transition": "fade",
+   "bg": "paper",
+   "props": {
+    "scene": "mp_compare",
+    "tag": "Common picture vs real path",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0040",
+   "type": "three",
+   "from": 10244,
+   "dur": 467,
+   "transition": "wipe",
+   "bg": "paper",
+   "props": {
+    "scene": "mp_compare",
+    "tag": "Moon distance ×30: loops",
+    "mode": "stretch",
+    "t0": 7.933
+   }
+  },
+  {
+   "id": "s0041",
+   "type": "three",
+   "from": 10711,
+   "dur": 228,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "scene": "mp_compare",
+    "tag": "True scale: a near-circle",
+    "mode": "true",
+    "t0": 23.5
+   }
+  },
+  {
+   "id": "s0042",
+   "type": "kinetic",
+   "from": 10939,
+   "dur": 83,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "style": "question",
+    "lines": [
+     "DOES THE MOON ORBIT THE EARTH?"
+    ],
+    "text": "So does the Moon orbit the Earth?",
+    "accentWords": [
+     "Moon",
+     "Earth"
+    ],
+    "kicker": "THE ANSWER",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0043",
+   "type": "media",
+   "from": 11022,
+   "dur": 68,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "frame": "window",
+    "move": "push",
+    "tag": "SEEN FROM EARTH",
+    "sub": "A circle",
+    "media": {
+     "src": "m/nasa_3d71eb4cee0e.jpg",
+     "kind": "photo",
+     "credit": "NASA (GSFC)"
+    },
+    "lock": true,
+    "grade": "space"
+   }
+  },
+  {
+   "id": "s0044",
+   "type": "compare",
+   "from": 11090,
+   "dur": 138,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "left": {
+     "title": "SEEN FROM EARTH",
+     "sub": "A circle",
+     "value": ""
+    },
+    "right": {
+     "title": "SEEN FROM THE SUN",
+     "sub": "Never loops · always bends inward",
+     "value": ""
+    },
+    "verdict": "BOTH ARE TRUE",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0045",
+   "type": "three",
+   "from": 11228,
+   "dur": 172,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "mp_frames",
+    "tag": "",
+    "mode": "outro",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0046",
+   "type": "end",
+   "from": 11400,
+   "dur": 480,
+   "transition": "dip",
+   "bg": "space",
+   "props": {
+    "series": "Deep Signal",
+    "nextTitle": "Why Pluto and Charon Orbit a Point in Empty Space",
+    "nextHook": "Pluto and Charon circle a point outside both worlds. So is Pluto really a planet with a moon?",
+    "media": {
+     "src": "m/nasa_686663a52060.jpg",
+     "kind": "photo",
+     "credit": "NASA/JPL-Caltech"
+    }
+   }
+  }
+ ],
+ "counters": [],
+ "grain": 0.055,
+ "look": {}
+}

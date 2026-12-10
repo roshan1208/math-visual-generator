@@ -1,0 +1,31 @@
+[
+ {
+  "name": "A",
+  "t": 20.5,
+  "scrim": false,
+  "text": "PROBABLY|*FINE*",
+  "box": [
+   0.03,
+   0.05,
+   0.44,
+   0.42
+  ]
+ },
+ {
+  "name": "B",
+  "t": 105.2,
+  "zoom": 1.6,
+  "focus": [
+   0.6,
+   0.6
+  ],
+  "scrim": false,
+  "text": "ONLY ONE|IS *SICK*",
+  "box": [
+   0.05,
+   0.66,
+   0.62,
+   0.96
+  ]
+ }
+]

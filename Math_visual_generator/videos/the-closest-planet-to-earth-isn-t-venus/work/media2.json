@@ -1,0 +1,42 @@
+{
+ "9:2": {
+  "id": "nasa:PIA23791",
+  "kind": "photo",
+  "source": "nasa",
+  "path": "C:\\Users\\RY38682\\Documents\\Personal\\Learning\\shorts-factory\\library\\media\\nasa\\PIA23791.jpg",
+  "duration": null,
+  "credit": "NASA/JPL-Caltech",
+  "license": "Public domain (NASA)",
+  "page_url": "https://images.nasa.gov/details/PIA23791",
+  "title": "Venus from Mariner 10. As it sped away from Venus, NASA's Mariner 10 spacecraft captured this seemingly peaceful view of a planet the size of Earth, wrapped in a dense, global cloud layer. But, contrary to its serene appearance, the clouded globe of Venus is a world of intense heat, crushing atmospheric pressure and cloud",
+  "desc": null,
+  "start_hint": null
+ },
+ "18:1:m0": {
+  "id": "pexels-video:33637716",
+  "kind": "video",
+  "source": "pexels",
+  "path": "C:\\Users\\RY38682\\Documents\\Personal\\Learning\\shorts-factory\\library\\media\\pexels\\L33637716.mp4",
+  "duration": 13.21,
+  "credit": "Pexels",
+  "license": "Pexels License",
+  "page_url": "https://www.pexels.com/video/33637716/",
+  "title": null,
+  "desc": "Night aerial of illuminated downtown towers, glowing signs and busy intersections beside a tall skyscraper.",
+  "start_hint": null
+ },
+ "18:1:m1": null,
+ "18:1:m2": {
+  "id": "pexels-video:6187501",
+  "kind": "video",
+  "source": "pexels",
+  "path": "C:\\Users\\RY38682\\Documents\\Personal\\Learning\\shorts-factory\\library\\media\\pexels\\L6187501.mp4",
+  "duration": 33.43,
+  "credit": "Pexels",
+  "license": "Pexels License",
+  "page_url": "https://www.pexels.com/video/6187501/",
+  "title": null,
+  "desc": "Night city centre street with white festive light arches, pink-lit building, pedestrians, shops, and a red phone box.",
+  "start_hint": 10.98
+ }
+}

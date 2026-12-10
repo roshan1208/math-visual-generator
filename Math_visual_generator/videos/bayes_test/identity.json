@@ -1,0 +1,96 @@
+{
+ "identity": {
+  "palette": "midnight",
+  "texture": "lines",
+  "fonts": "Baskerville Old Face / Tahoma",
+  "captions": "franklin",
+  "transition": "wipe",
+  "camera": "travelling",
+  "hits": "sparks",
+  "structure": "classic",
+  "opening": 1,
+  "ending": 3,
+  "grade": 3,
+  "story": "guess_first",
+  "narration": "awe",
+  "voice": "kokoro:am_michael",
+  "music": "Cheel - Sunday Rain.mp3"
+ },
+ "brief": {
+  "camera": "Lay the story out on one wide canvas and let the camera travel across it from idea to idea (long lateral pans); each section is a place you arrive at.",
+  "hits": "hit(): flash + ring + sparks + punch on the drop/hit words.",
+  "transitions": "Default transition: wipe (2-4 per video).",
+  "structure": "Classic solver: pre-drop → drop → suspense → reveal → finale.",
+  "opening": "A question typed on screen word by word, then answered by an object appearing.",
+  "ending": "Freeze on the payoff number/image with a one-line title card that fades to the background.",
+  "story": "Story shape: guess_first. Narration style: awe. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "captions_note": "Captions swapped from trebuchet_caps to franklin after the build: with music forced (every track used) and the steady structure, trebuchet shared 5 axes with card_shuffle."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#0B0E14",
+    "INK": "#ECE8E1",
+    "DIM": "#6F7889",
+    "GRID": "#1A2230",
+    "AXIS": "#3A4558",
+    "AMBER": "#FFB13B",
+    "ICE": "#7FD8FF",
+    "ROSE": "#FF5D73",
+    "LIME": "#B5E86A"
+   },
+   "math_font": "Baskerville Old Face",
+   "mono_font": "Tahoma",
+   "bg_texture": "lines",
+   "bg_inner": [
+    22,
+    27,
+    38
+   ],
+   "bg_outer": [
+    6,
+    7,
+    11
+   ],
+   "bg_center": [
+    0.5,
+    0.41
+   ],
+   "bg_spread": 0.92,
+   "dust": false,
+   "camera_drift": 0.5,
+   "bg_grid": [
+    15,
+    20,
+    28
+   ],
+   "transition": "wipe"
+  },
+  "grade": {
+   "bloom": 0.7,
+   "threshold": 0.32,
+   "vignette": 0.7,
+   "grain": 3,
+   "eq": "eq=saturation=1.12"
+  },
+  "captions": {
+   "font": "Trebuchet MS",
+   "bold": -1,
+   "size": 44,
+   "upper": true,
+   "spacing": 1.5,
+   "pop": 112,
+   "highlight": "#FFB13B",
+   "color": "#ECE8E1",
+   "outline": "#0B0E14"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/trebucbd.ttf",
+   "C:/Windows/Fonts/trebuc.ttf"
+  ],
+  "music": "../../music/Cheel - Sunday Rain.mp3"
+ }
+}

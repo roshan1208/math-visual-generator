@@ -1,0 +1,28 @@
+{
+  "title": "Why e^(iπ) = −1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+4%",
+  "music": "../music/Vibe Tracks - Golden.mp3",
+  "bpm": 128,
+  "song": {"first_bass": 14.527, "drop": 74.527, "drop2": 89.527, "breakdown": 104.527, "verse2": 119.527, "cut4_from": 29.527, "cut4_to": 37.027},
+  "sections": [
+    {"id": "hook",     "voice_at": 0.25, "lead": 0.0, "anchor": "minus",
+     "text": "Raise e to an imaginary power... and you get minus one. Exactly. It sounds impossible. But by the end, you'll see it couldn't be anything else."},
+    {"id": "rotate",   "gap": 0.8, "lead": 0.47,
+     "text": "Start with i. Multiplying by minus one flips a number to the other side. Multiplying by i goes only halfway: a quarter turn. Do it twice, and you've flipped. So i is a rotation."},
+    {"id": "grow",     "gap": 1.5, "lead": 0.47,
+     "text": "Now e. Grow by a tiny fraction, again and again: one plus x over n, multiplied n times. As n gets huge, that's exactly e to the x."},
+    {"id": "walk",     "gap": 1.3, "lead": 0.47,
+     "text": "So e to the i pi means multiplying by one plus i pi over n, n times. Thanks to the i, every step points at a right angle to where you are. With one big step, we land way off."},
+    {"id": "curve",    "gap": 0.8, "lead": 0.47,
+     "text": "Two steps: closer. Four. Eight. The steps shrink, the turns get gentler, and the path starts to curve. Now, let n grow."},
+    {"id": "drop",     "gap": 1.3, "lead": 3.75,
+     "text": "A hundred steps. A thousand. The path becomes part of a perfect circle."},
+    {"id": "suspense", "lead": 0.47,
+     "text": "Each step is about pi over n long, so together they add up to pi. And walking pi around a circle of radius one takes you exactly halfway, to..."},
+    {"id": "reveal",   "align": "Minus",
+     "text": "Minus one. e to the i pi equals minus one. No magic: just growth, turned sideways by i."},
+    {"id": "finale",   "lead": 0.47,
+     "text": "Move the one across, and five of math's most famous numbers, e, i, pi, one, and zero, share a single line."}
+  ]
+}

@@ -1,0 +1,4 @@
+[
+ {"name": "A", "t": 105.0, "text": "TIME|*SLOWS* DOWN", "box": [0.44, 0.06, 0.97, 0.62]},
+ {"name": "B", "t": 20.0, "text": "IT SHOULD|BE *DEAD*", "box": [0.08, 0.55, 0.84, 0.90]}
+]

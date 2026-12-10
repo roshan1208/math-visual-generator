@@ -1,0 +1,605 @@
+{
+ "treatment": {
+  "motif": {
+   "label": "EARTH SPEED KM/S",
+   "value": 30,
+   "rate": 0,
+   "unit": "km/s",
+   "decimals": 0,
+   "sections": [
+    0,
+    2,
+    3,
+    7,
+    8
+   ],
+   "why": "The 30 vs 1 km/s speed gap is the core reason the path never loops, so a persistent readout of Earth's speed (with the Moon's 1 km/s beside it) ties the argument together."
+  },
+  "sections": [
+   {
+    "index": 0,
+    "bg": "space",
+    "grade": "space",
+    "look": "Dark starfield; a luminous Earth-Moon pair travels along a glowing track. The 'imagined' looping spiral is drawn in faint dashed amber, then the real smooth curve burns over it in white."
+   },
+   {
+    "index": 1,
+    "bg": "grid",
+    "grade": "cool",
+    "look": "Blueprint grid. Split view: Earth held still with the Moon circling it (384,000 km, 27 days), then the camera pulls into the Sun's frame and the circle stretches into a drawn-out wave along Earth's path."
+   },
+   {
+    "index": 2,
+    "bg": "ink",
+    "grade": "cool",
+    "look": "Two bold velocity arrows, 30 km/s long and 1 km/s short, on black. At new moon the short arrow subtracts, at full moon it adds, and the net arrow always points forward."
+   },
+   {
+    "index": 3,
+    "bg": "grid",
+    "grade": "cool",
+    "look": "Mechanism diagram: Sun and Earth pulling on the Moon as a tug-of-war with arrow lengths scaled to the numbers (330,000x mass, 390x distance, ~2:1 pull). Curvature comb along the path always points toward the Sun."
+   },
+   {
+    "index": 4,
+    "bg": "paper",
+    "grade": "archival",
+    "look": "Warm paper textbook-style diagram. Hill sphere drawn as a soft bubble around Earth (~1.5 million km) with the Moon inside it, and Sun's pull on both drawn as parallel arrows that cancel out."
+   },
+   {
+    "index": 5,
+    "bg": "light",
+    "grade": "natural",
+    "look": "Clean light background. Cutaway of Earth with the barycentre dot 4,700 km from the centre inside the mantle. Earth does a small monthly wobble while the Moon orbits."
+   },
+   {
+    "index": 6,
+    "bg": "ink",
+    "grade": "cool",
+    "look": "Tilted orbit planes rendered as two translucent discs crossing at nodes. A Sun-Earth-Moon alignment shows the Moon missing the shadow, then hitting a node for an eclipse. Month lengths shown as two clocks."
+   },
+   {
+    "index": 7,
+    "bg": "paper",
+    "grade": "warm",
+    "look": "Side-by-side editorial comparison: left, the looping common picture; right, the true-scale path. A slider stretches the Moon's distance, with the path denting at 2x and looping at 30x."
+   },
+   {
+    "index": 8,
+    "bg": "space",
+    "grade": "space",
+    "look": "Return to the cold-open starfield. The Moon's path as a single clean line, camera orbiting between Earth and Sun views, fading to a calm end frame."
+   }
+  ],
+  "hero": [
+   {
+    "section": 0,
+    "idea": "The imagined spiral of loops draws itself along Earth's path, then dissolves as the true gently-curving path sweeps through and replaces it."
+   },
+   {
+    "section": 1,
+    "idea": "Seamless camera move: the Moon's perfect circle around a stationary Earth gets 'dragged' as the frame shifts to the Sun, the circle stretching into a flowing wave."
+   },
+   {
+    "section": 2,
+    "idea": "Speed bar showdown: a 30-unit bar and a 1-unit bar. The Moon's arrow flips from -1 at new moon to +1 at full moon, and the sum never crosses zero."
+   },
+   {
+    "section": 3,
+    "idea": "Tug-of-war visual with the Sun's pull arrow roughly twice the Earth's, staying dominant even at new moon, while the path's curvature always bends toward the Sun."
+   },
+   {
+    "section": 5,
+    "idea": "Earth sliced open to show the barycentre dot hidden 4,700 km from the centre, with Earth wobbling visibly around it."
+   },
+   {
+    "section": 7,
+    "idea": "Interactive-style distance stretch: as the Moon's orbit is magnified, the path dents at about 2x and bursts into loops at about 30x, then snaps back to true scale and its near-perfect smooth curve."
+   }
+  ]
+ },
+ "beats": {
+  "0": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_spiral",
+     "tag": "The common picture",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "1": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_spiral",
+     "tag": "It never loops",
+     "lock": true,
+     "w": 0,
+     "mode": "strike"
+    }
+   ]
+  },
+  "2": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_frames",
+     "tag": "Same Moon, two views",
+     "lock": true,
+     "w": 0,
+     "mode": "teaser"
+    }
+   ]
+  },
+  "3": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_compare",
+     "tag": "The real path, to scale",
+     "lock": true,
+     "w": 0,
+     "mode": "teaser"
+    }
+   ]
+  },
+  "4": {
+   "transition": "dip",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_frames",
+     "tag": "Earth's view: a circle",
+     "lock": true,
+     "w": 0,
+     "mode": "earth"
+    }
+   ]
+  },
+  "5": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_frames",
+     "tag": "Switch to the Sun's frame",
+     "lock": true,
+     "w": 0,
+     "mode": "switch"
+    }
+   ]
+  },
+  "6": {
+   "transition": "zoom",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_frames",
+     "tag": "Sun's view: no circle",
+     "lock": true,
+     "w": 0,
+     "mode": "sun"
+    }
+   ]
+  },
+  "7": {
+   "transition": "zoom",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_velocity",
+     "tag": "30 km/s vs 1 km/s",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "8": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_velocity",
+     "tag": "New moon: ≈29 km/s",
+     "lock": true,
+     "w": 0,
+     "mode": "new"
+    }
+   ]
+  },
+  "9": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_velocity",
+     "tag": "Full moon: ≈31 km/s",
+     "lock": true,
+     "w": 0,
+     "mode": "full"
+    }
+   ]
+  },
+  "10": {
+   "transition": "dip",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_curve",
+     "tag": "Always bending toward the Sun",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "11": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_curve",
+     "tag": "Sun's pull ≈ 2× Earth's",
+     "lock": true,
+     "w": 0,
+     "mode": "forces"
+    }
+   ]
+  },
+  "12": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_curve",
+     "tag": "Net pull: always sunward",
+     "lock": true,
+     "w": 0,
+     "mode": "newmoon"
+    }
+   ]
+  },
+  "13": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_curve",
+     "tag": "The bend never flips",
+     "lock": true,
+     "w": 0,
+     "mode": "readout"
+    }
+   ]
+  },
+  "14": {
+   "transition": "zoom",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_truepath",
+     "tag": "True scale: zoom ×400",
+     "lock": true,
+     "w": 0,
+     "mode": "zoom"
+    }
+   ]
+  },
+  "15": {
+   "transition": "zoom",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_hill",
+     "tag": "The Sun pulls both",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "16": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_hill",
+     "tag": "Hill sphere ≈ 1.5 million km",
+     "lock": true,
+     "w": 0,
+     "mode": "sphere"
+    }
+   ]
+  },
+  "17": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "kinetic",
+     "w": 0,
+     "style": "stack",
+     "lines": [
+      "A TUG OF WAR",
+      "A LONG DEBATE"
+     ],
+     "text": "Still, that tug of war has fuelled a long-running debate.",
+     "accentWords": [
+      "DEBATE"
+     ],
+     "kicker": "STILL"
+    },
+    {
+     "type": "media",
+     "w": 10,
+     "frame": "polaroid",
+     "move": "push",
+     "tag": "ASIMOV'S ARGUMENT",
+     "sub": "The Sun wins the tug of war for our Moon",
+     "stamp": "1975",
+     "media": {
+      "q": "Isaac Asimov portrait",
+      "source": "wikimedia",
+      "kind": "photo"
+     }
+    },
+    {
+     "type": "kinetic",
+     "w": 31,
+     "style": "reveal",
+     "lines": [],
+     "text": "Earth and Moon are better described as a double planet.",
+     "accentWords": [
+      "double",
+      "planet"
+     ],
+     "kicker": "ASIMOV, 1975"
+    }
+   ]
+  },
+  "18": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "media",
+     "w": 0,
+     "frame": "full",
+     "move": "panR",
+     "tag": "MOST SAY NO",
+     "media": {
+      "q": "Earth and Moon from space",
+      "source": "nasa",
+      "kind": "photo"
+     }
+    },
+    {
+     "type": "stat",
+     "w": 6,
+     "style": "giant",
+     "value": 81,
+     "prefix": "1/",
+     "suffix": "",
+     "decimals": 0,
+     "label": "The Moon's mass compared with Earth's",
+     "context": "Moon/Earth mass ratio 0.0123"
+    },
+    {
+     "type": "document",
+     "w": 16,
+     "src": 6,
+     "style": "paper",
+     "highlight": "The Earth–Moon balance point lies about 4,671 km from Earth's centre, inside Earth.",
+     "stamp": "INSIDE",
+     "note": "Balance point is inside Earth"
+    }
+   ]
+  },
+  "19": {
+   "transition": "dip",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_bary",
+     "tag": "Barycentre: ≈4,700 km from centre",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "20": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_bary",
+     "tag": "Earth wobbles too",
+     "lock": true,
+     "w": 0,
+     "mode": "wobble"
+    }
+   ]
+  },
+  "21": {
+   "transition": "zoom",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_tilt",
+     "tag": "Tilted ≈5°",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "22": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_tilt",
+     "tag": "Why eclipses are rare",
+     "lock": true,
+     "w": 0,
+     "mode": "nodes"
+    }
+   ]
+  },
+  "23": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_months",
+     "tag": "27.3 vs 29.5 days",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "24": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_months",
+     "tag": "≈12.4 ripples a year",
+     "lock": true,
+     "w": 0,
+     "mode": "count"
+    }
+   ]
+  },
+  "25": {
+   "transition": "fade",
+   "shots": [
+    {
+     "w": 0,
+     "type": "media",
+     "frame": "monitor",
+     "move": "push",
+     "tag": "LEFT BEHIND ON THE MOON",
+     "stamp": "MOON · APOLLO",
+     "media": {
+      "q": "Apollo lunar laser ranging retroreflector",
+      "source": "nasa",
+      "kind": "photo"
+     }
+    },
+    {
+     "w": 5,
+     "type": "document",
+     "src": 7,
+     "style": "web",
+     "highlight": "Lunar laser ranging: the Moon recedes about 3.8 cm per year",
+     "stamp": "NASA JPL"
+    },
+    {
+     "w": 19,
+     "type": "stat",
+     "style": "giant",
+     "value": 3.8,
+     "suffix": " cm/yr",
+     "decimals": 1,
+     "label": "Moon drifting away",
+     "context": "NASA JPL, lunar laser ranging"
+    }
+   ]
+  },
+  "26": {
+   "transition": "dip",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_compare",
+     "tag": "Common picture vs real path",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "27": {
+   "transition": "wipe",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_compare",
+     "tag": "Moon distance ×30: loops",
+     "lock": true,
+     "w": 0,
+     "mode": "stretch"
+    }
+   ]
+  },
+  "28": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_compare",
+     "tag": "True scale: a near-circle",
+     "lock": true,
+     "w": 0,
+     "mode": "true"
+    }
+   ]
+  },
+  "29": {
+   "transition": "zoom",
+   "shots": [
+    {
+     "w": 0,
+     "type": "kinetic",
+     "style": "question",
+     "lines": [
+      "DOES THE MOON ORBIT THE EARTH?"
+     ],
+     "text": "So does the Moon orbit the Earth?",
+     "accentWords": [
+      "Moon",
+      "Earth"
+     ],
+     "kicker": "THE ANSWER"
+    },
+    {
+     "w": 8,
+     "type": "media",
+     "frame": "window",
+     "move": "push",
+     "tag": "SEEN FROM EARTH",
+     "sub": "A circle",
+     "media": {
+      "q": "full moon night sky",
+      "source": "nasa",
+      "kind": "photo"
+     }
+    },
+    {
+     "w": 15,
+     "type": "document",
+     "src": 2,
+     "style": "web",
+     "highlight": "The Moon's orbit around the Sun is convex: the Sun's pull on the Moon exceeds Earth's, so the net force always points to the Sun's side",
+     "stamp": "CONVEX",
+     "note": "Never loops, always bends inward"
+    }
+   ]
+  },
+  "30": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "mp_frames",
+     "tag": "",
+     "lock": true,
+     "w": 0,
+     "mode": "outro"
+    }
+   ]
+  }
+ }
+}

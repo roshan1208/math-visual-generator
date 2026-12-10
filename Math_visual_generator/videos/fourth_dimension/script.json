@@ -1,0 +1,279 @@
+{
+ "title": "What a 4D cube really looks like",
+ "scene_class": "FourthDimension",
+ "output": "fourth_dimension.mp4",
+ "rate": "-20%",
+ "bpm": 100.0,
+ "key_shift": 0,
+ "caption_italic": [],
+ "caption_subs": {},
+ "sections": [
+  {
+   "id": "cold_open",
+   "voice_at": 0.6,
+   "lead": 0.0,
+   "text": "Search for a four-dimensional cube, and you'll find this. A small cube, inside a big cube, with the corners joined."
+  },
+  {
+   "id": "stamp",
+   "gap": 0.7,
+   "lead": 0.2,
+   "hit": "shadow",
+   "text": "That is not a four-dimensional cube. [0.5] It's a shadow of one."
+  },
+  {
+   "id": "promise",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "And before the end, you'll watch that shadow do something no object in our world can do. [0.5] It will turn itself inside out."
+  },
+  {
+   "id": "problem",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Here's the mystery. Our world has three directions. Left and right. [0.3] Forward and back. [0.3] Up and down. [0.4] Each one at right angles to the other two. [0.4] A fourth direction would sit at right angles to all three. [0.6] Try pointing to it. [1.3] There's nowhere left to point. So how could anyone know what a cube looks like there?"
+  },
+  {
+   "id": "witness",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "To solve this, we need a witness. [0.4] Meet Pip. Pip lives on a sheet of paper, completely flat. Pip knows left and right, forward and back. [0.4] But up? Pip has never seen up. [0.4] For Pip, up is the fourth direction."
+  },
+  {
+   "id": "drag",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "First clue. Every shape here can be built by dragging. [0.3] Start with a point. [0.3] Drag it, and it leaves a line. [0.3] Drag the line sideways, at right angles, and you get a square. Pip can watch all of this. [0.4] Now drag the square up, out of the paper. [0.5] A cube. [0.4] And Pip? [0.4] Pip sees nothing at all."
+  },
+  {
+   "id": "corners",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "But Pip is clever. Pip counts. A point has one corner. [0.3] A line, two. [0.3] A square, four. [0.3] A cube, eight. [0.4] Every drag doubles the corners, because you keep the old shape and make a copy at the far end. So Pip knows a cube has eight corners, without ever seeing one."
+  },
+  {
+   "id": "edges",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "We can play the same game, one step up. Drag a cube into the fourth direction. Sixteen corners. [0.4] Now the edges. Pause and guess. How many? [1.4] The old cube has twelve. [0.3] Its copy has twelve more. [0.3] And every corner leaves a new edge as it's dragged. Eight of those. [0.5] Thirty-two edges. [0.4] We just counted something we can't see."
+  },
+  {
+   "id": "shadow",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Second clue. Pip can't see a cube, but Pip can see its shadow. [0.4] Hang a wire cube over the paper, with a lamp right above it. The top face is close to the lamp, so its shadow spreads wide. [0.4] The bottom face is close to the paper, so its shadow stays small. [0.5] Pip sees a small square, inside a big square, corners joined."
+  },
+  {
+   "id": "pip_puzzle",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "Pip is baffled. How can a square be trapped inside a square, with four squashed shapes in between? [0.8] But we know better. Those squashed shapes are perfect square faces, seen at a slant. [0.4] And the small square isn't inside anything. [0.4] It's just farther away, in a direction Pip can't point to."
+  },
+  {
+   "id": "reveal",
+   "gap": 1.1,
+   "lead": 0.4,
+   "hit": "Pip",
+   "text": "Now take one step up. Put a lamp out in the fourth direction, and let a four-dimensional cube cast its shadow into our space. [0.8] A small cube, inside a big cube, corners joined. [0.5] The picture from the start. Sixteen corners, thirty-two edges. [0.5] We are Pip."
+  },
+  {
+   "id": "name",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "This shape has a name. A tesseract. [0.4] Count its cubes. The big one. The small one. And six squashed ones in between. [0.4] Eight cubes, and every one of them is perfect. They only look bent, the way Pip's squares did."
+  },
+  {
+   "id": "act2",
+   "gap": 1.1,
+   "lead": 0.4,
+   "hit": "quite",
+   "text": "So that's what a four-dimensional cube looks like. Case closed? [0.8] Not quite. A shadow that sits still hides its best trick. [0.5] What happens when the cube turns?"
+  },
+  {
+   "id": "pip_turn",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "Back to Pip first. Spin the wire cube flat, like a record, and Pip's shadow just spins. Nothing new. [0.4] Now tip the cube over, through up, the direction Pip doesn't have. [0.5] Watch the shadow. The small square swells. The big square shrinks. They slide through each other, [0.4] and swap."
+  },
+  {
+   "id": "pip_why",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "Pip gasps. The inside just came outside! [0.5] But all that happened is the bottom face rose toward the lamp, and the top face sank away from it. [0.4] Near the lamp, big. [0.3] Far from it, small. [0.4] The cube never bent. Only its shadow did."
+  },
+  {
+   "id": "guess_4d",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Now you hold the clue. So pause, and guess. Our four-dimensional cube turns, through its fourth direction. [0.4] What does its shadow do, here in our space? [1.5]"
+  },
+  {
+   "id": "inside_out",
+   "gap": 0.6,
+   "lead": 0.3,
+   "hit": "outside",
+   "text": "The small cube swells. The big cube shrinks. They pass right through each other, [0.5] and the inside is now outside. [0.6] It's turning inside out. Over, and over, and over."
+  },
+  {
+   "id": "no_bend",
+   "gap": 1.0,
+   "lead": 0.4,
+   "hit": "strangest",
+   "text": "And here's the strangest part. Nothing in it stretches. In four dimensions, every edge keeps its length, and every corner stays square. [0.6] It's one solid, rigid turn. [0.4] We see it warp only because we're watching a shadow. Like your own shadow at sunset, stretched across the street."
+  },
+  {
+   "id": "visitor",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "But a shadow is only a hint. [0.5] What if a four-dimensional cube came through, in person? [1.2] Ask Pip again. Push a cube down through Pip's paper, corner first. The paper can only hold one thin slice of it at a time."
+  },
+  {
+   "id": "pip_slice",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "First, a dot appears from nowhere. [0.3] It grows into a triangle. [0.3] Its corners clip off, [0.2] and halfway through, it's a perfect hexagon. [0.3] Then it shrinks back to a triangle, a dot, [0.4] and it's gone. [0.6] For Pip, a shape just appeared, changed, and vanished, with nothing coming in from the sides."
+  },
+  {
+   "id": "our_slice",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Now, one step up. A tesseract passes through our room, corner first. What would you see? [1.0] A point, hanging in midair. It grows into a pyramid of four triangles. Its corners clip off. Halfway through, a gem of eight triangles. Then back to a pyramid, a point, [0.5] gone."
+  },
+  {
+   "id": "locked",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Why should that give you a chill? [0.6] Draw a fence around Pip, and Pip feels safe. But we can reach in from above, and Pip never sees us coming. [0.6] To a four-dimensional hand, every locked room in our world is wide open."
+  },
+  {
+   "id": "finale",
+   "gap": 1.2,
+   "lead": 0.4,
+   "hit": "remember",
+   "tail": 4.5,
+   "text": "So what does a four-dimensional cube look like? [0.5] We'll never see the real one. But we can count it, slice it, and watch its shadow turn inside out. [0.7] So next time you see a cube inside a cube, [0.3] remember Pip, [0.3] staring at two squares on a sheet of paper, [0.4] never knowing about up."
+  }
+ ],
+ "structure": "steady",
+ "song": {
+  "start_at": 0.122,
+  "parts": [
+   {
+    "src": 0.122,
+    "gain": 0.0
+   },
+   {
+    "src": 0.122,
+    "loop": [
+     0.122,
+     45.72
+    ],
+    "gain": 0.4
+   },
+   {
+    "src": 48.12,
+    "loop": [
+     48.12,
+     84.12
+    ],
+    "gain": 1.0
+   },
+   {
+    "src": 0.122,
+    "loop": [
+     0.122,
+     45.72
+    ],
+    "gain": 0.35,
+    "fade": 1.2
+   },
+   {
+    "src": 48.12,
+    "loop": [
+     48.12,
+     84.12
+    ],
+    "gain": 1.0
+   },
+   {
+    "src": 0.122,
+    "loop": [
+     0.122,
+     45.72
+    ],
+    "gain": 0.35,
+    "fade": 1.6
+   },
+   {
+    "end_at": 96.12,
+    "gain": 0.9
+   }
+  ]
+ },
+ "voice": "kokoro:af_heart",
+ "style": {
+  "palette": {
+   "BG": "#0B0A1F",
+   "INK": "#ECEBFF",
+   "DIM": "#8C89B8",
+   "GRID": "#17153A",
+   "AXIS": "#2E2A66",
+   "AMBER": "#FFC857",
+   "ICE": "#7FE7FF",
+   "ROSE": "#FF5D8F",
+   "LIME": "#9BF6B0"
+  },
+  "math_font": "Rockwell",
+  "mono_font": "Consolas",
+  "bg_texture": "felt",
+  "bg_inner": [
+   28,
+   24,
+   74
+  ],
+  "bg_outer": [
+   5,
+   4,
+   14
+  ],
+  "bg_center": [
+   0.49,
+   0.39
+  ],
+  "bg_spread": 0.84,
+  "dust": false,
+  "camera_drift": 0.6,
+  "bg_grid": [
+   12,
+   11,
+   27
+  ]
+ },
+ "grade": {
+  "bloom": 0.35,
+  "threshold": 0.5,
+  "vignette": 0.35,
+  "grain": 2,
+  "eq": "eq=contrast=1.05"
+ },
+ "captions": {
+  "font": "Impact",
+  "size": 60,
+  "upper": true,
+  "spacing": 1.0,
+  "pop": 125,
+  "pop_ms": 120,
+  "outline_w": 4.2,
+  "highlight": "#FFC857",
+  "color": "#ECEBFF",
+  "outline": "#0B0A1F",
+  "num_color": "#7FE7FF"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/impact.ttf"
+ ],
+ "music": "../../music/Fotwik - Hub kun.mp3",
+ "trailer": {
+  "title": "This is *not* a 4D cube"
+ }
+}

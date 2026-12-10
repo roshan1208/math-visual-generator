@@ -1,0 +1,136 @@
+# Premium reel-generator configuration. Secrets belong in .env, never here.
+
+niche:
+  topic: "Fascinating AI facts and concepts explained simply for non-technical people"
+  vibe: "wow, I finally get it"
+  audience: "curious general public with no technical background"
+  tone: "friendly, slightly playful, confident, evidence-aware"
+  style_rules:
+    - "never use unexplained jargon"
+    - "prefer everyday analogies, concrete nouns and cause-and-effect"
+    - "do not state an uncertain claim as settled fact"
+    - "open with the payoff, not a greeting or setup"
+
+claude:
+  enabled: true
+  model: "sonnet"
+  timeout_seconds: 600
+  retries: 3
+  max_turns: 3               # Structured output needs a turn after any preamble.
+  structured_output: true          # Uses Claude Code --json-schema when available.
+  editorial_pass: true
+  timing_rewrite: true
+  max_timing_rewrites: 3
+
+model:
+  script_provider: "claude"          # Uses your authenticated Claude Code CLI.
+  fallback_script_provider: "none"   # Optional: "ollama" or "fal".
+  ollama_url: "http://127.0.0.1:11434"
+  ollama_model: "qwen3:8b"           # Free/local fallback.
+  image_provider: "diffusers"        # Free/local fallback when stock/templates cannot work.
+  image_model: "black-forest-labs/FLUX.1-schnell"
+
+editorial:
+  target_duration_seconds: [45.0, 55.0]
+  max_hook_seconds: 4.0
+  max_scene_seconds: 7.5
+  max_total_words: 125
+  max_scene_words: 18
+  max_hook_words: 11
+  fail_on_pacing: true
+  minimum_editorial_score: 7.0
+
+visual_style:
+  description: >
+    Futuristic but human: deep navy backgrounds, crisp editorial typography,
+    cyan and purple light accents, restrained glow, concrete explanatory motion,
+    varied compositions, cinematic contrast, and no generic robot imagery.
+  aspect_ratio: "9:16"
+  resolution: [1080, 1920]
+  palette:
+    background: "#0A0F28"
+    primary: "#00E5FF"
+    secondary: "#7B2FFF"
+    text: "#FFFFFF"
+    dim: "#5A6B8C"
+
+visuals:
+  max_hero_scenes: 2
+  stock_candidate_count: 24
+  stock_ranking: "heuristic"         # Set to "siglip" after installing ML extras.
+  siglip_model: "google/siglip2-base-patch16-384"
+  smart_crop: true
+  transition_intensity: 0.70
+
+captions:
+  description: "Bold phrase-aware captions with a highlighted active word."
+  base_color: "#FFFFFF"
+  highlight_color: "#00E5FF"
+  font_weight: "bold"
+  font_path: ""                      # Optional licensed local .ttf/.otf; none is bundled.
+  font_size: 84
+  min_font_size: 62
+  active_word_scale: 1.18
+  max_words_per_line: 5
+  max_width_fraction: 0.88
+  y_fraction: 0.72
+  alignment_provider: "faster-whisper"
+  whisper_model: "base"
+  language: "en"
+
+voice:
+  provider: "kokoro"                 # Free/local. Also supports "edge" and "fal".
+  voice_id: "af_heart"
+  tone: "warm and energetic"
+  speaking_rate: 1.05
+  language: "en-us"
+  scene_pause_seconds: 0.18
+
+audio:
+  music_volume: 0.13
+  sfx_volume: 0.85
+  target_lufs: -14.0
+  true_peak_db: -1.5
+  loudness_range: 11.0
+  audio_bitrate: "192k"
+  sidechain_threshold: 0.018
+  sidechain_ratio: 8.0
+  sidechain_attack_ms: 18
+  sidechain_release_ms: 260
+  end_fade_seconds: 0.08
+
+video:
+  aspect_ratio: "9:16"
+  resolution: [1080, 1920]
+  duration_seconds: [45, 55]
+  scene_duration_seconds: [2, 7.5]
+  fps: 30
+  bitrate: "8M"
+  preset: "medium"
+
+rights:
+  require_music_sidecar: true
+  require_external_asset_metadata: true
+  generated_image_license: "Apache-2.0 model (FLUX.1-schnell); generated output"
+  generated_image_license_url: "https://huggingface.co/black-forest-labs/FLUX.1-schnell/blob/main/LICENSE.md"
+
+publish:
+  privacy_status: "private"
+  category_id: "28"
+  require_approval_for_non_private: true
+  require_qc_pass: true
+
+qc:
+  enabled: true
+  fail_pipeline_on_blocking: true
+  duration_tolerance_seconds: 0.12
+  minimum_video_bitrate_mbps: 3.0
+  loudness_tolerance_lu: 1.5
+  true_peak_tolerance_db: 0.3
+
+pipeline:
+  mode: "live"
+  output_dir: "output"
+  music_dir: "assets/music"
+  queue_dir: "videos"
+  keep_intermediates: false

@@ -1,0 +1,18 @@
+TITLE: जौन एलिया — मैं भी बहुत अजीब हूँ
+style: {'accent_primary': '#E88BA6', 'accent_secondary': '#8E4A63', 'voice_id': 'hi-IN-SwaraNeural', 'speaking_rate': 0.88}
+0: [moon_night] BESPOKE
+   कुछ लोग ख़ुद को बर्बाद करके भी अफ़सोस नहीं करते। जौन एलिया ऐसे ही थे।
+1: [poet_card] photo:old hands holding urdu poetry book
+   जौन एलिया — अमरोहा में जन्मे, बीसवीं सदी के सबसे बेबाक शायर।
+2: [verse_reveal] 
+   मैं भी बहुत अजीब हूँ, इतना अजीब हूँ कि बस — ख़ुद को तबाह कर लिया, और मलाल भी नहीं।
+3: [word_soul] BESPOKE
+   मलाल यानी पछतावा। उसने ख़ुद को तोड़ा, और पछताया भी नहीं।
+4: [petal_fall] photo:dried rose petals on old book pages
+   उनका इश्क़ भी ऐसा ही बेरहम था। सुनिए।
+5: [verse_reveal] 
+   बहुत नज़दीक आती जा रही हो — बिछड़ने का इरादा कर लिया क्या।
+6: [verse_reveal] photo:cracked plaster wall old haveli window
+   और आख़िर में, टूटते घर का वो शेर जो हर दिल जानता है।
+7: [cta_follow] 
+   रोज़ एक शेर, सीधे दिल पर। फ़ॉलो कीजिए।

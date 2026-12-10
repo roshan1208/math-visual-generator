@@ -1,0 +1,21 @@
+{
+ "title": "That Famous Solar System Animation Is Wrong",
+ "title_options": [
+  "That Famous Solar System Animation Is Wrong",
+  "The Sun Isn't a Comet (That Viral Video Is Wrong)",
+  "We've Lapped the Galaxy 20 Times. Not Like That.",
+  "The Solar System Vortex, Fixed"
+ ],
+ "series": "Deep Signal",
+ "next_episode": {
+  "title": "The Milky Way Is Eating Another Galaxy Right Now",
+  "hook": "Our galaxy is swallowing a smaller one, and its debris is raining through the sky above you.",
+  "topic": "Research brief: the Sagittarius Dwarf Galaxy's repeated collisions with the Milky Way, based on Gaia spacecraft data. Cover how astronomers detected it (Ibata 1994), the stellar streams it leaves behind, the possible link between its disk passages and the Milky Way's spiral structure or star-formation bursts (Ruiz-Lara 2020), and the future Andromeda merger. Use only peer-reviewed or ESA/NASA sources, and flag any uncertain claims."
+ },
+ "description": "By the end you'll know what the viral solar-system vortex gets right, the four things it gets wrong, and what our real path through the galaxy looks like.\n\nCHAPTERS\n0:00 Intro\n0:36 It depends who is watching\n1:30 Four things it gets wrong\n3:01 The real picture\n\nSOURCES\n- Wikipedia, Galactic year; Harvard CfA, Moving around the Milky Way (242 km/s): https://en.wikipedia.org/wiki/Galactic_year\n- Wikipedia, Galactic year; NRAO Ask an Astronomer (~225 Myr): https://en.wikipedia.org/wiki/Galactic_year\n- Wikipedia, Ecliptic: https://en.wikipedia.org/wiki/Ecliptic\n- Bennett & Bovy 2019, MNRAS 482, 1417 (Gaia DR2): https://arxiv.org/abs/1809.03507\n- Plait 2013 (64 Myr); Radcliffe-wave analysis 2024 (95 Myr); review (66 Myr, ~80 pc): https://arxiv.org/pdf/0905.3919\n- Wikipedia, Solar apex; Schönrich, Binney & Dehnen 2010 (U,V,W)=(11.1,12.24,7.25) km/s: https://en.wikipedia.org/wiki/Solar_apex\n- NASA NSSDC Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\n- GRAVITY Collaboration 2019 (A&A 625, L10) and 2021: https://arxiv.org/abs/1904.05721\n- Astronomy magazine, In which direction does the Sun move through the Milky Way?: https://www.astronomy.com/science/in-which-direction-does-the-sun-move-through-the-milky-way/\n- YouTube listing / creator site: https://www.youtube.com/watch?v=0jHsq36_NTU\n- No, Our Solar System is NOT a Vortex (Phil Plait, Bad Astronomy, 4 Mar 2013): https://www.syfy.com/syfy-wire/no-our-solar-system-not-vortex\n- And Yet It Moves, but not like that (Rhys Taylor, 2014): https://astrorhysy.blogspot.com/2013/12/and-yet-it-moves-but-not-like-that.html\n\nIMAGE & FOOTAGE CREDITS\n\n\nNASA imagery is used for information purposes and does not imply NASA endorsement.\nDisclosure: narration is AI-generated; research, script and editing are by the channel.",
+ "altered_or_synthetic_content": true,
+ "captions_file": "captions.srt",
+ "end_screen": "Last 16 s: place the NEXT EPISODE video element over the left frame, a playlist over the right frame, add Subscribe.",
+ "pinned_comment": "Next episode: The Milky Way Is Eating Another Galaxy Right Now. Which part surprised you most?",
+ "note": "Set 'Altered or synthetic content' = YES (AI voice). Upload captions.srt as English subtitles."
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "name": "A",
+  "t": 19.3,
+  "scrim": false,
+  "text": "ENDS UP|*EMPTY?*",
+  "box": [
+   0.36,
+   0.56,
+   0.84,
+   0.93
+  ]
+ },
+ {
+  "name": "B",
+  "t": 254.7,
+  "scrim": true,
+  "text": "SAME COUNT.|*∞* OR *0*",
+  "box": [
+   0.04,
+   0.3,
+   0.58,
+   0.8
+  ]
+ }
+]

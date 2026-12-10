@@ -1,0 +1,17 @@
+# Target runtime: CPython 3.11. Direct dependencies are pinned for repeatable builds.
+PyYAML==6.0.3
+pydantic==2.13.4
+python-dotenv==1.2.2
+requests==2.32.5
+moviepy==2.2.1
+numpy==2.3.5
+# MoviePy 2.2.1 requires Pillow < 12.
+Pillow==11.3.0
+soundfile==0.13.1
+truststore==0.10.4
+faster-whisper==1.2.1
+kokoro-onnx==0.5.0
+manim==0.20.1
+edge-tts==7.2.8
+google-api-python-client==2.198.0
+google-auth-oauthlib==1.4.0

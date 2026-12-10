@@ -1,0 +1,390 @@
+{
+ "title": "Every planet fits between the Earth and the Moon",
+ "scene_class": "PlanetsGap",
+ "output": "planets_gap.mp4",
+ "rate": "+0%",
+ "bpm": 128,
+ "key_shift": 0,
+ "song": {
+  "first_bass": 14.527,
+  "pre_options": [
+   [
+    [
+     14.527,
+     22.027
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     23.902
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     25.777
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     27.652
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     29.527
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     31.402
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     33.277
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     35.152
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     37.027
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     38.902
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     40.777
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     42.652
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     44.527
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     46.402
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     48.277
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     50.152
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     52.027
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     53.902
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     55.777
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     57.652
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     59.527
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     61.402
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     63.277
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     65.152
+    ],
+    [
+     67.027,
+     74.527
+    ]
+   ],
+   [
+    [
+     14.527,
+     74.527
+    ]
+   ]
+  ],
+  "drop": 74.527,
+  "drop_bars": 8,
+  "breakdown_end": 119.527,
+  "reveal": 209.527,
+  "reveal_bars": 8,
+  "finale": {
+   "end_at": 241.402
+  }
+ },
+ "caption_italic": [],
+ "caption_subs": {},
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 0.4,
+   "lead": 0.0,
+   "anchor": "wrong",
+   "text": "In most pictures, the Moon sits right next to the Earth. Like this. [0.5] That's wrong. The real gap is enormous. You could line up thirty Earths in it.",
+   "hit": "wrong"
+  },
+  {
+   "id": "claim",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "But you could fit something much stranger in there. Every other planet in the solar system. [0.3] All seven, side by side."
+  },
+  {
+   "id": "rules",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "True sizes. True distance. Surface to surface, the gap is about three hundred seventy-six thousand kilometers. Let's fill it."
+  },
+  {
+   "id": "small",
+   "gap": 0.8,
+   "lead": 0.4,
+   "text": "Mercury first. Barely a speck. Then Venus, almost Earth's twin. Then Mars, about half its size. Three planets in, and we've used six percent."
+  },
+  {
+   "id": "drop",
+   "role": "drop",
+   "gap": 0.8,
+   "lead": 0.3,
+   "text": "Now the giants. Jupiter. Eleven Earths wide, all by itself. Saturn, with its rings left at home. Then Uranus. And the gap is nearly gone.",
+   "hit": "Jupiter"
+  },
+  {
+   "id": "suspense",
+   "role": "suspense",
+   "lead": 0.4,
+   "tail": 1.2,
+   "text": "One planet left. Neptune, forty-nine thousand kilometers wide. And the space that's left... [0.6] isn't enough. Neptune is about four thousand kilometers too big. But the Moon doesn't sit still. Its orbit is an oval, and each month its distance swings by over forty thousand kilometers. So wait for it to drift out... [0.5] to its farthest point."
+  },
+  {
+   "id": "reveal",
+   "role": "reveal",
+   "align": "fits",
+   "text": "And now, it fits. Every planet in the solar system, side by side, between us and the Moon. With thousands of kilometers to spare.",
+   "hit": "fits"
+  },
+  {
+   "id": "finale",
+   "role": "finale",
+   "lead": 0.5,
+   "tail": 4.5,
+   "text": "That's three hundred eighty thousand kilometers of planet, in one empty gap. So the next time you see the Moon drawn right next to the Earth... [0.4] remember what fits in *between*.",
+   "hit": "between"
+  }
+ ],
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#120C0A",
+   "INK": "#F3E9E1",
+   "DIM": "#9C8578",
+   "GRID": "#241812",
+   "AXIS": "#4A3226",
+   "AMBER": "#FF8A3D",
+   "ICE": "#FFD08A",
+   "ROSE": "#E2483D",
+   "LIME": "#C9D66B"
+  },
+  "math_font": "Book Antiqua",
+  "mono_font": "Lucida Console",
+  "bg_texture": "lines",
+  "bg_inner": [
+   40,
+   23,
+   16
+  ],
+  "bg_outer": [
+   8,
+   5,
+   4
+  ],
+  "bg_center": [
+   0.46,
+   0.46
+  ],
+  "bg_spread": 0.92,
+  "dust": false,
+  "camera_drift": 0.4,
+  "bg_grid": [
+   18,
+   12,
+   8
+  ],
+  "transition": "iris"
+ },
+ "grade": {
+  "bloom": 0.35,
+  "threshold": 0.5,
+  "vignette": 0.35,
+  "grain": 2,
+  "eq": "eq=contrast=1.05"
+ },
+ "captions": {
+  "font": "Georgia",
+  "size": 50,
+  "pop": 105,
+  "fade_in": 160,
+  "rise": 12,
+  "shadow": 2.2,
+  "highlight": "#FF8A3D",
+  "color": "#F3E9E1",
+  "outline": "#120C0A"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/georgia.ttf",
+  "C:/Windows/Fonts/georgiab.ttf"
+ ],
+ "music": "../../music/Vibe Tracks - Golden.mp3"
+}

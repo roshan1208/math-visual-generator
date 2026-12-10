@@ -1,0 +1,55 @@
+# Configuration for the Bhagavad Gita shorts pipeline.
+
+niche:
+  topic: "Bhagavad Gita wisdom — one shloka at a time, explained simply in English for modern life"
+  vibe: "calm clarity, 'this 2000-year-old line just solved my problem'"
+  audience: "seekers worldwide, stressed professionals, yoga/philosophy lovers — no Sanskrit needed"
+  tone: "calm, warm, wise, never preachy"
+  style_rules:
+    - "quote the Sanskrit shloka exactly (Devanagari) with chapter.verse reference"
+    - "explanation is ALWAYS original plain English — never a published translation"
+    - "always land on one practical takeaway for today"
+
+visual_style:
+  description: >
+    Sacred stillness: deep midnight blue-charcoal backgrounds, saffron and
+    gold glow, diyas, lotus petals, peacock accents, ancient palm-leaf
+    manuscripts, temple dawns. Devanagari shloka as the sacred centerpiece,
+    elegant serif English beneath.
+  aspect_ratio: "9:16"
+  resolution: [1080, 1920]
+  palette:
+    background: "#0D1220"
+    primary: "#F2A143"     # saffron
+    secondary: "#D4B483"   # antique gold
+    text: "#F5EFE2"        # warm ivory
+    dim: "#75705F"
+
+captions:
+  description: "Warm ivory serif with a saffron highlight on the active word."
+  base_color: "#F5EFE2"
+  highlight_color: "#F2A143"
+  font_weight: "bold"
+
+voice:
+  provider: "kokoro"        # English narration only — the shloka lives on screen
+  voice_id: "af_nicole"     # locked channel voice
+  tone: "calm, warm, wise"
+  speaking_rate: 0.97
+  language: "en-us"
+
+model:
+  provider: "fal"
+  script_model: "default"
+  image_model: "default"
+
+video:
+  aspect_ratio: "9:16"
+  resolution: [1080, 1920]
+  duration_seconds: [45, 55]
+  scene_duration_seconds: [2, 6]
+
+pipeline:
+  mode: "live"
+  output_dir: "output"
+  music_dir: "assets/music"

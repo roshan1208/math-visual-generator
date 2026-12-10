@@ -1,0 +1,4 @@
+[
+ {"name": "A", "t": 1.2, "scrim": false, "text": "WRONG|*WAY?*", "box": [0.04, 0.06, 0.50, 0.42]},
+ {"name": "B", "t": 99.0, "scrim": false, "text": "SPINNING.|*FROZEN.*", "box": [0.40, 0.10, 0.94, 0.50]}
+]

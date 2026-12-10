@@ -1,0 +1,265 @@
+{
+ "title": "A 99% accurate test says you're sick. You probably aren't.",
+ "scene_class": "BayesTest",
+ "output": "bayes_test.mp4",
+ "rate": "-8%",
+ "caption_italic": [],
+ "caption_subs": {},
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 0.5,
+   "lead": 0.0,
+   "text": "A test for a rare disease is ninety-nine percent accurate. You take it, and it says you're sick.",
+   "rate": "-15%"
+  },
+  {
+   "id": "guess",
+   "gap": 0.7,
+   "lead": 0.4,
+   "text": "So how worried should you be? Take a guess. [1.3] Most people say ninety-nine percent sure."
+  },
+  {
+   "id": "stamp",
+   "gap": 0.8,
+   "lead": 0.4,
+   "text": "The real answer is about nine percent. In one famous study, most doctors got it wrong too.",
+   "hit": "nine",
+   "rate": "-13%"
+  },
+  {
+   "id": "promise",
+   "gap": 0.6,
+   "lead": 0.4,
+   "text": "And by the end, you'll see the one move that turns nine percent into more than ninety.",
+   "rate": "-18%"
+  },
+  {
+   "id": "wonder",
+   "gap": 0.7,
+   "lead": 0.4,
+   "text": "But wait. The test is right ninety-nine times in a hundred. [1.0] So where did the other ninety percent go?"
+  },
+  {
+   "id": "town",
+   "gap": 0.8,
+   "lead": 0.4,
+   "text": "To see why, look at the town again. One thousand people, one light each. [0.5] The disease is rare. About one person in a thousand has it. So in this whole town, [0.4] one light is sick.",
+   "hit": "Look"
+  },
+  {
+   "id": "accurate",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Now, what does ninety-nine percent accurate really mean? Two things. [0.3] If you're sick, the test catches you ninety-nine times in a hundred. [0.4] If you're healthy, it gives a false alarm only once in a hundred."
+  },
+  {
+   "id": "sweep",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "So let's test the whole town. [0.6] The sick person: caught, just as promised. [0.7] Now the nine hundred and ninety-nine healthy people. One in a hundred of them gets a false alarm. [0.4] That's about ten people. [0.8] Ten healthy people, each holding a positive result."
+  },
+  {
+   "id": "room",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "Now bring everyone who tested positive into one room. [0.5] Eleven people. [0.4] They all got the same frightening letter. They all look the same. [1.2] But only one of them is sick."
+  },
+  {
+   "id": "reveal",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "One in eleven. [0.6] That's about nine percent. [0.5] That's you, holding your letter.",
+   "hit": "One"
+  },
+  {
+   "id": "why",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "Notice: the test didn't fail. It was right about almost everyone. [0.4] Nine hundred and eighty-nine healthy people were told they're healthy. [0.5] But healthy people outnumber the sick a thousand to one. So even a tiny error, spread over that huge crowd, makes more false alarms than there are sick people to find."
+  },
+  {
+   "id": "common",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "Watch what happens with a common illness instead. Say one person in ten has it. [0.4] A hundred sick lights. The test catches ninety-nine of them. And only about nine false alarms. [0.6] Now a positive means you're sick about ninety-two percent of the time. [0.5] Same test. [0.4] Only the town changed."
+  },
+  {
+   "id": "turn",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "So for a rare disease, should you just ignore a positive test? [1.0] No. [0.6] Because there's a second move.",
+   "hit": "No"
+  },
+  {
+   "id": "bigtown",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Let's make the town bigger. Ten thousand people. [0.4] Ten of them are sick. Test everyone. All ten are caught, [0.3] plus about a hundred false alarms. [0.5] A hundred and ten letters. Still only about nine percent are sick."
+  },
+  {
+   "id": "guess2",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Now give just those hundred and ten people a second test. A different kind of test, so it doesn't repeat the first one's mistakes. [0.4] Again, ninety-nine percent accurate. [0.6] Guess again. [1.5] If you test positive twice, how likely is it that you're sick?"
+  },
+  {
+   "id": "sweep2",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "The ten sick people: caught again. [0.6] The hundred healthy ones? One in a hundred gets a false alarm. [0.4] That's one person. [1.0] Eleven positives. [0.5] And ten of them are sick."
+  },
+  {
+   "id": "reveal2",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Ten in eleven. [0.6] About ninety-one percent.",
+   "hit": "Ten"
+  },
+  {
+   "id": "why2",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "Same test. Same ninety-nine percent. [0.4] So what changed? [0.8] The crowd. The first test did the heavy lifting. It cleared out almost all the healthy people. So the second test walks into a room where one in eleven is sick, [0.3] not one in a thousand. [0.5] Rare became common. That's why doctors test again before they trust a single positive for a rare disease."
+  },
+  {
+   "id": "scanner",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "And it isn't only medicine. [0.4] Picture a face scanner at a stadium, ninety-nine percent accurate, looking for one wanted person among fifty thousand fans. [0.6] It will raise about five hundred false alarms. [0.5] The rarer the thing you're hunting for, the more of your alarms are wrong."
+  },
+  {
+   "id": "finale",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "A minister named Thomas Bayes worked out the rule behind all this, more than two hundred and fifty years ago. [0.4] Today we call it Bayes' rule. [0.4] Never judge a result on its own. Ask how rare the thing was before you looked. [0.8] So if a ninety-nine percent test ever says you're sick, [0.5] remember the town at night. [0.4] A thousand lights. [0.4] Eleven letters. [0.5] And one sick person.",
+   "hit": "Bayes",
+   "tail": 5.0
+  }
+ ],
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#0B0E14",
+   "INK": "#ECE8E1",
+   "DIM": "#6F7889",
+   "GRID": "#1A2230",
+   "AXIS": "#3A4558",
+   "AMBER": "#FFB13B",
+   "ICE": "#7FD8FF",
+   "ROSE": "#FF5D73",
+   "LIME": "#B5E86A"
+  },
+  "math_font": "Baskerville Old Face",
+  "mono_font": "Tahoma",
+  "bg_texture": "lines",
+  "bg_inner": [
+   22,
+   27,
+   38
+  ],
+  "bg_outer": [
+   6,
+   7,
+   11
+  ],
+  "bg_center": [
+   0.5,
+   0.41
+  ],
+  "bg_spread": 0.92,
+  "dust": false,
+  "camera_drift": 0.5,
+  "bg_grid": [
+   15,
+   20,
+   28
+  ],
+  "transition": "wipe"
+ },
+ "grade": {
+  "bloom": 0.7,
+  "threshold": 0.32,
+  "vignette": 0.7,
+  "grain": 3,
+  "eq": "eq=saturation=1.12"
+ },
+ "captions": {
+  "font": "Franklin Gothic Medium",
+  "size": 56,
+  "pop": 118,
+  "rise": 10,
+  "highlight": "#FFB13B",
+  "color": "#ECE8E1",
+  "outline": "#0B0E14"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/framd.ttf"
+ ],
+ "music": "../../music/Cheel - Sunday Rain.mp3",
+ "bpm": 90.0,
+ "key_shift": 0,
+ "structure": "steady",
+ "song": {
+  "start_at": 2.0,
+  "parts": [
+   {
+    "src": 2.0,
+    "loop": [
+     2.0,
+     20.667
+    ],
+    "gain": 0.4
+   },
+   {
+    "src": 2.0,
+    "loop": [
+     2.0,
+     20.667
+    ],
+    "gain": 0.0,
+    "fade": 0.6
+   },
+   {
+    "src": 20.667,
+    "loop": [
+     20.667,
+     52.667
+    ],
+    "gain": 0.6
+   },
+   {
+    "src": 74.0,
+    "loop": [
+     74.0,
+     106.0
+    ],
+    "gain": 1.0
+   },
+   {
+    "src": 106.0,
+    "loop": [
+     106.0,
+     135.333
+    ],
+    "gain": 0.4,
+    "fade": 1.2
+   },
+   {
+    "src": 74.0,
+    "loop": [
+     74.0,
+     106.0
+    ],
+    "gain": 1.0
+   },
+   {
+    "end_at": 143.333,
+    "gain": 0.85
+   }
+  ]
+ },
+ "trailer": {
+  "title": "*99%* accurate. Probably fine."
+ }
+}

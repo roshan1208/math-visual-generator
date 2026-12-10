@@ -1,0 +1,941 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 1499,
+ "scenes": [
+  {
+   "id": "s000",
+   "type": "three",
+   "from": 0,
+   "dur": 222,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "vortex_viral",
+    "tag": "The famous vortex",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s001",
+   "type": "three",
+   "from": 222,
+   "dur": 136,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "frame_switch",
+    "tag": "The helix is real",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s002",
+   "type": "three",
+   "from": 358,
+   "dur": 194,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "vortex_viral",
+    "tag": "Nothing is towing",
+    "mode": "strike",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s003",
+   "type": "three",
+   "from": 552,
+   "dur": 266,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "lead_lag",
+    "tag": "Ahead, then behind",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s004",
+   "type": "three",
+   "from": 818,
+   "dur": 222,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "helix_true",
+    "tag": "Stretched: 48 AU per loop",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s005",
+   "type": "three",
+   "from": 1040,
+   "dur": 226,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "galaxy_orbit",
+    "tag": "One lap ≈ 230 million years",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s006",
+   "type": "stat",
+   "from": 1266,
+   "dur": 233,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "style": "giant",
+    "value": 20,
+    "prefix": "≈",
+    "label": "laps of the Milky Way since Earth formed",
+    "context": "4.5 billion years ÷ ~230 million"
+   }
+  }
+ ],
+ "captions": [
+  {
+   "from": 10,
+   "to": 52,
+   "words": [
+    {
+     "w": "That",
+     "f": 10
+    },
+    {
+     "w": "famous",
+     "f": 23
+    },
+    {
+     "w": "animation",
+     "f": 34
+    }
+   ]
+  },
+  {
+   "from": 52,
+   "to": 69,
+   "words": [
+    {
+     "w": "of",
+     "f": 52
+    },
+    {
+     "w": "the",
+     "f": 57
+    },
+    {
+     "w": "Sun",
+     "f": 60
+    }
+   ]
+  },
+  {
+   "from": 69,
+   "to": 115,
+   "words": [
+    {
+     "w": "racing",
+     "f": 69
+    },
+    {
+     "w": "through",
+     "f": 81
+    },
+    {
+     "w": "space,",
+     "f": 90
+    }
+   ]
+  },
+  {
+   "from": 115,
+   "to": 148,
+   "words": [
+    {
+     "w": "planets",
+     "f": 115
+    },
+    {
+     "w": "swirling",
+     "f": 123
+    },
+    {
+     "w": "behind",
+     "f": 141
+    }
+   ]
+  },
+  {
+   "from": 148,
+   "to": 162,
+   "words": [
+    {
+     "w": "it",
+     "f": 148
+    },
+    {
+     "w": "like",
+     "f": 154
+    },
+    {
+     "w": "a",
+     "f": 158
+    }
+   ]
+  },
+  {
+   "from": 162,
+   "to": 188,
+   "words": [
+    {
+     "w": "comet?",
+     "f": 162
+    }
+   ]
+  },
+  {
+   "from": 188,
+   "to": 217,
+   "words": [
+    {
+     "w": "Half",
+     "f": 188
+    },
+    {
+     "w": "right.",
+     "f": 192
+    }
+   ]
+  },
+  {
+   "from": 222,
+   "to": 255,
+   "words": [
+    {
+     "w": "From",
+     "f": 222
+    },
+    {
+     "w": "the",
+     "f": 234
+    },
+    {
+     "w": "galaxy's",
+     "f": 237
+    }
+   ]
+  },
+  {
+   "from": 255,
+   "to": 282,
+   "words": [
+    {
+     "w": "point",
+     "f": 255
+    },
+    {
+     "w": "of",
+     "f": 260
+    },
+    {
+     "w": "view,",
+     "f": 264
+    }
+   ]
+  },
+  {
+   "from": 282,
+   "to": 304,
+   "words": [
+    {
+     "w": "the",
+     "f": 282
+    },
+    {
+     "w": "planets",
+     "f": 284
+    },
+    {
+     "w": "really",
+     "f": 293
+    }
+   ]
+  },
+  {
+   "from": 304,
+   "to": 352,
+   "words": [
+    {
+     "w": "do",
+     "f": 304
+    },
+    {
+     "w": "trace",
+     "f": 309
+    },
+    {
+     "w": "spirals.",
+     "f": 317
+    }
+   ]
+  },
+  {
+   "from": 358,
+   "to": 379,
+   "words": [
+    {
+     "w": "But",
+     "f": 358
+    },
+    {
+     "w": "the",
+     "f": 369
+    },
+    {
+     "w": "Sun",
+     "f": 373
+    }
+   ]
+  },
+  {
+   "from": 379,
+   "to": 420,
+   "words": [
+    {
+     "w": "isn't",
+     "f": 379
+    },
+    {
+     "w": "dragging",
+     "f": 390
+    },
+    {
+     "w": "them.",
+     "f": 399
+    }
+   ]
+  },
+  {
+   "from": 420,
+   "to": 438,
+   "words": [
+    {
+     "w": "They",
+     "f": 420
+    },
+    {
+     "w": "move",
+     "f": 425
+    },
+    {
+     "w": "with",
+     "f": 430
+    }
+   ]
+  },
+  {
+   "from": 438,
+   "to": 442,
+   "words": [
+    {
+     "w": "it,",
+     "f": 438
+    }
+   ]
+  },
+  {
+   "from": 442,
+   "to": 463,
+   "words": [
+    {
+     "w": "at",
+     "f": 442
+    },
+    {
+     "w": "the",
+     "f": 453
+    },
+    {
+     "w": "same",
+     "f": 457
+    }
+   ]
+  },
+  {
+   "from": 463,
+   "to": 483,
+   "words": [
+    {
+     "w": "two",
+     "f": 463
+    },
+    {
+     "w": "hundred",
+     "f": 467
+    },
+    {
+     "w": "and",
+     "f": 478
+    }
+   ]
+  },
+  {
+   "from": 483,
+   "to": 518,
+   "words": [
+    {
+     "w": "thirty",
+     "f": 483
+    },
+    {
+     "w": "kilometres",
+     "f": 492
+    },
+    {
+     "w": "a",
+     "f": 507
+    }
+   ]
+  },
+  {
+   "from": 518,
+   "to": 545,
+   "words": [
+    {
+     "w": "second.",
+     "f": 518
+    }
+   ]
+  },
+  {
+   "from": 552,
+   "to": 581,
+   "words": [
+    {
+     "w": "Their",
+     "f": 552
+    },
+    {
+     "w": "orbits",
+     "f": 564
+    },
+    {
+     "w": "are",
+     "f": 573
+    }
+   ]
+  },
+  {
+   "from": 581,
+   "to": 617,
+   "words": [
+    {
+     "w": "tilted",
+     "f": 581
+    },
+    {
+     "w": "about",
+     "f": 592
+    },
+    {
+     "w": "sixty",
+     "f": 602
+    }
+   ]
+  },
+  {
+   "from": 617,
+   "to": 638,
+   "words": [
+    {
+     "w": "degrees",
+     "f": 617
+    },
+    {
+     "w": "to",
+     "f": 627
+    },
+    {
+     "w": "the",
+     "f": 636
+    }
+   ]
+  },
+  {
+   "from": 638,
+   "to": 678,
+   "words": [
+    {
+     "w": "galaxy's",
+     "f": 638
+    },
+    {
+     "w": "disk,",
+     "f": 657
+    }
+   ]
+  },
+  {
+   "from": 678,
+   "to": 702,
+   "words": [
+    {
+     "w": "so",
+     "f": 678
+    },
+    {
+     "w": "each",
+     "f": 684
+    },
+    {
+     "w": "planet",
+     "f": 692
+    }
+   ]
+  },
+  {
+   "from": 702,
+   "to": 724,
+   "words": [
+    {
+     "w": "spends",
+     "f": 702
+    },
+    {
+     "w": "part",
+     "f": 710
+    },
+    {
+     "w": "of",
+     "f": 720
+    }
+   ]
+  },
+  {
+   "from": 724,
+   "to": 743,
+   "words": [
+    {
+     "w": "its",
+     "f": 724
+    },
+    {
+     "w": "orbit",
+     "f": 728
+    },
+    {
+     "w": "ahead",
+     "f": 736
+    }
+   ]
+  },
+  {
+   "from": 743,
+   "to": 758,
+   "words": [
+    {
+     "w": "of",
+     "f": 743
+    },
+    {
+     "w": "the",
+     "f": 748
+    },
+    {
+     "w": "Sun",
+     "f": 750
+    }
+   ]
+  },
+  {
+   "from": 758,
+   "to": 812,
+   "words": [
+    {
+     "w": "and",
+     "f": 758
+    },
+    {
+     "w": "part",
+     "f": 771
+    },
+    {
+     "w": "behind.",
+     "f": 778
+    }
+   ]
+  },
+  {
+   "from": 818,
+   "to": 843,
+   "words": [
+    {
+     "w": "And",
+     "f": 818
+    },
+    {
+     "w": "the",
+     "f": 828
+    },
+    {
+     "w": "spiral",
+     "f": 832
+    }
+   ]
+  },
+  {
+   "from": 843,
+   "to": 881,
+   "words": [
+    {
+     "w": "is",
+     "f": 843
+    },
+    {
+     "w": "stretched.",
+     "f": 850
+    }
+   ]
+  },
+  {
+   "from": 881,
+   "to": 900,
+   "words": [
+    {
+     "w": "In",
+     "f": 881
+    },
+    {
+     "w": "one",
+     "f": 884
+    },
+    {
+     "w": "Earth",
+     "f": 890
+    }
+   ]
+  },
+  {
+   "from": 900,
+   "to": 916,
+   "words": [
+    {
+     "w": "year,",
+     "f": 900
+    }
+   ]
+  },
+  {
+   "from": 916,
+   "to": 934,
+   "words": [
+    {
+     "w": "the",
+     "f": 916
+    },
+    {
+     "w": "Sun",
+     "f": 918
+    },
+    {
+     "w": "moves",
+     "f": 926
+    }
+   ]
+  },
+  {
+   "from": 934,
+   "to": 972,
+   "words": [
+    {
+     "w": "forward",
+     "f": 934
+    },
+    {
+     "w": "about",
+     "f": 944
+    },
+    {
+     "w": "forty-eight",
+     "f": 954
+    }
+   ]
+  },
+  {
+   "from": 972,
+   "to": 1002,
+   "words": [
+    {
+     "w": "times",
+     "f": 972
+    },
+    {
+     "w": "the",
+     "f": 983
+    },
+    {
+     "w": "Earth-Sun",
+     "f": 989
+    }
+   ]
+  },
+  {
+   "from": 1002,
+   "to": 1034,
+   "words": [
+    {
+     "w": "distance.",
+     "f": 1002
+    }
+   ]
+  },
+  {
+   "from": 1040,
+   "to": 1078,
+   "words": [
+    {
+     "w": "Meanwhile",
+     "f": 1040
+    },
+    {
+     "w": "it",
+     "f": 1063
+    },
+    {
+     "w": "bobs",
+     "f": 1069
+    }
+   ]
+  },
+  {
+   "from": 1078,
+   "to": 1096,
+   "words": [
+    {
+     "w": "up",
+     "f": 1078
+    },
+    {
+     "w": "and",
+     "f": 1084
+    },
+    {
+     "w": "down",
+     "f": 1089
+    }
+   ]
+  },
+  {
+   "from": 1096,
+   "to": 1126,
+   "words": [
+    {
+     "w": "through",
+     "f": 1096
+    },
+    {
+     "w": "the",
+     "f": 1104
+    },
+    {
+     "w": "disk,",
+     "f": 1107
+    }
+   ]
+  },
+  {
+   "from": 1126,
+   "to": 1145,
+   "words": [
+    {
+     "w": "and",
+     "f": 1126
+    },
+    {
+     "w": "one",
+     "f": 1132
+    },
+    {
+     "w": "lap",
+     "f": 1139
+    }
+   ]
+  },
+  {
+   "from": 1145,
+   "to": 1166,
+   "words": [
+    {
+     "w": "of",
+     "f": 1145
+    },
+    {
+     "w": "the",
+     "f": 1150
+    },
+    {
+     "w": "galaxy",
+     "f": 1153
+    }
+   ]
+  },
+  {
+   "from": 1166,
+   "to": 1194,
+   "words": [
+    {
+     "w": "takes",
+     "f": 1166
+    },
+    {
+     "w": "about",
+     "f": 1180
+    },
+    {
+     "w": "two",
+     "f": 1189
+    }
+   ]
+  },
+  {
+   "from": 1194,
+   "to": 1220,
+   "words": [
+    {
+     "w": "hundred",
+     "f": 1194
+    },
+    {
+     "w": "and",
+     "f": 1205
+    },
+    {
+     "w": "thirty",
+     "f": 1210
+    }
+   ]
+  },
+  {
+   "from": 1220,
+   "to": 1259,
+   "words": [
+    {
+     "w": "million",
+     "f": 1220
+    },
+    {
+     "w": "years.",
+     "f": 1232
+    }
+   ]
+  },
+  {
+   "from": 1266,
+   "to": 1304,
+   "words": [
+    {
+     "w": "Since",
+     "f": 1266
+    },
+    {
+     "w": "Earth",
+     "f": 1280
+    },
+    {
+     "w": "formed,",
+     "f": 1286
+    }
+   ]
+  },
+  {
+   "from": 1304,
+   "to": 1320,
+   "words": [
+    {
+     "w": "we've",
+     "f": 1304
+    },
+    {
+     "w": "gone",
+     "f": 1309
+    },
+    {
+     "w": "round",
+     "f": 1314
+    }
+   ]
+  },
+  {
+   "from": 1320,
+   "to": 1365,
+   "words": [
+    {
+     "w": "about",
+     "f": 1320
+    },
+    {
+     "w": "twenty",
+     "f": 1327
+    },
+    {
+     "w": "times.",
+     "f": 1337
+    }
+   ]
+  },
+  {
+   "from": 1365,
+   "to": 1399,
+   "words": [
+    {
+     "w": "No",
+     "f": 1365
+    },
+    {
+     "w": "vortex.",
+     "f": 1372
+    }
+   ]
+  },
+  {
+   "from": 1399,
+   "to": 1417,
+   "words": [
+    {
+     "w": "Just",
+     "f": 1399
+    },
+    {
+     "w": "a",
+     "f": 1404
+    },
+    {
+     "w": "long,",
+     "f": 1408
+    }
+   ]
+  },
+  {
+   "from": 1417,
+   "to": 1457,
+   "words": [
+    {
+     "w": "quiet",
+     "f": 1417
+    },
+    {
+     "w": "fall.",
+     "f": 1430
+    }
+   ]
+  }
+ ],
+ "grain": 0.05
+}

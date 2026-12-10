@@ -1,0 +1,256 @@
+{
+ "title": "Why do 30% of real numbers start with a 1?",
+ "scene_class": "Benford",
+ "output": "benford.mp4",
+ "rate": "-8%",
+ "caption_italic": [],
+ "caption_subs": {},
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 0.8,
+   "lead": 0.0,
+   "text": "A number can start with nine different digits. So each one should lead about one time in nine. Fair's fair. [0.4] Now watch real numbers pour in. [0.8] Thirty percent start with a 1. [0.3] And a 9? Fewer than one in twenty."
+  },
+  {
+   "id": "promise",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "These are river areas, town populations, house prices, the sizes of the files on your laptop. Nobody arranged them. [0.3] Stay to the end, because you'll use this lopsided pattern to catch someone making numbers up. [0.3] We'll even watch a whole country's accounts fail the test."
+  },
+  {
+   "id": "challenge",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "So here's your challenge. What makes a 1 special? [1.2] A river doesn't know our digits. A town doesn't count in tens. [0.3] Measure in miles instead of kilometres, and every single number changes. [0.4] There's no reason for any digit to win. [0.4] Pause, and take a guess.",
+   "hit": "special"
+  },
+  {
+   "id": "newcomb",
+   "gap": 1.4,
+   "lead": 0.4,
+   "text": "Here's your first clue. In 1881, an astronomer named Simon Newcomb was using a book of logarithm tables, the pocket calculator of his day. [0.3] Its first pages were grubby, worn soft by thumbs. The back pages looked almost new. [0.4] People were looking up numbers that start with 1 far more often than numbers that start with 9. [0.4] Why would page one wear out first?"
+  },
+  {
+   "id": "benford",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "He wrote a short note, and the world forgot it. [0.3] Fifty-seven years later, an engineer named Frank Benford counted for himself. Was it a fluke? [0.4] Over twenty thousand numbers, from rivers to street addresses to baseball stats. [0.4] About thirty percent ones. Again. [0.4] So the pattern is real. Now let's find out why."
+  },
+  {
+   "id": "climb",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "We'll climb, and keep score. Start at 1, and keep doubling. [0.3] 2, 4, 8. 16, 32, 64. 128, 256, 512. [0.4] Watch what happens each time the number grows a digit longer. 1024. It starts with a 1. Every single time. [0.4] Now you call it. After a thousand doublings, which digit wins? And by how much?"
+  },
+  {
+   "id": "tally",
+   "gap": 1.3,
+   "lead": 0.4,
+   "hit": "hundred",
+   "text": "Let's run the rest. [0.6] Out of a thousand, three hundred and one start with a 1. [0.3] Thirty point one percent. The nines? Forty-five. Under five percent. [0.4] Doubling isn't a river. But it gives the same lopsided answer."
+  },
+  {
+   "id": "town",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Here's why. Picture a town of a thousand people, growing ten percent every year. [0.3] To get from one thousand to two thousand, it has to double. How long does that take? [0.6] About seven years. [0.4] Later, the town reaches nine thousand. To hit ten thousand, it only needs to grow by a ninth. About one year. [0.4] Seven years wearing a 1. One year wearing a 9."
+  },
+  {
+   "id": "adding",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Now compare a town that adds the same hundred people every year. One thousand to two thousand, ten years. Nine thousand to ten thousand, ten years. Every digit gets a fair turn. [0.4] Adding is fair. Multiplying isn't. [0.3] And at ten thousand, the growing town wears a 1 again, for another seven years."
+  },
+  {
+   "id": "ruler",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "So let's build a ruler for growth. On a normal ruler, every step adds one. On this one, every step multiplies by the same amount. [0.3] Steady growth walks along it at a steady pace. [0.4] So where does the walker linger? [0.6] One to two takes thirty percent of the way to ten. Nine to ten, a sliver. Under five."
+  },
+  {
+   "id": "wheel",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "And after ten, the ruler repeats. Ten to twenty sits right on top of one to two. So bend it into a wheel. [0.4] Any number at all has a spot on this wheel, and its first digit is the slice it lands in. [0.3] Mathematicians call this a logarithmic scale. The size of each slice is Benford's law."
+  },
+  {
+   "id": "payoff",
+   "gap": 1.1,
+   "lead": 0.4,
+   "hit": "slice",
+   "text": "So why do thirty percent of real numbers start with a 1? [0.6] Because real things grow by multiplying. And when you multiply, the 1 gets the biggest slice."
+  },
+  {
+   "id": "turn",
+   "gap": 1.3,
+   "lead": 0.4,
+   "hit": "Not",
+   "text": "So every pile of numbers in the world obeys it. Right? [1.0] Not quite. [0.4] Measure every adult's height in centimetres. Nearly all of them start with a 1. [0.3] Number raffle tickets from 1 to 999. Every digit gets exactly one ninth. [0.4] Heights live in a narrow band. Raffle tickets stop at a ceiling. Benford's law needs numbers that range across many sizes, from tens to thousands to millions."
+  },
+  {
+   "id": "units",
+   "gap": 1.4,
+   "lead": 0.4,
+   "text": "Which leaves the hardest part of your challenge. Change the units, and every number changes. [0.3] So let's do it. Take our thousand doubled numbers, and call them dollars. Convert every one to yen. [0.4] Pause and guess. How many ones now? [1.2] Three hundred and one. Not one more, not one less."
+  },
+  {
+   "id": "spin",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Here's why. Converting multiplies every number by the same amount. And on our wheel, multiplying is a turn. [0.4] So converting spins the whole crowd around the wheel together. [0.4] If the crowd were bunched up, the bunch would swing into a new slice, and the count of ones would change. [0.4] So which crowd survives every spin unchanged? [0.8] Only one spread evenly around the wheel. [0.6] And spread evenly around the wheel means Benford's slices. Thirty percent ones, in any units you like."
+  },
+  {
+   "id": "nature",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "That's the real answer to your challenge. A river can't know whether you measure in miles or kilometres. So its numbers can't favour either, and the only pattern that never cares is this one. [0.4] Try the first thousand Fibonacci numbers, the ones that grow in a sunflower's seeds. Three hundred and one ones. Same score."
+  },
+  {
+   "id": "liars",
+   "gap": 1.4,
+   "lead": 0.4,
+   "text": "Now the promise. Catching liars. [0.4] Two expense reports. One comes from real receipts. The other was typed up by someone inventing numbers at a desk. Which one is fake? [1.2] The fake has too few ones. [0.3] When people invent numbers, they tend to spread the first digits out evenly, because that feels random. Real money grows. It doesn't spread out."
+  },
+  {
+   "id": "auditors",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Fraud examiners run this check on purpose. An accountant named Mark Nigrini made it popular in the nineteen nineties. [0.3] If a company's first digits stray far from the wheel, someone takes a closer look. [0.4] It never proves fraud on its own. It tells you where to dig."
+  },
+  {
+   "id": "greece",
+   "gap": 1.1,
+   "lead": 0.4,
+   "hit": "Greece",
+   "text": "In 2011, a team of economists ran the test on the budget numbers every European Union country had reported for a decade. [0.4] One country strayed further from the wheel than any other. [0.8] Greece. [0.4] The same country whose deficit figures Europe had already caught being misreported. [0.3] A test about first digits pointed at the same place."
+  },
+  {
+   "id": "finale",
+   "gap": 1.3,
+   "lead": 0.4,
+   "tail": 3.0,
+   "text": "So next time someone hands you a pile of numbers, check the first digits. Rivers, stars, prices, towns. Anything that grows by multiplying. [0.4] Benford's law. [0.6] A number can start with nine different digits. [0.6] Watch the ones."
+  }
+ ],
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#0A0A0A",
+   "INK": "#F5F5F5",
+   "DIM": "#8A8A8A",
+   "GRID": "#1A1A1A",
+   "AXIS": "#333333",
+   "AMBER": "#FF3B30",
+   "ICE": "#D9D9D9",
+   "ROSE": "#FF3B30",
+   "LIME": "#FFFFFF"
+  },
+  "math_font": "Cambria",
+  "mono_font": "Consolas",
+  "bg_texture": "grid",
+  "bg_inner": [
+   28,
+   28,
+   28
+  ],
+  "bg_outer": [
+   4,
+   4,
+   4
+  ],
+  "bg_center": [
+   0.5,
+   0.48
+  ],
+  "bg_spread": 0.84,
+  "dust": false,
+  "camera_drift": 0.0,
+  "bg_grid": [
+   16,
+   16,
+   16
+  ],
+  "transition": "wipe_up"
+ },
+ "grade": {
+  "bloom": 0.22,
+  "threshold": 0.62,
+  "vignette": 0.62,
+  "grain": 6,
+  "eq": "eq=saturation=1.06"
+ },
+ "captions": {
+  "font": "Segoe UI Semibold",
+  "size": 52,
+  "pop": 112,
+  "highlight": "#FF3B30",
+  "color": "#F5F5F5",
+  "outline": "#0A0A0A"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/seguisb.ttf"
+ ],
+ "music": "../../music/Silent Partner - Dog and Pony Show.mp3",
+ "trailer": {
+  "layout": "under",
+  "start": 0,
+  "end": 37.4,
+  "title": "Why do *30%* of real numbers start with a 1?"
+ },
+ "structure": "steady",
+ "bpm": 116.0,
+ "key_shift": 0,
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 0.046,
+    "loop": [
+     0.046,
+     24.87
+    ],
+    "gain": 0.5
+   },
+   {
+    "src": 0.046,
+    "loop": [
+     0.046,
+     24.87
+    ],
+    "gain": 0.18,
+    "fade": 2.0
+   },
+   {
+    "src": 24.87,
+    "loop": [
+     24.87,
+     55.91
+    ],
+    "gain": 0.5,
+    "fade": 0.5
+   },
+   {
+    "src": 55.91,
+    "loop": [
+     55.91,
+     82.81
+    ],
+    "gain": 1.0
+   },
+   {
+    "src": 0.046,
+    "loop": [
+     0.046,
+     24.87
+    ],
+    "gain": 0.28,
+    "fade": 1.2
+   },
+   {
+    "end_at": 93.2,
+    "gain": 1.0
+   }
+  ]
+ }
+}

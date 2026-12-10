@@ -1,0 +1,91 @@
+# Math & physics series: 10 videos (v3 list: click-through AND top-tier visuals only)
+
+Each video has its own `script.json`, `scene.py` and `verify.py`, and shares the engine in `../core/`. Each one
+must look, sound and move differently from the others (see the identity table in `NEXT_VIDEO.md`).
+
+Selection test, all four required:
+1. The title is a question anyone understands in 2 seconds, and it sounds impossible or wrong.
+2. It has a concrete number or image, and the answer can be proved on screen.
+3. **Its visuals play to Manim's strengths:** motion, scale, geometry, patterns. No topic that needs realism,
+   photos or cinematic 3D to look good.
+4. **Its key frame would work as a thumbnail on its own.**
+
+| # | Folder | Title (click line) | The visual that sells it | Payoff | Status |
+|---|---|---|---|---|---|
+| 1 | `paper_fold` | Fold paper 42 times and it reaches the Moon | A paper tower zooming from a desk past Everest, the ISS and up to the Moon | 0.1 mm × 2⁴² ≈ 440,000 km | built (v2 pipeline) |
+| 2 | `card_shuffle` | Every shuffle you've made has never happened before | Riffles on green felt, the 68-digit number slamming in | No shuffle in history has repeated | built (v2 pipeline) |
+| 3 | `planets_gap` | Every planet fits between the Earth and the Moon | True-scale planets sliding one by one into the Earth–Moon gap, ending with a hairline to spare | Their diameters add up to ~379,000 km. Caveat (verify.py): they only fit surface to surface when the Moon is near its farthest point (~397,000 km), not at the 376,000 km average | built (v2 pipeline) |
+| 4 | `infinite_hotel` | A full hotel with room for infinitely many guests | An endless corridor of glowing doors; guests shifting in waves; an infinite bus unloading | Cantor's diagonal: some infinities are bigger and can't fit | built (v2 pipeline) |
+| 5 | `sunflower` | Why sunflowers use 137.5° | Seeds placed one by one at different angles: spokes and gaps, until 137.5° snaps into a perfect spiral | The golden angle is the "most irrational" turn, so seeds never line up | built (v2 pipeline) |
+| 6 | `monty_hall` | The game show question that fooled mathematicians | Three doors become 100 doors, then 1,000 simulated games pour into a live win-rate chart | Switching wins 2/3 | built |
+| 7 | `chaos_pendulum` | Two pendulums, a billionth of a degree apart | Two double pendulums with glowing trails, together for seconds then wildly apart; then 1,000 of them blooming into colour | Chaos: tiny differences grow exponentially; why weather can't be forecast past ~2 weeks | built |
+| 8 | `birthday` | 23 people, a 50% chance two share a birthday | 23 people in a ring, 253 connecting threads lighting up, a live probability curve | 70 people → 99.9% | built |
+| 9 | `fourier_draw` | Spinning circles can draw anything | A chain of rotating circles, tip to tip, tracing a detailed original drawing | Every closed shape is a sum of circles (Fourier series) | built |
+| 10 | `fourth_dimension` | What a 4D cube looks like | Point → line → square → cube, then a glowing tesseract rotating through the 4th axis, turning inside out | A shadow of 4D, built step by step | built |
+| 11 | `wagon_wheel` | Why car wheels spin backwards on camera | A spoked wheel filmed frame by frame: snapshots that make it freeze, crawl back, or race | Camera sampling: a spoke moving almost one gap per frame looks like it moved back | built |
+| 12 | `bayes_test` | A 99% accurate test says you're sick. You probably aren't. | A town of 1,000 dots lighting up as sick, positive, false alarm | 1 in 1,000 sick → only about 9% of positives are sick | built |
+| 13 | `coin_rotation` | The SAT question with no right answer | One coin rolling around another, its face visibly turning | Equal coins: 2 turns, not 1; the 1982 SAT answer was wrong (4, not 3) | built |
+| 14 | `infinite_jar` | Add 10 balls, take 1 out, forever. The jar ends up empty. | A glass jar filling with numbered balls while a clock races toward midnight | Ball n leaves at step n, so by midnight every ball is gone, though the count only grows | built |
+| 15 | `gravity_tunnel` | Jump into a tunnel through the Earth. You'd come out in 42 minutes. | A cut-away Earth, a tunnel straight through, a traveller falling and rising | 42 min one way through any straight tunnel; 7.9 km/s at the centre | built |
+| 16 | `benford` | Why do 30% of real numbers start with a 1? | A wall of real-life numbers sorting themselves by first digit | Benford's law: 30.1% start with 1, only 4.6% with 9; used to catch made-up numbers | built |
+| 17 | `point_nine` | 0.999… is exactly 1 | A number line zoomed in forever, hunting for a gap that never appears | No number fits between 0.999… and 1, so they are the same number | built |
+| 18 | `square_drill` | A drill that makes square holes | Odd shapes rolling smoothly between two boards, then a bit turning inside a square guide | A Reuleaux triangle has constant width, so it turns inside a square, touching all four sides; Watts' drill cuts about 98.8% of the square (slightly rounded corners) | idea |
+| 19 | `cicada_primes` | Why some insects count in prime numbers | A forest floor across the years: broods and predators on their cycles | 13- and 17-year cycles rarely meet predators: a 17-year brood meets a 6-year predator every 102 years, a 12-year brood every 12 | idea |
+| 20 | `lagrange_points` | Five places in space where a spacecraft parks for free | The Sun and Earth in a turning frame: gravity plus spin as a glowing landscape with five flat spots | L1–L3 are saddles (unstable: JWST at L2, about 1.5 million km out, needs small burns); L4 and L5 sit 60° ahead of and behind Earth | idea |
+| 21 | `line_universe` | A 1 cm line has as many points as the whole universe | One centimetre of ruler, mapped onto a line, a square, all of space | Pair the points by interleaving digits (Cantor, 1877) | idea |
+| 22 | `antipodes` | Two opposite places on Earth have the same temperature right now | The globe, its temperature field, two opposite pointers turning | The opposite-point difference flips sign along any great circle, so it must hit zero | idea |
+| 23 | `einstein_tile` | The shape mathematicians hunted for 60 years | One floor, tiled piece by piece, that never repeats | 2022: David Smith, a retired print technician, found the "hat": one tile that covers the plane but never repeats (paper with Myers, Kaplan, Goodman-Strauss, 2023) | idea |
+| 24 | `sunlight_age` | The sunlight on your skin is thousands of years old | The Sun cut open, one photon zigzagging out from the core, then 8 minutes to Earth | A random walk of N steps only gets about √N steps away, so escaping takes thousands of years or more | idea |
+| 25 | `braess` | Adding a road made traffic worse | A town map with thousands of car dots choosing routes | 4,000 drivers: 65 min each; add a free shortcut and everyone takes 80 (Braess, 1968) | idea |
+| 26 | `why_three` | Why does space have exactly 3 dimensions? | The universe with a dimension dial reading D = 3 | Orbits are stable only in D ≤ 3 (Ehrenfest, 1917); sharp, echo-free sound needs odd D ≥ 3 (Huygens' principle, Hadamard); only D = 3 does both | idea |
+| 27 | `turing_spots` | How the leopard gets its spots | A blank skin where two chemicals react and spread, live | Reaction–diffusion: a short-range activator and a long-range inhibitor make spots and stripes by themselves (Turing, 1952) | idea |
+| 28 | `falling_slinky` | Drop a slinky, and its bottom floats in mid-air | A stretched slinky hanging from a hand, released, slowed down | The bottom feels nothing until the collapse wave arrives (about 0.3 s for a toy slinky: hedge) | idea |
+| 29 | `brachistochrone` | The fastest slide isn't a straight line | A wooden ramp workshop: straight ramp, steep dive, curve | The cycloid wins: in our race (drop 2, width π) the straight ramp is 18.5% slower; Johann Bernoulli's 1696 challenge | idea |
+| 30 | `foucault` | The pendulum that proves the Earth spins | A pendulum on a turning globe, its swing drifting against the floor | The swing turns once every 23.9 h ÷ sin(latitude): once a day at the pole, about 32 h in Paris, never at the equator (Foucault, Panthéon, 1851) | idea |
+| 31 | `coastline` | How long is Britain's coastline? Infinite. | Rulers shrinking along a coast; a Koch snowflake growing spikes | Shorter ruler, longer coast; the Koch snowflake has infinite perimeter but only 1.6× its triangle's area | idea |
+| 32 | `orange_stack` | A grocer's orange pyramid took 400 years to prove | A market stall, oranges stacked layer by layer | Kepler (1611): nothing beats the pyramid's 74.05% (π/√18); Hales proved it by computer (1998), formally checked in 2014 | idea |
+
+Built so far (all v2 pipeline, 2026-12-08): `paper_fold` (uploaded), `card_shuffle` (final = `card_shuffle_v2.mp4`),
+`planets_gap`, `infinite_hotel` (final = `infinite_hotel_v2_final.mp4`, the user's favourite), `time_dilation`.
+`sunflower` (2026-12-08, af_heart, race/awe). `fourier_draw` (2026-12-08, af_heart, escalating_challenge/curious_friend, 4:24).
+`monty_hall` (am_michael). `chaos_pendulum` (2026-12-08, af_heart, mystery/deadpan, 3:13). `birthday` (2026-12-08, am_michael, thought_experiment/deadpan, 4:13).
+Voices so far: am_michael ×4, bf_emma ×1 (paper_fold, before the two-voice rule), so lead the next ones with af_heart.
+
+## The next five: what each is built on (story shape, style, and the kit from infinite_hotel)
+Order matters: the two probability videos are kept apart, and voices alternate. `identity.py assign` still picks
+the look; if it assigns a story shape or style other than the one suggested here, use the suggested one, unless
+it was the previous video's (and write one line in the brief).
+
+| # | Video | Story shape / style | Voice | One persistent world | Characters (`Actor`) | Rule card (`hud`) after the action | Contrast inset | Guided walk | Callback ending |
+|---|---|---|---|---|---|---|---|---|---|
+| 5 | sunflower | `race` / `awe` | af_heart | One flower head, growing seed by seed | Seeds, one colour per contender angle | `turn 137.5° each seed` | A 90° flower beside it: 4 spokes, wasted space | Seed 1, 2, 3... each one landing in the biggest gap | Back to a real-looking sunflower, now with its two spiral families counted (often 34 and 55: verify.py) |
+| 6 | monty_hall | `myth_buster` / `storyteller` | am_michael | A game-show stage with three doors | Host, contestant, the car, two goats | `switch → win 2 of 3` | 100 doors: the host opens 98 | The three possible starting picks, one by one | The same three doors; now you switch without blinking |
+| 7 | chaos_pendulum | `mystery` / `deadpan` | af_heart | A clockmaker's bench with two pendulums | Two double pendulums (teal and orange) | `the gap multiplies, it doesn't add` | Simple single pendulums: they stay together | The gap measured at 1 s, 2 s, 4 s... on a ruler | The weather map: why the forecast fades after about two weeks |
+| 8 | birthday | `guess_first` / `coach` | am_michael | A party room: 23 guests in a ring | Guests, each with a birthday tag | `pairs = 23 × 22 ÷ 2 = 253` | You alone vs. a room: your own match chance stays small | Threads lighting up one pair at a time, then all 253 | The ring again at 70 guests: 99.9% |
+| 9 | fourier_draw | `escalating_challenge` / `curious_friend` | af_heart | One drawing board where circles spin | Circles as a team, biggest to smallest | `shape = circle + circle + circle...` | One circle alone: only a circle | Adding circles 1 → 5 → 50, with the drawing sharpening | The opening doodle redrawn perfectly by circles |
+
+All five: `narrate.py --freeze` after the approved narration, `R(t)` for fixed times, `self.world()` only on
+world text the camera may crop, and a clean QA CLIP list before the high-quality render.
+
+**#11–13 approved 2026-12-08. #14–28 are the final 15 (2026-12-09):** after the first uploads, infinite_hotel did best, so three infinity sequels are spaced through the list (#14, #20, #28). The rest alternate between space, physics, nature, data and geometry, for an audience fascinated by science and math in general. The earlier list's dvd_corner, galton_board, friendship_paradox and block_stack are on the bench (rows kept in IDEAS_NEXT15.md); pigeonhole and missing_square were dropped. Scores, Act 2, the 3D decisions and the facts to pin in verify.py: `IDEAS_NEXT15.md`. Ready-to-paste prompts: `PROMPTS.md`.
+
+Dropped from v2: good topics, but they need realism or 3D to look expert-made, and Manim would make them look flat.
+- `earth_tunnel`: a cut-away Earth looks plain.
+- `sky_blue`: skies and sunsets need realism.
+- `point_nine`: mostly equations.
+- `black_hole`: people compare it to Interstellar.
+
+Bench (strong visuals, lower click pull): brachistochrone race, Gabriel's horn, the falling Moon, Galton board
+→ bell curve, Mandelbrot zoom.
+
+## Workflow
+
+```
+python core/identity.py assign videos/<name>              # the look: palette, fonts, camera, voice, music...
+python core/music_grid.py "music/<track>.mp3"            # tempo, bar grid, loud/quiet map: pick the anchors
+python core/narrate.py videos/<name> [--freeze]          # Kokoro voice, solved timeline, captions (--freeze once)
+python core/render.py videos/<name> --quality l|h        # parallel Manim render, then QA report + contact sheets
+python core/finish.py videos/<name>                      # music fit, voice polish, SFX, grade, captions
+python core/identity.py check|register videos/<name>     # variety gate, then record it
+```
+Full playbook: `NEXT_VIDEO.md`. Script standard and gate: `SCRIPT_GUIDE.md`.

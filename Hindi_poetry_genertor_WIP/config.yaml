@@ -1,0 +1,54 @@
+# Configuration for the Hindi poetry shorts pipeline.
+
+niche:
+  topic: "Timeless Hindi poetry — dohe and verses of Kabir, Rahim, Meera Bai, Tulsidas and Ghalib, presented beautifully with their meaning"
+  vibe: "goosebumps, stillness, 'ye baat dil ko lag gayi'"
+  audience: "Hindi speakers everywhere + diaspora; anyone who loves shayari and wisdom"
+  tone: "warm, soulful, unhurried, respectful"
+  style_rules:
+    - "only authentic public-domain verses (Kabir, Rahim, Meera Bai, Tulsidas, Ghalib) — never misattribute"
+    - "recite slowly; let lines breathe"
+    - "always give the essence in simple English too"
+
+visual_style:
+  description: >
+    Classical Indian warmth: deep plum-charcoal backgrounds, glowing gold and
+    terracotta accents, floating diyas, drifting petals, fireflies, ink
+    strokes, moonlight. Elegant Devanagari typography as the hero.
+  aspect_ratio: "9:16"
+  resolution: [1080, 1920]
+  palette:
+    background: "#160B10"
+    primary: "#F4B942"     # warm gold
+    secondary: "#E2725B"   # terracotta rose
+    text: "#FFF6E8"        # warm ivory
+    dim: "#8A6F5C"
+
+captions:
+  description: "Warm ivory text with a gold highlight on the active word."
+  base_color: "#FFF6E8"
+  highlight_color: "#F4B942"
+  font_weight: "bold"
+
+voice:
+  provider: "edge"              # Microsoft neural TTS — free, no key, best Hindi
+  voice_id: "hi-IN-SwaraNeural" # expressive Hindi female; kokoro hf_alpha is fallback
+  tone: "soulful, unhurried"
+  speaking_rate: 0.9            # poetry breathes; never rush a verse
+  language: "hi"
+
+model:
+  provider: "fal"
+  script_model: "default"
+  image_model: "default"
+
+video:
+  aspect_ratio: "9:16"
+  resolution: [1080, 1920]
+  duration_seconds: [45, 55]
+  scene_duration_seconds: [2, 6]
+
+pipeline:
+  mode: "live"
+  output_dir: "output"
+  music_dir: "assets/music"

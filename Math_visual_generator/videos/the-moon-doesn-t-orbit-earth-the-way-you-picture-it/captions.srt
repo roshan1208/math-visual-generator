@@ -1,0 +1,695 @@
+1
+00:00:00,000 --> 00:00:01,980
+Picture the Moon going around the Earth
+
+2
+00:00:01,980 --> 00:00:04,080
+while the Earth goes around the Sun.
+
+3
+00:00:04,080 --> 00:00:05,960
+Most of us see a spiral:
+
+4
+00:00:05,960 --> 00:00:07,540
+the Moon tracing little loops along
+
+5
+00:00:07,540 --> 00:00:08,875
+Earth's path.
+
+6
+00:00:09,099 --> 00:00:11,219
+The Moon never makes those loops.
+
+7
+00:00:11,219 --> 00:00:12,399
+Not once.
+
+8
+00:00:12,399 --> 00:00:14,480
+Its path around the Sun is always curving
+
+9
+00:00:14,480 --> 00:00:15,724
+toward the Sun.
+
+10
+00:00:15,966 --> 00:00:18,266
+This isn't a story about textbooks getting
+
+11
+00:00:18,266 --> 00:00:19,146
+it wrong.
+
+12
+00:00:19,146 --> 00:00:21,586
+The Moon really does orbit the Earth.
+
+13
+00:00:21,586 --> 00:00:23,486
+But the shape of its journey depends on
+
+14
+00:00:23,486 --> 00:00:24,841
+where you watch from.
+
+15
+00:00:25,066 --> 00:00:27,366
+By the end, you'll see the real path at
+
+16
+00:00:27,366 --> 00:00:29,866
+true scale, and exactly how much you have
+
+17
+00:00:29,866 --> 00:00:31,666
+to stretch the picture before those loops
+
+18
+00:00:31,666 --> 00:00:32,666
+appear.
+
+19
+00:00:36,566 --> 00:00:39,166
+Start where the familiar picture is right.
+
+20
+00:00:39,166 --> 00:00:41,326
+Hold the Earth still, and the Moon circles
+
+21
+00:00:41,326 --> 00:00:43,150
+it about three hundred and eighty-four
+
+22
+00:00:43,150 --> 00:00:45,586
+thousand kilometres away, once every
+
+23
+00:00:45,586 --> 00:00:47,116
+twenty-seven days.
+
+24
+00:00:47,366 --> 00:00:49,826
+In Earth's frame of reference, that circle
+
+25
+00:00:49,826 --> 00:00:51,666
+is completely correct.
+
+26
+00:00:51,666 --> 00:00:53,786
+Now let Earth move the way it really does,
+
+27
+00:00:53,786 --> 00:00:56,386
+around the Sun, and watch the same orbit
+
+28
+00:00:56,386 --> 00:00:58,316
+from the Sun's point of view.
+
+29
+00:00:58,566 --> 00:01:00,766
+The circle gets dragged along Earth's
+
+30
+00:01:00,766 --> 00:01:03,486
+path, so fast that it never closes.
+
+31
+00:01:03,486 --> 00:01:05,486
+What's left looks almost exactly like
+
+32
+00:01:05,486 --> 00:01:08,066
+Earth's own orbit, with a faint ripple.
+
+33
+00:01:11,166 --> 00:01:13,126
+The reason is speed.
+
+34
+00:01:13,126 --> 00:01:15,394
+Earth races around the Sun at about thirty
+
+35
+00:01:15,394 --> 00:01:17,026
+kilometres a second.
+
+36
+00:01:17,026 --> 00:01:18,966
+The Moon goes around the Earth at only
+
+37
+00:01:18,966 --> 00:01:21,191
+about one kilometre a second.
+
+38
+00:01:21,433 --> 00:01:23,333
+To make a loop, the Moon would have to
+
+39
+00:01:23,333 --> 00:01:25,533
+move backward at some point, against the
+
+40
+00:01:25,533 --> 00:01:27,473
+direction we're all travelling.
+
+41
+00:01:27,473 --> 00:01:29,713
+But even at new moon, when its own motion
+
+42
+00:01:29,713 --> 00:01:31,913
+points straight backward, it only takes
+
+43
+00:01:31,913 --> 00:01:34,383
+one kilometre a second off thirty.
+
+44
+00:01:34,633 --> 00:01:37,093
+Two weeks later, at full moon, it adds
+
+45
+00:01:37,093 --> 00:01:38,813
+that kilometre instead.
+
+46
+00:01:38,813 --> 00:01:41,013
+So the Moon never runs backward.
+
+47
+00:01:41,013 --> 00:01:43,453
+Relative to the Sun, it just speeds up and
+
+48
+00:01:43,453 --> 00:01:45,693
+slows down, between roughly twenty-nine
+
+49
+00:01:45,693 --> 00:01:47,953
+and thirty-one kilometres a second, every
+
+50
+00:01:47,953 --> 00:01:48,808
+month.
+
+51
+00:01:51,933 --> 00:01:54,013
+There's a stronger claim too.
+
+52
+00:01:54,013 --> 00:01:56,133
+The path doesn't just avoid loops.
+
+53
+00:01:56,133 --> 00:01:58,153
+It bends toward the Sun everywhere, with
+
+54
+00:01:58,153 --> 00:02:00,333
+no stretch that curves the other way.
+
+55
+00:02:00,333 --> 00:02:02,683
+That comes down to a tug of war.
+
+56
+00:02:02,933 --> 00:02:05,249
+The Sun is about three hundred and thirty
+
+57
+00:02:05,249 --> 00:02:07,593
+thousand times heavier than the Earth, and
+
+58
+00:02:07,593 --> 00:02:09,353
+about three hundred and ninety times
+
+59
+00:02:09,353 --> 00:02:10,993
+farther from the Moon.
+
+60
+00:02:10,993 --> 00:02:13,133
+Run the numbers, and the Sun pulls on the
+
+61
+00:02:13,133 --> 00:02:15,233
+Moon about twice as hard as the Earth
+
+62
+00:02:15,233 --> 00:02:16,083
+does.
+
+63
+00:02:16,333 --> 00:02:18,733
+Even at new moon, when the Earth pulls the
+
+64
+00:02:18,733 --> 00:02:20,873
+Moon away from the Sun, the Sun still
+
+65
+00:02:20,873 --> 00:02:21,773
+wins.
+
+66
+00:02:21,773 --> 00:02:24,473
+The overall pull always leans sunward, so
+
+67
+00:02:24,473 --> 00:02:27,013
+the path always curves sunward.
+
+68
+00:02:27,013 --> 00:02:28,753
+Mathematicians call a curve like that
+
+69
+00:02:28,753 --> 00:02:29,858
+convex.
+
+70
+00:02:30,099 --> 00:02:32,979
+Here's that bend measured along the path.
+
+71
+00:02:32,979 --> 00:02:35,259
+It tightens and relaxes through the month,
+
+72
+00:02:35,259 --> 00:02:37,525
+but it never once changes direction.
+
+73
+00:02:37,766 --> 00:02:39,666
+Now look at true scale.
+
+74
+00:02:39,666 --> 00:02:41,586
+This is Earth's whole orbit.
+
+75
+00:02:41,586 --> 00:02:43,506
+Zoom in about four hundred times before
+
+76
+00:02:43,506 --> 00:02:45,846
+the Moon's distance even shows up:
+
+77
+00:02:45,846 --> 00:02:47,686
+two paths gently weaving around each
+
+78
+00:02:47,686 --> 00:02:49,866
+other, the Moon outside Earth's path at
+
+79
+00:02:49,866 --> 00:02:52,466
+full moon, inside it at new moon.
+
+80
+00:02:55,566 --> 00:02:57,486
+So does the Moon really orbit the Sun
+
+81
+00:02:57,486 --> 00:02:58,546
+instead?
+
+82
+00:02:58,546 --> 00:02:59,326
+No.
+
+83
+00:02:59,326 --> 00:03:01,766
+The Sun pulls on the Earth almost exactly
+
+84
+00:03:01,766 --> 00:03:04,466
+as hard, kilogram for kilogram, as it
+
+85
+00:03:04,466 --> 00:03:06,626
+pulls on the Moon, so it carries the pair
+
+86
+00:03:06,626 --> 00:03:07,986
+along together.
+
+87
+00:03:07,986 --> 00:03:09,666
+What matters is the small difference
+
+88
+00:03:09,666 --> 00:03:11,216
+between those pulls.
+
+89
+00:03:11,466 --> 00:03:13,546
+That difference sets a zone around each
+
+90
+00:03:13,546 --> 00:03:15,586
+planet called its Hill sphere, where the
+
+91
+00:03:15,586 --> 00:03:16,886
+planet's own grip wins.
+
+92
+00:03:16,886 --> 00:03:19,346
+Earth's reaches out about one and a half
+
+93
+00:03:19,346 --> 00:03:20,906
+million kilometres.
+
+94
+00:03:20,906 --> 00:03:22,921
+The Moon sits at about three hundred and
+
+95
+00:03:22,921 --> 00:03:25,266
+eighty-four thousand, well inside.
+
+96
+00:03:25,266 --> 00:03:27,091
+It's firmly bound to us.
+
+97
+00:03:27,333 --> 00:03:29,593
+Still, that tug of war has fuelled a
+
+98
+00:03:29,593 --> 00:03:31,313
+long-running debate.
+
+99
+00:03:31,313 --> 00:03:34,993
+In 1975, Isaac Asimov pointed out that the
+
+100
+00:03:34,993 --> 00:03:37,433
+Sun wins it for our Moon, unlike for the
+
+101
+00:03:37,433 --> 00:03:39,793
+other big moons, and argued that Earth and
+
+102
+00:03:39,793 --> 00:03:41,713
+Moon are better described as a double
+
+103
+00:03:41,713 --> 00:03:42,733
+planet.
+
+104
+00:03:42,966 --> 00:03:45,786
+Most astronomers don't go that far.
+
+105
+00:03:45,786 --> 00:03:48,026
+The Moon has only about one eighty-first
+
+106
+00:03:48,026 --> 00:03:50,586
+of Earth's mass, and the usual test for a
+
+107
+00:03:50,586 --> 00:03:52,446
+double planet is that the balance point
+
+108
+00:03:52,446 --> 00:03:55,446
+between the two lies outside both bodies.
+
+109
+00:03:55,446 --> 00:03:56,626
+Ours doesn't.
+
+110
+00:03:56,626 --> 00:03:58,746
+There's no official definition, so the
+
+111
+00:03:58,746 --> 00:04:00,441
+argument carries on.
+
+112
+00:04:03,566 --> 00:04:05,366
+That balance point is called the
+
+113
+00:04:05,366 --> 00:04:08,266
+barycentre, and both bodies circle it.
+
+114
+00:04:08,266 --> 00:04:10,132
+It sits about four thousand seven hundred
+
+115
+00:04:10,132 --> 00:04:12,446
+kilometres from Earth's centre, roughly
+
+116
+00:04:12,446 --> 00:04:14,666
+three quarters of the way to the surface,
+
+117
+00:04:14,666 --> 00:04:16,741
+still deep inside the planet.
+
+118
+00:04:16,966 --> 00:04:19,366
+So the Earth itself wobbles, swinging
+
+119
+00:04:19,366 --> 00:04:21,226
+around that point once a month.
+
+120
+00:04:21,226 --> 00:04:23,406
+Strictly speaking, it's the barycentre
+
+121
+00:04:23,406 --> 00:04:25,546
+that follows the smooth path around the
+
+122
+00:04:25,546 --> 00:04:26,346
+Sun.
+
+123
+00:04:26,346 --> 00:04:28,691
+The Earth and the Moon weave around it.
+
+124
+00:04:31,800 --> 00:04:34,480
+Two more things the flat picture hides.
+
+125
+00:04:34,480 --> 00:04:36,699
+The Moon's orbit is tilted about five
+
+126
+00:04:36,699 --> 00:04:39,199
+degrees to Earth's orbit around the Sun.
+
+127
+00:04:39,433 --> 00:04:41,973
+So at most new moons, the Moon slips just
+
+128
+00:04:41,973 --> 00:04:44,753
+above or below the Sun as we see it.
+
+129
+00:04:44,753 --> 00:04:47,253
+An eclipse needs a new or full moon close
+
+130
+00:04:47,253 --> 00:04:48,953
+to one of the two points where the orbits
+
+131
+00:04:48,953 --> 00:04:50,033
+cross.
+
+132
+00:04:50,033 --> 00:04:52,333
+That's why we don't get one every month.
+
+133
+00:04:52,566 --> 00:04:55,006
+And the month comes in two lengths.
+
+134
+00:04:55,006 --> 00:04:56,806
+The Moon finishes one lap against the
+
+135
+00:04:56,806 --> 00:04:59,166
+stars in twenty-seven point three days.
+
+136
+00:04:59,166 --> 00:05:01,746
+But the Earth has moved along meanwhile,
+
+137
+00:05:01,746 --> 00:05:03,826
+so the Moon needs about two more days to
+
+138
+00:05:03,826 --> 00:05:04,966
+line up with the Sun again:
+
+139
+00:05:04,966 --> 00:05:07,986
+twenty-nine point five days, new moon to
+
+140
+00:05:07,986 --> 00:05:08,991
+new moon.
+
+141
+00:05:09,233 --> 00:05:11,313
+That longer month sets the rhythm of the
+
+142
+00:05:11,313 --> 00:05:12,693
+path's ripple.
+
+143
+00:05:12,693 --> 00:05:15,053
+The bend tightens and relaxes once per new
+
+144
+00:05:15,053 --> 00:05:17,808
+moon, a little over twelve times a year.
+
+145
+00:05:18,033 --> 00:05:20,613
+And the Moon is slowly leaving.
+
+146
+00:05:20,613 --> 00:05:22,873
+Laser pulses bounced off reflectors left
+
+147
+00:05:22,873 --> 00:05:25,313
+on the surface show it drifting away about
+
+148
+00:05:25,313 --> 00:05:27,693
+three point eight centimetres a year,
+
+149
+00:05:27,693 --> 00:05:30,433
+roughly as fast as your fingernails grow.
+
+150
+00:05:33,533 --> 00:05:35,573
+So here they are side by side.
+
+151
+00:05:35,573 --> 00:05:37,673
+On the left, the common picture, with its
+
+152
+00:05:37,673 --> 00:05:38,493
+loops.
+
+153
+00:05:38,493 --> 00:05:40,353
+On the right, the real path, at true
+
+154
+00:05:40,353 --> 00:05:41,233
+scale.
+
+155
+00:05:41,466 --> 00:05:43,506
+Here's where the loops come from.
+
+156
+00:05:43,506 --> 00:05:45,586
+Stretch the Moon's distance on screen and
+
+157
+00:05:45,586 --> 00:05:47,666
+keep its timing, and its speed stretches
+
+158
+00:05:47,666 --> 00:05:48,566
+too.
+
+159
+00:05:48,566 --> 00:05:51,146
+Past about two times, the path starts to
+
+160
+00:05:51,146 --> 00:05:52,326
+dent inward.
+
+161
+00:05:52,326 --> 00:05:54,446
+Past about thirty, the Moon outruns the
+
+162
+00:05:54,446 --> 00:05:56,791
+Earth backward, and the loops appear.
+
+163
+00:05:57,033 --> 00:05:59,333
+At true scale, the path is almost a
+
+164
+00:05:59,333 --> 00:06:01,473
+perfect circle around the Sun.
+
+165
+00:06:01,473 --> 00:06:03,353
+Draw it on a page and you'd never see the
+
+166
+00:06:03,353 --> 00:06:04,133
+ripple.
+
+167
+00:06:04,633 --> 00:06:06,633
+So does the Moon orbit the Earth?
+
+168
+00:06:06,633 --> 00:06:07,393
+Yes.
+
+169
+00:06:07,393 --> 00:06:09,673
+Seen from the Earth, it's a circle.
+
+170
+00:06:09,673 --> 00:06:11,733
+Seen from the Sun, it's a path that never
+
+171
+00:06:11,733 --> 00:06:14,033
+loops and always bends inward.
+
+172
+00:06:14,266 --> 00:06:16,506
+Same Moon, same motion.
+
+173
+00:06:16,506 --> 00:06:18,246
+The only thing that changed is where we
+
+174
+00:06:18,246 --> 00:06:19,491
+stood to watch.

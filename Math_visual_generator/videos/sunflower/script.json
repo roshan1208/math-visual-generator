@@ -1,0 +1,959 @@
+{
+ "title": "Why sunflowers turn 137.5 degrees",
+ "scene_class": "Sunflower",
+ "output": "sunflower.mp4",
+ "rate": "-10%",
+ "key_shift": 0,
+ "caption_italic": [],
+ "caption_subs": {},
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 2.6,
+   "lead": 0.0,
+   "anchor": "rule",
+   "text": "This is the heart of a sunflower. [0.6] Hundreds of seeds, packed so tightly there's hardly a gap. [0.6] And the flower builds it with one tiny rule, [0.3] repeated over and over."
+  },
+  {
+   "id": "rule",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "A new seed forms at the centre. Then the flower turns a little, and forms the next one. Turn the same amount. Another seed. [0.4] Older seeds drift outward to make room."
+  },
+  {
+   "id": "question",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "So here is the puzzle. [0.4] How far should it turn, each time?"
+  },
+  {
+   "id": "wonder",
+   "gap": 1.4,
+   "lead": 0.4,
+   "text": "There are endless angles to choose from. [0.4] And almost every one of them leaves gaps. Wasted space, where no seed will ever grow."
+  },
+  {
+   "id": "race",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "So let's race them. Same flower. Same seeds. [0.3] Only the turn changes."
+  },
+  {
+   "id": "half",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "First, half a turn. One seed here, the next one opposite, then back again. [0.5] Two straight lines. Empty space everywhere else."
+  },
+  {
+   "id": "quarter",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "A quarter turn? After four seeds, you're back where you started. [0.4] So the seeds stack up on four spokes."
+  },
+  {
+   "id": "fractions",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "Any neat fraction does this. A third of a turn makes three spokes. A tenth makes ten. [0.4] Sooner or later, a fraction always comes back to the same spots. [0.3] So the turn can't be a fraction at all."
+  },
+  {
+   "id": "irrational",
+   "role": "drop",
+   "gap": 1.1,
+   "lead": 0.3,
+   "hit": "pi",
+   "text": "So take a number that never comes back. [0.3] The leftover part of pi. Point one four one five nine, and on forever, never repeating. [0.4] Turn that much, each time."
+  },
+  {
+   "id": "arms",
+   "role": "suspense",
+   "lead": 0.4,
+   "tail": 1.0,
+   "text": "It starts well. No straight spokes. [0.8] But look closer. [0.5] Seven curved arms, with gaps between them. [0.6] Here's why. Pi's leftover is very close to one seventh. So after seven seeds, you land almost back where you began. [0.4] Just a little short of it. [0.3] Pi isn't a fraction. But it sits so close to one that the seeds can't tell the difference. [0.6] So the best turn needs more than a number with no fraction. [0.4] It needs the number that stays farthest from every fraction."
+  },
+  {
+   "id": "reveal",
+   "role": "reveal",
+   "align": "golden",
+   "hit": "golden",
+   "text": "That number has a name. The golden ratio. [0.4] As a turn, it's about one hundred and thirty-seven and a half degrees. [0.8] No spokes. No arms. Every new seed lands in the biggest gap that's left."
+  },
+  {
+   "id": "finale",
+   "role": "finale",
+   "lead": 0.5,
+   "tail": 4.5,
+   "hit": "spirals",
+   "text": "Fractions keep trying to catch it. Three fifths. Five eighths. Eight thirteenths. [0.3] Each one gets closer, and each one misses. [0.4] That's why mathematicians call it the most irrational number. [0.6] And the flower doesn't measure any of this. Each new seed just forms where there's the most room, and that alone settles near the golden angle. [0.6] Now look at the sunflower again. [0.4] Count the spirals curling one way. Often, thirty-four. [0.4] The other way, fifty-five. [0.5] Those are the near misses, written in seeds. [0.6] One tiny rule. [0.3] Turn by the number no fraction can catch."
+  }
+ ],
+ "voice": "kokoro:af_heart",
+ "style": {
+  "palette": {
+   "BG": "#0B0E14",
+   "INK": "#ECE8E1",
+   "DIM": "#6F7889",
+   "GRID": "#1A2230",
+   "AXIS": "#3A4558",
+   "AMBER": "#FFB13B",
+   "ICE": "#7FD8FF",
+   "ROSE": "#FF5D73",
+   "LIME": "#B5E86A"
+  },
+  "math_font": "Bodoni MT",
+  "mono_font": "Franklin Gothic Medium",
+  "bg_texture": "plain",
+  "bg_inner": [
+   22,
+   27,
+   38
+  ],
+  "bg_outer": [
+   6,
+   7,
+   11
+  ],
+  "bg_center": [
+   0.51,
+   0.5
+  ],
+  "bg_spread": 0.73,
+  "dust": true,
+  "camera_drift": 0.0,
+  "bg_grid": [
+   15,
+   20,
+   28
+  ],
+  "transition": "wipe_up"
+ },
+ "grade": {
+  "bloom": 0.22,
+  "threshold": 0.62,
+  "vignette": 0.62,
+  "grain": 6,
+  "eq": "eq=saturation=1.06"
+ },
+ "captions": {
+  "font": "Impact",
+  "size": 60,
+  "upper": true,
+  "spacing": 1.0,
+  "pop": 125,
+  "pop_ms": 120,
+  "outline_w": 4.2,
+  "highlight": "#FFB13B",
+  "color": "#ECE8E1",
+  "outline": "#0B0E14"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/impact.ttf"
+ ],
+ "music": "../../music/Positive Music - The Universe.mp3",
+ "bpm": 90.98,
+ "song": {
+  "first_bass": 24.813,
+  "pre_options": [
+   [
+    [
+     22.176,
+     24.813
+    ]
+   ],
+   [
+    [
+     19.538,
+     24.813
+    ]
+   ],
+   [
+    [
+     16.9,
+     24.813
+    ]
+   ],
+   [
+    [
+     14.262,
+     24.813
+    ]
+   ],
+   [
+    [
+     22.176,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     19.538,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     16.9,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     14.262,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     22.176,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     19.538,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     16.9,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     14.262,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     22.176,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     19.538,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     16.9,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     14.262,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     22.176,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     19.538,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     16.9,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     14.262,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     22.176,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     19.538,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     16.9,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     14.262,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     22.176,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     19.538,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     16.9,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     14.262,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     22.176,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     19.538,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     16.9,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     14.262,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     22.176,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     19.538,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     16.9,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ],
+   [
+    [
+     14.262,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ],
+    [
+     11.624,
+     24.813
+    ]
+   ]
+  ],
+  "drop": 24.813,
+  "drop_bars": 5,
+  "breakdown_end": 151.435,
+  "reveal": 151.435,
+  "reveal_bars": 5,
+  "finale": {
+   "end_at": 177.814
+  }
+ }
+}

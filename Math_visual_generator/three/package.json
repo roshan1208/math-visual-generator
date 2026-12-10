@@ -1,0 +1,15 @@
+{
+  "name": "math-three",
+  "private": true,
+  "description": "3D shots for the math series (Remotion + three.js), spliced into the Manim render by core/shot3d.py. node_modules is a junction to Longform_generator/studio/node_modules (same versions).",
+  "dependencies": {
+    "@react-three/fiber": "9.1.2",
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.548",
+    "three": "0.178.0"
+  }
+}

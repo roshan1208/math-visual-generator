@@ -1,0 +1,91 @@
+{
+ "identity": {
+  "palette": "mono_red",
+  "texture": "mottled",
+  "fonts": "Georgia / Segoe UI Semibold",
+  "captions": "franklin",
+  "transition": "shutter",
+  "camera": "locked",
+  "hits": "ring",
+  "structure": "classic_cold_open",
+  "opening": 4,
+  "ending": 3,
+  "grade": 3,
+  "voice": "kokoro:bf_emma",
+  "music": "Tiny Shell - Blue Deer, Nyles Lannon.mp3",
+  "story": "scale_ladder",
+  "narration": "awe"
+ },
+ "brief": {
+  "camera": "Composed, mostly still frames like an editorial illustration: drift 0, a move only at act changes, cuts instead of glides. Let the objects do the moving.",
+  "hits": "hit(sparks=False, flash=False): crisp shockwave rings only, plus punch.",
+  "transitions": "Default transition: shutter (2-4 per video).",
+  "structure": "Classic solver with song.cold_open: the voice alone until the anchor word.",
+  "opening": "A counter racing upward from frame 0, stopping on the shocking number.",
+  "ending": "Freeze on the payoff number/image with a one-line title card that fades to the background.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats."
+ },
+ "script_patch": {
+  "voice": "kokoro:bf_emma",
+  "style": {
+   "palette": {
+    "BG": "#0A0A0A",
+    "INK": "#F5F5F5",
+    "DIM": "#8A8A8A",
+    "GRID": "#1A1A1A",
+    "AXIS": "#333333",
+    "AMBER": "#FF3B30",
+    "ICE": "#D9D9D9",
+    "ROSE": "#FF3B30",
+    "LIME": "#FFFFFF"
+   },
+   "math_font": "Georgia",
+   "mono_font": "Segoe UI Semibold",
+   "bg_texture": "mottled",
+   "bg_inner": [
+    28,
+    28,
+    28
+   ],
+   "bg_outer": [
+    4,
+    4,
+    4
+   ],
+   "bg_center": [
+    0.53,
+    0.4
+   ],
+   "bg_spread": 0.86,
+   "dust": true,
+   "camera_drift": 0.0,
+   "bg_grid": [
+    16,
+    16,
+    16
+   ],
+   "transition": "shutter"
+  },
+  "grade": {
+   "bloom": 0.7,
+   "threshold": 0.32,
+   "vignette": 0.7,
+   "grain": 3,
+   "eq": "eq=saturation=1.12"
+  },
+  "captions": {
+   "font": "Franklin Gothic Medium",
+   "size": 56,
+   "pop": 118,
+   "rise": 10,
+   "highlight": "#FF3B30",
+   "color": "#F5F5F5",
+   "outline": "#0A0A0A"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/framd.ttf"
+  ],
+  "music": "../../music/Tiny Shell - Blue Deer, Nyles Lannon.mp3"
+ }
+}

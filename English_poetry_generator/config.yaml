@@ -1,0 +1,54 @@
+# Configuration for the English poetry shorts pipeline.
+
+niche:
+  topic: "Timeless English poetry — Dickinson, Poe, Keats, Shelley, Blake, Whitman, Wordsworth, Yeats — recited beautifully with quiet meaning"
+  vibe: "stillness, goosebumps, 'read that again'"
+  audience: "poetry lovers, dark academia, anyone who feels too much"
+  tone: "intimate, unhurried, candlelit"
+  style_rules:
+    - "only authentic public-domain poems — never misattribute"
+    - "recite slowly; let every line land"
+    - "one quiet takeaway, never a lecture"
+
+visual_style:
+  description: >
+    Dark academia by candlelight: deep charcoal-sepia backgrounds, antique
+    gold and sage accents, drifting dust motes, candle flames, moonlight,
+    ink strokes, falling leaves. Elegant Baskerville serif as the hero.
+  aspect_ratio: "9:16"
+  resolution: [1080, 1920]
+  palette:
+    background: "#14110C"
+    primary: "#D4B483"     # antique gold
+    secondary: "#8A9B6E"   # sage
+    text: "#F5EFE2"        # parchment ivory
+    dim: "#6E6455"
+
+captions:
+  description: "Parchment serif text with an antique-gold highlight on the active word."
+  base_color: "#F5EFE2"
+  highlight_color: "#D4B483"
+  font_weight: "bold"
+
+voice:
+  provider: "kokoro"        # local kokoro — the voice the user picked from the tech videos
+  voice_id: "af_nicole"     # soft, intriguing; af_bella is the alternate
+  tone: "intimate, unhurried"
+  speaking_rate: 0.95
+  language: "en-us"
+
+model:
+  provider: "fal"
+  script_model: "default"
+  image_model: "default"
+
+video:
+  aspect_ratio: "9:16"
+  resolution: [1080, 1920]
+  duration_seconds: [45, 55]
+  scene_duration_seconds: [2, 6]
+
+pipeline:
+  mode: "live"
+  output_dir: "output"
+  music_dir: "assets/music"

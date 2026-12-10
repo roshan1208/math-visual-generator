@@ -1,0 +1,22 @@
+# Environment
+.env
+.youtube_token.json
+
+# Generated output
+output/
+videos/
+
+# Downloaded model files (kokoro TTS, ~115MB)
+models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

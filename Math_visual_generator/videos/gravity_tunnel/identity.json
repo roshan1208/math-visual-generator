@@ -1,0 +1,103 @@
+{
+ "identity": {
+  "palette": "slate_lime",
+  "texture": "plain",
+  "fonts": "Georgia / Segoe UI Semibold",
+  "captions": "calibri_box",
+  "transition": "dip",
+  "camera": "breathing",
+  "hits": "ring",
+  "structure": "steady",
+  "opening": 2,
+  "ending": 1,
+  "grade": 3,
+  "story": "escalating_challenge",
+  "narration": "curious_friend",
+  "voice": "kokoro:am_michael",
+  "music": "Patrick Patrikios - Away.mp3",
+  "trailer": "poster"
+ },
+ "brief": {
+  "camera": "Slow handheld life: drift 1.0, gentle creeps toward what is named, wide when the layout grows.",
+  "hits": "hit(sparks=False, flash=False): crisp shockwave rings only, plus punch.",
+  "transitions": "Default transition: dip (2-4 per video).",
+  "structure": "Steady solver instead of the assigned classic: 5 hit words shape the music (silence for the centre question, breakdown at 'Not quite'), as in every long-form video.",
+  "opening": "An object already in motion at frame 0 (falling, spinning, racing); the narration catches up. (Swapped from 4: the assigned set shared 6 axes with fourier_draw; a falling traveller is the topic's natural first frame.)",
+  "ending": "Pull out to reveal the whole picture the video was built on, then hold. (Swapped from 0, same reason: the pull-out shows every tunnel and the satellite's orbit together.)",
+  "story": "Story shape: escalating_challenge. Narration style: curious_friend. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "texture": "plain (swapped from paper: with structure steady the set shared 5 axes with infinite_hotel; a dark dusty ground reads as space).",
+  "grade": "grade 3 (swapped from 0: steady structure made the set too close to fourier_draw/card_shuffle; strong bloom suits the glowing core)."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#101418",
+    "INK": "#E6EAED",
+    "DIM": "#7D8A94",
+    "GRID": "#1B2229",
+    "AXIS": "#33404B",
+    "AMBER": "#C6F432",
+    "ICE": "#6FD3FF",
+    "ROSE": "#FF6B5B",
+    "LIME": "#C6F432"
+   },
+   "math_font": "Georgia",
+   "mono_font": "Segoe UI Semibold",
+   "bg_texture": "plain",
+   "bg_inner": [
+    30,
+    38,
+    46
+   ],
+   "bg_outer": [
+    7,
+    9,
+    11
+   ],
+   "bg_center": [
+    0.47,
+    0.47
+   ],
+   "bg_spread": 0.74,
+   "dust": true,
+   "camera_drift": 1.0,
+   "bg_grid": [
+    11,
+    14,
+    17
+   ],
+   "transition": "dip"
+  },
+  "grade": {
+   "bloom": 0.7,
+   "threshold": 0.32,
+   "vignette": 0.7,
+   "grain": 3,
+   "eq": "eq=saturation=1.12"
+  },
+  "captions": {
+   "font": "Calibri",
+   "bold": -1,
+   "size": 50,
+   "box": true,
+   "pop": 108,
+   "rise": 18,
+   "outline_w": 6,
+   "highlight": "#C6F432",
+   "color": "#E6EAED",
+   "outline": "#101418",
+   "num_color": "#6FD3FF"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/calibrib.ttf",
+   "C:/Windows/Fonts/calibri.ttf"
+  ],
+  "music": "../../music/Patrick Patrikios - Away.mp3",
+  "trailer": {
+   "layout": "poster"
+  }
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "title": "The game show question that fooled mathematicians",
+ "scene_class": "MontyHall",
+ "output": "monty_hall.mp4",
+ "rate": "-8%",
+ "bpm": 89.0,
+ "key_shift": 2,
+ "caption_italic": [],
+ "caption_subs": {
+  "airdish": "Erdős"
+ },
+ "structure": "steady",
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 0.6,
+   "lead": 0.0,
+   "text": "Three doors. One car. Two goats. [0.5] A puzzle a child could play. [0.4] And it fooled people with PhDs."
+  },
+  {
+   "id": "setup",
+   "gap": 1.0,
+   "lead": 0.4,
+   "hit": "goat",
+   "text": "Here's the game. You pick door one. [0.4] The host knows where the car is. He walks to door three, [0.3] and opens it. [0.5] A goat. [0.6] Then he leans in: [0.3] do you want to switch to door two?"
+  },
+  {
+   "id": "myth",
+   "gap": 1.1,
+   "lead": 0.4,
+   "hit": "Right",
+   "text": "Most people stay put. Their reasoning sounds airtight. [0.4] Two doors left. One car. [0.4] So it's fifty-fifty, and switching changes nothing. [1.2] Right?"
+  },
+  {
+   "id": "history",
+   "gap": 1.4,
+   "lead": 0.4,
+   "hit": "magazine",
+   "text": "In 1990, a magazine columnist, Marilyn vos Savant, said: [0.3] always switch. [0.5] Thousands of readers wrote in to say she was wrong. By her count, nearly a thousand had PhDs. [0.6] Even the great mathematician Paul Air-dish didn't buy it, [0.3] until he watched a computer play."
+  },
+  {
+   "id": "test",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "So let's not argue. [0.3] Let's play every way it can go. [0.4] One rule: the host always opens a door you didn't pick, and it's always a goat."
+  },
+  {
+   "id": "walk1",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Hide the car behind door one. You could start on any door. [0.5] First, you pick door one. The car. The host opens either goat. You switch, [0.3] and you lose."
+  },
+  {
+   "id": "walk2",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "Second, you pick door two. A goat. [0.3] Now the host has no choice. Door one has the car, so he must open door three. [0.4] You switch, and land on the car."
+  },
+  {
+   "id": "walk3",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "Third, you pick door three. The other goat. Same story. He's forced to open door two. [0.3] You switch, [0.3] and win again."
+  },
+  {
+   "id": "count",
+   "gap": 1.1,
+   "lead": 0.4,
+   "hit": "Switch",
+   "text": "Count them. [0.6] Three ways to start. [0.4] Switch, and you win in two. [0.6] Two out of three. [0.3] Not fifty-fifty."
+  },
+  {
+   "id": "why",
+   "gap": 1.3,
+   "lead": 0.4,
+   "hit": "Here's",
+   "text": "Here's why. [0.3] Your first pick is right one time in three. [0.4] The host never opens your door, so that can't change. [0.6] The other two doors held the other two chances. [0.4] When he opens one, its chance doesn't vanish. [0.5] It moves to the door he left shut."
+  },
+  {
+   "id": "contrast",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "Now picture a host who doesn't know. He opens a door at random, [0.3] and sometimes he shows the car. [0.4] With a host like that, a goat really would mean fifty-fifty. [0.6] Ours isn't guessing. Two times in three, you picked a goat, [0.3] and he was forced to point you to the car."
+  },
+  {
+   "id": "hundred",
+   "gap": 1.3,
+   "lead": 0.4,
+   "hit": "Still",
+   "text": "Still feels like fifty-fifty? [0.5] Then let's use a hundred doors. [0.4] You pick one. Your chance: one in a hundred. [0.6] The host opens ninety-eight doors. [0.4] Goat. Goat. Goat. [0.3] Every single one. [1.0] Two doors left. [0.3] Yours. [0.3] And door seventy-four, the one he skipped."
+  },
+  {
+   "id": "reveal",
+   "gap": 1.2,
+   "lead": 0.4,
+   "hit": "holds",
+   "text": "Would you stay? [0.8] Your door is still one in a hundred. That last door holds the other ninety-nine. [0.5] Three doors work the same way, just smaller."
+  },
+  {
+   "id": "machine",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Still not sure? Do what Air-dish did. [0.4] Let a machine play a thousand games. One player always stays. One always switches. [0.6] The stayer settles near one in three. [0.4] The switcher climbs to two in three."
+  },
+  {
+   "id": "finale",
+   "gap": 1.3,
+   "lead": 0.4,
+   "tail": 5.0,
+   "text": "So. Three doors. One car. Two goats. [0.5] You pick door one. The host opens a goat. [0.6] And this time, you switch without blinking. [0.8] Two doors left is not fifty-fifty. [0.4] It's called the Monty Hall problem, after the game show host. [0.5] Switch, and you win two times out of three."
+  }
+ ],
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 1.813,
+    "loop": [
+     1.813,
+     23.39
+    ],
+    "gain": 0.0
+   },
+   {
+    "src": 1.813,
+    "loop": [
+     1.813,
+     23.39
+    ],
+    "gain": 0.4
+   },
+   {
+    "src": 1.813,
+    "loop": [
+     1.813,
+     23.39
+    ],
+    "gain": 0.0,
+    "fade": 1.6
+   },
+   {
+    "src": 31.48,
+    "loop": [
+     31.48,
+     109.68
+    ],
+    "gain": 0.4
+   },
+   {
+    "src": 31.48,
+    "loop": [
+     31.48,
+     109.68
+    ],
+    "gain": 1.0
+   },
+   {
+    "src": 34.17,
+    "loop": [
+     34.17,
+     109.68
+    ],
+    "gain": 0.4,
+    "fade": 1.2
+   },
+   {
+    "src": 109.68,
+    "loop": [
+     109.68,
+     117.77
+    ],
+    "gain": 0.5,
+    "fade": 1.0
+   },
+   {
+    "end_at": 154.7,
+    "gain": 1.0
+   }
+  ]
+ },
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#0B0A1F",
+   "INK": "#ECEBFF",
+   "DIM": "#8C89B8",
+   "GRID": "#17153A",
+   "AXIS": "#2E2A66",
+   "AMBER": "#FFC857",
+   "ICE": "#7FE7FF",
+   "ROSE": "#FF5D8F",
+   "LIME": "#9BF6B0"
+  },
+  "math_font": "Garamond",
+  "mono_font": "Gill Sans MT",
+  "bg_texture": "mottled",
+  "bg_inner": [
+   28,
+   24,
+   74
+  ],
+  "bg_outer": [
+   5,
+   4,
+   14
+  ],
+  "bg_center": [
+   0.45,
+   0.43
+  ],
+  "bg_spread": 0.72,
+  "dust": true,
+  "camera_drift": 1.0,
+  "bg_grid": [
+   12,
+   11,
+   27
+  ],
+  "transition": "iris"
+ },
+ "grade": {
+  "bloom": 0.7,
+  "threshold": 0.32,
+  "vignette": 0.7,
+  "grain": 3,
+  "eq": "eq=saturation=1.12"
+ },
+ "captions": {
+  "font": "Calibri",
+  "bold": -1,
+  "size": 50,
+  "box": true,
+  "pop": 108,
+  "rise": 18,
+  "outline_w": 6,
+  "highlight": "#FFC857",
+  "color": "#ECEBFF",
+  "outline": "#0B0A1F"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/calibrib.ttf",
+  "C:/Windows/Fonts/calibri.ttf"
+ ],
+ "music": "../../music/Dyalla - GTA Type Beat.mp3"
+}

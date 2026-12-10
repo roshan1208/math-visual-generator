@@ -1,0 +1,337 @@
+{
+  "title": "Why does space have exactly three dimensions?",
+  "scene_class": "WhyThree",
+  "output": "why_three.mp4",
+  "rate": "-8%",
+  "caption_italic": [],
+  "caption_subs": {},
+  "sections": [
+    {
+      "id": "hook",
+      "voice_at": 0.8,
+      "lead": 0.0,
+      "text": "The Earth goes around the Sun. [0.3] It has done that about four and a half billion times. [0.5] This dial sets how many directions space has. [0.3] Right now, three. [0.6] Guess what happens if I turn it to four."
+    },
+    {
+      "id": "fall",
+      "gap": 1.0,
+      "lead": 0.0,
+      "text": "The Earth falls into the Sun. [0.5] Seven laps, about fifteen months, and it's gone.",
+      "hit": "falls"
+    },
+    {
+      "id": "promise",
+      "gap": 0.9,
+      "lead": 0.4,
+      "text": "Three directions. Width, depth, height. [0.4] Nobody knows why it's three. [0.4] But every other number breaks something. [0.3] And three ordinary things in your life quietly depend on it. Your orbit. Your voice. [0.4] And your shoelaces."
+    },
+    {
+      "id": "spread",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "First, why four is fatal. [0.3] Start with a lamp. [0.3] Light a wall up close, and you get a small, bright patch. Move the wall twice as far, and the same light covers four times the area. [0.4] A quarter as bright. [0.4] Gravity spreads out the same way. Twice as far, a quarter of the pull. [0.4] Add a fourth direction, and there's more room to spread into. Twice as far now means eight times the room. [0.4] An eighth of the pull.",
+      "hit": "lamp"
+    },
+    {
+      "id": "fight",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Now the fight that keeps a planet up. [0.3] Why doesn't the Earth just fall in? [0.6] Gravity pulls the Earth in. Its sideways speed flings it out, like a stone whirled on a string. [0.4] In our world, any slip fixes itself. [0.3] Drift a little closer, and the fling grows faster than the pull. Pushed back out. [0.4] Drift a little farther, and the fling fades faster than the pull. Reeled back in. [0.6] The Earth does this every year. Five million kilometres closer in January. Back out by July. [0.5] Always back."
+    },
+    {
+      "id": "four",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Now turn the dial to four. [0.4] The pull fades exactly as fast as the fling. They grow together and shrink together, so neither ever catches up. [0.4] Nothing pushes back. [0.5] So who wins? [0.6] I turned the dial in July, at the Earth's farthest point, where the pull was slightly ahead. So the pull won. [0.4] Turn it in January instead, [0.3] and the fling wins. The Earth drifts off into the dark. [0.6] Paul Ehrenfest worked this out in 1917. [0.3] Atoms run on the same kind of force. In four directions, they don't hold together either. [0.4] Five, six, seven. [0.3] Worse.",
+      "hit": "Worse"
+    },
+    {
+      "id": "flat",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "So fewer directions must be safer. Turn the dial down to two. A flat world, like a sheet of paper. [0.4] Guess what breaks now. [1.2] Not the orbit. On a flat sheet, twice as far is half the pull. That fades slower than the fling, so slips still fix themselves.",
+      "hit": "Guess"
+    },
+    {
+      "id": "flatyou",
+      "gap": 0.5,
+      "lead": 0.0,
+      "text": "The problem is you. [0.4] Draw a flat animal. A mouth, a gut, a tail. [0.4] The gut runs all the way through. [0.4] The animal falls in half. [0.5] No pipe, no wire, no road can cross another without running into it. [0.4] Two is too cramped.",
+      "hit": "problem"
+    },
+    {
+      "id": "knot",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Here's the cleanest test of all. [0.3] A knot. [0.4] On a flat sheet, a string can't pass over itself, so it can't be knotted. [0.3] In three, it can. Pull it tight, and it holds. [0.4] Now give it a fourth direction. We'll show that direction as colour. [0.4] Lift one strand into it. Slide it across the other strand. Up there, nothing is in the way. [0.3] Set it back down. [0.8] Untied. Nothing was cut. [0.6] In four directions, every knot falls open like this. [0.4] Too cramped to tie, or too roomy to hold. [0.3] Exactly one number ties a knot.",
+      "hit": "Untied"
+    },
+    {
+      "id": "turn",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Two tests. One survivor. Case closed? [0.8] A physicist would object. [0.3] A knot is geometry, and the orbit test assumed other worlds have gravity like ours. [0.4] Fair. So here's a test that needs no gravity at all. Just a message."
+    },
+    {
+      "id": "clap",
+      "gap": 0.9,
+      "lead": 0.4,
+      "text": "Clap your hands. [0.4] One clap. Sharp. [0.3] Then silence. [0.6] Guess what the same clap sounds like in a flat world. [1.2] In three directions, a clap leaves as a thin shell of squeezed air. It passes you once, and it's gone. [0.4] On a flat sheet, the ripple passes you, [0.4] and the sheet behind it never settles. It keeps arriving, fainter and fainter. [0.5] So in a flat world, nothing ends cleanly. [0.3] Every click, every flash, every word drags a faint wake behind it, [0.3] forever.",
+      "hit": "Clap"
+    },
+    {
+      "id": "line",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Why does a flat world ring on? [0.4] Stack copies of the flat world, one above another, forever. Clap in every one at the same moment. [0.4] Each layer behaves exactly like the flat world. But together, they're one long line of claps in ours. [0.5] Now listen from one layer. The nearest clap arrives first. Then the ones above and below, from farther and farther away. [0.6] Later and later. [0.4] That's the lingering. It never quite stops.",
+      "hit": "Stack"
+    },
+    {
+      "id": "odd",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Christiaan Huygens pictured every wave as countless tiny wavelets, back in 1690. [0.4] In the 1920s, Jacques Hadamard worked out when those wavelets cancel cleanly behind the front. [0.5] Only in odd numbers of directions. Three, five, seven. [0.6] In every even world, sound lingers. [0.4] So two and four fail again, for a reason that has nothing to do with gravity. And three survives a second time.",
+      "hit": "lingers"
+    },
+    {
+      "id": "time",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "In 1997, Max Tegmark added a second dial. [0.4] Time. [0.4] He mapped every world: any number of space directions, and any number of time directions. [0.4] With no time, there is no next. [0.3] With two or more, the present no longer decides the future. Nobody could plan a thing. [0.4] Fewer than three of space: too simple. And with Einstein's gravity, a flat world has no pull at all, so no orbits either. [0.3] More than three: unstable. [0.6] One square is left. Three of space, one of time. [0.6] That's us.",
+      "hit": "us"
+    },
+    {
+      "id": "curled",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "One honest catch. [0.4] String theory suggests six or seven extra directions, curled up far too small to notice. [0.3] To you, a thread looks like a line. To a mite, it's a tube it can walk around. [0.4] Everything we tested counts the big, open directions. The ones a planet can move through. [0.4] Gravity has been measured across gaps of about a twentieth of a millimetre. About the width of a hair. [0.4] Still three. [0.4] Any extras are hiding smaller than that.",
+      "hit": "catch"
+    },
+    {
+      "id": "ending",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "So why three? [0.6] Nobody knows yet. [0.4] But turn the dial to any other number, [0.3] and the Earth falls, or the knots slip, or every word drags a wake. [0.4] Nobody would be left to ask. [0.5] Physicists call that an anthropic answer. Not why three. Why us, in three. [0.8] Meanwhile, the Earth goes around the Sun. [0.5] Again.",
+      "hit": "Meanwhile"
+    }
+  ],
+  "voice": "kokoro:am_michael",
+  "style": {
+    "palette": {
+      "BG": "#0A2219",
+      "INK": "#F4EBDD",
+      "DIM": "#86A898",
+      "GRID": "#123528",
+      "AXIS": "#2E5A47",
+      "AMBER": "#E9C46A",
+      "ICE": "#8FD3C1",
+      "ROSE": "#D9534F",
+      "LIME": "#A7D676"
+    },
+    "math_font": "Book Antiqua",
+    "mono_font": "Lucida Sans",
+    "bg_texture": "grid",
+    "bg_inner": [
+      24,
+      78,
+      57
+    ],
+    "bg_outer": [
+      4,
+      20,
+      14
+    ],
+    "bg_center": [
+      0.43,
+      0.46
+    ],
+    "bg_spread": 0.83,
+    "dust": false,
+    "camera_drift": 0.4,
+    "bg_grid": [
+      8,
+      19,
+      15
+    ],
+    "transition": "shutter"
+  },
+  "grade": {
+    "bloom": 0.55,
+    "threshold": 0.38,
+    "vignette": 0.5,
+    "grain": 4,
+    "eq": ""
+  },
+  "captions": {
+    "font": "Ink Free",
+    "size": 58,
+    "pop": 115,
+    "fade_in": 120,
+    "highlight": "#E9C46A",
+    "color": "#F4EBDD",
+    "outline": "#0A2219",
+    "num_color": "#8FD3C1"
+  },
+  "caption_font_files": [
+    "C:/Windows/Fonts/Inkfree.ttf"
+  ],
+  "music": "../../music/Vibe Tracks - Universal.mp3",
+  "trailer": {
+    "layout": "poster"
+  },
+  "structure": "steady",
+  "bpm": 128.0,
+  "key_shift": 0,
+  "song": {
+    "start_at": 0.0,
+    "parts": [
+      {
+        "src": 1.871,
+        "loop": [
+          1.871,
+          37.5
+        ],
+        "gain": 0.0
+      },
+      {
+        "src": 82.5,
+        "loop": [
+          82.5,
+          112.5
+        ],
+        "gain": 0.85
+      },
+      {
+        "src": 1.871,
+        "loop": [
+          1.871,
+          37.5
+        ],
+        "gain": 0.4,
+        "fade": 1.5
+      },
+      {
+        "src": 116.25,
+        "loop": [
+          116.25,
+          163.12
+        ],
+        "gain": 0.9
+      },
+      {
+        "src": 56.25,
+        "loop": [
+          56.25,
+          67.5
+        ],
+        "gain": 0.0,
+        "fade": 1.0
+      },
+      {
+        "src": 56.25,
+        "loop": [
+          56.25,
+          67.5
+        ],
+        "gain": 0.45,
+        "fade": 0.5
+      },
+      {
+        "src": 191.25,
+        "loop": [
+          191.25,
+          221.25
+        ],
+        "gain": 0.9
+      },
+      {
+        "src": 165.0,
+        "loop": [
+          165.0,
+          176.25
+        ],
+        "gain": 0.0,
+        "fade": 0.8
+      },
+      {
+        "src": 165.0,
+        "loop": [
+          165.0,
+          176.25
+        ],
+        "gain": 0.35,
+        "fade": 1.0
+      },
+      {
+        "src": 82.5,
+        "loop": [
+          82.5,
+          112.5
+        ],
+        "gain": 0.75
+      },
+      {
+        "src": 191.25,
+        "loop": [
+          191.25,
+          221.25
+        ],
+        "gain": 1.0
+      },
+      {
+        "src": 1.871,
+        "loop": [
+          1.871,
+          37.5
+        ],
+        "gain": 0.4,
+        "fade": 1.0
+      },
+      {
+        "end_at": 238.12,
+        "gain": 0.8
+      }
+    ]
+  },
+  "shots3d": [
+    {
+      "comp": "why_three_dial",
+      "start": 0,
+      "end": "promise",
+      "fade": 0.5,
+      "props": {
+        "mode": "hook"
+      }
+    },
+    {
+      "comp": "why_three_orbits",
+      "start": "four:They",
+      "end": "four:Paul",
+      "fade": 0.5,
+      "props": {}
+    },
+    {
+      "comp": "why_three_knot",
+      "start": "knot",
+      "end": "knot:Too",
+      "fade": 0.5,
+      "props": {}
+    },
+    {
+      "comp": "why_three_clap",
+      "start": "clap:three",
+      "end": "clap:So",
+      "fade": 0.5,
+      "props": {}
+    },
+    {
+      "comp": "why_three_dial",
+      "start": "ending:Meanwhile",
+      "end": 446.2,
+      "fade": 0.5,
+      "props": {
+        "mode": "finale"
+      }
+    }
+  ]
+}

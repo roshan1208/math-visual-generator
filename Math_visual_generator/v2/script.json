@@ -1,0 +1,35 @@
+{
+  "title": "Why e^(iπ) = −1",
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "music": "../music/Vibe Tracks - Golden.mp3",
+  "bpm": 128,
+  "end": 138.277,
+  "music_edits": [
+    {"src": 0.0,     "dst": 0.0,     "dur": 89.527},
+    {"src": 104.527, "dst": 89.527,  "dur": 15.0},
+    {"src": 89.527,  "dst": 104.527, "dur": 15.0},
+    {"src": 119.527, "dst": 119.527, "dur": 18.75}
+  ],
+  "music_fade": [134.527, 138.277],
+  "phrases": [
+    {"id": "hook",    "start": 0.0,     "lead": 0.94,
+     "text": "Take e, the number behind all growth. Take i, the square root of minus one. And take pi. Put them together like this... and you get exactly minus one. But why?"},
+    {"id": "rotate",  "start": 14.527,  "lead": 0.47,
+     "text": "Start with i. Multiplying by minus one flips a number to the other side. Multiplying by i goes only halfway: a quarter turn. Do it twice, and you've flipped. So i is a rotation."},
+    {"id": "grow",    "start": 29.527,  "lead": 0.47,
+     "text": "Now e. Grow by a tiny fraction, again and again: one plus x over n, multiplied n times. As n gets huge, that's exactly e to the x."},
+    {"id": "walk",    "start": 44.527,  "lead": 0.47,
+     "text": "So e to the i pi means multiplying by one plus i pi over n, n times. Thanks to the i, every step points at a right angle to where you are. With one big step, we land way off."},
+    {"id": "curve",   "start": 59.527,  "lead": 0.47,
+     "text": "Two steps: closer. Four. Eight. The steps shrink, the turns get gentler, and the path starts to curve. Now, let n grow."},
+    {"id": "drop",    "start": 74.527,  "lead": 3.75,
+     "text": "A hundred steps. A thousand. The path becomes part of a perfect circle."},
+    {"id": "suspense","start": 89.527,  "lead": 0.47,
+     "text": "Each step is about pi over n long, so together they add up to pi. And walking pi around a circle of radius one takes you exactly halfway, to..."},
+    {"id": "reveal",  "start": 104.527, "align": {"word": "Minus", "at": 104.527},
+     "text": "Minus one. e to the i pi equals minus one. No magic: just growth, turned sideways by i."},
+    {"id": "finale",  "start": 119.527, "lead": 0.47,
+     "text": "Move the one across, and five of math's most famous numbers, e, i, pi, one, and zero, share a single line."}
+  ]
+}

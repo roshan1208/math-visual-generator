@@ -1,0 +1,16 @@
+{
+ "id": "that-famous-solar-system-animation-is-wrong",
+ "palette": "glacier",
+ "fonts": "archivo",
+ "bg": "film",
+ "text": "track",
+ "chapter": "side",
+ "hud": "panel",
+ "title": "type",
+ "trans": "punch",
+ "lean": "data",
+ "cold": "mid_scene",
+ "music": "Tiny Shell - Blue Deer, Nyles Lannon.mp3",
+ "wash": 0.09,
+ "grain": 0.085
+}

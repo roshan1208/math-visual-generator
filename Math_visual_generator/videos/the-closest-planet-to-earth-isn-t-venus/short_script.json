@@ -1,0 +1,77 @@
+{
+ "title": "The Closest Planet to Earth Isn't Venus",
+ "aspect": "9:16",
+ "beats": [
+  {
+   "text": "Ask anyone which planet is closest to Earth. They'll say Venus. On average, they're wrong.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "Closest planet?",
+    "scene": "cp_inner"
+   }
+  },
+  {
+   "text": "Venus does get closest, about forty million kilometres. But then it swings to the far side of the Sun, two hundred and sixty million away.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "Then it drifts away",
+    "scene": "cp_venus_far",
+    "mode": "drift"
+   }
+  },
+  {
+   "text": "Mercury hugs the Sun, so it never gets far from anyone.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "Never far from the Sun",
+    "scene": "cp_hug",
+    "mode": "band"
+   }
+  },
+  {
+   "text": "Track the averages over time, and Mercury slides under Venus: 1.04 astronomical units against 1.14.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "Mercury overtakes Venus",
+    "scene": "cp_inner",
+    "mode": "race_fast"
+   }
+  },
+  {
+   "text": "And it's not just us. On average, Mercury is the closest planet to every other planet. Even Neptune.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "Everybody's neighbour",
+    "scene": "cp_grid"
+   }
+  },
+  {
+   "text": "Whatever orbits closest to the Sun is, on average, closest to everything. Venus wins on closest approach. Mercury wins on average.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "The Sun-hugger rule",
+    "scene": "cp_rule",
+    "mode": "shrink"
+   }
+  }
+ ],
+ "words": 105
+}

@@ -1,0 +1,707 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "durationInFrames": 9236,
+ "scenes": [
+  {
+   "id": "s0000",
+   "type": "three",
+   "from": 0,
+   "dur": 246,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "vortex_viral",
+    "tag": "The famous vortex",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0001",
+   "type": "three",
+   "from": 246,
+   "dur": 255,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "vortex_viral",
+    "tag": "Viral since 2012",
+    "mode": "pullback",
+    "t0": 8.2
+   }
+  },
+  {
+   "id": "s0002",
+   "type": "kinetic",
+   "from": 501,
+   "dur": 64,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "style": "stack",
+    "lines": [
+     "THE SPIRAL",
+     "IS REAL"
+    ],
+    "accentWords": [
+     "REAL"
+    ],
+    "lock": true
+   }
+  },
+  {
+   "id": "s0003",
+   "type": "document",
+   "from": 565,
+   "dur": 90,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "style": "web",
+    "highlight": "they can sometimes be ahead and sometimes behind the Sun",
+    "stamp": "Critique",
+    "lock": true,
+    "source": "No",
+    "title": "No, Our Solar System is NOT a Vortex (Phil Plait, Bad Astronomy, 4 Mar 2013)",
+    "url": "syfy.com/syfy-wire/no-our-solar-system-not-vortex",
+    "date": ""
+   }
+  },
+  {
+   "id": "s0004",
+   "type": "compare",
+   "from": 655,
+   "dur": 104,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "left": {
+     "title": "VORTEX MODEL",
+     "sub": "Planets dragged behind the Sun"
+    },
+    "right": {
+     "title": "REAL MOTION",
+     "sub": "Planets sometimes ahead, sometimes behind"
+    },
+    "verdict": "Position, facing, and force are off",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0005",
+   "type": "three",
+   "from": 759,
+   "dur": 243,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "galaxy_teaser",
+    "tag": "",
+    "mode": "teaser",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0006",
+   "type": "title",
+   "from": 1002,
+   "dur": 102,
+   "transition": "flash",
+   "bg": "space",
+   "props": {
+    "series": "Deep Signal",
+    "title": "That Famous Solar System Animation Is Wrong",
+    "media": null
+   }
+  },
+  {
+   "id": "s0007",
+   "type": "three",
+   "from": 1104,
+   "dur": 266,
+   "transition": "fade",
+   "bg": "paper",
+   "props": {
+    "scene": "frame_sun",
+    "tag": "Earth: 29.8 km/s",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0008",
+   "type": "three",
+   "from": 1370,
+   "dur": 287,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "scene": "frame_sun",
+    "tag": "Motion is relative",
+    "t0": 8.867
+   }
+  },
+  {
+   "id": "s0009",
+   "type": "kinetic",
+   "from": 1657,
+   "dur": 167,
+   "transition": "wipe",
+   "bg": "paper",
+   "props": {
+    "style": "stack",
+    "lines": [
+     "ONE CUP OF COFFEE",
+     "TWO ANSWERS"
+    ],
+    "accentWords": [
+     "TWO"
+    ],
+    "lock": true
+   }
+  },
+  {
+   "id": "s0010",
+   "type": "compare",
+   "from": 1824,
+   "dur": 109,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "left": {
+     "title": "On the train",
+     "sub": "Coffee cup",
+     "value": "0 km/h"
+    },
+    "right": {
+     "title": "On the platform",
+     "sub": "Same coffee cup",
+     "value": "100 km/h"
+    },
+    "verdict": "Both are right",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0011",
+   "type": "three",
+   "from": 1933,
+   "dur": 388,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "scene": "galaxy_orbit",
+    "tag": "Sun: ≈230 km/s",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0012",
+   "type": "three",
+   "from": 2321,
+   "dur": 404,
+   "transition": "cut",
+   "bg": "paper",
+   "props": {
+    "scene": "frame_switch",
+    "tag": "The helix is real",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0013",
+   "type": "chapter",
+   "from": 2725,
+   "dur": 78,
+   "transition": "zoom",
+   "bg": "grid",
+   "props": {
+    "number": 2,
+    "title": "Four things it gets wrong",
+    "chapters": [
+     "It depends who is watching",
+     "Four things it gets wrong",
+     "The real picture"
+    ],
+    "kicker": "Chapter"
+   }
+  },
+  {
+   "id": "s0014",
+   "type": "kinetic",
+   "from": 2803,
+   "dur": 98,
+   "transition": "fade",
+   "bg": "grid",
+   "props": {
+    "style": "stack",
+    "lines": [
+     "EVERYTHING",
+     "LAYERED ON TOP"
+    ],
+    "accentWords": [
+     "TOP"
+    ],
+    "kicker": "The trouble"
+   }
+  },
+  {
+   "id": "s0015",
+   "type": "list",
+   "from": 2901,
+   "dur": 64,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "style": "number",
+    "title": "Four things it gets wrong",
+    "items": [
+     {
+      "label": "Sun tows planets",
+      "icon": "sun"
+     },
+     {
+      "label": "Face-on orbits",
+      "icon": "orbit"
+     },
+     {
+      "label": "Planets trail behind",
+      "icon": "trending-down"
+     },
+     {
+      "label": "Sun is a comet",
+      "icon": "flame"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s0016",
+   "type": "three",
+   "from": 2965,
+   "dur": 426,
+   "transition": "wipe",
+   "bg": "grid",
+   "props": {
+    "scene": "vortex_viral",
+    "tag": "1 · Nothing is towing",
+    "mode": "strike",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0017",
+   "type": "three",
+   "from": 3391,
+   "dur": 360,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "vortex_viral",
+    "tag": "1 · No drag in space",
+    "mode": "strike",
+    "t0": 14.2
+   }
+  },
+  {
+   "id": "s0018",
+   "type": "three",
+   "from": 3751,
+   "dur": 469,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "tilt",
+    "tag": "2 · Tilted ≈60°",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0019",
+   "type": "three",
+   "from": 4220,
+   "dur": 423,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "lead_lag",
+    "tag": "3 · Ahead, then behind",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0020",
+   "type": "document",
+   "from": 4643,
+   "dur": 58,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "style": "web",
+    "highlight": "Earth's mean orbital velocity is 29.78 km/s.",
+    "stamp": "Data",
+    "source": "NASA",
+    "title": "NASA NSSDC Earth Fact Sheet",
+    "url": "nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+    "date": ""
+   }
+  },
+  {
+   "id": "s0021",
+   "type": "chart",
+   "from": 4701,
+   "dur": 220,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "kind": "line",
+    "title": "Earth's speed through the galaxy over one year (approx.)",
+    "unit": "km/s",
+    "points": [
+     {
+      "x": "0",
+      "y": 245
+     },
+     {
+      "x": "+3 mo",
+      "y": 230
+     },
+     {
+      "x": "+6 mo",
+      "y": 215
+     },
+     {
+      "x": "+9 mo",
+      "y": 230
+     },
+     {
+      "x": "+12 mo",
+      "y": 245
+     }
+    ],
+    "highlight": 0,
+    "source": "Derived: 230 km/s ± Earth’s orbit",
+    "note": "Swing ≈ 30 km/s top to bottom",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0022",
+   "type": "scale",
+   "from": 4920,
+   "dur": 124,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "title": "The swing, top to bottom",
+    "unit": "km/s",
+    "items": [
+     {
+      "label": "Swing",
+      "value": 30,
+      "display": "30 km/s"
+     },
+     {
+      "label": "Sun's speed",
+      "value": 230,
+      "display": "230 km/s"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s0023",
+   "type": "three",
+   "from": 5044,
+   "dur": 387,
+   "transition": "cut",
+   "bg": "grid",
+   "props": {
+    "scene": "comet_vs_sun",
+    "tag": "4 · Not a comet",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0024",
+   "type": "chapter",
+   "from": 5431,
+   "dur": 78,
+   "transition": "dip",
+   "bg": "ink",
+   "props": {
+    "number": 3,
+    "title": "The real picture",
+    "chapters": [
+     "It depends who is watching",
+     "Four things it gets wrong",
+     "The real picture"
+    ],
+    "kicker": "Chapter"
+   }
+  },
+  {
+   "id": "s0025",
+   "type": "kinetic",
+   "from": 5509,
+   "dur": 122,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "style": "stack",
+    "lines": [
+     "THE REAL",
+     "MOTION"
+    ],
+    "kicker": "As astronomers measure it",
+    "accentWords": [
+     "REAL"
+    ]
+   }
+  },
+  {
+   "id": "s0026",
+   "type": "three",
+   "from": 5631,
+   "dur": 483,
+   "transition": "zoom",
+   "bg": "space",
+   "props": {
+    "scene": "galaxy_orbit",
+    "tag": "One lap ≈ 230 million years",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0027",
+   "type": "three",
+   "from": 6114,
+   "dur": 486,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "helix_true",
+    "tag": "Stretched: 48 AU per loop",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0028",
+   "type": "three",
+   "from": 6600,
+   "dur": 370,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "bob",
+    "tag": "Bobbing through the disk",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0029",
+   "type": "three",
+   "from": 6970,
+   "dur": 162,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "bob",
+    "tag": "≈70 light-years above",
+    "mode": "here",
+    "t0": 12.333
+   }
+  },
+  {
+   "id": "s0030",
+   "type": "three",
+   "from": 7132,
+   "dur": 472,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "apex",
+    "tag": "Drifting toward Hercules",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0031",
+   "type": "three",
+   "from": 7604,
+   "dur": 388,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "side_by_side",
+    "tag": "No cone. No tail. No vortex.",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0032",
+   "type": "chart",
+   "from": 7992,
+   "dur": 97,
+   "transition": "fade",
+   "bg": "light",
+   "props": {
+    "scene": null,
+    "kind": "bar",
+    "title": "Earth's age in galactic years",
+    "unit": "million years",
+    "points": [
+     {
+      "x": "One galactic year",
+      "y": 230
+     },
+     {
+      "x": "Earth's age",
+      "y": 4540
+     }
+    ],
+    "highlight": 1,
+    "source": "Wikipedia, Galactic year",
+    "note": "About 20 laps",
+    "lock": true
+   }
+  },
+  {
+   "id": "s0033",
+   "type": "stat",
+   "from": 8089,
+   "dur": 185,
+   "transition": "cut",
+   "bg": "light",
+   "props": {
+    "style": "giant",
+    "value": 20,
+    "prefix": "~",
+    "suffix": " laps",
+    "decimals": 0,
+    "label": "trips around the Milky Way",
+    "context": "One lap every ~230 million years"
+   }
+  },
+  {
+   "id": "s0034",
+   "type": "three",
+   "from": 8274,
+   "dur": 147,
+   "transition": "cut",
+   "bg": "light",
+   "props": {
+    "scene": "galaxy_orbit",
+    "tag": "One galactic year ago",
+    "mode": "laps",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0035",
+   "type": "three",
+   "from": 8421,
+   "dur": 335,
+   "transition": "fade",
+   "bg": "light",
+   "props": {
+    "scene": "helix_true",
+    "tag": "",
+    "mode": "outro",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s0036",
+   "type": "end",
+   "from": 8756,
+   "dur": 480,
+   "transition": "dip",
+   "bg": "space",
+   "props": {
+    "series": "Deep Signal",
+    "nextTitle": "The Milky Way Is Eating Another Galaxy Right Now",
+    "nextHook": "Our galaxy is swallowing a smaller one, and its debris is raining through the sky above you.",
+    "media": {
+     "src": "m/nasa_0a7b11fd761f.jpg",
+     "kind": "photo",
+     "credit": "NASA (GSFC)"
+    }
+   }
+  }
+ ],
+ "counters": [
+  {
+   "label": "KM TRAVELLED",
+   "value": 0.0,
+   "rate": 230.0,
+   "unit": "km",
+   "decimals": 0,
+   "from": 10,
+   "to": 565,
+   "pos": "tr"
+  },
+  {
+   "label": "KM TRAVELLED",
+   "value": 5021.666666666667,
+   "rate": 230.0,
+   "unit": "km",
+   "decimals": 0,
+   "from": 665,
+   "to": 1002,
+   "pos": "tr"
+  },
+  {
+   "label": "KM TRAVELLED",
+   "value": 8464.0,
+   "rate": 230.0,
+   "unit": "km",
+   "decimals": 0,
+   "from": 1114,
+   "to": 2725,
+   "pos": "tr"
+  },
+  {
+   "label": "KM TRAVELLED",
+   "value": 21489.666666666668,
+   "rate": 230.0,
+   "unit": "km",
+   "decimals": 0,
+   "from": 2813,
+   "to": 4643,
+   "pos": "tr"
+  },
+  {
+   "label": "KM TRAVELLED",
+   "value": 36041.0,
+   "rate": 230.0,
+   "unit": "km",
+   "decimals": 0,
+   "from": 4711,
+   "to": 5431,
+   "pos": "tr"
+  },
+  {
+   "label": "KM TRAVELLED",
+   "value": 42235.666666666664,
+   "rate": 230.0,
+   "unit": "km",
+   "decimals": 0,
+   "from": 5519,
+   "to": 7991,
+   "pos": "tr"
+  },
+  {
+   "label": "KM TRAVELLED",
+   "value": 61264.333333333336,
+   "rate": 230.0,
+   "unit": "km",
+   "decimals": 0,
+   "from": 8001,
+   "to": 8755,
+   "pos": "tr"
+  }
+ ],
+ "grain": 0.055,
+ "look": {}
+}

@@ -1,0 +1,16 @@
+pyyaml
+pydantic
+python-dotenv
+requests
+fal-client
+moviepy
+numpy
+Pillow
+faster-whisper
+kokoro-onnx
+manim
+soundfile
+truststore
+google-api-python-client
+google-auth-oauthlib
+edge-tts

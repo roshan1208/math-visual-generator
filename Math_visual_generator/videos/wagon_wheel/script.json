@@ -1,0 +1,293 @@
+{
+ "title": "Why car wheels spin backwards on camera",
+ "scene_class": "WagonWheel",
+ "output": "wagon_wheel.mp4",
+ "rate": "-8%",
+ "bpm": 128.0,
+ "key_shift": 0,
+ "caption_italic": [],
+ "caption_subs": {},
+ "structure": "steady",
+ "sections": [
+  {
+   "id": "cold_open",
+   "voice_at": 2.4,
+   "lead": 0.0,
+   "text": "This car is driving forward. [0.4] Its wheels are spinning backwards. [0.6] You've seen it. In films, in adverts, on your phone."
+  },
+  {
+   "id": "problem",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "But that's impossible. A wheel spinning backwards would drive the car backwards. [0.4] So which one is lying, [0.3] the car, or the wheel? [1.3] The road is fine. The wheel is fine. And when you stand by the road and watch, it looks normal."
+  },
+  {
+   "id": "promise",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Stick with me. By the end, you'll know how to freeze a spinning machine solid, on purpose. [0.4] And why, in the wrong room, that trick can be dangerous.",
+   "hit": "freeze"
+  },
+  {
+   "id": "flipbook",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "First clue. A camera doesn't film motion. [0.4] It takes photos. About twenty-four every second, like a flip book. [0.4] And between two photos, it sees nothing at all."
+  },
+  {
+   "id": "one_spoke",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "Watch one spoke, painted pink. The wheel turns a little between photos. Photo one, photo two, photo three. [0.3] Your brain joins the dots, and sees it roll forward. Easy."
+  },
+  {
+   "id": "five_spokes",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Now a real wheel. Five spokes, all the same. [0.4] Here's the catch. Your brain can't tell them apart. So it does the lazy thing. It matches each spoke to the nearest spoke in the next photo."
+  },
+  {
+   "id": "guess_one",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Your turn. Pause and guess. The wheel turns exactly one fifth of a turn between photos. One full gap. [0.4] What does the camera show? [1.4] Look closely."
+  },
+  {
+   "id": "frozen",
+   "gap": 0.8,
+   "lead": 0.4,
+   "text": "Nothing moves. [0.5] Every spoke landed exactly where its neighbour just was. So every photo is the same photo. The wheel is spinning fast, [0.3] and it looks frozen.",
+   "hit": "Nothing"
+  },
+  {
+   "id": "guess_two",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "Now slow it down, just a hair. Each photo, the wheel turns almost one gap, but not quite. [0.4] Which way will it look like it's going? [1.4]"
+  },
+  {
+   "id": "backwards",
+   "gap": 0.6,
+   "lead": 0.4,
+   "text": "Each spoke stops just short of where its neighbour was. [0.4] The nearest match is a little behind. So your brain sees a small step, [0.4] backwards.",
+   "hit": "backwards"
+  },
+  {
+   "id": "why_eyes",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "That's the whole trick. The wheel goes forward a long way. The camera only sees the short way. [0.4] Your eyes on the street don't take photos, so they never get fooled like this."
+  },
+  {
+   "id": "dial",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Here's the full rule. Almost one gap per photo: slowly backwards. Exactly one gap: frozen. A bit more than a gap: slowly forwards. [0.5] And half a gap? [0.8] A coin toss. Forwards and backwards are equally close. The camera can't tell."
+  },
+  {
+   "id": "real_car",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "So when does a real car do this? Take a five spoke wheel and a twenty-four photo camera. To freeze, the wheel must turn a fifth of a turn per photo. That's about five turns a second."
+  },
+  {
+   "id": "speedo",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "For a normal car wheel, that's roughly thirty-five kilometres an hour. [0.4] Watch the car speed up. Forwards. [0.3] Then suddenly, backwards. [0.3] Slower. Slower. [0.3] Frozen. [0.5] Keep going, and it all repeats. Frozen again, near seventy.",
+   "hit": "Frozen"
+  },
+  {
+   "id": "payoff",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "So the wheel never spins backwards. [0.5] The camera just blinks at the wrong moments."
+  },
+  {
+   "id": "act2",
+   "gap": 1.4,
+   "lead": 0.4,
+   "text": "But if a camera can make a spinning thing look still by accident, [0.3] could we do it on purpose?"
+  },
+  {
+   "id": "helicopter",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "You may have seen the clip. A helicopter in the air, its rotor frozen stiff. No edit. [0.4] Five blades, a camera taking twenty-five photos a second, and a rotor turning five times a second. [0.4] Each photo, the rotor turns exactly one blade gap. Frozen."
+  },
+  {
+   "id": "guess_three",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Pause and guess. The pilot speeds the rotor up, just slightly. What do you see? [1.3] The blades start creeping forward. Slowly. Even though they're whipping round five times a second."
+  },
+  {
+   "id": "strobe",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Now flip it around. Keep your eyes open, and make the light blink instead. In a dark room, a flash is a photo. You only see the flashed moments. [0.4] Flash a light once for every turn of a fan, [0.3] and the fan stands still."
+  },
+  {
+   "id": "inspect",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Engineers do exactly this. A strobe light tuned to a spinning machine freezes it, at full speed. You can read the label on a spinning part, or spot a crack, without stopping a thing."
+  },
+  {
+   "id": "turntable",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Ever noticed a ring of dots round the edge of an old record player? [0.6] That's this trick, built in. A hundred and eighty of them. Indoor lights on fifty hertz power flicker a hundred times a second. [0.4] At exactly the right speed, the dots stand still. Too slow, and they drift backwards."
+  },
+  {
+   "id": "danger",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "But that same flicker has a dark side. [0.5] Picture a workshop lit by flickering lights. A lathe spins at fifty turns a second, in step with that same power supply. [0.4] Under those lights, it can look like it's barely moving. [0.6] It isn't.",
+   "hit": "isn't"
+  },
+  {
+   "id": "safety",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "That's why workshops are told to avoid flickering lights near spinning machines. [0.3] A frozen wheel on film is a fun trick. A frozen blade you could touch is not."
+  },
+  {
+   "id": "name",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "This has a name. Aliasing. [0.4] Look at something fast only now and then, and it can pretend to be slow, or still, or backwards. The rule: at least two photos per gap. Any fewer, and the camera can't tell which way it went."
+  },
+  {
+   "id": "finale",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "So next time a car rolls by on screen with its wheels turning backwards, [0.4] you'll know. [0.4] The wheel is fine. [0.5] The camera blinked.",
+   "tail": 5.0
+  }
+ ],
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#160C1C",
+   "INK": "#F2E8F5",
+   "DIM": "#9A87A6",
+   "GRID": "#26162F",
+   "AXIS": "#4A2E5A",
+   "AMBER": "#FF5FA8",
+   "ICE": "#B49BFF",
+   "ROSE": "#FF8E6B",
+   "LIME": "#8CE7C4"
+  },
+  "math_font": "Constantia",
+  "mono_font": "Corbel",
+  "bg_texture": "paper",
+  "bg_inner": [
+   42,
+   20,
+   54
+  ],
+  "bg_outer": [
+   9,
+   4,
+   12
+  ],
+  "bg_center": [
+   0.48,
+   0.4
+  ],
+  "bg_spread": 0.71,
+  "dust": false,
+  "camera_drift": 1.0,
+  "bg_grid": [
+   16,
+   10,
+   19
+  ],
+  "transition": "shutter"
+ },
+ "grade": {
+  "bloom": 0.35,
+  "threshold": 0.5,
+  "vignette": 0.35,
+  "grain": 2,
+  "eq": "eq=contrast=1.05"
+ },
+ "captions": {
+  "font": "Georgia",
+  "size": 50,
+  "pop": 105,
+  "fade_in": 160,
+  "rise": 12,
+  "shadow": 2.2,
+  "highlight": "#FF5FA8",
+  "color": "#F2E8F5",
+  "outline": "#160C1C"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/georgia.ttf",
+  "C:/Windows/Fonts/georgiab.ttf"
+ ],
+ "music": "../../music/Vibe Tracks - Beat Your Competition.mp3",
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 1.871,
+    "loop": [
+     1.871,
+     13.12
+    ],
+    "gain": 0.45
+   },
+   {
+    "src": 1.871,
+    "loop": [
+     1.871,
+     13.12
+    ],
+    "gain": 0.3,
+    "fade": 1.2
+   },
+   {
+    "src": 1.871,
+    "loop": [
+     1.871,
+     13.12
+    ],
+    "gain": 0.0,
+    "fade": 0.5
+   },
+   {
+    "src": 15.0,
+    "loop": [
+     15.0,
+     45.0
+    ],
+    "gain": 0.75
+   },
+   {
+    "src": 45.0,
+    "loop": [
+     46.87,
+     58.12
+    ],
+    "gain": 0.45,
+    "fade": 1.0
+   },
+   {
+    "src": 135.0,
+    "loop": [
+     135.0,
+     165.0
+    ],
+    "gain": 0.9
+   }
+  ]
+ },
+ "trailer": {
+  "start": 0.0,
+  "end": 40.9,
+  "title": "Why do car wheels spin *backwards* on camera?"
+ }
+}

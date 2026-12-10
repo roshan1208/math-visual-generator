@@ -1,0 +1,96 @@
+{
+ "identity": {
+  "palette": "indigo",
+  "texture": "mottled",
+  "fonts": "Garamond / Gill Sans MT",
+  "captions": "calibri_box",
+  "transition": "iris",
+  "camera": "breathing",
+  "hits": "sparks",
+  "structure": "steady",
+  "opening": 3,
+  "ending": 3,
+  "grade": 3,
+  "story": "myth_buster",
+  "narration": "storyteller",
+  "voice": "kokoro:am_michael",
+  "music": "Dyalla - GTA Type Beat.mp3"
+ },
+ "brief": {
+  "camera": "Slow handheld life: drift 1.0, gentle creeps toward what is named, wide when the layout grows.",
+  "hits": "hit(): flash + ring + sparks + punch on the drop/hit words.",
+  "transitions": "Default transition: iris (2-4 per video).",
+  "structure": "Steady solver (swapped from classic_cold_open: the 15-section story doesn't fit the 4-section drop template). Cold-open kept: music part 0 is silent under the hook; the bed enters on 'goat'.",
+  "opening": "An extreme close-up of a detail that pulls out to reveal what it is.",
+  "ending": "Freeze on the payoff number/image with a one-line title card that fades to the background.",
+  "story": "Story shape: myth_buster. Narration style: storyteller (SERIES.md's plan for monty_hall: the 'switching doesn't matter' belief tested live with host/contestant drama; assigned mystery/deadpan is reserved for chaos_pendulum, and the previous video, sunflower, is race/awe).",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#0B0A1F",
+    "INK": "#ECEBFF",
+    "DIM": "#8C89B8",
+    "GRID": "#17153A",
+    "AXIS": "#2E2A66",
+    "AMBER": "#FFC857",
+    "ICE": "#7FE7FF",
+    "ROSE": "#FF5D8F",
+    "LIME": "#9BF6B0"
+   },
+   "math_font": "Garamond",
+   "mono_font": "Gill Sans MT",
+   "bg_texture": "mottled",
+   "bg_inner": [
+    28,
+    24,
+    74
+   ],
+   "bg_outer": [
+    5,
+    4,
+    14
+   ],
+   "bg_center": [
+    0.45,
+    0.43
+   ],
+   "bg_spread": 0.72,
+   "dust": true,
+   "camera_drift": 1.0,
+   "bg_grid": [
+    12,
+    11,
+    27
+   ],
+   "transition": "iris"
+  },
+  "grade": {
+   "bloom": 0.7,
+   "threshold": 0.32,
+   "vignette": 0.7,
+   "grain": 3,
+   "eq": "eq=saturation=1.12"
+  },
+  "captions": {
+   "font": "Calibri",
+   "bold": -1,
+   "size": 50,
+   "box": true,
+   "pop": 108,
+   "rise": 18,
+   "outline_w": 6,
+   "highlight": "#FFC857",
+   "color": "#ECEBFF",
+   "outline": "#0B0A1F"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/calibrib.ttf",
+   "C:/Windows/Fonts/calibri.ttf"
+  ],
+  "music": "../../music/Dyalla - GTA Type Beat.mp3"
+ }
+}

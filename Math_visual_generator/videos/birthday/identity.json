@@ -1,0 +1,97 @@
+{
+ "identity": {
+  "palette": "paper",
+  "texture": "grid",
+  "fonts": "Rockwell / Consolas",
+  "captions": "rockwell_caps",
+  "transition": "dip",
+  "camera": "kinetic",
+  "hits": "sparks",
+  "structure": "steady",
+  "opening": 1,
+  "ending": 2,
+  "grade": 2,
+  "story": "thought_experiment",
+  "narration": "deadpan",
+  "voice": "kokoro:am_michael",
+  "music": "Musicas Para O Dia a Dia - Música para leitura.mp3"
+ },
+ "brief": {
+  "camera": "Energetic: drift 0.6, quick push-ins (dur 0.4-0.6) on every new idea, punches on hits.",
+  "hits": "hit(): flash + ring + sparks + punch on the drop/hit words.",
+  "transitions": "Default transition: dip (2-4 per video).",
+  "structure": "Steady solver (swapped from classic_cold_open: the 17-section long-form story doesn't fit the 4-section drop template; monty_hall precedent). Cold open kept: music part 0 is silent until the hit word 'wrong'.",
+  "opening": "A question typed on screen word by word, then answered by an object appearing.",
+  "ending": "Callback: the opening object returns, transformed by what we learned.",
+  "story": "Story shape: thought_experiment. Narration style: deadpan. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate. Kept the assigned thought_experiment/deadpan rather than SERIES.md's guess_first/coach: chaos_pendulum (the video just before) took guess_first/coach. 'You' step into the party and test your own odds first, which is the thought-experiment spine; deadpan suits the facts-do-the-shouting numbers.",
+  "light_palette": "Light background: shadows read well, glow is weak, so use lit() sparingly and dark text.",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "voice": "Swapped af_heart -> am_michael: chaos_pendulum (built in parallel, unregistered) is af_heart, and SERIES.md plans am_michael for birthday, so the narrators still alternate."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#EDE6D8",
+    "INK": "#1E1B16",
+    "DIM": "#7A7163",
+    "GRID": "#DCD3C2",
+    "AXIS": "#B9AE99",
+    "AMBER": "#C2410C",
+    "ICE": "#0F766E",
+    "ROSE": "#B91C1C",
+    "LIME": "#4D7C0F"
+   },
+   "math_font": "Rockwell",
+   "mono_font": "Consolas",
+   "bg_texture": "grid",
+   "bg_inner": [
+    246,
+    240,
+    228
+   ],
+   "bg_outer": [
+    212,
+    202,
+    184
+   ],
+   "bg_center": [
+    0.43,
+    0.46
+   ],
+   "bg_spread": 0.94,
+   "dust": false,
+   "camera_drift": 0.6,
+   "bg_grid": [
+    -4,
+    -4,
+    -4
+   ],
+   "transition": "dip"
+  },
+  "grade": {
+   "bloom": 0.35,
+   "threshold": 0.5,
+   "vignette": 0.35,
+   "grain": 2,
+   "eq": "eq=contrast=1.05"
+  },
+  "captions": {
+   "font": "Rockwell",
+   "bold": -1,
+   "size": 50,
+   "upper": true,
+   "spacing": 1.0,
+   "pop": 114,
+   "highlight": "#C2410C",
+   "color": "#FFFFFF",
+   "outline": "#111111",
+   "num_color": "#0F766E"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/ROCKB.TTF",
+   "C:/Windows/Fonts/ROCK.TTF"
+  ],
+  "music": "../../music/Musicas Para O Dia a Dia - Música para leitura.mp3"
+ }
+}

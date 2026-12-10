@@ -1,0 +1,724 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 1066,
+ "scenes": [
+  {
+   "id": "s000",
+   "type": "three",
+   "from": 0,
+   "dur": 178,
+   "transition": "cut",
+   "bg": "space",
+   "props": {
+    "scene": "mp_spiral",
+    "tag": "The common picture",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s001",
+   "type": "three",
+   "from": 178,
+   "dur": 158,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "mp_velocity",
+    "tag": "30 km/s vs 1 km/s",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s002",
+   "type": "three",
+   "from": 336,
+   "dur": 194,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "mp_velocity",
+    "tag": "Never backward",
+    "mode": "new",
+    "t0": 5.233
+   }
+  },
+  {
+   "id": "s003",
+   "type": "three",
+   "from": 530,
+   "dur": 184,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "mp_curve",
+    "tag": "Always bending sunward",
+    "mode": "forces",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s004",
+   "type": "three",
+   "from": 714,
+   "dur": 162,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "scene": "mp_frames",
+    "tag": "Same Moon, two views",
+    "mode": "switch",
+    "t0": 0
+   }
+  },
+  {
+   "id": "s005",
+   "type": "stat",
+   "from": 876,
+   "dur": 190,
+   "transition": "fade",
+   "bg": "space",
+   "props": {
+    "style": "giant",
+    "value": 30,
+    "prefix": "×",
+    "label": "stretch needed to make the Moon's path loop",
+    "context": "Earth 29.8 km/s ÷ Moon 1.02 km/s"
+   }
+  }
+ ],
+ "captions": [
+  {
+   "from": 10,
+   "to": 36,
+   "words": [
+    {
+     "w": "You",
+     "f": 10
+    },
+    {
+     "w": "picture",
+     "f": 21
+    },
+    {
+     "w": "the",
+     "f": 30
+    }
+   ]
+  },
+  {
+   "from": 36,
+   "to": 62,
+   "words": [
+    {
+     "w": "Moon",
+     "f": 36
+    },
+    {
+     "w": "looping",
+     "f": 43
+    },
+    {
+     "w": "around",
+     "f": 56
+    }
+   ]
+  },
+  {
+   "from": 62,
+   "to": 77,
+   "words": [
+    {
+     "w": "us",
+     "f": 62
+    },
+    {
+     "w": "as",
+     "f": 70
+    },
+    {
+     "w": "we",
+     "f": 73
+    }
+   ]
+  },
+  {
+   "from": 77,
+   "to": 111,
+   "words": [
+    {
+     "w": "circle",
+     "f": 77
+    },
+    {
+     "w": "the",
+     "f": 85
+    },
+    {
+     "w": "Sun.",
+     "f": 90
+    }
+   ]
+  },
+  {
+   "from": 111,
+   "to": 140,
+   "words": [
+    {
+     "w": "It",
+     "f": 111
+    },
+    {
+     "w": "never",
+     "f": 114
+    },
+    {
+     "w": "loops.",
+     "f": 120
+    }
+   ]
+  },
+  {
+   "from": 140,
+   "to": 172,
+   "words": [
+    {
+     "w": "Not",
+     "f": 140
+    },
+    {
+     "w": "once.",
+     "f": 147
+    }
+   ]
+  },
+  {
+   "from": 178,
+   "to": 210,
+   "words": [
+    {
+     "w": "Earth",
+     "f": 178
+    },
+    {
+     "w": "moves",
+     "f": 195
+    },
+    {
+     "w": "at",
+     "f": 203
+    }
+   ]
+  },
+  {
+   "from": 210,
+   "to": 239,
+   "words": [
+    {
+     "w": "thirty",
+     "f": 210
+    },
+    {
+     "w": "kilometres",
+     "f": 218
+    },
+    {
+     "w": "a",
+     "f": 232
+    }
+   ]
+  },
+  {
+   "from": 239,
+   "to": 262,
+   "words": [
+    {
+     "w": "second.",
+     "f": 239
+    }
+   ]
+  },
+  {
+   "from": 262,
+   "to": 284,
+   "words": [
+    {
+     "w": "The",
+     "f": 262
+    },
+    {
+     "w": "Moon",
+     "f": 265
+    },
+    {
+     "w": "circles",
+     "f": 271
+    }
+   ]
+  },
+  {
+   "from": 284,
+   "to": 304,
+   "words": [
+    {
+     "w": "us",
+     "f": 284
+    },
+    {
+     "w": "at",
+     "f": 291
+    },
+    {
+     "w": "only",
+     "f": 295
+    }
+   ]
+  },
+  {
+   "from": 304,
+   "to": 329,
+   "words": [
+    {
+     "w": "one.",
+     "f": 304
+    }
+   ]
+  },
+  {
+   "from": 336,
+   "to": 360,
+   "words": [
+    {
+     "w": "So",
+     "f": 336
+    },
+    {
+     "w": "even",
+     "f": 350
+    },
+    {
+     "w": "at",
+     "f": 356
+    }
+   ]
+  },
+  {
+   "from": 360,
+   "to": 380,
+   "words": [
+    {
+     "w": "new",
+     "f": 360
+    },
+    {
+     "w": "moon,",
+     "f": 364
+    }
+   ]
+  },
+  {
+   "from": 380,
+   "to": 396,
+   "words": [
+    {
+     "w": "when",
+     "f": 380
+    },
+    {
+     "w": "it",
+     "f": 385
+    },
+    {
+     "w": "heads",
+     "f": 389
+    }
+   ]
+  },
+  {
+   "from": 396,
+   "to": 422,
+   "words": [
+    {
+     "w": "backward,",
+     "f": 396
+    }
+   ]
+  },
+  {
+   "from": 422,
+   "to": 444,
+   "words": [
+    {
+     "w": "it's",
+     "f": 422
+    },
+    {
+     "w": "still",
+     "f": 428
+    },
+    {
+     "w": "moving",
+     "f": 434
+    }
+   ]
+  },
+  {
+   "from": 444,
+   "to": 469,
+   "words": [
+    {
+     "w": "forward",
+     "f": 444
+    },
+    {
+     "w": "around",
+     "f": 456
+    },
+    {
+     "w": "the",
+     "f": 464
+    }
+   ]
+  },
+  {
+   "from": 469,
+   "to": 490,
+   "words": [
+    {
+     "w": "Sun",
+     "f": 469
+    },
+    {
+     "w": "at",
+     "f": 476
+    },
+    {
+     "w": "about",
+     "f": 484
+    }
+   ]
+  },
+  {
+   "from": 490,
+   "to": 524,
+   "words": [
+    {
+     "w": "twenty-nine.",
+     "f": 490
+    }
+   ]
+  },
+  {
+   "from": 530,
+   "to": 552,
+   "words": [
+    {
+     "w": "And",
+     "f": 530
+    },
+    {
+     "w": "the",
+     "f": 542
+    },
+    {
+     "w": "Sun",
+     "f": 545
+    }
+   ]
+  },
+  {
+   "from": 552,
+   "to": 568,
+   "words": [
+    {
+     "w": "pulls",
+     "f": 552
+    },
+    {
+     "w": "on",
+     "f": 560
+    },
+    {
+     "w": "it",
+     "f": 565
+    }
+   ]
+  },
+  {
+   "from": 568,
+   "to": 594,
+   "words": [
+    {
+     "w": "about",
+     "f": 568
+    },
+    {
+     "w": "twice",
+     "f": 575
+    },
+    {
+     "w": "as",
+     "f": 586
+    }
+   ]
+  },
+  {
+   "from": 594,
+   "to": 613,
+   "words": [
+    {
+     "w": "hard",
+     "f": 594
+    },
+    {
+     "w": "as",
+     "f": 600
+    },
+    {
+     "w": "Earth",
+     "f": 606
+    }
+   ]
+  },
+  {
+   "from": 613,
+   "to": 632,
+   "words": [
+    {
+     "w": "does,",
+     "f": 613
+    }
+   ]
+  },
+  {
+   "from": 632,
+   "to": 648,
+   "words": [
+    {
+     "w": "so",
+     "f": 632
+    },
+    {
+     "w": "its",
+     "f": 636
+    },
+    {
+     "w": "path",
+     "f": 641
+    }
+   ]
+  },
+  {
+   "from": 648,
+   "to": 680,
+   "words": [
+    {
+     "w": "always",
+     "f": 648
+    },
+    {
+     "w": "bends",
+     "f": 660
+    },
+    {
+     "w": "toward",
+     "f": 668
+    }
+   ]
+  },
+  {
+   "from": 680,
+   "to": 709,
+   "words": [
+    {
+     "w": "the",
+     "f": 680
+    },
+    {
+     "w": "Sun.",
+     "f": 685
+    }
+   ]
+  },
+  {
+   "from": 714,
+   "to": 740,
+   "words": [
+    {
+     "w": "The",
+     "f": 714
+    },
+    {
+     "w": "Moon",
+     "f": 725
+    },
+    {
+     "w": "still",
+     "f": 731
+    }
+   ]
+  },
+  {
+   "from": 740,
+   "to": 778,
+   "words": [
+    {
+     "w": "orbits",
+     "f": 740
+    },
+    {
+     "w": "Earth.",
+     "f": 750
+    }
+   ]
+  },
+  {
+   "from": 778,
+   "to": 804,
+   "words": [
+    {
+     "w": "From",
+     "f": 778
+    },
+    {
+     "w": "the",
+     "f": 781
+    },
+    {
+     "w": "Sun,",
+     "f": 785
+    }
+   ]
+  },
+  {
+   "from": 804,
+   "to": 827,
+   "words": [
+    {
+     "w": "that",
+     "f": 804
+    },
+    {
+     "w": "circle",
+     "f": 808
+    },
+    {
+     "w": "becomes",
+     "f": 817
+    }
+   ]
+  },
+  {
+   "from": 827,
+   "to": 870,
+   "words": [
+    {
+     "w": "a",
+     "f": 827
+    },
+    {
+     "w": "gentle",
+     "f": 833
+    },
+    {
+     "w": "ripple.",
+     "f": 842
+    }
+   ]
+  },
+  {
+   "from": 876,
+   "to": 904,
+   "words": [
+    {
+     "w": "To",
+     "f": 876
+    },
+    {
+     "w": "draw",
+     "f": 887
+    },
+    {
+     "w": "those",
+     "f": 895
+    }
+   ]
+  },
+  {
+   "from": 904,
+   "to": 926,
+   "words": [
+    {
+     "w": "loops,",
+     "f": 904
+    }
+   ]
+  },
+  {
+   "from": 926,
+   "to": 938,
+   "words": [
+    {
+     "w": "you'd",
+     "f": 926
+    },
+    {
+     "w": "have",
+     "f": 930
+    },
+    {
+     "w": "to",
+     "f": 933
+    }
+   ]
+  },
+  {
+   "from": 938,
+   "to": 961,
+   "words": [
+    {
+     "w": "stretch",
+     "f": 938
+    },
+    {
+     "w": "the",
+     "f": 947
+    },
+    {
+     "w": "Moon's",
+     "f": 952
+    }
+   ]
+  },
+  {
+   "from": 961,
+   "to": 994,
+   "words": [
+    {
+     "w": "distance",
+     "f": 961
+    },
+    {
+     "w": "about",
+     "f": 970
+    },
+    {
+     "w": "thirty",
+     "f": 982
+    }
+   ]
+  },
+  {
+   "from": 994,
+   "to": 1024,
+   "words": [
+    {
+     "w": "times.",
+     "f": 994
+    }
+   ]
+  }
+ ],
+ "grain": 0.05
+}

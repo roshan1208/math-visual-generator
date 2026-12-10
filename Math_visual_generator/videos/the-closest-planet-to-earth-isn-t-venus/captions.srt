@@ -1,0 +1,795 @@
+1
+00:00:00,000 --> 00:00:02,200
+Ask anyone which planet is closest to
+
+2
+00:00:02,200 --> 00:00:02,800
+Earth.
+
+3
+00:00:02,740 --> 00:00:03,940
+They'll say Venus.
+
+4
+00:00:03,940 --> 00:00:05,519
+On average, they're wrong.
+
+5
+00:00:05,519 --> 00:00:06,674
+It's Mercury.
+
+6
+00:00:06,900 --> 00:00:08,800
+That sounds like a trick.
+
+7
+00:00:08,800 --> 00:00:11,060
+Mercury is the smallest planet, tucked
+
+8
+00:00:11,060 --> 00:00:13,039
+right up against the Sun.
+
+9
+00:00:13,039 --> 00:00:15,320
+Venus is the one that swings past us like
+
+10
+00:00:15,320 --> 00:00:17,524
+a neighbour leaning over the fence.
+
+11
+00:00:17,766 --> 00:00:19,406
+But it isn't a trick.
+
+12
+00:00:19,406 --> 00:00:21,446
+It's a question most of us answer slightly
+
+13
+00:00:21,446 --> 00:00:23,806
+wrong, and fixing it changes the answer
+
+14
+00:00:23,806 --> 00:00:26,216
+for every planet in the solar system.
+
+15
+00:00:26,466 --> 00:00:28,826
+By the end, you'll see why the smallest,
+
+16
+00:00:28,826 --> 00:00:30,666
+fastest planet is everybody's nearest
+
+17
+00:00:30,666 --> 00:00:31,606
+neighbour.
+
+18
+00:00:31,606 --> 00:00:32,991
+Even Neptune's.
+
+19
+00:00:36,899 --> 00:00:39,259
+First, the case for Venus, because it's a
+
+20
+00:00:39,259 --> 00:00:40,299
+strong one.
+
+21
+00:00:40,299 --> 00:00:42,719
+Its orbit is the nearest to ours.
+
+22
+00:00:42,719 --> 00:00:44,399
+Earth sits about a hundred and fifty
+
+23
+00:00:44,399 --> 00:00:46,799
+million kilometres from the Sun.
+
+24
+00:00:46,799 --> 00:00:48,439
+Venus sits about a hundred and eight
+
+25
+00:00:48,439 --> 00:00:49,450
+million.
+
+26
+00:00:49,700 --> 00:00:52,080
+Subtract one from the other, and the gap
+
+27
+00:00:52,080 --> 00:00:54,260
+between the two orbits is about forty-one
+
+28
+00:00:54,260 --> 00:00:55,920
+million kilometres.
+
+29
+00:00:55,920 --> 00:00:57,859
+That's the number textbooks usually reach
+
+30
+00:00:57,859 --> 00:00:58,725
+for.
+
+31
+00:00:58,966 --> 00:01:01,546
+And Venus really does come closer than any
+
+32
+00:01:01,546 --> 00:01:02,546
+other planet.
+
+33
+00:01:02,546 --> 00:01:05,046
+When it passes between us and the Sun, at
+
+34
+00:01:05,046 --> 00:01:06,586
+what astronomers call inferior
+
+35
+00:01:06,586 --> 00:01:09,146
+conjunction, it can be only about forty
+
+36
+00:01:09,146 --> 00:01:11,086
+million kilometres away.
+
+37
+00:01:11,086 --> 00:01:13,266
+No planet ever gets nearer.
+
+38
+00:01:13,500 --> 00:01:15,879
+Mars has its moments too.
+
+39
+00:01:15,879 --> 00:01:17,680
+At a good opposition, like the one in
+
+40
+00:01:17,680 --> 00:01:20,420
+2003, it came within about fifty-six
+
+41
+00:01:20,420 --> 00:01:22,060
+million kilometres.
+
+42
+00:01:22,060 --> 00:01:24,400
+In a poor year, it gets no closer than
+
+43
+00:01:24,400 --> 00:01:26,000
+about a hundred million.
+
+44
+00:01:26,233 --> 00:01:29,273
+Mercury never manages anything like that.
+
+45
+00:01:29,273 --> 00:01:31,073
+Its best is around eighty million
+
+46
+00:01:31,073 --> 00:01:33,873
+kilometres, about twice as far as Venus at
+
+47
+00:01:33,873 --> 00:01:35,083
+its closest.
+
+48
+00:01:35,333 --> 00:01:38,113
+So if closest means the closest approach,
+
+49
+00:01:38,113 --> 00:01:40,833
+or the nearest orbit, Venus wins, fair and
+
+50
+00:01:40,833 --> 00:01:41,773
+square.
+
+51
+00:01:41,773 --> 00:01:44,308
+Anyone who says Venus is right about that.
+
+52
+00:01:47,433 --> 00:01:49,533
+The catch is that planets don't stay at
+
+53
+00:01:49,533 --> 00:01:50,653
+their closest.
+
+54
+00:01:50,653 --> 00:01:51,733
+They keep moving.
+
+55
+00:01:51,733 --> 00:01:53,773
+And when most people ask which planet is
+
+56
+00:01:53,773 --> 00:01:55,673
+closest, they really mean something
+
+57
+00:01:55,673 --> 00:01:56,753
+simpler.
+
+58
+00:01:56,753 --> 00:01:59,308
+On a typical day, which one is nearest?
+
+59
+00:01:59,533 --> 00:02:01,633
+Watch Venus over time.
+
+60
+00:02:01,633 --> 00:02:03,371
+It laps the Sun every two hundred and
+
+61
+00:02:03,371 --> 00:02:05,724
+twenty-five days, and Earth every three
+
+62
+00:02:05,724 --> 00:02:07,213
+hundred and sixty-five.
+
+63
+00:02:07,213 --> 00:02:09,553
+Venus pulls ahead, swings round the far
+
+64
+00:02:09,553 --> 00:02:11,913
+side, and for months it sits beyond the
+
+65
+00:02:11,913 --> 00:02:12,708
+Sun.
+
+66
+00:02:12,933 --> 00:02:15,293
+At its farthest, it's on the opposite side
+
+67
+00:02:15,293 --> 00:02:17,611
+of the Sun from us, about two hundred and
+
+68
+00:02:17,611 --> 00:02:19,873
+sixty million kilometres away.
+
+69
+00:02:19,873 --> 00:02:22,133
+That's far beyond the Sun itself.
+
+70
+00:02:22,366 --> 00:02:24,306
+And that isn't rare.
+
+71
+00:02:24,306 --> 00:02:26,166
+Run the orbits forward for ten thousand
+
+72
+00:02:26,166 --> 00:02:28,406
+years, and Venus is farther from Earth
+
+73
+00:02:28,406 --> 00:02:30,806
+than the Sun is on about six days in every
+
+74
+00:02:30,806 --> 00:02:31,691
+ten.
+
+75
+00:02:31,933 --> 00:02:34,213
+It takes about a year and seven months for
+
+76
+00:02:34,213 --> 00:02:36,473
+Venus to come back round to our side.
+
+77
+00:02:36,473 --> 00:02:38,613
+For most of that time, it's nowhere near
+
+78
+00:02:38,613 --> 00:02:39,408
+us.
+
+79
+00:02:42,533 --> 00:02:44,353
+Now look at Mercury.
+
+80
+00:02:44,353 --> 00:02:47,013
+Its orbit is tiny, only about fifty-eight
+
+81
+00:02:47,013 --> 00:02:49,273
+million kilometres from the Sun, and it
+
+82
+00:02:49,273 --> 00:02:51,733
+races round in eighty-eight days.
+
+83
+00:02:51,966 --> 00:02:54,426
+Because it never strays far from the Sun,
+
+84
+00:02:54,426 --> 00:02:56,546
+it never strays far from anyone.
+
+85
+00:02:56,546 --> 00:02:59,286
+On our side of the Sun, it's fairly close.
+
+86
+00:02:59,286 --> 00:03:01,386
+On the far side, it's still only a little
+
+87
+00:03:01,386 --> 00:03:02,691
+beyond the Sun.
+
+88
+00:03:02,933 --> 00:03:05,213
+Its distance from us swings between about
+
+89
+00:03:05,213 --> 00:03:07,273
+eighty and two hundred and twenty million
+
+90
+00:03:07,273 --> 00:03:08,533
+kilometres.
+
+91
+00:03:08,533 --> 00:03:10,686
+Venus swings between about forty and two
+
+92
+00:03:10,686 --> 00:03:12,053
+hundred and sixty.
+
+93
+00:03:12,053 --> 00:03:14,133
+Venus has the better best day.
+
+94
+00:03:14,133 --> 00:03:16,508
+Mercury has far fewer bad ones.
+
+95
+00:03:16,733 --> 00:03:18,553
+Think of two friends.
+
+96
+00:03:18,553 --> 00:03:20,813
+One lives across town, but now and then
+
+97
+00:03:20,813 --> 00:03:22,793
+visits the house next door.
+
+98
+00:03:22,793 --> 00:03:25,173
+The other lives right in the town centre.
+
+99
+00:03:25,173 --> 00:03:27,053
+Wherever you happen to be, the one in the
+
+100
+00:03:27,053 --> 00:03:29,133
+centre is usually closer.
+
+101
+00:03:32,233 --> 00:03:35,133
+This was worked out in 2019, in a
+
+102
+00:03:35,133 --> 00:03:37,633
+commentary in Physics Today called "Venus
+
+103
+00:03:37,633 --> 00:03:40,453
+is not Earth's closest neighbor", by Tom
+
+104
+00:03:40,453 --> 00:03:42,873
+Stockman, Gabriel Monroe and Samuel
+
+105
+00:03:42,873 --> 00:03:43,883
+Cordner.
+
+106
+00:03:44,133 --> 00:03:46,093
+Their tool is called the point-circle
+
+107
+00:03:46,093 --> 00:03:47,053
+method.
+
+108
+00:03:47,053 --> 00:03:49,433
+Treat the orbits as flat, circular rings
+
+109
+00:03:49,433 --> 00:03:50,773
+around the Sun.
+
+110
+00:03:50,773 --> 00:03:52,993
+Pick a point on one ring, and average its
+
+111
+00:03:52,993 --> 00:03:55,508
+distance to every point on the other ring.
+
+112
+00:03:55,733 --> 00:03:58,153
+Because the rings are symmetrical, that
+
+113
+00:03:58,153 --> 00:04:00,353
+one average stands in for every moment in
+
+114
+00:04:00,353 --> 00:04:01,173
+time.
+
+115
+00:04:01,173 --> 00:04:03,893
+It comes out as one tidy formula, and it
+
+116
+00:04:03,893 --> 00:04:06,693
+puts Venus at an average of 1.14
+
+117
+00:04:06,693 --> 00:04:08,933
+astronomical units from Earth.
+
+118
+00:04:08,933 --> 00:04:11,253
+One unit is the distance from Earth to the
+
+119
+00:04:11,253 --> 00:04:12,108
+Sun.
+
+120
+00:04:12,333 --> 00:04:15,093
+Mercury comes out at 1.04.
+
+121
+00:04:15,093 --> 00:04:16,093
+Closer.
+
+122
+00:04:16,093 --> 00:04:19,558
+Mars, for comparison, averages about 1.7.
+
+123
+00:04:19,799 --> 00:04:22,359
+They didn't rely on the formula alone.
+
+124
+00:04:22,359 --> 00:04:24,899
+They also simulated all eight planets, day
+
+125
+00:04:24,899 --> 00:04:27,519
+by day, for ten thousand years, and the
+
+126
+00:04:27,519 --> 00:04:29,853
+averages matched the formula to within one
+
+127
+00:04:29,853 --> 00:04:30,724
+percent.
+
+128
+00:04:30,966 --> 00:04:33,226
+Here's that idea in motion.
+
+129
+00:04:33,226 --> 00:04:35,346
+A line from Earth to each planet, and a
+
+130
+00:04:35,346 --> 00:04:37,246
+running average for each one.
+
+131
+00:04:37,246 --> 00:04:39,326
+At first the numbers jump around.
+
+132
+00:04:39,326 --> 00:04:41,766
+Give it a few years, and they settle down.
+
+133
+00:04:41,766 --> 00:04:43,686
+Mercury slides under Venus, and stays
+
+134
+00:04:43,686 --> 00:04:44,541
+there.
+
+135
+00:04:44,766 --> 00:04:47,506
+Counting days tells the same story.
+
+136
+00:04:47,506 --> 00:04:50,026
+Over those ten thousand years, Mercury was
+
+137
+00:04:50,026 --> 00:04:51,866
+Earth's nearest planet nearly half the
+
+138
+00:04:51,866 --> 00:04:54,606
+time, Venus a bit over a third, and Mars
+
+139
+00:04:54,606 --> 00:04:56,616
+about one day in six.
+
+140
+00:04:59,733 --> 00:05:01,813
+Now run the same numbers from somewhere
+
+141
+00:05:01,813 --> 00:05:02,533
+else.
+
+142
+00:05:02,533 --> 00:05:04,873
+From Mars, the closest planet on average
+
+143
+00:05:04,873 --> 00:05:06,053
+is Mercury.
+
+144
+00:05:06,053 --> 00:05:08,533
+From Jupiter, Saturn and Uranus, it's
+
+145
+00:05:08,533 --> 00:05:09,783
+Mercury again.
+
+146
+00:05:10,033 --> 00:05:12,193
+The paper puts it plainly:
+
+147
+00:05:12,193 --> 00:05:14,213
+Mercury is the closest neighbour, on
+
+148
+00:05:14,213 --> 00:05:16,113
+average, to each of the other seven
+
+149
+00:05:16,113 --> 00:05:18,033
+planets in the solar system.
+
+150
+00:05:18,266 --> 00:05:20,526
+That includes Neptune, four and a half
+
+151
+00:05:20,526 --> 00:05:22,306
+billion kilometres out.
+
+152
+00:05:22,306 --> 00:05:24,566
+From there, the inner planets are all dots
+
+153
+00:05:24,566 --> 00:05:26,986
+circling close to the Sun, and every one
+
+154
+00:05:26,986 --> 00:05:29,206
+of them is about thirty astronomical units
+
+155
+00:05:29,206 --> 00:05:30,191
+away.
+
+156
+00:05:30,433 --> 00:05:32,293
+The one hugging the Sun most tightly
+
+157
+00:05:32,293 --> 00:05:34,373
+wanders the least, so its average comes
+
+158
+00:05:34,373 --> 00:05:34,973
+out lowest:
+
+159
+00:05:34,873 --> 00:05:40,693
+30.071 for Mercury, against 30.074 for
+
+160
+00:05:40,693 --> 00:05:41,553
+Venus.
+
+161
+00:05:41,553 --> 00:05:43,983
+A tiny difference, but a real one.
+
+162
+00:05:47,100 --> 00:05:49,140
+The authors turned this into a general
+
+163
+00:05:49,140 --> 00:05:50,040
+rule.
+
+164
+00:05:50,040 --> 00:05:52,320
+For orbits that are roughly circular,
+
+165
+00:05:52,320 --> 00:05:54,360
+share the same centre and lie in the same
+
+166
+00:05:54,360 --> 00:05:56,820
+plane, the average distance between two
+
+167
+00:05:56,820 --> 00:05:59,600
+bodies shrinks as the inner orbit shrinks.
+
+168
+00:05:59,833 --> 00:06:02,513
+So whatever orbits closest to the Sun is,
+
+169
+00:06:02,513 --> 00:06:05,273
+on average, closest to everything else.
+
+170
+00:06:05,273 --> 00:06:07,073
+They even gave it a nickname, the
+
+171
+00:06:07,073 --> 00:06:09,533
+whirly-dirly corollary, after an episode
+
+172
+00:06:09,533 --> 00:06:11,233
+of Rick and Morty.
+
+173
+00:06:11,466 --> 00:06:13,926
+It's a rule about averages, not about any
+
+174
+00:06:13,926 --> 00:06:15,006
+single day.
+
+175
+00:06:15,006 --> 00:06:16,406
+And it has limits.
+
+176
+00:06:16,406 --> 00:06:18,646
+Very stretched or steeply tilted orbits
+
+177
+00:06:18,646 --> 00:06:19,886
+can bend it.
+
+178
+00:06:19,886 --> 00:06:22,146
+Pluto's orbit is both, and the authors
+
+179
+00:06:22,146 --> 00:06:24,366
+note the rule works less neatly there,
+
+180
+00:06:24,366 --> 00:06:26,106
+although Mercury still comes out as
+
+181
+00:06:26,106 --> 00:06:27,941
+Pluto's nearest planet.
+
+182
+00:06:28,166 --> 00:06:30,086
+And one fun edge case.
+
+183
+00:06:30,086 --> 00:06:32,306
+Which planet is closest to Mercury itself,
+
+184
+00:06:32,306 --> 00:06:33,586
+on average?
+
+185
+00:06:33,586 --> 00:06:34,606
+It's Venus.
+
+186
+00:06:34,606 --> 00:06:36,366
+The innermost planet can't be its own
+
+187
+00:06:36,366 --> 00:06:37,291
+neighbour.
+
+188
+00:06:37,800 --> 00:06:40,160
+So which planet is closest to Earth?
+
+189
+00:06:40,160 --> 00:06:41,840
+It depends on the question.
+
+190
+00:06:41,840 --> 00:06:44,280
+Closest approach, or nearest orbit:
+
+191
+00:06:44,280 --> 00:06:45,020
+Venus.
+
+192
+00:06:45,020 --> 00:06:47,140
+On an ordinary day, over the long run:
+
+193
+00:06:47,140 --> 00:06:48,425
+Mercury.
+
+194
+00:06:48,666 --> 00:06:51,266
+Venus is the neighbour who sometimes leans
+
+195
+00:06:51,266 --> 00:06:52,626
+over the fence.
+
+196
+00:06:52,626 --> 00:06:54,586
+Mercury is the one who never leaves the
+
+197
+00:06:54,586 --> 00:06:55,386
+centre of town.
+
+198
+00:06:55,386 --> 00:06:57,926
+And from anywhere in the solar system,
+
+199
+00:06:57,926 --> 00:06:59,866
+that turns out to matter more.

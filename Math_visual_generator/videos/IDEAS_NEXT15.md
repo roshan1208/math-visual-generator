@@ -1,0 +1,208 @@
+# Final 15 v2 (#18–32, decided 2026-12-10)
+
+Picked for two audiences at once: curious general viewers (an everyday hook, every step visual) and experts or
+scientists (a named discovery or a recent result, every claim exact and sourced). No more probability videos; more
+physics, space and recent mathematics. #17 `point_nine` is being built. colliding_blocks (3Blue1Brown's signature
+video) and rope_earth (too slight for experts; it works as a Short) are benched. The prompts are in PROMPTS.md.
+
+| # | Folder | Title (click line) | One persistent world | Payoff (verify.py) | Act 2: the bigger question | 3D |
+|---|---|---|---|---|---|---|
+| 18 | `square_drill` | A drill that makes square holes | Odd shapes rolling smoothly between two boards, then a bit turning inside a square guide | A Reuleaux triangle has constant width, so it turns inside a square, touching all four sides; Watts' drill cuts about 98.8% of the square (slightly rounded corners) | Barbier's theorem: every constant-width shape of width w has perimeter exactly πw. Coins (the UK 50p) and why manhole covers can't fall in | core: the bit turning in its guide and cutting the hole; the constant-width idea in Manim |
+| 19 | `cicada_primes` | Why some insects count in prime numbers | A forest floor across the years: broods and predators on their cycles | 13- and 17-year cycles rarely meet predators: a 17-year brood meets a 6-year predator every 102 years, a 12-year brood every 12 | 2024: Broods XIII and XIX came out together, the first time since 1803; next in 2245. The rival "hybrid avoidance" idea | no |
+| 20 | `lagrange_points` | Five places in space where a spacecraft parks for free | The Sun and Earth in a turning frame: gravity plus spin as a glowing landscape with five flat spots | L1–L3 are saddles (unstable: JWST at L2, about 1.5 million km out, needs small burns); L4 and L5 sit 60° ahead of and behind Earth | L4/L5 are hilltops, yet stable, thanks to the Coriolis force, but only when one mass is more than 24.96× the other (Routh). That's why Jupiter has thousands of Trojan asteroids | core: the landscape, a craft rolling off the saddles, the Trojan swarms; force balance in Manim |
+| 21 | `line_universe` | A 1 cm line has as many points as the whole universe | One centimetre of ruler, mapped onto a line, a square, all of space | Pair the points by interleaving digits (Cantor, 1877) | A single unbroken curve that fills a whole square (Peano 1890, Hilbert 1891), and why such a map can't be both smooth and one-to-one | no; callback to infinite_hotel |
+| 22 | `antipodes` | Two opposite places on Earth have the same temperature right now | The globe, its temperature field, two opposite pointers turning | The opposite-point difference flips sign along any great circle, so it must hit zero | Borsuk–Ulam (1933): some opposite pair matches temperature *and* pressure at once | core: the globe, its field, the pointers; flat steps in Manim |
+| 23 | `einstein_tile` | The shape mathematicians hunted for 60 years | One floor, tiled piece by piece, that never repeats | 2022: David Smith, a retired print technician, found the "hat": one tile that covers the plane but never repeats (paper with Myers, Kaplan, Goodman-Strauss, 2023) | The hat needs mirror copies; the "spectre" (May 2023) doesn't. And the history: Berger's 20,426 tiles (1966), Penrose's two (1974), quasicrystals (Shechtman, 1982; Nobel 2011) | no |
+| 24 | `sunlight_age` | The sunlight on your skin is thousands of years old | The Sun cut open, one photon zigzagging out from the core, then 8 minutes to Earth | A random walk of N steps only gets about √N steps away, so escaping takes thousands of years or more | Why published estimates range from ~10,000 to ~170,000 years; never give one exact number | hero shot: the glowing Sun cut open, hook and finale; the walk in Manim |
+| 25 | `braess` | Adding a road made traffic worse | A town map with thousands of car dots choosing routes | 4,000 drivers: 65 min each; add a free shortcut and everyone takes 80 (Braess, 1968) | The spring version: cut a string and the weight rises (Cohen and Horowitz, Nature, 1991) | no |
+| 26 | `why_three` | Why does space have exactly 3 dimensions? | The universe with a dimension dial reading D = 3 | Orbits are stable only in D ≤ 3 (Ehrenfest, 1917); sharp, echo-free sound needs odd D ≥ 3 (Huygens' principle, Hadamard); only D = 3 does both | Knots exist only in 3D (in 4D every knot falls open), and Tegmark's 1997 chart of space × time dimensions with one habitable cell. Caveat: tiny curled-up extra dimensions escape the argument | core: the dial, the orbit under 3D vs 4D gravity (real simulation, labelled), the sound shell vs the 2D ripple's wake, the knot slipping through the 4th direction (as colour); the logic and the chart in Manim. No tesseracts |
+| 27 | `turing_spots` | How the leopard gets its spots | A blank skin where two chemicals react and spread, live | Reaction–diffusion: a short-range activator and a long-range inhibitor make spots and stripes by themselves (Turing, 1952) | Change one number: spots, stripes, mazes. Body shape decides: a spotted animal can have a striped tail, never the reverse (Murray). Evidence in fish (Kondo and Asai, 1995); proven for some animals, not all | no (real simulations) |
+| 28 | `falling_slinky` | Drop a slinky, and its bottom floats in mid-air | A stretched slinky hanging from a hand, released, slowed down | The bottom feels nothing until the collapse wave arrives (about 0.3 s for a toy slinky: hedge) | The centre of mass falls normally the whole time: the wave and the centre-of-mass picture agree | core: hanging, release, slow-motion collapse; the reasoning in Manim |
+| 29 | `brachistochrone` | The fastest slide isn't a straight line | A wooden ramp workshop: straight ramp, steep dive, curve | The cycloid wins: in our race (drop 2, width π) the straight ramp is 18.5% slower; Johann Bernoulli's 1696 challenge | Bernoulli's trick: treat the ball as light bending through layers (Snell's law). Then the tautochrone: from any height the trip takes the same time (Huygens, 1673) | no: the race must read side-on |
+| 30 | `foucault` | The pendulum that proves the Earth spins | A pendulum on a turning globe, its swing drifting against the floor | The swing turns once every 23.9 h ÷ sin(latitude): once a day at the pole, about 32 h in Paris, never at the equator (Foucault, Panthéon, 1851) | Why sin(latitude)? Carry an arrow around a loop on a sphere and it comes back turned by the area the loop encloses: the same geometry as the pendulum | core: the globe with pendulums at several latitudes; the sin geometry in Manim |
+| 31 | `coastline` | How long is Britain's coastline? Infinite. | Rulers shrinking along a coast; a Koch snowflake growing spikes | Shorter ruler, longer coast; the Koch snowflake has infinite perimeter but only 1.6× its triangle's area | Fractal dimension: Britain's west coast ≈ 1.25 (Richardson; Mandelbrot, 1967): hedge the number | hero shot: a dive toward a procedural fractal island; the rest in Manim |
+| 32 | `orange_stack` | A grocer's orange pyramid took 400 years to prove | A market stall, oranges stacked layer by layer | Kepler (1611): nothing beats the pyramid's 74.05% (π/√18); Hales proved it by computer (1998), formally checked in 2014 | Two different stackings (ABAB, ABCABC) tie at 74%; a random pour gets only ~64%. In 8 and 24 dimensions there's a perfect answer: Maryna Viazovska (2016), Fields Medal 2022 | core: oranges stacking, the gaps, the two layerings; the dimensions finale in Manim |
+
+Facts to pin in verify.py (beyond the table): the Reuleaux drill's 98.77% of the square; LCMs for the cicada cycles;
+the Routh ratio (25 + √621)/2 ≈ 24.96; Hales 1998 and Flyspeck 2014; Viazovska's 24-dimension work was with Cohn,
+Kumar, Miller and Radchenko; Foucault: 67 m wire, 28 kg bob, Paris at 48.85° N; Tegmark, Classical and Quantum
+Gravity, 1997. Competition: Vsauce and Veritasium have famous brachistochrone and slinky videos. Use our own world,
+story and look, and never borrow anyone's framing or visuals.
+
+
+# (Superseded 2026-12-10 by Final 15 v2 above) The final 15 (#14–28, decided 2026-12-09), plus #11–13
+
+**Final pick (2026-12-09, after the first uploads):** infinite_hotel is the channel's best video, so three infinity
+sequels are spaced through the list (infinite_jar #14, line_universe #20, point_nine #28). Too many in a row would bore
+viewers, so the other twelve alternate between space, physics, nature, data and geometry, for an audience fascinated
+by science and math in general. No two neighbours share a subject. New picks were checked by computation (✓).
+The earlier list (2026-12-09 morning) is kept at the end, under 'Earlier list and bench'.
+
+(History: v4 research, 2026-12-08; revised twice on 2026-12-09.)
+
+**Revision (user, 2026-12-09):** every video must amaze, and the channel is math *and* physics. pigeonhole and
+missing_square scored well but were too mild (a shrug, a picture trick), so they were dropped. brachistochrone and
+falling_slinky (both physics, both checked by simulation) replace them. friendship_paradox moved to #22 so the probability
+videos (bayes 12, galton 19, friendship 22) are spread out.
+
+## How they were picked
+1. **Demand.** Topics with proven pull: the biggest recent math videos (3Blue1Brown's "Why colliding blocks
+   compute pi", about 6.7M views; Veritasium's math videos, around 9M), and the facts that every "sounds impossible
+   but true" list repeats. View-count data online is thin (trackers only sample recent uploads), so demand is
+   one score among six, not the whole decision.
+2. **Long list:** 38 candidates.
+3. **Scores** (1–5), weighted toward the user's priorities:
+
+   | Criterion | Weight | What it checks |
+   |---|---|---|
+   | Click | ×3 | The title sounds impossible within 2 s |
+   | Visual | ×3 | Plays to Manim's strengths (motion, geometry, pattern, scale) and has a thumbnail frame |
+   | Script | ×3 | Familiar hook, an everyday example, a felt problem, and a payoff a 12-year-old can follow |
+   | Proof | ×2 | Can be shown honestly on screen |
+   | Demand | ×2 | Proven interest |
+   | Distinct | ×1 | Unlike our 10 |
+
+   Maximum 70.
+4. **Fact test:** the core claim of every pick was checked by computation (all pass), before anything was written.
+5. **Order:** subjects alternate, so the three probability/statistics topics are spread out.
+
+## In build order
+| # | Folder | Title (click line) | One persistent world | Payoff (verified) | Suggested shape / style | Score |
+|---|---|---|---|---|---|---|
+| 11 | `wagon_wheel` | Why car wheels spin backwards on camera | A wheel filmed by a camera whose frames are snapshots | A camera samples ~24 times a second: a spoke that moves almost one gap per frame looks like it moved back | `mystery` / `curious_friend` | 68 |
+| 12 | `bayes_test` | A 99% accurate test says you're sick. You probably aren't. | A town of 1,000 people as dots | 1 in 1,000 sick, 99% accurate test: only about 9% of positives are sick | `guess_first` / `coach` | 66 |
+| 13 | `coin_rotation` | The SAT question with no right answer | Two coins on a table | A coin rolled around an equal coin turns twice, not once; the 1982 SAT's answer (3) was wrong, the truth was 4 | `myth_buster` / `storyteller` | 64 |
+| 14 | `infinite_jar` | Add 10 balls, take 1 out, forever. The jar ends up empty. | A glass jar and numbered balls; a clock racing toward midnight (each step takes half the time of the last) | Ball n leaves at step n, so every ball is gone by midnight ✓, though the count grows 9, 18, 27… ✓ (Littlewood 1953, Ross 1976) | `thought_experiment` / `storyteller` | 63, and infinite_hotel is our best video |
+| 15 | `gravity_tunnel` | Jump into a tunnel through the Earth. You'd come out in 42 minutes. | A cut-away Earth with a tunnel straight through it, a falling traveller | Uniform Earth: 42.2 min one way, 7.9 km/s at the centre ✓; the real Earth's dense core makes it about 38 min (hedge) | `guess_first` / `awe` | 66 |
+| 16 | `benford` | Why do 30% of real numbers start with a 1? | A wall of real-life numbers (prices, heights, populations) sorting by first digit | log10(1+1/d): 30.1% start with 1, 4.6% with 9 ✓; powers of 2 and Fibonacci numbers match to 0.1% ✓ | `mystery` / `curious_friend` | 63 |
+| 17 | `square_drill` | A drill that makes square holes | Rolling shapes between two boards, then a drill | Shapes of constant width (Reuleaux triangle) roll like circles; spun the right way, it cuts an almost-square hole | `escalating_challenge` / `storyteller` | 63 |
+| 18 | `sunlight_age` | The sunlight on your skin is thousands of years old | The Sun cut open: a photon's zigzag from core to surface, then 8 minutes to Earth | A random walk only gets about √N steps away ✓, so escaping takes thousands to over a hundred thousand years (estimates vary: hedge), then 8.3 min to us ✓ | `scale_ladder` / `awe` | 58, picked for space |
+| 19 | `colliding_blocks` | Two blocks collide, and count the digits of π | A frictionless floor, a wall, two blocks and a counter | Mass ratios 1, 100, 10,000, 1,000,000 give 3, 31, 314, 3141 collisions (simulated) | `mystery` / `awe` | 62 |
+| 20 | `line_universe` | A 1 cm line has as many points as the whole universe | A ruler's centimetre stretched, folded and mapped onto ever bigger spaces | Each point of the line pairs with exactly one point of an endless line, a square, all of space: interleave the digits (Cantor, 1877) | `escalating_challenge` / `deadpan` | 58, infinity series |
+| 21 | `cicada_primes` | Why some insects count in prime numbers | A forest floor through the years; cicada broods and predators on cycles | A 17-year brood meets a 6-year predator every 102 years, a 12-year brood every 12 ✓ (the leading hypothesis: hedge) | `mystery` / `storyteller` | 60 |
+| 22 | `falling_slinky` | Drop a slinky, and its bottom floats in mid-air | A slinky hanging from a hand, filmed in slow motion | The bottom can't 'know' the top was let go until the collapse wave reaches it: it stays still ✓, then everything lands at once, about 0.3 s later for a toy slinky | `mystery` / `curious_friend` | 60 → picked for physics |
+| 23 | `braess` | Adding a road made traffic worse | A town's two routes with cars as dots | 4,000 drivers: 65 min each; add a free shortcut and everyone takes 80 | `escalating_challenge` / `deadpan` | 62 |
+| 24 | `antipodes` | Two opposite places on Earth have the same temperature right now | The Earth's equator as a ring of temperatures | Opposite-point difference g(x) flips sign by half a turn, so it must hit zero somewhere | `mystery` / `awe` | 63 |
+| 25 | `brachistochrone` | The fastest slide isn't a straight line | A wooden ramp workshop: balls racing down a straight ramp, a steep dive, and a curve | The cycloid wins: in our race (drop 2, width π) the straight ramp is 18.5% slower ✓; Johann Bernoulli's 1696 challenge | `race` / `storyteller` | 59 → picked for physics |
+| 26 | `coastline` | How long is Britain's coastline? Infinite. | A coastline, measured with ever shorter rulers | Shorter ruler, longer coast; the Koch snowflake has infinite perimeter but only 1.6× its triangle's area | `scale_ladder` / `awe` | 63 |
+| 27 | `rope_earth` | Add 1 metre of rope around the Earth. How high does it lift? | The Earth and a football, side by side, each with a rope | About 16 cm, for the Earth and for the football alike (1 m ÷ 2π) | `guess_first` / `storyteller` | 60 |
+| 28 | `point_nine` | 0.999… is exactly 1 | A number line zoomed in forever, the gap that never appears | 1/3 = 0.333…, so 3/3 = 0.999… = 1; no number fits between ✓ | `myth_buster` / `coach` | 59, infinity series |
+
+Notes:
+- **Competition.** 3Blue1Brown has made colliding_blocks and Bayes, and Veritasium has made coin_rotation.
+  Demand is proven; our story, world and look must be our own. Never borrow their framing or visuals.
+- **Facts to pin down in verify.py:**
+  - SAT 1982: the answer choices lacked the correct 4; three students reported it.
+  - Hair counts: hedge, "fewer than a million".
+  - Braess: Dietrich Braess, 1968.
+  - Koch/coastline: Lewis Fry Richardson; Mandelbrot, 1967.
+  - Square drill: Harry Watts, 1910s; the corners are slightly rounded.
+  - Friendship paradox: Scott Feld, 1991.
+  - Colliding blocks: Gregory Galperin, 2003.
+  - Brachistochrone: Johann Bernoulli's challenge, 1696; Newton's anonymous answer (the 'lion by its claw' line is
+    a famous anecdote: hedge it). Tautochrone: Huygens, 1673.
+  - Slinky: collapse time about 0.3 s for a toy slinky (it depends on the slinky: hedge).
+  - Braess springs: Joel Cohen and Paul Horowitz, Nature, 1991.
+  - Infinite jar: Littlewood (1953), Ross (1976). It's a 'supertask': philosophers still argue about it, so frame it honestly.
+  - Gravity tunnel: about 38 min for the real Earth (Klotz, 2015): hedge it.
+  - Benford: Simon Newcomb (1881) noticed worn log tables; Frank Benford (1938).
+  - Sunlight age: published estimates range from about 10,000 to 170,000 years. Never give one exact number.
+  - Cicadas: Broods XIII and XIX emerged together in 2024, the first time since 1803. Prime cycles are the leading
+    hypothesis, not proven.
+  - Line vs universe: Cantor's 1877 letter to Dedekind ('Je le vois, mais je ne le crois pas').
+- **Competition:** Vsauce and Veritasium have famous brachistochrone and slinky videos. Same rule: our own world,
+  story and look.
+
+## 3D shots (decided 2026-12-09; the prompts are in PROMPTS.md)
+`core/shot3d.py` splices GPU 3D shots (three.js, `three/`) into the Manim render (see NEXT_VIDEO "3D shots").
+The rule: 3D where depth *is* the explanation or the wow; 2D where a flat view explains it more clearly.
+| Video | 3D | What |
+|---|---|---|
+| infinite_jar | no | A jar and balls read best flat, like the hotel |
+| gravity_tunnel | core | The cut-away Earth, the traveller falling through, tunnels at different angles. The timing graph stays 2D |
+| benford | no | Numbers and bar charts read best flat |
+| square_drill | core | The Reuleaux bit turning inside its square guide, seen from an angle, cutting the hole |
+| sunlight_age | hero shot | The glowing Sun, cut open, for the hook and the finale. The random walk itself stays 2D |
+| colliding_blocks | no | 1D motion and the circle in Act 2 are clearest flat |
+| line_universe | no | The mappings are clearest flat |
+| cicada_primes | no | Timelines read best flat |
+| falling_slinky | core | The helix hanging, released, collapsing in slow motion |
+| braess | no | A road map and springs read best flat |
+| antipodes | core | The spinning globe, its temperature field, opposite pointers; the Act 2 sphere |
+| brachistochrone | no | The race must read side-on, where the curve's shape *is* the answer |
+| coastline | hero shot | The hook: a camera diving from high above toward a procedural fractal island; the coast keeps sprouting detail. The rulers and Koch stay 2D |
+| rope_earth | core | The rope around a lit Earth, then lifted at one point. The 121 m geometry stays 2D |
+| point_nine | no | A number line is flat |
+
+## Act 2: the depth section per video (for 5–8 min, see SCRIPT_GUIDE "Long and gripping")
+Starting points. The script writer may find a better one; it must raise the stakes, not recap. ✓ = checked by
+computation.
+
+| # | Video | Act 2: the bigger question |
+|---|---|---|
+| 11 | wagon_wheel | Helicopter blades that look frozen on video; engineers use strobe lights to "freeze" spinning machines and inspect them |
+| 12 | bayes_test | Test positive a second time: 9% jumps to about 91% ✓. Why doctors re-test |
+| 13 | coin_rotation | The Earth does it too: it spins about 366.24 times a year relative to the stars, not 365 ✓ |
+| 14 | infinite_jar | It depends *which* ball you take out: remove ball 10 each time instead of ball 1, and the counts at every step are identical ✓, but the jar ends infinitely full ✓. Infinity cares about which, not how many. Call back to infinite_hotel |
+| 15 | gravity_tunnel | Any straight tunnel, even London to Paris, takes the same 42 min ✓, the same as half an orbit skimming the surface (84 min round trip ✓). The real Earth's dense core: about 38 min through the centre (hedge) |
+| 16 | benford | Catching liars: invented numbers don't follow the law, and fraud investigators check for it (hedge the examples). Why it happens: things that grow by multiplying spend the longest time starting with 1 (a log scale) ✓ |
+| 17 | square_drill | Coins of constant width (the UK 20p and 50p are curved heptagons), and why manholes are round |
+| 18 | sunlight_age | The neutrinos made in the same reactions fly straight out in 2.3 s ✓ and stream through your body right now (tens of billions per cm² per second: hedge) |
+| 19 | colliding_blocks | Why π? Energy and momentum turn every collision into an equal step around a circle (the hardest: give it the most time) |
+| 20 | line_universe | Even a square, or all of space, has no more points than the line (interleave the digits); Cantor wrote 'I see it, but I don't believe it'. Then what *is* bigger? The callback to infinite_hotel's ∞ > ∞ |
+| 21 | cicada_primes | Two broods, 13 and 17 years, meet only every 221 years ✓; in 2024 they emerged together for the first time since 1803 |
+| 22 | falling_slinky | Why: a push or pull travels at a finite speed through anything, even a 'solid' (hedge the comparison); the centre of mass falls exactly like a dropped stone the whole time, the slinky just rearranges around it (Newton's second law) |
+| 23 | braess | The same paradox in physics: a weight hung from two springs joined by a short string rises when you cut the string ✓ (Cohen & Horowitz, 1991). Real cities that removed a road (Seoul's Cheonggyecheon, early 2000s; hedge) can be a short coda |
+| 24 | antipodes | On the whole globe: one opposite pair matches in temperature and pressure at once (Borsuk–Ulam) |
+| 25 | brachistochrone | Let balls go from different heights on the same curve: they all reach the bottom together ✓ (tautochrone; Huygens used it for pendulum clocks, 1673) |
+| 26 | coastline | How wiggly is a coast? Fractal dimension (Britain's west coast ≈ 1.25, Richardson/Mandelbrot); hedge the number |
+| 27 | rope_earth | Pull the 1 m longer rope up at a single point instead: it rises about 121 m, taller than a 30-storey building ✓ |
+| 28 | point_nine | Infinite sums that land exactly: 1/2 + 1/4 + 1/8 + … = 1 ✓ (Zeno's race), and why 'infinitely close' means 'equal' |
+
+## Close but not picked (59–60)
+- stacked ball drop (61: a tennis ball on a basketball bounces up to about 9× higher in theory ✓, about 7× with real
+  masses ✓; three balls → 49×. Too close to colliding_blocks (elastic collisions) for now: next in line)
+- pigeonhole (63) and missing_square (62): dropped 2026-12-09 for not amazing enough
+- hexagon honeycomb (59)
+- great-circle flight routes (59: needs accurate map data)
+- 100 prisoners riddle (59: hard to explain without leaps)
+- Prince Rupert's cube (60: needs real 3D)
+- bus-waiting paradox (58: too close to friendship_paradox)
+- Olbers' dark night sky (58)
+- Collatz (58: no proof, so no satisfying payoff)
+
+## Rejected
+- Banach–Tarski and 1+2+3+… = −1/12: can't be explained honestly to a 12-year-old.
+- Mandelbrot zoom: needs complex numbers.
+- Gabriel's horn: needs calculus.
+- Prime spirals: too close to sunflower.
+- The bottom of a rolling wheel standing still: too close to coin_rotation.
+- Falling Moon: the Moon is already in three videos.
+- Doubling puzzles (rice on a chessboard): paper_fold already did doubling.
+- Mercator/Greenland: saturated, and needs map data.
+- Sphere eversion: needs 3D.
+
+## Earlier list and bench (kept for reference)
+The order before the final pick (#14–25): coastline, braess, brachistochrone, dvd_corner, antipodes, galton_board, square_drill, colliding_blocks, friendship_paradox, falling_slinky, rope_earth, block_stack.
+Benched for variety and audience (good ideas, ready to build later with these rows):
+
+| # | Folder | Title | World | Payoff | Shape / style | Score |
+|---|---|---|---|---|---|---|
+| — | `dvd_corner` | Will the bouncing logo ever hit the corner? | An old screen with a bouncing logo (our own shape, no brand) | Unfold the screen into a grid of mirrored copies: corners happen at a common multiple of the two widths | `thought_experiment` / `curious_friend` | 65 |
+| — | `galton_board` | Random balls always make the same shape | A pegboard (Galton, 1889) | Each ball is random, yet the pile is a bell: with 10 rows, the middle 5 of 11 bins catch about 89% | `race` / `deadpan` | 62 |
+| — | `friendship_paradox` | Your friends have more friends than you | A party network of people and links | Popular people are counted in many friend lists; in our test networks about 77% had fewer friends than their friends' average | `guess_first` / `curious_friend` | 65 |
+| — | `block_stack` | Stack blocks past the table edge, as far as you like | A table edge and a growing stack | Overhang = 1/2 + 1/4 + 1/6 + …: 4 blocks clear a full length, 31 clear 2, 227 clear 3, forever | `scale_ladder` / `deadpan` | 61 |
+
+| # | Video | Act 2 |
+|---|---|---|
+| — | dvd_corner | Will it ever hit exactly? It depends on whether the start lines up; otherwise it only comes ever closer (billiard paths) |
+| — | galton_board | Why bell curves are everywhere: heights, errors, scores. Many small random nudges add up |
+| — | friendship_paradox | Turning it into a tool: watching friends of random people spots outbreaks earlier (Christakis & Fowler, 2010; hedge) |
+| — | block_stack | It grows forever but painfully slowly (227 blocks for 3 lengths ✓); smarter stacks lean out much further |
+
+| Video | 3D | What |
+|---|---|---|
+| dvd_corner | no | A screen is flat; the mirrored-grid unfolding is 2D |
+| galton_board | hero shot | The hook and finale: a lit, tilted pegboard with thousands of real balls. Paths and Pascal stay 2D |
+| friendship_paradox | no | A network reads best flat |
+| block_stack | hero shot | The hook and finale: the leaning stack with real light and shadow, the camera circling to prove it stands. Centre-of-mass reasoning stays 2D side-on |

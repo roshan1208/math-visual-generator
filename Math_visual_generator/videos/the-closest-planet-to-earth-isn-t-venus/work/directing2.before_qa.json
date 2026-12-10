@@ -1,0 +1,690 @@
+{
+ "treatment": {
+  "motif": {
+   "label": "AVG DISTANCE MKM",
+   "value": 0,
+   "rate": 0,
+   "unit": "",
+   "decimals": 0,
+   "sections": [],
+   "why": "The narration gives no single steadily changing quantity, so a live readout would require invented numbers; null is safer than fabricating a rate."
+  },
+  "sections": [
+   {
+    "index": 0,
+    "bg": "space",
+    "grade": "space",
+    "look": "Slow push through starfield onto Earth; a Venus glyph wipes to a Mercury glyph on the word 'wrong', with large kinetic type on 'Mercury'."
+   },
+   {
+    "index": 1,
+    "bg": "paper",
+    "grade": "warm",
+    "look": "Textbook-diagram look: top-down orbit rings on cream paper, Earth at 150 and Venus at 108 million km, a dimension line labelled 41 million km."
+   },
+   {
+    "index": 2,
+    "bg": "grid",
+    "grade": "cool",
+    "look": "Animated top-down orbit sim on a blueprint grid: Venus laps the Sun every 225 days, Earth every 365, with a dashed line from Earth to Venus stretching as Venus swings behind the Sun."
+   },
+   {
+    "index": 3,
+    "bg": "ink",
+    "grade": "cool",
+    "look": "Dark ink canvas with a tiny tight Mercury orbit hugging a glowing Sun; a distance line to Earth pulses between 80 and 220 million km, set beside Venus's wider swing."
+   },
+   {
+    "index": 4,
+    "bg": "light",
+    "grade": "natural",
+    "look": "Clean explainer on light background: the Physics Today title card, then the point-circle method as two flat rings with a point sampling distances to every spot on the other ring, collapsing into one average."
+   },
+   {
+    "index": 5,
+    "bg": "space",
+    "grade": "space",
+    "look": "Camera pulls out across the solar system from Neptune's viewpoint; the inner planets shrink to dots clustered around the Sun while lines from each planet converge on Mercury."
+   },
+   {
+    "index": 6,
+    "bg": "grid",
+    "grade": "cool",
+    "look": "Schematic of concentric circular orbits in one plane, with the inner ring shrinking and an average-distance bar shrinking in sync; the rule appears as a typographic statement with a playful Rick and Morty nod in text only."
+   },
+   {
+    "index": 7,
+    "bg": "paper",
+    "grade": "archival",
+    "look": "Return to the opening diagram on warm paper: two verdict cards, 'Closest approach: Venus' and 'Long-run average: Mercury', then a fence-versus-town-centre visual metaphor and a final wide shot of the orbits."
+   }
+  ],
+  "hero": [
+   {
+    "section": 0,
+    "idea": "The word 'Venus' is confidently stamped on screen, then physically knocked aside by 'Mercury' as the narration says 'they're wrong'."
+   },
+   {
+    "section": 1,
+    "idea": "Dimension line draws between the Earth and Venus orbits and the 41 million km figure counts into place like a textbook caption."
+   },
+   {
+    "section": 2,
+    "idea": "Orbit sim time-lapse in which Venus drifts behind the Sun and the Earth-Venus line stretches across the whole frame."
+   },
+   {
+    "section": 3,
+    "idea": "Side-by-side distance meters for Mercury and Venus, with the narrated Mercury range of about 80 to 220 million km visibly tighter than Venus's swing."
+   },
+   {
+    "section": 4,
+    "idea": "The point-circle method animated: one point sends out dozens of fine lines to the other ring, which merge into a single glowing average-distance arc."
+   },
+   {
+    "section": 5,
+    "idea": "From Neptune's far-out vantage, the whole inner system collapses into a single dot with Mercury's label lighting up as everyone's nearest neighbour."
+   },
+   {
+    "section": 7,
+    "idea": "Closing split-screen of the fence and the town centre merging into the orbit diagram, ending on a lingering Mercury hugging the Sun."
+   }
+  ]
+ },
+ "beats": {
+  "0": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_inner",
+     "tag": "Closest planet?",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "1": {
+   "transition": "whip",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_inner",
+     "tag": "The usual answer: Venus",
+     "lock": true,
+     "w": 0,
+     "mode": "venus_pass"
+    }
+   ]
+  },
+  "2": {
+   "transition": "cut",
+   "shots": [
+    {
+     "w": 0,
+     "type": "kinetic",
+     "style": "stack",
+     "lines": [
+      "NOT A TRICK"
+     ],
+     "accentWords": [
+      "TRICK"
+     ],
+     "kicker": "BUT"
+    },
+    {
+     "w": 5,
+     "type": "document",
+     "src": 0,
+     "style": "journal",
+     "highlight": "Mercury is on average the closest planet to Earth, at 1.04 AU versus 1.14 AU for Venus.",
+     "stamp": "Physics Today",
+     "note": "Mercury 1.04 AU · Venus 1.14 AU"
+    },
+    {
+     "w": 14,
+     "type": "space",
+     "style": "system",
+     "title": "Every planet in the solar system",
+     "probe": {
+      "label": "Earth"
+     }
+    }
+   ]
+  },
+  "3": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_grid",
+     "tag": "Everybody's neighbour",
+     "lock": true,
+     "w": 0,
+     "mode": "teaser"
+    }
+   ]
+  },
+  "4": {
+   "transition": "dip",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_inner",
+     "tag": "Nearest orbit: Venus",
+     "lock": true,
+     "w": 0,
+     "mode": "orbits"
+    }
+   ]
+  },
+  "5": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_inner",
+     "tag": "Orbit gap ≈ 41 million km",
+     "lock": true,
+     "w": 0,
+     "mode": "gap"
+    }
+   ]
+  },
+  "6": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_inner",
+     "tag": "Venus at its closest: ≈40 million km",
+     "lock": true,
+     "w": 0,
+     "mode": "venus_close"
+    }
+   ]
+  },
+  "7": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_inner",
+     "tag": "Mars at its closest: 56–101 million km",
+     "lock": true,
+     "w": 0,
+     "mode": "mars_opp"
+    }
+   ]
+  },
+  "8": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_inner",
+     "tag": "Mercury at its closest: ≈80 million km",
+     "lock": true,
+     "w": 0,
+     "mode": "mercury_close"
+    }
+   ]
+  },
+  "9": {
+   "transition": "cut",
+   "shots": [
+    {
+     "w": 0,
+     "type": "kinetic",
+     "style": "question",
+     "lines": [
+      "So who wins 'closest'?"
+     ],
+     "kicker": "Closest approach or nearest orbit?"
+    },
+    {
+     "w": 11,
+     "type": "quote",
+     "text": "Venus wins, fair and square.",
+     "who": "Narrator",
+     "role": "The case for Venus",
+     "style": "center"
+    },
+    {
+     "w": 16,
+     "type": "media",
+     "frame": "letterbox",
+     "move": "rise",
+     "tag": "VENUS WINS",
+     "sub": "On those two definitions",
+     "media": {
+      "q": "Venus planet clouds",
+      "source": "nasa",
+      "kind": "photo"
+     }
+    }
+   ]
+  },
+  "10": {
+   "transition": "zoom",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_inner",
+     "tag": "Planets don't stay put",
+     "lock": true,
+     "w": 0,
+     "mode": "drift"
+    }
+   ]
+  },
+  "11": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_venus_far",
+     "tag": "Venus drifts away",
+     "lock": true,
+     "w": 0,
+     "mode": "drift"
+    }
+   ]
+  },
+  "12": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_venus_far",
+     "tag": "Venus at its farthest: ≈260 million km",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "13": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_venus_far",
+     "tag": "Beyond the Sun: ~6 days in 10",
+     "lock": true,
+     "w": 0,
+     "mode": "clock"
+    }
+   ]
+  },
+  "14": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_venus_far",
+     "tag": "584 days to return",
+     "lock": true,
+     "w": 0,
+     "mode": "lap"
+    }
+   ]
+  },
+  "15": {
+   "transition": "dip",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_hug",
+     "tag": "Mercury: an 88-day orbit",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "16": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_hug",
+     "tag": "Never far from the Sun",
+     "lock": true,
+     "w": 0,
+     "mode": "band"
+    }
+   ]
+  },
+  "17": {
+   "transition": "wipe",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_hug",
+     "tag": "A narrow swing beats a low point",
+     "lock": true,
+     "w": 0,
+     "mode": "ranges"
+    }
+   ]
+  },
+  "18": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "diagram",
+     "style": "hub",
+     "title": "Two friends",
+     "nodes": [
+      {
+       "label": "Across town, visits next door",
+       "icon": "map-pin"
+      },
+      {
+       "label": "Lives in the town centre",
+       "icon": "building-2"
+      }
+     ],
+     "center": {
+      "label": "You",
+      "icon": "user"
+     },
+     "w": 0
+    },
+    {
+     "type": "montage",
+     "items": [
+      {
+       "q": "town centre street aerial",
+       "source": "pexels",
+       "kind": "video"
+      },
+      {
+       "q": "suburban houses neighbourhood",
+       "source": "pexels",
+       "kind": "video"
+      },
+      {
+       "q": "city centre crowd walking",
+       "source": "pexels",
+       "kind": "video"
+      }
+     ],
+     "tag": "",
+     "w": 17
+    },
+    {
+     "type": "kinetic",
+     "style": "stack",
+     "lines": [
+      "THE CENTRE",
+      "IS USUALLY",
+      "CLOSER"
+     ],
+     "text": "",
+     "accentWords": [
+      "CLOSER"
+     ],
+     "kicker": "On average",
+     "w": 30
+    }
+   ]
+  },
+  "19": {
+   "transition": "zoom",
+   "shots": [
+    {
+     "w": 0,
+     "type": "kinetic",
+     "style": "reveal",
+     "text": "This was worked out in 2019, in a commentary in Physics Today",
+     "accentWords": [
+      "2019",
+      "Physics Today"
+     ],
+     "kicker": "The paper"
+    },
+    {
+     "w": 12,
+     "type": "document",
+     "src": 0,
+     "style": "journal",
+     "highlight": "Mercury is on average the closest planet to Earth, by the point-circle method.",
+     "stamp": "Physics Today",
+     "note": "Stockman, Monroe & Cordner"
+    }
+   ]
+  },
+  "20": {
+   "transition": "wipe",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_pcm",
+     "tag": "The point-circle method",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "21": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_pcm",
+     "tag": "Venus: 1.14 AU on average",
+     "lock": true,
+     "w": 0,
+     "mode": "venus"
+    }
+   ]
+  },
+  "22": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_pcm",
+     "tag": "Mercury: 1.04 AU",
+     "lock": true,
+     "w": 0,
+     "mode": "mercury"
+    }
+   ]
+  },
+  "23": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_inner",
+     "tag": "10,000 years, day by day",
+     "lock": true,
+     "w": 0,
+     "mode": "race"
+    }
+   ]
+  },
+  "24": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_inner",
+     "tag": "Mercury overtakes Venus",
+     "lock": true,
+     "w": 0,
+     "mode": "race"
+    }
+   ]
+  },
+  "25": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_strip",
+     "tag": "Nearest to Earth, day by day",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "26": {
+   "transition": "dip",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_grid",
+     "tag": "Everybody's nearest neighbour",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "27": {
+   "transition": "cut",
+   "shots": [
+    {
+     "w": 0,
+     "type": "document",
+     "src": 0,
+     "style": "journal",
+     "highlight": "Mercury is on average the closest planet to Earth, and to every other planet in the solar system.",
+     "stamp": "Physics Today",
+     "note": "The paper's claim"
+    },
+    {
+     "w": 10,
+     "type": "kinetic",
+     "style": "reveal",
+     "text": "Mercury is the closest neighbour, on average, to each of the other seven planets in the solar system.",
+     "accentWords": [
+      "Mercury",
+      "closest",
+      "seven"
+     ],
+     "kicker": "The paper's claim"
+    }
+   ]
+  },
+  "28": {
+   "transition": "zoom",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_neptune",
+     "tag": "Even Neptune's",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "29": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_neptune",
+     "tag": "30.071 vs 30.074 AU",
+     "lock": true,
+     "w": 0,
+     "mode": "zoom"
+    }
+   ]
+  },
+  "30": {
+   "transition": "zoom",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_rule",
+     "tag": "The Sun-hugger rule",
+     "lock": true,
+     "w": 0
+    }
+   ]
+  },
+  "31": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_rule",
+     "tag": "Innermost = nearest on average",
+     "lock": true,
+     "w": 0,
+     "mode": "shrink"
+    }
+   ]
+  },
+  "32": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_rule",
+     "tag": "Caveat: stretched, tilted orbits",
+     "lock": true,
+     "w": 0,
+     "mode": "caveat"
+    }
+   ]
+  },
+  "33": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_grid",
+     "tag": "Mercury's nearest: Venus",
+     "lock": true,
+     "w": 0,
+     "mode": "mercury_row"
+    }
+   ]
+  },
+  "34": {
+   "transition": "dip",
+   "shots": [
+    {
+     "w": 0,
+     "type": "compare",
+     "left": {
+      "title": "Closest approach",
+      "sub": "Venus",
+      "value": "Venus"
+     },
+     "right": {
+      "title": "Long-run average",
+      "sub": "Mercury",
+      "value": "Mercury"
+     },
+     "verdict": "It depends on the question"
+    },
+    {
+     "w": 12,
+     "type": "stat",
+     "style": "ring",
+     "value": 47,
+     "suffix": "%",
+     "label": "of the time, Mercury is Earth's nearest planet",
+     "context": "Live Science",
+     "max": 100
+    }
+   ]
+  },
+  "35": {
+   "transition": "cut",
+   "shots": [
+    {
+     "type": "three",
+     "scene": "cp_grid",
+     "tag": "",
+     "lock": true,
+     "w": 0,
+     "mode": "outro"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,260 @@
+{
+  "title": "0.999... is exactly 1",
+  "scene_class": "PointNine",
+  "output": "point_nine.mp4",
+  "rate": "-8%",
+  "bpm": 128.0,
+  "key_shift": 0,
+  "caption_italic": [],
+  "caption_subs": {},
+  "structure": "steady",
+  "sections": [
+    {
+      "id": "cold",
+      "voice_at": 1.7,
+      "lead": 0.0,
+      "text": "Zero. Point. Nine, nine, nine. [0.3] And the nines never end. [0.8] Most people feel this number stops a hair short of one. [0.9] It doesn't."
+    },
+    {
+      "id": "exact",
+      "gap": 0.45,
+      "lead": 0.0,
+      "hit": "Exactly",
+      "text": "It is one. Exactly."
+    },
+    {
+      "id": "belief",
+      "gap": 0.9,
+      "lead": 0.3,
+      "text": "If that sounds wrong, good. Your doubt deserves a fair hearing. [0.4] Look at it. It starts with a zero, not a one. [0.3] And every nine leaves a little gap behind it. A tenth. A hundredth. A thousandth. [0.6] Surely, at the very end, a sliver is left over? [1.3]"
+    },
+    {
+      "id": "trial",
+      "gap": 0.6,
+      "lead": 0.3,
+      "text": "So let's put that belief on trial. The claim: endless nines fall short of one. [0.4] Three tests. If the claim survives them, it stands. [0.4] And by the end, you'll see this isn't some odd fact about nines. Every way of writing numbers has spots like this, and you'll know exactly where to find them."
+    },
+    {
+      "id": "names",
+      "gap": 0.8,
+      "lead": 0.3,
+      "text": "First, something you already believe. One half. Two quarters. Point five. [0.3] Three different names, one amount. Nobody argues about that. [0.4] But a decimal feels different. It feels like a number's true name, the one and only. [0.5] Can one number really wear two?"
+    },
+    {
+      "id": "thirds",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Test one. Divide one by three, as a decimal. Point three, three, three, and the threes never end. [0.4] Now stack three of those thirds. Three thirds make one whole. [0.3] And three times point three three three, digit by digit, [0.6] is point nine nine nine. [0.8] So the nines are one. [0.5] But the doubter has a reply. Maybe a third isn't really point three three three. Maybe it's that, plus a speck? [0.4] Fair enough. So the next test uses no fractions at all."
+    },
+    {
+      "id": "jaws",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Test two. If two numbers are different, there's a gap between them, and a gap has a size. So let's measure this one. [0.4] Here's the line from zero to one, and a pair of jaws. [0.3] The first nine says: you're in the last tenth. The jaws close to there. [0.3] The second nine: the last tenth of that. The third: the last tenth again. [0.4] Each nine squeezes the jaws ten times tighter. And every time, one jaw stays pressed against one."
+    },
+    {
+      "id": "gap",
+      "gap": 0.7,
+      "lead": 0.3,
+      "hit": "Zero",
+      "text": "Make this line one metre long. [0.3] After ten nines, the jaws are about as wide as an atom. [0.5] And the nines don't stop at ten. Or at a million. [0.6] So how wide is the gap? Narrower than a tenth. Than a millionth. Than any size you could ever name. [0.8] A gap smaller than every size isn't a tiny gap. [0.6] It's no gap. [0.3] Zero."
+    },
+    {
+      "id": "turn",
+      "gap": 1.1,
+      "lead": 0.4,
+      "text": "Case closed? [0.4] Not for your gut. It still pictures the nines racing toward one, and never arriving. [0.6] And for anything you could actually write down, your gut is right. Point nine. Point nine nine. A billion nines. Each one falls short. [0.5] But the three dots don't mean keep writing. They mean every nine is already there. All of them, at once. [0.4] Numbers don't move. This one isn't racing anywhere. It sits at one spot on the line. The only question is which spot."
+    },
+    {
+      "id": "between",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Test three. Between two different numbers, there's always room for more. Between point nine and one sits point nine five. [0.4] Can you find a number that sits between the endless nines and one? [1.4] Here's the trouble. Any other number below one has to dip under nine somewhere. A digit that's eight, or less. [0.3] And the moment it dips, it falls behind the endless nines. [0.6] Nothing fits between them. Nothing at all."
+    },
+    {
+      "id": "verdict",
+      "gap": 0.9,
+      "lead": 0.3,
+      "hit": "names",
+      "text": "Three tests, one verdict. [0.4] No gap. Nothing in between. [0.4] Point nine nine nine, forever, and one are the same point on the line. [0.8] One number. [0.3] Two names."
+    },
+    {
+      "id": "fence",
+      "gap": 1.2,
+      "lead": 0.4,
+      "hit": "routes",
+      "text": "But why two names? [0.4] Because a decimal is a set of directions. The first digit picks one of ten slices of the line. The next digit picks one of ten slices inside that. And on, forever. [0.4] Most points sit inside a slice, so only one route leads to them. [0.4] But this point sits right on the wall between two slices, like a fence post where two fields meet. [0.4] Come from the left: last slice, last slice, last slice. Nine, nine, nine. [0.3] Come from the right: first slice, every time. One, point, zero, zero, zero. [0.6] Two routes. One post."
+    },
+    {
+      "id": "twins",
+      "gap": 0.9,
+      "lead": 0.3,
+      "text": "And one isn't the only wall. Point five is a wall too. [0.3] So point four nine nine nine, forever, is exactly one half. [0.4] Every decimal that stops, like point two five, has a twin that ends in endless nines."
+    },
+    {
+      "id": "ruler",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "So is base ten the culprit? Ten slices is only a habit. [0.3] Cut the line some other way, and maybe the twins disappear. [1.2] Let's try halves."
+    },
+    {
+      "id": "glass",
+      "gap": 0.8,
+      "lead": 0.3,
+      "hit": "exactly",
+      "text": "Take an empty glass, and pour it half full. [0.3] Then fill half the space that's left. Then half of what's left again. A quarter. An eighth. A sixteenth. [0.4] There's always a space, but each one is half the last. Soon it's thinner than anything you could measure. [0.6] Make every pour, and the glass is exactly full."
+    },
+    {
+      "id": "binary",
+      "gap": 0.8,
+      "lead": 0.3,
+      "text": "Written in halves, that glass is point one one one, forever. [0.4] The same twin, in a new costume. Halves have their own endless nines."
+    },
+    {
+      "id": "thirds3",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Thirds, then? Count in thirds, and one third is just point one. Clean. [0.3] The endless threes from test one are gone. [0.4] But thirds have walls too. Reach that same third from below, and it's point zero two two two, forever. [0.6] Every way of cutting a line makes walls, and every wall gets two names. [0.5] It was never about nines. It's what happens when you slice a line."
+    },
+    {
+      "id": "close",
+      "gap": 1.1,
+      "lead": 0.4,
+      "text": "One last doubt. Couldn't two numbers be infinitely close, yet still different? [1.2] Watch two numbers that really are different. Zoom in, and the gap grows on screen. Zoom again, and it grows again. [0.3] Different numbers never touch, at any zoom. [0.5] Now zoom in on the nines and one. [0.3] Ten times. A million times. Forever. [0.6] Still one point. [0.4] On a number line, infinitely close means the same place. Mathematicians call that place a limit: the spot every step closes in on.",
+      "hit": "point"
+    },
+    {
+      "id": "ending",
+      "gap": 1.2,
+      "lead": 0.4,
+      "tail": 3.0,
+      "text": "So, back where we began. [0.3] Zero. Point. Nine, nine, nine, and the nines never end. [0.5] Not a hair short. It never was. [0.4] It's one, standing on a wall, answering to two names. [0.6] Now you know where the twins hide. [0.3] Look for the walls."
+    }
+  ],
+  "song": {
+    "start_at": 0.0,
+    "parts": [
+      {
+        "src": 0.464,
+        "loop": [
+          0.464,
+          21.09
+        ],
+        "gain": 0.75
+      },
+      {
+        "src": 21.09,
+        "loop": [
+          22.96,
+          37.96
+        ],
+        "gain": 0.6
+      },
+      {
+        "src": 51.09,
+        "loop": [
+          52.96,
+          82.96
+        ],
+        "gain": 0.75
+      },
+      {
+        "src": 51.09,
+        "loop": [
+          52.96,
+          82.96
+        ],
+        "gain": 1.0
+      },
+      {
+        "src": 82.96,
+        "loop": [
+          82.96,
+          96.09
+        ],
+        "gain": 0.35,
+        "fade": 1.4
+      },
+      {
+        "src": 96.09,
+        "loop": [
+          97.96,
+          112.96
+        ],
+        "gain": 0.8
+      },
+      {
+        "end_at": 225.46,
+        "gain": 0.8
+      }
+    ]
+  },
+  "voice": "kokoro:af_heart",
+  "style": {
+    "palette": {
+      "BG": "#0B1220",
+      "INK": "#E8ECF4",
+      "DIM": "#7F8BA3",
+      "GRID": "#16213A",
+      "AXIS": "#2A3A5C",
+      "AMBER": "#4FD1FF",
+      "ICE": "#9FB7FF",
+      "ROSE": "#FF6B8B",
+      "LIME": "#B5F06A"
+    },
+    "math_font": "Constantia",
+    "mono_font": "Corbel",
+    "bg_texture": "paper",
+    "bg_inner": [
+      20,
+      32,
+      58
+    ],
+    "bg_outer": [
+      5,
+      8,
+      16
+    ],
+    "bg_center": [
+      0.49,
+      0.49
+    ],
+    "bg_spread": 0.88,
+    "dust": false,
+    "camera_drift": 0.5,
+    "bg_grid": [
+      11,
+      15,
+      26
+    ],
+    "transition": "iris"
+  },
+  "grade": {
+    "bloom": 0.22,
+    "threshold": 0.62,
+    "vignette": 0.62,
+    "grain": 6,
+    "eq": "eq=saturation=1.06"
+  },
+  "captions": {
+    "font": "Trebuchet MS",
+    "bold": -1,
+    "size": 44,
+    "upper": true,
+    "spacing": 1.5,
+    "pop": 112,
+    "highlight": "#4FD1FF",
+    "color": "#E8ECF4",
+    "outline": "#0B1220",
+    "num_color": "#9FB7FF"
+  },
+  "caption_font_files": [
+    "C:/Windows/Fonts/trebucbd.ttf",
+    "C:/Windows/Fonts/trebuc.ttf"
+  ],
+  "music": "../../music/Vibe Tracks - Invisible.mp3",
+  "trailer": {
+    "layout": "stack",
+    "title": "Is *0.999…* less than 1?"
+  }
+}

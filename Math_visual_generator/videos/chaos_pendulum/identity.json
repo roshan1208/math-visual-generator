@@ -1,0 +1,96 @@
+{
+ "identity": {
+  "palette": "navy_cyan",
+  "texture": "plain",
+  "fonts": "Candara / Candara",
+  "captions": "verdana_box_caps",
+  "transition": "wipe",
+  "camera": "travelling",
+  "hits": "flash",
+  "structure": "classic_cold_open",
+  "opening": 2,
+  "ending": 1,
+  "grade": 4,
+  "story": "mystery",
+  "narration": "deadpan",
+  "voice": "kokoro:af_heart",
+  "music": "Sonidos De Truenos y Lluvia - Chill Rain Music.mp3"
+ },
+ "brief": {
+  "camera": "Lay the story out on one wide canvas and let the camera travel across it from idea to idea (long lateral pans); each section is a place you arrive at.",
+  "hits": "hit(sparks=False, ring=False): a bloom of light and a shake; no geometry.",
+  "transitions": "Default transition: wipe (2-4 per video).",
+  "structure": "Classic solver with song.cold_open: the voice alone until the anchor word.",
+  "opening": "An object already in motion at frame 0 (falling, spinning, racing); the narration catches up.",
+  "ending": "Pull out to reveal the whole picture the video was built on, then hold.",
+  "story": "Story shape: mystery. Narration style: deadpan. Override of assigned guess_first/coach: SERIES.md's plan for this topic (a strange observation, three clues, case closed) fits chaos far better, and monty_hall (previous) was myth_buster/storyteller, so no repeat.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats."
+ },
+ "script_patch": {
+  "voice": "kokoro:af_heart",
+  "style": {
+   "palette": {
+    "BG": "#0B1220",
+    "INK": "#E8ECF4",
+    "DIM": "#7F8BA3",
+    "GRID": "#16213A",
+    "AXIS": "#2A3A5C",
+    "AMBER": "#4FD1FF",
+    "ICE": "#9FB7FF",
+    "ROSE": "#FF6B8B",
+    "LIME": "#B5F06A"
+   },
+   "math_font": "Candara",
+   "mono_font": "Candara",
+   "bg_texture": "plain",
+   "bg_inner": [
+    20,
+    32,
+    58
+   ],
+   "bg_outer": [
+    5,
+    8,
+    16
+   ],
+   "bg_center": [
+    0.46,
+    0.38
+   ],
+   "bg_spread": 0.76,
+   "dust": true,
+   "camera_drift": 0.5,
+   "bg_grid": [
+    11,
+    15,
+    26
+   ],
+   "transition": "wipe"
+  },
+  "grade": {
+   "bloom": 0.15,
+   "threshold": 0.7,
+   "vignette": 0.25,
+   "grain": 8,
+   "eq": "eq=saturation=0.9"
+  },
+  "captions": {
+   "font": "Verdana",
+   "bold": -1,
+   "size": 40,
+   "upper": true,
+   "box": true,
+   "pop": 106,
+   "outline_w": 7,
+   "highlight": "#4FD1FF",
+   "color": "#E8ECF4",
+   "outline": "#0B1220",
+   "num_color": "#9FB7FF"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/verdanab.ttf"
+  ],
+  "music": "../../music/Sonidos De Truenos y Lluvia - Chill Rain Music.mp3"
+ }
+}

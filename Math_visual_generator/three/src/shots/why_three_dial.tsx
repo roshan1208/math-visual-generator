@@ -1,0 +1,116 @@
+/** why_three hook (props.mode = 'hook') and finale (props.mode = 'finale').
+ * hook: the Earth already circling the Sun at frame 0, the camera close on it, pulling back. The dial fades in on
+ * "dial", glows on "three", and turns to 4 on "four", exactly as the Earth reaches its farthest point (July). From
+ * there the exact 4D-gravity fall (same pull at the switch): 7.4 laps into the Sun, the impact landing on "gone".
+ * Time runs at one constant speed-up for the whole shot (labelled).
+ * finale: the same Sun and Earth on its ordinary orbit, the dial at 3, a slow drift; it holds to the end. */
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {ThreeCanvas} from '@remotion/three';
+import * as THREE from 'three';
+import {DEG, Glow, Rig, ShotProps, Stars, cue, orbitCam, ramp, useStars, useT, win} from '../lib';
+import {SERIF, MONOF, AU, Dial, E_EARTH, Note, Planet, Sun, W, backdrop, backdropBlend, julyFall, kepler, orbit4, pal, setTrail, smooth, useTrail} from './why_three_common';
+
+export const WhyThreeDial: React.FC<ShotProps> = (p) => {
+  const t = useT(p);
+  const P = pal(p.palette);
+  const u = p.width / 1920;
+  const hook = (p.mode ?? 'hook') === 'hook';
+  const stars = useStars(2600, 600, 5);
+  const trail = useTrail(P.ICE, 0.95);
+  const fall = React.useMemo(julyFall, []);
+
+  // ---- timing ----
+  const tDial = hook ? cue(p, 'dial', 1, 'hook') : -10;
+  const tThree = hook ? cue(p, 'three', 1, 'hook') : -10;
+  const tFour = hook ? cue(p, 'four', 1, 'hook') + 0.15 : 1e9;
+  const tGone = hook ? cue(p, 'gone', 1, 'hook') : 1e9;
+  // one constant speed-up: the fall (to the Sun's surface) spans tFour..tGone
+  const yrPerS = hook ? fall.tSun / (tGone - tFour) : 1 / 7;
+  const tAgain = hook ? 1e9 : cue(p, 'Again', 1, 'ending');
+  const tFreeze = tAgain + 0.7;                      // finale: freeze on the payoff image
+  const tm = Math.min(t, tFreeze);
+  const tau = hook ? (t - tFour) * yrPerS : (tm - p.dur - 2) * yrPerS;   // years since the switch (finale: always before)
+
+  // ---- the Earth ----
+  let ex: number, ey: number, gone = 0;
+  if (tau < 0) [ex, ey] = kepler(tau);               // aphelion exactly at the switch
+  else {
+    const o = orbit4(Math.min(tau, fall.tSun), fall.ra, fall.q, fall.k, Math.PI);
+    ex = o.x; ey = o.y; gone = smooth((tau - fall.tSun * 0.985) / (fall.tSun * 0.02));
+  }
+  const earth = W(ex, ey);
+
+  // trail: the last ~0.85 yr before the switch, then the whole fall
+  const pts: THREE.Vector3[] = [];
+  const back = 0.85;
+  const n0 = 300;
+  for (let i = 0; i <= n0; i++) {
+    const s = Math.min(tau, 0) - back + (back * i) / n0;
+    const [x, y] = kepler(s); pts.push(W(x, y));
+  }
+  if (tau > 0) {
+    const tt = Math.min(tau, fall.tSun), n1 = 2400;
+    for (let i = 1; i <= n1; i++) {
+      // sample densely near the end, where the laps get fast
+      const a = 1 - Math.pow(1 - i / n1, 3);
+      const o = orbit4(tt * a, fall.ra, fall.q, fall.k, Math.PI); pts.push(W(o.x, o.y));
+    }
+  }
+  setTrail(trail, hook ? pts : pts.slice(-260));
+
+  // ---- camera: close on the Earth -> the whole orbit, tilted ----
+  const look0 = W(ex, ey).multiplyScalar(0.92);
+  const k = hook ? smooth((t - 0.2) / Math.max(2, tDial - 0.6)) : 1;
+  const wideLook = new THREE.Vector3(0, 0, 0);
+  const look = look0.clone().lerp(wideLook, k);
+  const dist = 1.5 + (8.4 - 1.5) * k + (hook ? 0.8 * ramp(t, tFour, tGone) * -0.6 : 0.4 * ramp(tm, 0, p.dur));
+  const az = (-62 + 22 * k + (hook ? 6 * ramp(t, tFour, tGone + 2) : 10 * ramp(tm, 0, p.dur))) * DEG;
+  const el = (14 + 30 * k) * DEG;
+  const cam = orbitCam(look, dist, az, el, 38);
+
+  // ---- impact ----
+  const hit = hook ? Math.exp(-Math.max(0, t - tGone) / 0.35) * (t > tGone - 0.05 ? 1 : 0) : 0;
+
+  // ---- dial ----
+  const val = hook ? 3 + smooth((t - (tFour - 0.45)) / 0.6) : 3;
+  const dialO = hook ? win(t, tDial - 0.2, p.dur + 5, 0.6) : 1;
+  const lit = hook ? ramp(t, tThree - 0.2, tThree + 0.4) : 1;
+
+  // orbit guide: the ordinary path, faint
+  const guide = React.useMemo(() => {
+    const g = Array.from({length: 361}, (_, i) => { const [x, y] = kepler(i / 360); return W(x, y); });
+    return new THREE.Line(new THREE.BufferGeometry().setFromPoints(g),
+      new THREE.LineBasicMaterial({color: P.DIM, transparent: true, opacity: 0.22, depthWrite: false}));
+  }, [P.DIM]);
+  (guide.material as THREE.LineBasicMaterial).opacity = 0.22 * (hook ? 1 - ramp(t, tFour, tFour + 2) * 0.6 : 1);
+
+  const dialSize = 250 * u;
+  return (
+    <AbsoluteFill style={{background: backdrop(P, p.width), backgroundBlendMode: backdropBlend}}>
+      <ThreeCanvas width={p.width} height={p.height} gl={{antialias: true}}>
+        <Rig cam={cam} />
+        <Stars geo={stars} opacity={0.5} />
+        <ambientLight intensity={0.2} />
+        <pointLight position={[0, 0, 0]} intensity={60} distance={0} decay={1.2} color={'#FFE7B0'} />
+        <primitive object={guide} />
+        <primitive object={trail.line} />
+        <Sun amber={P.AMBER} r={0.17} flare={hit} />
+        {gone < 1 && <Planet pos={earth} r={0.075} color={'#7FB8E6'} o={1 - gone} />}
+        {hook && <Glow pos={new THREE.Vector3()} scale={6 * hit} color={P.ROSE} opacity={0.6 * hit} />}
+      </ThreeCanvas>
+      <Dial x={170 * u} y={175 * u} size={dialSize} value={val} P={P} o={dialO} lit={lit} />
+      {hook && <Note P={P} u={u} o={win(t, tFour + 0.4, p.dur + 5, 0.5)}
+        lines={['SIMULATED: NEWTON’S GRAVITY', 'IN 4 DIRECTIONS, SAME PULL AT THE SWITCH', `TIME SPED UP ${Math.round(yrPerS * 365.25 * 86400 / 1e6)} MILLION×`, 'SIZES NOT TO SCALE']} />}
+      {!hook && <Note P={P} u={u} o={win(t, 0.3, p.dur + 5, 0.5)} lines={['TIME SPED UP', 'SIZES NOT TO SCALE']} />}
+      {!hook && (() => { const k = ramp(t, tFreeze, tFreeze + 1.0); return k > 0 && (
+        <div style={{position: 'absolute', left: 0, right: 0, top: p.height * 0.62, textAlign: 'center', opacity: k}}>
+          <div style={{display: 'inline-block', padding: `${18 * u}px ${46 * u}px`, borderRadius: 18 * u, background: 'rgba(4,20,14,0.82)',
+                       boxShadow: '0 10px 40px rgba(0,0,0,0.5)'}}>
+            <span style={{fontFamily: SERIF, fontSize: 64 * u, color: P.AMBER}}>Three directions.</span>
+            <span style={{fontFamily: SERIF, fontSize: 64 * u, color: P.INK}}> The only number that works.</span>
+          </div>
+        </div>); })()}
+    </AbsoluteFill>
+  );
+};

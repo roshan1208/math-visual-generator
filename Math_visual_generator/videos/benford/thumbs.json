@@ -1,0 +1,4 @@
+[
+ {"name": "A", "t": 263.6, "scrim": false, "text": "THE *1*|WINS", "box": [0.02, 0.18, 0.33, 0.72]},
+ {"name": "B", "t": 446.5, "scrim": true, "text": "CAUGHT BY|A *DIGIT*", "box": [0.04, 0.04, 0.62, 0.42]}
+]

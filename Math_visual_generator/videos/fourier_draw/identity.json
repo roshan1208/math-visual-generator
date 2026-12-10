@@ -1,0 +1,94 @@
+{
+ "identity": {
+  "palette": "slate_lime",
+  "texture": "lines",
+  "fonts": "Cambria / Consolas",
+  "captions": "inkfree_hand",
+  "transition": "wipe_up",
+  "camera": "scale_journey",
+  "hits": "light",
+  "structure": "steady",
+  "opening": 4,
+  "ending": 0,
+  "grade": 0,
+  "story": "escalating_challenge",
+  "narration": "curious_friend",
+  "voice": "kokoro:af_heart",
+  "music": "Vibe Tracks - Faith.mp3"
+ },
+ "brief": {
+  "camera": "One continuous zoom through scale (micro to cosmic or back); the zoom IS the explanation.",
+  "hits": "hit(sparks=False): a soft flash and ring only; calm and premium.",
+  "transitions": "Default transition: wipe_up (2-4 per video).",
+  "structure": "steady with music gains (override of classic: Faith is wall-to-wall loud with one breakdown at 146.9-153.7 s, and the user wants music only where it helps).",
+  "opening": "A counter racing upward from frame 0, stopping on the shocking number.",
+  "ending": "Seamless loop: the last frame is the first frame.",
+  "story": "Story shape: escalating_challenge. Narration style: curious_friend. (SERIES.md plan for fourier_draw overrides the assigned mystery: three challenges circle->square->cat then the pen-lift break fit the topic.)",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "voice": "af_heart per SERIES.md alternation plan (am_michael x5 so far)."
+ },
+ "script_patch": {
+  "voice": "kokoro:af_heart",
+  "style": {
+   "palette": {
+    "BG": "#101418",
+    "INK": "#E6EAED",
+    "DIM": "#7D8A94",
+    "GRID": "#1B2229",
+    "AXIS": "#33404B",
+    "AMBER": "#C6F432",
+    "ICE": "#6FD3FF",
+    "ROSE": "#FF6B5B",
+    "LIME": "#C6F432"
+   },
+   "math_font": "Cambria",
+   "mono_font": "Consolas",
+   "bg_texture": "lines",
+   "bg_inner": [
+    30,
+    38,
+    46
+   ],
+   "bg_outer": [
+    7,
+    9,
+    11
+   ],
+   "bg_center": [
+    0.43,
+    0.47
+   ],
+   "bg_spread": 0.89,
+   "dust": false,
+   "camera_drift": 0.4,
+   "bg_grid": [
+    11,
+    14,
+    17
+   ],
+   "transition": "wipe_up"
+  },
+  "grade": {
+   "bloom": 0.55,
+   "threshold": 0.38,
+   "vignette": 0.5,
+   "grain": 4,
+   "eq": ""
+  },
+  "captions": {
+   "font": "Ink Free",
+   "size": 58,
+   "pop": 115,
+   "fade_in": 120,
+   "highlight": "#C6F432",
+   "color": "#E6EAED",
+   "outline": "#101418",
+   "num_color": "#6FD3FF"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/Inkfree.ttf"
+  ],
+  "music": "../../music/Vibe Tracks - Faith.mp3"
+ }
+}

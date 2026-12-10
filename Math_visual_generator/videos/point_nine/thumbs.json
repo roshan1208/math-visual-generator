@@ -1,0 +1,4 @@
+[
+ {"name": "A", "t": 7.2, "zoom": 1.25, "focus": [0.64, 0.45], "scrim": true, "text": "A HAIR|*SHORT?*", "box": [0.6, 0.4, 0.97, 0.78]},
+ {"name": "B", "t": 130.4, "zoom": 1.1, "focus": [0.45, 0.55], "scrim": true, "text": "GAP = *0*", "box": [0.05, 0.66, 0.55, 0.94]}
+]

@@ -1,0 +1,81 @@
+{
+ "title": "The Moon Doesn't Orbit Earth the Way You Picture It",
+ "aspect": "9:16",
+ "beats": [
+  {
+   "text": "You picture the Moon looping around us as we circle the Sun. It never loops. Not once.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "The common picture",
+    "scene": "mp_spiral"
+   }
+  },
+  {
+   "text": "Earth moves at thirty kilometres a second. The Moon circles us at only one.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "30 km/s vs 1 km/s",
+    "scene": "mp_velocity"
+   }
+  },
+  {
+   "text": "So even at new moon, when it heads backward, it's still moving forward around the Sun at about twenty-nine.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "Never backward",
+    "scene": "mp_velocity",
+    "mode": "new"
+   }
+  },
+  {
+   "text": "And the Sun pulls on it about twice as hard as Earth does, so its path always bends toward the Sun.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "Always bending sunward",
+    "scene": "mp_curve",
+    "mode": "forces"
+   }
+  },
+  {
+   "text": "The Moon still orbits Earth. From the Sun, that circle becomes a gentle ripple.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "Same Moon, two views",
+    "scene": "mp_frames",
+    "mode": "switch"
+   }
+  },
+  {
+   "text": "To draw those loops, you'd have to stretch the Moon's distance about thirty times.",
+   "visual": {
+    "kind": "graphic",
+    "query": "",
+    "template": "stat",
+    "note": "",
+    "tag": "×30",
+    "stat": {
+     "value": 30,
+     "prefix": "×",
+     "label": "stretch needed to make the Moon's path loop",
+     "context": "Earth 29.8 km/s ÷ Moon 1.02 km/s"
+    }
+   }
+  }
+ ],
+ "words": 99
+}

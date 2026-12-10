@@ -1,0 +1,3 @@
+-r requirements-studio.txt
+-r requirements-expressive.txt
+-r requirements-vision.txt

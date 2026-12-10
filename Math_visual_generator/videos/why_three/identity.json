@@ -1,0 +1,98 @@
+{
+ "identity": {
+  "palette": "felt",
+  "texture": "grid",
+  "fonts": "Book Antiqua / Lucida Console",
+  "captions": "inkfree_hand",
+  "transition": "shutter",
+  "camera": "scale_journey",
+  "hits": "flash",
+  "structure": "classic_cold_open",
+  "opening": 2,
+  "ending": 3,
+  "grade": 0,
+  "story": "guess_first",
+  "narration": "deadpan",
+  "voice": "kokoro:am_michael",
+  "music": "Vibe Tracks - Universal.mp3",
+  "trailer": "poster"
+ },
+ "brief": {
+  "camera": "One continuous zoom through scale (micro to cosmic or back); the zoom IS the explanation.",
+  "hits": "hit(sparks=False, ring=False): a bloom of light and a shake; no geometry.",
+  "transitions": "Default transition: shutter (2-4 per video).",
+  "structure": "Steady solver instead of the assigned classic_cold_open: a 7-min two-act video needs several music parts (silence for the guess pauses and the clap demo), as in every long-form video.",
+  "opening": "An object already in motion at frame 0 (falling, spinning, racing); the narration catches up.",
+  "ending": "Freeze on the payoff number/image with a one-line title card that fades to the background.",
+  "story": "Story shape: guess_first. Narration style: deadpan. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "fonts": "Book Antiqua / Lucida Sans (Pango can't load Lucida Console on this machine; same family)"
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#0A2219",
+    "INK": "#F4EBDD",
+    "DIM": "#86A898",
+    "GRID": "#123528",
+    "AXIS": "#2E5A47",
+    "AMBER": "#E9C46A",
+    "ICE": "#8FD3C1",
+    "ROSE": "#D9534F",
+    "LIME": "#A7D676"
+   },
+   "math_font": "Book Antiqua",
+   "mono_font": "Lucida Console",
+   "bg_texture": "grid",
+   "bg_inner": [
+    24,
+    78,
+    57
+   ],
+   "bg_outer": [
+    4,
+    20,
+    14
+   ],
+   "bg_center": [
+    0.43,
+    0.46
+   ],
+   "bg_spread": 0.83,
+   "dust": false,
+   "camera_drift": 0.4,
+   "bg_grid": [
+    8,
+    19,
+    15
+   ],
+   "transition": "shutter"
+  },
+  "grade": {
+   "bloom": 0.55,
+   "threshold": 0.38,
+   "vignette": 0.5,
+   "grain": 4,
+   "eq": ""
+  },
+  "captions": {
+   "font": "Ink Free",
+   "size": 58,
+   "pop": 115,
+   "fade_in": 120,
+   "highlight": "#E9C46A",
+   "color": "#F4EBDD",
+   "outline": "#0A2219",
+   "num_color": "#8FD3C1"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/Inkfree.ttf"
+  ],
+  "music": "../../music/Vibe Tracks - Universal.mp3",
+  "trailer": {
+   "layout": "poster"
+  }
+ }
+}

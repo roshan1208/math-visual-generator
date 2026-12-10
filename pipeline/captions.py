@@ -1,0 +1,93 @@
+"""Word-level timed captions.
+
+Output contract (captions.json):
+  {"style": <config.captions verbatim>,
+   "words": [{"word", "start", "end", "scene_index"}, ...]}
+
+Times are absolute seconds across the whole video. Grouping words into
+on-screen lines is a rendering concern handled in assemble.py.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+from pipeline.script_gen import Script
+from pipeline.voice import voice_timing_path
+
+
+def generate_captions(script: Script, voice_path: Path, config: dict, run_id: str) -> Path:
+    mode = config["pipeline"]["mode"]
+    output_dir = config["pipeline"]["output_dir"]
+    timing = json.loads(voice_timing_path(run_id, output_dir).read_text(encoding="utf-8"))
+
+    if mode == "dry-run":
+        words = _evenly_spaced_words(timing)
+    else:
+        try:
+            words = _transcribe_words_live(voice_path, timing, config)
+        except Exception as exc:
+            # e.g. the whisper model download is blocked on managed networks
+            print(f"  warning: whisper transcription unavailable ({exc}); "
+                  "falling back to evenly-spaced captions")
+            words = _evenly_spaced_words(timing)
+
+    captions_path = Path(output_dir) / run_id / "captions.json"
+    captions_path.write_text(
+        json.dumps({"style": config["captions"], "words": words}, indent=2),
+        encoding="utf-8",
+    )
+    return captions_path
+
+
+def _evenly_spaced_words(timing: dict) -> list[dict]:
+    words = []
+    for scene in timing["scenes"]:
+        tokens = scene["narration_text"].split()
+        if not tokens:
+            continue
+        step = scene["duration_seconds"] / len(tokens)
+        for i, token in enumerate(tokens):
+            start = scene["start_seconds"] + i * step
+            words.append(
+                {
+                    "word": token,
+                    "start": round(start, 3),
+                    "end": round(start + step, 3),
+                    "scene_index": scene["scene_index"],
+                }
+            )
+    return words
+
+
+def _scene_index_at(timing: dict, t: float) -> int:
+    for scene in timing["scenes"]:
+        if scene["start_seconds"] <= t < scene["end_seconds"]:
+            return scene["scene_index"]
+    return timing["scenes"][-1]["scene_index"]
+
+
+def _transcribe_words_live(voice_path: Path, timing: dict, config: dict) -> list[dict]:
+    # Lazy import: dry-run must never load (or download) the whisper model.
+    from faster_whisper import WhisperModel
+
+    model = WhisperModel("base", device="cpu", compute_type="int8")
+    # Force the language — auto-detect can pick the wrong SCRIPT for the
+    # same spoken language (Hindi audio transcribed as Urdu/Arabic script).
+    lang = config["voice"]["language"].lower().split("-")[0]
+    segments, _ = model.transcribe(str(voice_path), word_timestamps=True,
+                                   language=lang)
+
+    words = []
+    for segment in segments:
+        for w in segment.words or []:
+            midpoint = (w.start + w.end) / 2
+            words.append(
+                {
+                    "word": w.word.strip(),
+                    "start": round(w.start, 3),
+                    "end": round(w.end, 3),
+                    "scene_index": _scene_index_at(timing, midpoint),
+                }
+            )
+    return words

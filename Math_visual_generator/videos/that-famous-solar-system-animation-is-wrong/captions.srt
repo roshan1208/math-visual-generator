@@ -1,0 +1,579 @@
+1
+00:00:00,000 --> 00:00:02,399
+You've probably seen this animation.
+
+2
+00:00:02,399 --> 00:00:05,200
+The Sun flying through space like a comet,
+
+3
+00:00:05,200 --> 00:00:06,940
+the planets spiralling behind it in a
+
+4
+00:00:06,940 --> 00:00:07,974
+vortex.
+
+5
+00:00:08,199 --> 00:00:11,259
+It went viral in 2012, and it's still
+
+6
+00:00:11,259 --> 00:00:12,399
+being reposted today.
+
+7
+00:00:12,399 --> 00:00:14,719
+And astronomers say it gets the most
+
+8
+00:00:14,719 --> 00:00:16,475
+important part wrong.
+
+9
+00:00:16,699 --> 00:00:18,099
+Not the spiral.
+
+10
+00:00:18,099 --> 00:00:19,739
+The spiral is real.
+
+11
+00:00:19,739 --> 00:00:21,660
+What's wrong is where the planets sit,
+
+12
+00:00:21,660 --> 00:00:23,759
+which way they face, and what's supposedly
+
+13
+00:00:23,759 --> 00:00:25,049
+pulling on them.
+
+14
+00:00:25,299 --> 00:00:27,539
+By the end, you'll see the motion as it
+
+15
+00:00:27,539 --> 00:00:29,859
+actually is, and how many laps of the
+
+16
+00:00:29,859 --> 00:00:31,919
+galaxy we've completed since Earth was
+
+17
+00:00:31,919 --> 00:00:32,875
+born.
+
+18
+00:00:36,799 --> 00:00:38,979
+Start with the version from school.
+
+19
+00:00:38,979 --> 00:00:40,959
+The Sun sits still in the middle.
+
+20
+00:00:40,959 --> 00:00:43,179
+Earth goes round it once a year, at about
+
+21
+00:00:43,179 --> 00:00:45,424
+thirty kilometres every second.
+
+22
+00:00:45,666 --> 00:00:47,546
+That picture isn't wrong.
+
+23
+00:00:47,546 --> 00:00:49,126
+It just picks a point of view:
+
+24
+00:00:49,126 --> 00:00:49,986
+the Sun's.
+
+25
+00:00:49,986 --> 00:00:52,326
+Every description of motion does that.
+
+26
+00:00:52,326 --> 00:00:53,966
+Motion is always measured against
+
+27
+00:00:53,966 --> 00:00:54,991
+something.
+
+28
+00:00:55,233 --> 00:00:57,473
+On a train, the coffee on your table is
+
+29
+00:00:57,473 --> 00:00:58,773
+standing still.
+
+30
+00:00:58,773 --> 00:01:00,862
+To someone on the platform, it's doing a
+
+31
+00:01:00,862 --> 00:01:02,673
+hundred kilometres an hour.
+
+32
+00:01:02,673 --> 00:01:04,208
+Both of them are right.
+
+33
+00:01:04,433 --> 00:01:07,313
+Now switch to the galaxy's point of view.
+
+34
+00:01:07,313 --> 00:01:09,233
+The Sun isn't still at all.
+
+35
+00:01:09,233 --> 00:01:11,573
+It's orbiting the centre of the Milky Way,
+
+36
+00:01:11,573 --> 00:01:13,393
+about twenty-seven thousand light-years
+
+37
+00:01:13,393 --> 00:01:15,464
+away, at roughly two hundred and thirty
+
+38
+00:01:15,464 --> 00:01:17,133
+kilometres a second.
+
+39
+00:01:17,366 --> 00:01:19,646
+Add the two motions together, and every
+
+40
+00:01:19,646 --> 00:01:21,766
+planet's path becomes a long, stretched
+
+41
+00:01:21,766 --> 00:01:22,766
+spiral.
+
+42
+00:01:22,766 --> 00:01:25,806
+So the animation's basic idea is fair.
+
+43
+00:01:25,806 --> 00:01:28,166
+In the galaxy's frame, the planets really
+
+44
+00:01:28,166 --> 00:01:30,316
+do trace helix-like paths.
+
+45
+00:01:33,433 --> 00:01:35,433
+The trouble is everything layered on top
+
+46
+00:01:35,433 --> 00:01:36,693
+of that idea.
+
+47
+00:01:36,693 --> 00:01:38,583
+Four things, specifically.
+
+48
+00:01:38,833 --> 00:01:39,553
+One.
+
+49
+00:01:39,553 --> 00:01:41,473
+The Sun isn't dragging the planets behind
+
+50
+00:01:41,473 --> 00:01:42,113
+it.
+
+51
+00:01:42,113 --> 00:01:44,113
+Nothing is towing anything.
+
+52
+00:01:44,113 --> 00:01:46,233
+The planets already move with the Sun, at
+
+53
+00:01:46,233 --> 00:01:48,073
+the same two hundred and thirty kilometres
+
+54
+00:01:48,073 --> 00:01:49,213
+a second.
+
+55
+00:01:49,213 --> 00:01:51,213
+They inherited that motion from the cloud
+
+56
+00:01:51,213 --> 00:01:52,783
+they all formed from.
+
+57
+00:01:53,033 --> 00:01:55,413
+Gravity bends each planet's path around
+
+58
+00:01:55,413 --> 00:01:57,653
+the Sun, but there's no air out there to
+
+59
+00:01:57,653 --> 00:01:59,933
+sweep them backwards into a cone.
+
+60
+00:01:59,933 --> 00:02:02,753
+A real vortex needs drag and friction.
+
+61
+00:02:02,753 --> 00:02:04,783
+Space doesn't supply either.
+
+62
+00:02:05,033 --> 00:02:05,973
+Two.
+
+63
+00:02:05,973 --> 00:02:07,673
+The orbits don't face the direction of
+
+64
+00:02:07,673 --> 00:02:09,793
+travel square-on, like the thread of a
+
+65
+00:02:09,793 --> 00:02:10,713
+screw.
+
+66
+00:02:10,713 --> 00:02:12,993
+The plane the planets orbit in is tilted
+
+67
+00:02:12,993 --> 00:02:15,013
+about sixty degrees to the disk of the
+
+68
+00:02:15,013 --> 00:02:17,613
+galaxy, so the whole system travels at a
+
+69
+00:02:17,613 --> 00:02:20,433
+slant, not nose-first like a drill.
+
+70
+00:02:20,666 --> 00:02:21,586
+Three.
+
+71
+00:02:21,586 --> 00:02:23,426
+Because of that slant, the planets don't
+
+72
+00:02:23,426 --> 00:02:24,726
+trail behind.
+
+73
+00:02:24,726 --> 00:02:26,766
+Each one spends part of its orbit ahead of
+
+74
+00:02:26,766 --> 00:02:28,866
+the Sun and part behind it, swapping
+
+75
+00:02:28,866 --> 00:02:31,166
+places, lap after lap.
+
+76
+00:02:31,166 --> 00:02:33,386
+Earth leads for half the year and lags for
+
+77
+00:02:33,386 --> 00:02:34,541
+the other half.
+
+78
+00:02:34,766 --> 00:02:36,686
+You can see it in the numbers.
+
+79
+00:02:36,686 --> 00:02:38,486
+When Earth's orbit carries it partly
+
+80
+00:02:38,486 --> 00:02:40,866
+forward, its speed through the galaxy goes
+
+81
+00:02:40,866 --> 00:02:41,646
+up.
+
+82
+00:02:41,646 --> 00:02:44,006
+Six months later, it goes down.
+
+83
+00:02:44,006 --> 00:02:45,946
+The swing is around thirty kilometres a
+
+84
+00:02:45,946 --> 00:02:47,891
+second from top to bottom.
+
+85
+00:02:48,133 --> 00:02:48,953
+Four.
+
+86
+00:02:48,953 --> 00:02:50,653
+The Sun is not a comet.
+
+87
+00:02:50,653 --> 00:02:53,253
+A comet's tail is gas and dust blown off
+
+88
+00:02:53,253 --> 00:02:55,613
+by sunlight and the solar wind.
+
+89
+00:02:55,613 --> 00:02:57,013
+Planets aren't a tail.
+
+90
+00:02:57,013 --> 00:02:58,833
+They're a family of worlds in free fall
+
+91
+00:02:58,833 --> 00:03:00,508
+around the same star.
+
+92
+00:03:03,633 --> 00:03:05,833
+So here's the motion as astronomers
+
+93
+00:03:05,833 --> 00:03:07,458
+actually measure it.
+
+94
+00:03:07,700 --> 00:03:09,640
+Zoom all the way out.
+
+95
+00:03:09,640 --> 00:03:11,620
+The Sun sits a little over halfway from
+
+96
+00:03:11,620 --> 00:03:13,600
+the centre to the edge of the disk,
+
+97
+00:03:13,600 --> 00:03:15,337
+swinging round at about two hundred and
+
+98
+00:03:15,337 --> 00:03:17,280
+thirty kilometres a second.
+
+99
+00:03:17,280 --> 00:03:19,680
+Even at that speed, one lap takes around
+
+100
+00:03:19,680 --> 00:03:22,100
+two hundred and thirty million years.
+
+101
+00:03:22,100 --> 00:03:23,550
+A galactic year.
+
+102
+00:03:23,800 --> 00:03:26,560
+Zoom back in, and the spiral is real, but
+
+103
+00:03:26,560 --> 00:03:27,520
+stretched.
+
+104
+00:03:27,520 --> 00:03:29,080
+In the year it takes Earth to go round
+
+105
+00:03:29,080 --> 00:03:31,080
+once, the Sun moves forward about
+
+106
+00:03:31,080 --> 00:03:32,920
+forty-eight times the distance between
+
+107
+00:03:32,920 --> 00:03:34,520
+Earth and the Sun.
+
+108
+00:03:34,520 --> 00:03:37,200
+Drawn honestly, each loop is a lazy wiggle
+
+109
+00:03:37,200 --> 00:03:39,775
+on a long, almost straight road.
+
+110
+00:03:40,000 --> 00:03:41,900
+And the road isn't flat.
+
+111
+00:03:41,900 --> 00:03:44,300
+As it orbits, the Sun also bobs up and
+
+112
+00:03:44,300 --> 00:03:46,360
+down through the galaxy's disk, like a
+
+113
+00:03:46,360 --> 00:03:48,099
+horse on a carousel.
+
+114
+00:03:48,099 --> 00:03:49,840
+One full up-and-down takes something like
+
+115
+00:03:49,840 --> 00:03:52,099
+sixty to ninety million years.
+
+116
+00:03:52,333 --> 00:03:54,473
+Right now we're about seventy light-years
+
+117
+00:03:54,473 --> 00:03:56,373
+above the middle of the disk, and still
+
+118
+00:03:56,373 --> 00:03:57,508
+heading north.
+
+119
+00:03:57,733 --> 00:04:00,353
+There's one more, smaller motion.
+
+120
+00:04:00,353 --> 00:04:02,713
+Compared with the stars around us, the Sun
+
+121
+00:04:02,713 --> 00:04:04,753
+drifts toward the constellation Hercules,
+
+122
+00:04:04,753 --> 00:04:07,493
+near the bright star Vega, at well under
+
+123
+00:04:07,493 --> 00:04:09,493
+twenty kilometres a second.
+
+124
+00:04:09,493 --> 00:04:11,853
+Astronomers call that point in the sky the
+
+125
+00:04:11,853 --> 00:04:13,233
+solar apex.
+
+126
+00:04:13,466 --> 00:04:14,726
+Put it together.
+
+127
+00:04:14,726 --> 00:04:17,006
+A tilted family of planets, falling around
+
+128
+00:04:17,006 --> 00:04:19,266
+a star that rides a gentle wave around the
+
+129
+00:04:19,266 --> 00:04:21,566
+galaxy, drifting slightly against its
+
+130
+00:04:21,566 --> 00:04:22,566
+neighbours.
+
+131
+00:04:22,566 --> 00:04:23,726
+No cone.
+
+132
+00:04:23,726 --> 00:04:24,626
+No tail.
+
+133
+00:04:24,626 --> 00:04:25,891
+No vortex.
+
+134
+00:04:26,399 --> 00:04:28,500
+Earth is about four and a half billion
+
+135
+00:04:28,500 --> 00:04:29,620
+years old.
+
+136
+00:04:29,620 --> 00:04:31,739
+At one lap every two hundred and thirty
+
+137
+00:04:31,739 --> 00:04:34,079
+million years, that's roughly twenty trips
+
+138
+00:04:34,079 --> 00:04:35,574
+around the Milky Way.
+
+139
+00:04:35,799 --> 00:04:38,479
+One galactic year ago, the first dinosaurs
+
+140
+00:04:38,479 --> 00:04:40,449
+were only just appearing.
+
+141
+00:04:40,699 --> 00:04:43,019
+The animation got one thing right.
+
+142
+00:04:43,019 --> 00:04:44,539
+We are never sitting still.
+
+143
+00:04:44,539 --> 00:04:46,359
+It just isn't a whirlpool.
+
+144
+00:04:46,359 --> 00:04:48,759
+It's a long, slanted, quiet fall around
+
+145
+00:04:48,759 --> 00:04:51,349
+the galaxy, and you're on it right now.

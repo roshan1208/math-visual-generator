@@ -1,0 +1,87 @@
+studio:
+  mode: studio
+  output_dir: output
+
+  video:
+    width: 1080
+    height: 1920
+    fps: 30
+    video_bitrate: 12M
+    min_duration: 20
+    max_duration: 65
+    min_source_height: 1080
+    max_upscale: 1.30
+    contact_sheet_samples: 18
+
+  edit:
+    min_shot_seconds: 0.55
+    max_shot_seconds: 3.25
+    hook_max_shot_seconds: 1.8
+    target_average_shot_seconds: 1.45
+    min_shots_per_narration_beat: 2
+    max_shots_per_narration_beat: 5
+    beat_snap_tolerance: 0.16
+    max_same_source_consecutive: 2
+    max_same_transition_consecutive: 2
+    max_stock_ratio: 0.68
+    min_visual_source_types: 3
+
+  voice:
+    provider: auto
+    edge_voice: en-US-AvaMultilingualNeural
+    kokoro_voice: af_heart
+    chatterbox_reference: ""
+    target_lufs: -14.0
+    true_peak_db: -1.2
+    max_silence_seconds: 0.65
+    min_emotion_variance: 0.10
+    require_expressive_provider_in_studio: true
+    studio_allowed_providers:
+      - chatterbox
+
+  assets:
+    pexels_candidates: 24
+    cache_dir: cache/assets
+    allow_photos: true
+    allow_generated: true
+    comfyui_url: http://127.0.0.1:8188
+    comfyui_image_workflow: assets/workflows/image_api.json
+    comfyui_video_workflow: assets/workflows/video_api.json
+    require_license_metadata: true
+    avoid_reuse_days: 30
+    semantic_model: google/siglip2-base-patch16-384
+    require_semantic_ranker_in_studio: true
+
+  quality:
+    fail_closed: true
+    minimum_claude_visual_score: 8.5
+    minimum_motion_score: 0.018
+    maximum_duplicate_frame_ratio: 0.16
+    minimum_mean_luma: 26
+    maximum_mean_luma: 232
+    minimum_edge_density: 0.018
+    minimum_beat_alignment: 0.68
+    minimum_asset_technical_score: 0.74
+    minimum_caption_font_px: 54
+    maximum_caption_coverage: 0.24
+    require_human_approval: true
+
+  music:
+    mode: licensed
+    directory: assets/music
+    sidecar_suffix: .license.json
+    default_bpm: 112
+    music_gain_db: -18
+    ducking_db: 8
+    allow_procedural_in_preview: true
+
+  claude:
+    enabled: true
+    model: ""
+    max_turns: 3
+    timeout_seconds: 900
+    research_timeout_seconds: 1500   # WebSearch/WebFetch per claim; far slower than planning.
+    validation_retries: 2
+    storyboard_review: true
+    final_review: true
+    max_revision_rounds: 2

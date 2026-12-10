@@ -1,0 +1,84 @@
+{
+ "title": "That Viral Solar System Vortex Is Wrong",
+ "aspect": "9:16",
+ "beats": [
+  {
+   "text": "That famous animation of the Sun racing through space, planets swirling behind it like a comet? Half right.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "The famous vortex",
+    "scene": "vortex_viral"
+   }
+  },
+  {
+   "text": "From the galaxy's point of view, the planets really do trace spirals.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "The helix is real",
+    "scene": "frame_switch"
+   }
+  },
+  {
+   "text": "But the Sun isn't dragging them. They move with it, at the same two hundred and thirty kilometres a second.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "Nothing is towing",
+    "scene": "vortex_viral",
+    "mode": "strike"
+   }
+  },
+  {
+   "text": "Their orbits are tilted about sixty degrees to the galaxy's disk, so each planet spends part of its orbit ahead of the Sun and part behind.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "Ahead, then behind",
+    "scene": "lead_lag"
+   }
+  },
+  {
+   "text": "And the spiral is stretched. In one Earth year, the Sun moves forward about forty-eight times the Earth-Sun distance.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "Stretched: 48 AU per loop",
+    "scene": "helix_true"
+   }
+  },
+  {
+   "text": "Meanwhile it bobs up and down through the disk, and one lap of the galaxy takes about two hundred and thirty million years.",
+   "visual": {
+    "kind": "3d",
+    "query": "",
+    "template": "",
+    "note": "",
+    "tag": "One lap ≈ 230 million years",
+    "scene": "galaxy_orbit"
+   }
+  },
+  {
+   "text": "Since Earth formed, we've gone round about twenty times. No vortex. Just a long, quiet fall.",
+   "visual": {
+    "kind": "graphic",
+    "query": "",
+    "template": "stat",
+    "note": "",
+    "tag": "≈20 laps"
+   }
+  }
+ ],
+ "words": 134
+}

@@ -1,0 +1,45 @@
+# Secrets and local authentication
+.env
+.env.*
+!.env.example
+.youtube_token.json
+*client_secret*.json
+*client-secrets*.json
+
+# Generated reels, queues and downloaded models
+output/
+videos/
+models/
+*.onnx
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# User-supplied licensed media (documentation/sidecars remain tracked)
+assets/fonts/*
+!assets/fonts/README.md
+!assets/fonts/.gitkeep
+assets/music/*
+!assets/music/README.md
+!assets/music/example.license.json
+!assets/music/.gitkeep
+
+# Python/tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

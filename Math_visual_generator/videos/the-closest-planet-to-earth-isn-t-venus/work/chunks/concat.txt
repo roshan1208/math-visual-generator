@@ -1,0 +1,5 @@
+file 'C:/Users/RY38682/Documents/Personal/Learning/shorts-factory/Longform_generator/output/the-closest-planet-to-earth-isn-t-venus/work/chunks/c000_691b07a87e.mp4'
+file 'C:/Users/RY38682/Documents/Personal/Learning/shorts-factory/Longform_generator/output/the-closest-planet-to-earth-isn-t-venus/work/chunks/c001_fe3907f621.mp4'
+file 'C:/Users/RY38682/Documents/Personal/Learning/shorts-factory/Longform_generator/output/the-closest-planet-to-earth-isn-t-venus/work/chunks/c002_13948a088a.mp4'
+file 'C:/Users/RY38682/Documents/Personal/Learning/shorts-factory/Longform_generator/output/the-closest-planet-to-earth-isn-t-venus/work/chunks/c003_9ff55526d4.mp4'
+file 'C:/Users/RY38682/Documents/Personal/Learning/shorts-factory/Longform_generator/output/the-closest-planet-to-earth-isn-t-venus/work/chunks/c004_9197855833.mp4'

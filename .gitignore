@@ -1,0 +1,72 @@
+# Code + docs only. Media, models, renders and installs are rebuilt or re-downloaded (see SETUP.md).
+
+# Secrets
+.env
+*.env
+!.env.example
+.youtube_token.json
+*token*.json
+client_secret*.json
+credentials*.json
+.claude/settings.local.json
+
+# Media (videos, audio, archives, big images)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.aac
+*.zip
+*.7z
+*.tar
+*.gz
+*.psd
+
+# Models and weights
+models/
+*.onnx
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Generated output, renders, caches
+/output/
+/videos/
+/tmp/
+build/
+media/
+qa/
+short_work/
+auditions/
+render/
+output/
+*.log
+.webpack-cache/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Bundled binaries and downloaded/derived files
+*.exe
+*.dll
+**/tools/ffmpeg/
+prototype/out/
+studio_public/
+media_*/

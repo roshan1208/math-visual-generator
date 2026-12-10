@@ -1,0 +1,369 @@
+{
+ "title": "Fold paper 42 times and it reaches the Moon",
+ "scene_class": "PaperFold",
+ "output": "paper_fold.mp4",
+ "rate": "+0%",
+ "bpm": 138,
+ "song": {
+  "cold_open": true,
+  "first_bass": 19.362,
+  "pre_options": [
+   [
+    [
+     19.362,
+     22.841
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     26.319
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     29.797
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     33.275
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     36.754
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     40.232
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     43.71
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     47.189
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     50.667
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     54.145
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     57.623
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     61.102
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     64.58
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     68.058
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     71.536
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     75.015
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     78.493
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     81.971
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     85.449
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     88.928
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     92.406
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     95.884
+    ],
+    [
+     99.362,
+     113.275
+    ]
+   ],
+   [
+    [
+     19.362,
+     113.275
+    ]
+   ]
+  ],
+  "drop": 113.275,
+  "drop_bars": 6,
+  "breakdown_end": 189.797,
+  "reveal": 189.797,
+  "reveal_bars": 8,
+  "finale": {
+   "end_at": 257.623
+  }
+ },
+ "caption_italic": [],
+ "caption_subs": {},
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 0.3,
+   "lead": 0.0,
+   "anchor": "Moon",
+   "text": "Four hundred and forty thousand kilometers. That's how thick one sheet of paper gets, if you fold it in half forty-two times. [0.4] Thick enough to reach the Moon."
+  },
+  {
+   "id": "fold",
+   "gap": 1.0,
+   "lead": 0.5,
+   "text": "Start with an ordinary sheet, about a tenth of a millimeter thick. Fold it once: two layers. Twice: four. Three times: eight. Every fold doubles the stack."
+  },
+  {
+   "id": "seven",
+   "gap": 0.8,
+   "lead": 0.5,
+   "text": "By seven folds it's as thick as a notebook, and most hands give up. In 2002, a student managed twelve folds, with a strip of paper over a kilometer long."
+  },
+  {
+   "id": "double",
+   "gap": 0.9,
+   "lead": 0.5,
+   "text": "Here's the trick. If each fold only added one sheet, forty-two folds would give you about four millimeters. But folding doesn't add. It *doubles*."
+  },
+  {
+   "id": "ten",
+   "gap": 0.9,
+   "lead": 0.5,
+   "text": "Ten folds: ten centimeters. On this dial, every mark is ten times the last, so each fold is the same small click. [0.3] Keep clicking."
+  },
+  {
+   "id": "drop",
+   "role": "drop",
+   "gap": 1.0,
+   "lead": 0.5,
+   "text": "Fourteen folds: as tall as you. Twenty-three: past the Burj Khalifa. Twenty-seven: above Everest, above the jets. Thirty... you're in space."
+  },
+  {
+   "id": "suspense",
+   "role": "suspense",
+   "lead": 0.5,
+   "tail": 1.0,
+   "text": "Thirty-two: past the Space Station. And the Moon is still about nine hundred times farther. But only ten folds remain. Thirty-nine. [0.3] Forty. [0.3] Forty-one..."
+  },
+  {
+   "id": "reveal",
+   "role": "reveal",
+   "align": "Forty-two",
+   "text": "Forty-two. [0.4] Four hundred and forty thousand kilometers. Right past the Moon. And the strangest part? The last fold alone covered half the trip."
+  },
+  {
+   "id": "finale",
+   "role": "finale",
+   "lead": 0.5,
+   "tail": 4.5,
+   "text": "Could anyone really do it? No. By then the stack would be narrower than a bacterium. But the math holds. Fifty-one folds would pass the Sun. A hundred and three, and one sheet is wider than the observable universe. That's doubling. Nothing, nothing, nothing... then *everything*."
+  }
+ ],
+ "voice": "kokoro:bf_emma",
+ "style": {
+  "palette": {
+   "BG": "#0A0A0A",
+   "INK": "#F5F5F5",
+   "DIM": "#8A8A8A",
+   "GRID": "#1A1A1A",
+   "AXIS": "#333333",
+   "AMBER": "#FF3B30",
+   "ICE": "#D9D9D9",
+   "ROSE": "#FF3B30",
+   "LIME": "#FFFFFF"
+  },
+  "math_font": "Georgia",
+  "mono_font": "Segoe UI Semibold",
+  "bg_texture": "mottled",
+  "bg_inner": [
+   28,
+   28,
+   28
+  ],
+  "bg_outer": [
+   4,
+   4,
+   4
+  ],
+  "bg_center": [
+   0.53,
+   0.4
+  ],
+  "bg_spread": 0.86,
+  "dust": true,
+  "camera_drift": 0.0,
+  "bg_grid": [
+   16,
+   16,
+   16
+  ],
+  "transition": "shutter"
+ },
+ "grade": {
+  "bloom": 0.7,
+  "threshold": 0.32,
+  "vignette": 0.7,
+  "grain": 3,
+  "eq": "eq=saturation=1.12"
+ },
+ "captions": {
+  "font": "Franklin Gothic Medium",
+  "size": 56,
+  "pop": 118,
+  "rise": 10,
+  "highlight": "#FF3B30",
+  "color": "#F5F5F5",
+  "outline": "#0A0A0A"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/framd.ttf"
+ ],
+ "music": "../../music/Tiny Shell - Blue Deer, Nyles Lannon.mp3"
+}

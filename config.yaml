@@ -1,0 +1,55 @@
+# Configuration for the automated YouTube Shorts pipeline.
+# Edit these values to change the channel's niche, look, and voice
+# without touching any pipeline code.
+
+niche:
+  topic: "Fascinating AI facts and concepts explained simply for non-technical people"
+  vibe: "wow, I finally get it"
+  audience: "curious general public, zero tech background"
+  tone: "friendly, slightly playful, confident"
+  style_rules:
+    - "never use jargon"
+    - "always explain with everyday analogies (kitchen, traffic, school, phones)"
+
+visual_style:
+  description: >
+    Futuristic but friendly: deep navy/black backgrounds, glowing cyan/purple
+    accents, clean minimal shapes, subtle tech textures, cinematic lighting.
+    No scary robot clichés.
+  aspect_ratio: "9:16"
+  resolution: [1080, 1920]
+  palette:                 # concrete brand colors used by the animation templates
+    background: "#0A0F28"
+    primary: "#00E5FF"     # glowing cyan
+    secondary: "#7B2FFF"   # glowing purple
+    text: "#FFFFFF"
+    dim: "#5A6B8C"
+
+captions:
+  description: "Bold white text with a cyan highlight on the active word."
+  base_color: "#FFFFFF"
+  highlight_color: "#00E5FF"
+  font_weight: "bold"
+
+voice:
+  provider: "kokoro"       # "kokoro" = free/local (works in dry-run too); "edge"/"fal" also available
+  voice_id: "af_heart"     # kokoro voice; per-video style picks af_bella/af_nicole
+  tone: "warm, energetic"
+  speaking_rate: 1.05      # near-natural; 1.15+ sounds rushed, under 1.0 drags
+  language: "en-us"
+
+model:
+  provider: "fal"          # e.g. fal, openai, anthropic
+  script_model: "default"  # model id used for script generation
+  image_model: "default"   # model id used for visual generation
+
+video:
+  aspect_ratio: "9:16"
+  resolution: [1080, 1920]
+  duration_seconds: [45, 55]      # total short length, min/max
+  scene_duration_seconds: [2, 6]  # per-scene length, min/max
+
+pipeline:
+  mode: "dry-run"          # "dry-run" (no API keys required) or "live"
+  output_dir: "output"
+  music_dir: "assets/music"

@@ -1,0 +1,96 @@
+{
+ "identity": {
+  "palette": "felt",
+  "texture": "mottled",
+  "fonts": "Palatino Linotype / Bahnschrift",
+  "captions": "gothic_wide",
+  "transition": "iris",
+  "camera": "scale_journey",
+  "hits": "ring",
+  "structure": "classic",
+  "opening": 3,
+  "ending": 2,
+  "grade": 4,
+  "story": "race",
+  "narration": "curious_friend",
+  "voice": "kokoro:am_michael",
+  "music": "Positive Music - The Universe.mp3"
+ },
+ "brief": {
+  "camera": "One continuous zoom through scale (micro to cosmic or back); the zoom IS the explanation.",
+  "hits": "hit(sparks=False, flash=False): crisp shockwave rings only, plus punch.",
+  "transitions": "Default transition: iris (2-4 per video).",
+  "structure": "Classic solver: pre-drop → drop → suspense → reveal → finale. Used steady instead: a 5.5-min, two-act video has no single drop; parts change on the 4 hit words.",
+  "opening": "An extreme close-up of a detail that pulls out to reveal what it is.",
+  "ending": "Callback: the opening object returns, transformed by what we learned.",
+  "story": "Story shape: race. Narration style: curious_friend. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "voice": "User chose am_michael after the af_heart draft felt too slow (2026-12-09), overriding the alternation rule."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#0A2219",
+    "INK": "#F4EBDD",
+    "DIM": "#86A898",
+    "GRID": "#123528",
+    "AXIS": "#2E5A47",
+    "AMBER": "#E9C46A",
+    "ICE": "#8FD3C1",
+    "ROSE": "#D9534F",
+    "LIME": "#A7D676"
+   },
+   "math_font": "Palatino Linotype",
+   "mono_font": "Bahnschrift",
+   "bg_texture": "mottled",
+   "bg_inner": [
+    24,
+    78,
+    57
+   ],
+   "bg_outer": [
+    4,
+    20,
+    14
+   ],
+   "bg_center": [
+    0.52,
+    0.4
+   ],
+   "bg_spread": 0.89,
+   "dust": true,
+   "camera_drift": 0.4,
+   "bg_grid": [
+    8,
+    19,
+    15
+   ],
+   "transition": "iris"
+  },
+  "grade": {
+   "bloom": 0.15,
+   "threshold": 0.7,
+   "vignette": 0.25,
+   "grain": 8,
+   "eq": "eq=saturation=0.9"
+  },
+  "captions": {
+   "font": "Century Gothic",
+   "bold": -1,
+   "size": 44,
+   "upper": true,
+   "spacing": 2.5,
+   "pop": 110,
+   "highlight": "#E9C46A",
+   "color": "#F4EBDD",
+   "outline": "#0A2219"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/GOTHICB.TTF",
+   "C:/Windows/Fonts/GOTHIC.TTF"
+  ],
+  "music": "../../music/Positive Music - The Universe.mp3"
+ }
+}
