@@ -1,0 +1,133 @@
+[
+ {
+  "name": "A",
+  "concept": "the Earth cut in half, one tunnel straight through the centre, a capsule falling",
+  "comp": "thumb-gravity-tunnel",
+  "props": {
+   "tunnels": [
+    [
+     90,
+     270
+    ]
+   ],
+   "phase": 0.3,
+   "look": [
+    -1.5,
+    0,
+    0
+   ],
+   "key": [
+    5,
+    5,
+    5
+   ],
+   "keyI": 2.8,
+   "env": 0.6,
+   "panels": [
+    [
+     "#9FD8FF",
+     [
+      0,
+      8,
+      4
+     ]
+    ]
+   ],
+   "rot": [
+    0.3,
+    -1.0,
+    0.12
+   ],
+   "rim": [
+    -3,
+    3,
+    5
+   ],
+   "rimI": 1.2
+  },
+  "backdrop": [
+   "#7CC8FF",
+   "#E3F4FF",
+   [
+    0.68,
+    0.4,
+    0.5
+   ]
+  ],
+  "text": "JUMP|*IN?*",
+  "box": [
+   0.03,
+   0.12,
+   0.36,
+   0.6
+  ],
+  "accent": "#FF7A1A",
+  "crop": [
+   0.5,
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "name": "B",
+  "concept": "short and long tunnels through the Earth, a capsule in each, all at the same point of the trip",
+  "comp": "thumb-gravity-tunnel",
+  "props": {
+   "tunnels": [
+    [
+     90,
+     270
+    ],
+    [
+     150,
+     30
+    ],
+    [
+     200,
+     320
+    ],
+    [
+     115,
+     175
+    ]
+   ],
+   "phase": 0.62,
+   "look": [
+    1.4,
+    0,
+    0
+   ],
+   "rot": [
+    0.25,
+    0.95,
+    -0.1
+   ],
+   "key": [
+    -5,
+    5,
+    5
+   ],
+   "keyI": 2.8,
+   "env": 0.5,
+   "glow": 0.75
+  },
+  "backdrop": [
+   "#1B1F4B",
+   "#070918",
+   [
+    0.3,
+    0.45,
+    0.45
+   ]
+  ],
+  "stars": true,
+  "text": "ANY TUNNEL.|SAME *TIME*",
+  "box": [
+   0.55,
+   0.06,
+   0.97,
+   0.42
+  ],
+  "accent": "#B6FF4A"
+ }
+]

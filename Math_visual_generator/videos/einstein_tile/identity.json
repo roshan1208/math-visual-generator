@@ -1,0 +1,102 @@
+{
+ "identity": {
+  "palette": "paper",
+  "texture": "paper",
+  "fonts": "Baskerville Old Face / Tahoma",
+  "captions": "rockwell_caps",
+  "transition": "wipe_up",
+  "camera": "breathing",
+  "hits": "ring",
+  "structure": "steady",
+  "opening": 4,
+  "ending": 2,
+  "grade": 4,
+  "story": "myth_buster",
+  "narration": "awe",
+  "voice": "kokoro:am_michael",
+  "music": "Anno Domini Beats - Dark Tranquility.mp3",
+  "trailer": "poster"
+ },
+ "brief": {
+  "camera": "Slow handheld life: drift 1.0, gentle creeps toward what is named, wide when the layout grows.",
+  "hits": "hit(sparks=False, flash=False): crisp shockwave rings only, plus punch.",
+  "transitions": "Default transition: wipe_up (2-4 per video).",
+  "structure": "steady instead of classic: a 7-min two-act video can't ride one song drop; every long-form video uses steady with song.parts.",
+  "opening": "A counter racing upward from frame 0, stopping on the shocking number.",
+  "ending": "Callback: the opening tile returns, transformed: the finale glides back to the single glazed hat, then rises until it is seen inside its cluster, its super-cluster, and so on. (Changed from 0, seamless loop: TOO CLOSE to time_dilation and point_nine; 1 then clashed with infinite_hotel/gravity_tunnel.)",
+  "story": "Story shape: myth_buster. Narration style: awe. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "Light background: shadows read well, glow is weak, so use lit() sparingly and dark text.",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "music": "Swapped from the assigned ragtime (Gaiety in the Golden Age, a bad fit for an 'awe' story; lagrange_points rejected it too) to Dark Tranquility: never used on the channel, calm, with a clear breakdown (84.75 s) and return (96.75 s).",
+  "captions": "rockwell_caps instead of segoe (segoe was TOO CLOSE to time_dilation); a slab serif from the print shop suits Smith's trade."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#EDE6D8",
+    "INK": "#1E1B16",
+    "DIM": "#7A7163",
+    "GRID": "#DCD3C2",
+    "AXIS": "#B9AE99",
+    "AMBER": "#C2410C",
+    "ICE": "#0F766E",
+    "ROSE": "#B91C1C",
+    "LIME": "#4D7C0F"
+   },
+   "math_font": "Baskerville Old Face",
+   "mono_font": "Tahoma",
+   "bg_texture": "paper",
+   "bg_inner": [
+    246,
+    240,
+    228
+   ],
+   "bg_outer": [
+    212,
+    202,
+    184
+   ],
+   "bg_center": [
+    0.53,
+    0.47
+   ],
+   "bg_spread": 0.87,
+   "dust": false,
+   "camera_drift": 1.0,
+   "bg_grid": [
+    -4,
+    -4,
+    -4
+   ],
+   "transition": "wipe_up"
+  },
+  "grade": {
+   "bloom": 0.15,
+   "threshold": 0.7,
+   "vignette": 0.25,
+   "grain": 8,
+   "eq": "eq=saturation=0.9"
+  },
+  "captions": {
+   "highlight": "#C2410C",
+   "color": "#FFFFFF",
+   "outline": "#111111",
+   "num_color": "#0F766E",
+   "font": "Rockwell",
+   "bold": -1,
+   "size": 50,
+   "upper": true,
+   "spacing": 1.0,
+   "pop": 114
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/ROCKB.TTF",
+   "C:/Windows/Fonts/ROCK.TTF"
+  ],
+  "music": "../../music/Anno Domini Beats - Dark Tranquility.mp3",
+  "trailer": {
+   "layout": "poster"
+  }
+ }
+}

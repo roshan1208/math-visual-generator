@@ -191,5 +191,11 @@
     "fade": 1.0
    }
   ]
+ },
+ "trailer": {
+  "layout": "under",
+  "start": 0,
+  "end": 26.6,
+  "title": "Two pendulums, a *billionth* of a degree apart"
  }
 }

@@ -1,0 +1,89 @@
+[
+ {
+  "name": "A",
+  "concept": "the gravity landscape as a surface: a ball parked on the hilltop, rocks parked there too",
+  "comp": "thumb-lagrange-points",
+  "props": {
+   "view": "A",
+   "key": [
+    -4,
+    7,
+    5
+   ],
+   "keyI": 2.6,
+   "env": 0.7,
+   "panels": [
+    [
+     "#FFB38A",
+     [
+      0,
+      8,
+      4
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#FF7E5F",
+   "#FEB47B",
+   [
+    0.6,
+    0.2,
+    0.5
+   ]
+  ],
+  "text": "PARKED ON A|*HILLTOP*",
+  "box": [
+   0.03,
+   0.04,
+   0.44,
+   0.36
+  ],
+  "accent": "#FFF27A"
+ },
+ {
+  "name": "B",
+  "concept": "a gold hexagon-mirror space telescope parked out in space",
+  "comp": "thumb-lagrange-points",
+  "props": {
+   "view": "B",
+   "key": [
+    -6,
+    4,
+    6
+   ],
+   "keyI": 3.2,
+   "env": 0.6,
+   "rimI": 2,
+   "rimC": "#9FC5FF",
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      -8,
+      3,
+      6
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#050713",
+   "#0B1028",
+   [
+    0.75,
+    0.7,
+    0.25
+   ]
+  ],
+  "stars": true,
+  "text": "WHY|*HERE?*",
+  "box": [
+   0.03,
+   0.08,
+   0.34,
+   0.5
+  ],
+  "accent": "#FFC94A"
+ }
+]

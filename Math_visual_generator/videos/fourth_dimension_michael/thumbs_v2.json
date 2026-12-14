@@ -1,0 +1,94 @@
+[
+ {
+  "name": "A",
+  "concept": "the familiar 4D-cube picture as a gold wire sculpture: it is only the shadow",
+  "comp": "thumb-fourth-dimension",
+  "props": {
+   "view": "A",
+   "look": [
+    -1.3,
+    0.95,
+    0
+   ],
+   "key": [
+    -2,
+    7,
+    5
+   ],
+   "env": 0.9,
+   "exposure": 1.05,
+   "panels": [
+    [
+     "#FF9A80",
+     [
+      0,
+      8,
+      5
+     ]
+    ],
+    [
+     "#FFFFFF",
+     [
+      -8,
+      4,
+      2
+     ]
+    ]
+   ],
+   "shadow": 0.25
+  },
+  "backdrop": [
+   "#FF7F6B",
+   "#FFC6A6",
+   [
+    0.65,
+    0.4,
+    0.5
+   ]
+  ],
+  "text": "NOT A|*4D CUBE*",
+  "box": [
+   0.03,
+   0.08,
+   0.44,
+   0.48
+  ],
+  "accent": "#FFE45C"
+ },
+ {
+  "name": "B",
+  "concept": "the video's analogy: a wire cube under a bulb, its shadow on paper a square inside a square",
+  "comp": "thumb-fourth-dimension",
+  "props": {
+   "view": "B",
+   "keyI": 0.3,
+   "env": 0.2,
+   "hemi": 0.08,
+   "exposure": 1.0,
+   "orbit": [
+    8.6,
+    75,
+    22,
+    30
+   ],
+   "look": [
+    0,
+    1.75,
+    0
+   ],
+   "spotI": 110
+  },
+  "backdrop": [
+   "#5E6B7A",
+   "#3A4450"
+  ],
+  "text": "ONLY A|*SHADOW*",
+  "box": [
+   0.55,
+   0.06,
+   0.97,
+   0.42
+  ],
+  "accent": "#FFD23F"
+ }
+]

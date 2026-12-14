@@ -1,0 +1,96 @@
+[
+ {
+  "name": "A",
+  "concept": "a steel ruler with one centimetre glowing, floating against the night sky",
+  "comp": "thumb-line-universe",
+  "props": {
+   "view": "A",
+   "key": [
+    -3,
+    6,
+    6
+   ],
+   "keyI": 2.8,
+   "env": 0.9,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      4
+     ]
+    ],
+    [
+     "#9D7BFF",
+     [
+      -8,
+      3,
+      3
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#0B0626",
+   "#1D0E4A",
+   [
+    0.6,
+    0.4,
+    0.4
+   ]
+  ],
+  "stars": true,
+  "nebula": true,
+  "text": "SAME|*SIZE?*",
+  "box": [
+   0.03,
+   0.06,
+   0.36,
+   0.46
+  ],
+  "accent": "#FFC94A"
+ },
+ {
+  "name": "B",
+  "concept": "one unbroken gold wire filling a square (the video's finale)",
+  "comp": "thumb-line-universe",
+  "props": {
+   "view": "B",
+   "key": [
+    -3,
+    7,
+    5
+   ],
+   "keyI": 2.8,
+   "env": 0.8,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      4
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#3A86FF",
+   "#BBD7FF",
+   [
+    0.35,
+    0.4,
+    0.5
+   ]
+  ],
+  "text": "ONE LINE|*FILLS THIS*",
+  "box": [
+   0.58,
+   0.06,
+   0.97,
+   0.42
+  ],
+  "accent": "#FFD23F"
+ }
+]

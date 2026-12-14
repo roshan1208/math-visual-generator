@@ -722,14 +722,20 @@ def _ts(sec: float) -> str:
 
 
 def write_youtube(script: dict, sec_starts: list[float], run_dir: Path):
-    chapters = ["0:00 Intro"] + [f"{_ts(s)} {sec['title']}" for s, sec in zip(sec_starts[1:], script["sections"][1:])]
+    # Authenticity rules (Math_visual_generator/videos/AUTHENTICITY.md): named first chapter, first-person disclosure.
+    first = script["sections"][0].get("title", "") if script.get("sections") else ""
+    first = script["title"] if first.lower() in ("", "intro", "cold open") else first
+    chapters = [f"0:00 {first}"] + [f"{_ts(s)} {sec['title']}" for s, sec in zip(sec_starts[1:], script["sections"][1:])]
     sources = [f"- {s['source']}: {s['url']}" for s in script.get("sources", []) if s.get("url")][:15]
     desc = (f"{script['promise']}\n\nCHAPTERS\n" + "\n".join(chapters) +
             "\n\nSOURCES\n" + "\n".join(sources) +
-            "\n\nDisclosure: narration is AI-generated; research, script and editing are by the channel. "
-            "Stock footage from Pexels.")
+            "\n\nHOW THIS VIDEO WAS MADE\n"
+            "• My part: I choose the topic, check every claim against the sources above, review and approve the script, "
+            "and review every scene before it goes out.\n"
+            "• Visuals: stock footage from Pexels, with the titles and charts made by me. No AI-generated images or video.\n"
+            "• Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.")
     (run_dir / "youtube.json").write_text(json.dumps({
         "title": script["title"], "title_options": script.get("title_options"), "thumbnail": script.get("thumbnail"),
-        "description": desc, "altered_or_synthetic_content": True,
-        "note": "Set the 'altered or synthetic content' toggle to YES in YouTube Studio (AI voice)."},
+        "description": desc, "altered_or_synthetic_content": False,
+        "note": "Set 'Altered or synthetic content' = No (see Math_visual_generator/videos/AUTHENTICITY.md)."},
         indent=1, ensure_ascii=False), encoding="utf-8")

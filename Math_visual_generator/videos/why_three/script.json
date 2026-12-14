@@ -118,41 +118,36 @@
   "voice": "kokoro:am_michael",
   "style": {
     "palette": {
-      "BG": "#0A2219",
-      "INK": "#F4EBDD",
-      "DIM": "#86A898",
-      "GRID": "#123528",
-      "AXIS": "#2E5A47",
-      "AMBER": "#E9C46A",
-      "ICE": "#8FD3C1",
-      "ROSE": "#D9534F",
-      "LIME": "#A7D676"
+      "BG": "#0B0E14",
+      "INK": "#ECE8E1",
+      "DIM": "#7C869A",
+      "GRID": "#1A2230",
+      "AXIS": "#3A4558",
+      "AMBER": "#FFB13B",
+      "ICE": "#7FD8FF",
+      "ROSE": "#FF5D73",
+      "LIME": "#B5E86A"
     },
     "math_font": "Book Antiqua",
     "mono_font": "Lucida Sans",
-    "bg_texture": "grid",
+    "bg_texture": "stars",
     "bg_inner": [
-      24,
-      78,
-      57
+      20,
+      26,
+      42
     ],
     "bg_outer": [
       4,
-      20,
-      14
+      5,
+      10
     ],
     "bg_center": [
-      0.43,
-      0.46
+      0.5,
+      0.45
     ],
-    "bg_spread": 0.83,
-    "dust": false,
+    "bg_spread": 0.85,
+    "dust": true,
     "camera_drift": 0.4,
-    "bg_grid": [
-      8,
-      19,
-      15
-    ],
     "transition": "shutter"
   },
   "grade": {
@@ -167,128 +162,128 @@
     "size": 58,
     "pop": 115,
     "fade_in": 120,
-    "highlight": "#E9C46A",
-    "color": "#F4EBDD",
-    "outline": "#0A2219",
-    "num_color": "#8FD3C1"
+    "highlight": "#FFB13B",
+    "color": "#ECE8E1",
+    "outline": "#0B0E14",
+    "num_color": "#7FD8FF"
   },
   "caption_font_files": [
     "C:/Windows/Fonts/Inkfree.ttf"
   ],
-  "music": "../../music/Vibe Tracks - Universal.mp3",
+  "music": "../../music/Aakash Gandhi - Eyes of Glory.mp3",
   "trailer": {
     "layout": "poster"
   },
   "structure": "steady",
-  "bpm": 128.0,
-  "key_shift": 0,
+  "bpm": 92.0,
+  "key_shift": 2,
   "song": {
     "start_at": 0.0,
     "parts": [
       {
-        "src": 1.871,
+        "src": 2.02,
         "loop": [
-          1.871,
-          37.5
+          2.02,
+          30.716
         ],
         "gain": 0.0
       },
       {
-        "src": 82.5,
+        "src": 30.716,
         "loop": [
-          82.5,
-          112.5
+          30.716,
+          72.455
         ],
         "gain": 0.85
       },
       {
-        "src": 1.871,
+        "src": 93.324,
         "loop": [
-          1.871,
-          37.5
+          82.89,
+          135.064
         ],
-        "gain": 0.4,
+        "gain": 0.5,
         "fade": 1.5
       },
       {
-        "src": 116.25,
+        "src": 51.585,
         "loop": [
-          116.25,
-          163.12
+          30.716,
+          72.455
         ],
         "gain": 0.9
       },
       {
-        "src": 56.25,
+        "src": 75.064,
         "loop": [
-          56.25,
-          67.5
+          75.064,
+          82.89
         ],
         "gain": 0.0,
         "fade": 1.0
       },
       {
-        "src": 56.25,
+        "src": 15.063,
         "loop": [
-          56.25,
-          67.5
+          2.02,
+          30.716
         ],
         "gain": 0.45,
         "fade": 0.5
       },
       {
-        "src": 191.25,
+        "src": 30.716,
         "loop": [
-          191.25,
-          221.25
+          30.716,
+          72.455
         ],
         "gain": 0.9
       },
       {
-        "src": 165.0,
+        "src": 75.064,
         "loop": [
-          165.0,
-          176.25
+          75.064,
+          82.89
         ],
         "gain": 0.0,
         "fade": 0.8
       },
       {
-        "src": 165.0,
+        "src": 2.02,
         "loop": [
-          165.0,
-          176.25
+          2.02,
+          30.716
         ],
         "gain": 0.35,
         "fade": 1.0
       },
       {
-        "src": 82.5,
+        "src": 93.324,
         "loop": [
-          82.5,
-          112.5
+          82.89,
+          135.064
         ],
         "gain": 0.75
       },
       {
-        "src": 191.25,
+        "src": 82.89,
         "loop": [
-          191.25,
-          221.25
+          82.89,
+          135.064
         ],
         "gain": 1.0
       },
       {
-        "src": 1.871,
+        "src": 2.02,
         "loop": [
-          1.871,
-          37.5
+          2.02,
+          30.716
         ],
         "gain": 0.4,
         "fade": 1.0
       },
       {
-        "end_at": 238.12,
+        "end_at": 148.107,
         "gain": 0.8
       }
     ]
@@ -302,6 +297,13 @@
       "props": {
         "mode": "hook"
       }
+    },
+    {
+      "comp": "why_three_spread",
+      "start": "spread:Start",
+      "end": "fight",
+      "fade": 0.5,
+      "props": {}
     },
     {
       "comp": "why_three_orbits",
@@ -327,7 +329,7 @@
     {
       "comp": "why_three_dial",
       "start": "ending:Meanwhile",
-      "end": 446.2,
+      "end": 446.0,
       "fade": 0.5,
       "props": {
         "mode": "finale"

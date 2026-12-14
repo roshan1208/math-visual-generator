@@ -9,7 +9,8 @@ script.json:
     {"comp": "antipodes_globe", "start": "sphere", "end": "sphere:pressure", "fade": 0.5, "props": {...}}
   ]
   start/end: seconds, "section" (its start), "section:word" or "section:word:k" (that word's start).
-  fade: cross-dissolve with the Manim picture at both ends (s). props: passed to the shot as is.
+  fade: cross-dissolve with the Manim picture at both ends (s), or [in, out]; 0 = hard cut (e.g. under a wipe that
+  the shot and the Manim scene both draw). props: passed to the shot as is.
 
 Usage: python core/shot3d.py videos/<name>     (after core/render.py; re-run after every render)
 The 2D render is kept as build/render/silent_2d.mp4; silent.mp4 becomes the spliced video. Shots are cached in
@@ -117,15 +118,18 @@ def main():
         else:
             print(f"shot {i} {s['comp']}: rendering {t1 - t0:.1f}s at {w}x{h}/{fps:g} ...", flush=True)
             render_shot(s["comp"], props, out)
-        clips.append((out, t0, t1, float(s.get("fade", 0.5))))
+        f = s.get("fade", 0.5)
+        clips.append((out, t0, t1, tuple(map(float, f)) if isinstance(f, list) else (float(f), float(f))))
 
     # Remotion frames are full-range BT.601; Manim's are TV-range BT.601: convert, then dissolve each shot in and out.
     cmd, fc, last = [ffmpeg(), "-y", "-v", "error", "-i", str(base)], [], "0:v"
     for k, (clip, t0, t1, fade) in enumerate(clips, start=1):
         cmd += ["-i", str(clip)]
         d = t1 - t0
-        fc.append(f"[{k}:v]scale=in_range=full:out_range=tv,format=yuva420p,"
-                  f"fade=t=in:st=0:d={fade}:alpha=1,fade=t=out:st={max(d - fade, 0):.3f}:d={fade}:alpha=1,"
+        fi, fo = fade
+        fades = (f"fade=t=in:st=0:d={fi}:alpha=1," if fi > 0 else "") + \
+                (f"fade=t=out:st={max(d - fo, 0):.3f}:d={fo}:alpha=1," if fo > 0 else "")
+        fc.append(f"[{k}:v]scale=in_range=full:out_range=tv,format=yuva420p,{fades}"
                   f"setpts=PTS-STARTPTS+{t0:.4f}/TB[s{k}]")
         fc.append(f"[{last}][s{k}]overlay=eof_action=pass:format=yuv420[v{k}]")
         last = f"v{k}"

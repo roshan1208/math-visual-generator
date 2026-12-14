@@ -1,0 +1,4 @@
+[
+ {"name": "A", "t": 25.0, "light": false, "scrim": false, "text": "FOUND BY|A *HOBBYIST*", "box": [0.05, 0.04, 0.60, 0.40]},
+ {"name": "B", "t": 310.0, "light": false, "scrim": false, "text": "60 YEARS|*UNSOLVED*", "box": [0.05, 0.04, 0.58, 0.40]}
+]

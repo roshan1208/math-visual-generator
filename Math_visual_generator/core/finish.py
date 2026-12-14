@@ -89,7 +89,7 @@ def polish_voice(voice: np.ndarray) -> np.ndarray:
     return (dry + wet).astype(np.float32)
 
 
-def balance(voice: np.ndarray, music: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+def balance(voice: np.ndarray, music: np.ndarray, duck_db: float = -15.0) -> tuple[np.ndarray, np.ndarray]:
     """Voice to a fixed speech level; music rides ~15 dB under it while she
     speaks and comes back up in the gaps (the drop, the suspense pause)."""
     hop = 480
@@ -105,7 +105,7 @@ def balance(voice: np.ndarray, music: np.ndarray) -> tuple[np.ndarray, np.ndarra
     for i in range(1, len(act)):
         k = 0.17 if act[i] > sm[i - 1] else 0.022
         sm[i] = sm[i - 1] + k * (act[i] - sm[i - 1])
-    gain_db = -15.0 * np.clip(sm * 1.4, 0, 1)
+    gain_db = duck_db * np.clip(sm * 1.4, 0, 1)  # script.json "mix": {"duck_db": ...} per video
     gain = np.repeat(10 ** (gain_db / 20), hop)
     gain = np.pad(gain, (0, n - len(gain)), mode="edge")
     music_rms = np.sqrt((music ** 2).mean())
@@ -187,6 +187,20 @@ def chime(note="D6"):
     return norm(out) * env(n, 0.003, 10) * 0.17
 
 
+def glass_slice(note="G5", dur=0.85):
+    """A beam slicing glass: a bright, airy swish across dur, then a clear glassy ring on the note (screen_yellow)."""
+    n = int((dur + 1.3) * SR)
+    t = np.arange(n) / SR
+    raw = np.random.default_rng(31).standard_normal(n)
+    air = raw - lowpass(raw, 5)  # high-passed hiss
+    p = np.clip(t / dur, 0, 1)
+    swish = air * np.where(t < dur, np.sin(np.pi * p) ** 2, 0.0)
+    f = NOTE_HZ[note]
+    t1 = np.clip(t - dur * 0.35, 0, None)
+    ring = sum(np.sin(2 * np.pi * f * m * t1) * np.exp(-t1 * (2.2 + 2.0 * m)) / m for m in (1, 2.76, 5.4)) * (t >= dur * 0.35)
+    return norm(0.22 * norm(swish) + norm(ring)) * 0.13
+
+
 def flick(seed=0, gain=1.0):
     """One card snapping: a 20 ms band-limited noise tick."""
     n = int(0.05 * SR)
@@ -226,6 +240,7 @@ def build_sfx(events: list[dict], end: float) -> np.ndarray:
         clip = {
             "tick": lambda: tick(ev.get("note", "G5"), ev.get("soft", False)),
             "click": click, "pop": pop, "whoosh": whoosh,
+            "slice": lambda: glass_slice(ev.get("note", "G5"), ev.get("dur", 0.85)),
             "riser": lambda: riser(max(0.3, ev.get("dur", 2.0))),
             "impact": lambda: impact(ev.get("big", False)),
             "chime": lambda: chime(ev.get("note", "D6")),
@@ -265,7 +280,7 @@ def main():
             shutil.copy(ff, fonts / Path(ff).name)
     music = edit_music(cfg)
     voice, _ = sf.read(BUILD / "narration.wav", dtype="float32")
-    voice, music = balance(polish_voice(voice), music)
+    voice, music = balance(polish_voice(voice), music, script.get("mix", {}).get("duck_db", -15.0))
     if cfg.get("music_levels"):  # music only where the story wants it: ramp between per-part levels
         t = np.arange(len(music)) / SR
         g = np.full(len(music), cfg["music_levels"][0][1], np.float32)
@@ -289,7 +304,10 @@ def main():
         "[1:a]aformat=channel_layouts=stereo[md];"
         "[2:a]aformat=channel_layouts=stereo[v];"
         "[3:a]volume=1.0[s];"
-        "[md][v][s]amix=inputs=3:normalize=0,alimiter=limit=0.95,loudnorm=I=-14:TP=-1.5:LRA=11[a];"
+        # Single-pass loudnorm can overshoot its TP target (fourier_draw peaked at +0.6 dBFS, lagrange_points
+        # at +0.1), so a plain limiter after it holds the peak under -1.5 dBFS before the AAC encode.
+        "[md][v][s]amix=inputs=3:normalize=0,alimiter=limit=0.95,loudnorm=I=-14:TP=-1.5:LRA=11,"
+        "alimiter=limit=0.84:level=0[a];"
         # Grade: bloom from highlights only, gentle vignette, fine moving grain.
         "[0:v]format=gbrp,split[base][hi];"  # blend in RGB: YUV screen-blend shifts hue
         f"[hi]curves=all='0/0 {gr['threshold']}/0 1/1',scale={w // 4}:{h // 4},gblur=sigma=7,scale={w}:{h}[glow];"

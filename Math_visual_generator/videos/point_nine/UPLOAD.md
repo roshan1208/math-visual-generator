@@ -1,10 +1,17 @@
 # YouTube upload: point_nine
 
+> **Quick upload (thumbnail overhaul 2026-12-13).** Use these when you upload.
+> - **Title:** 0.999… Isn't Almost 1. It IS 1.
+> - **Thumbnail to upload first:** `thumbnail_v2_A.jpg` ("A HAIR SHORT?": steel jaws on the line from 0 to 1, the readout all nines)
+> - **Add in Test & compare:** `thumbnail_v2_B.jpg` ("WHERE'S THE GAP?": 0.999… printed on a ribbon that curls away forever)
+> - Title kept: it is the fight the video settles. Both thumbnails voice the doubt the title contradicts.
+> - Old `thumbnail_A/B.jpg` are kept but superseded. The files are in this folder. Leave the test running 1–2 weeks.
+
 - **File:** `point_nine.mp4` (6:30, 1920×1080 landscape: a regular video, not a Short)
 - **Playlist:** Infinity & Beyond (after infinite_jar)
 
 ## Title (pick one)
-1. **0.999… Isn't Almost 1. It IS 1. Three Tests.** ← recommended
+1. **0.999… Isn't Almost 1. It IS 1.** ← recommended (CTR review 2026-12-10: "Three Tests." added length, not pull)
 2. The Number That's Exactly 1 But Doesn't Look It
 3. Why Some Numbers Have Two Names (0.999… = 1)
 
@@ -41,7 +48,12 @@ The math in this video
 • 0.4999… = 0.5 and 0.24999… = 0.25: every decimal that stops has a twin ending in endless nines.
 • In halves (binary), 1/2 + 1/4 + 1/8 + … = 0.111… = 1. In thirds, 1/3 = 0.1, and also 0.0222… .
 
-Every number is checked before it's animated. Narrated with a synthetic voice.
+HOW THIS VIDEO WAS MADE
+• My part: I choose the topic, check the facts against the sources above, review and approve the script, and review every scene before it goes out.
+• Visuals: every animation is made by me for this video. No AI-generated images or video.
+• Maths: every number on screen is calculated and double-checked before it's animated.
+• Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.
+
 Music: Vibe Tracks – Invisible
 
 #math #infinity #numbers
@@ -53,14 +65,14 @@ Music: Vibe Tracks – Invisible
 ## Thumbnail (A/B test)
 - **`thumbnail_A.jpg`**: "A HAIR SHORT?" (frame at 0:09: the rose gap the marker never closes, under 0.99999999…)
 - **`thumbnail_B.jpg`**: "GAP = 0" (frame at 2:10: the jaws with an atom between them at ten nines)
-- Upload A as the thumbnail, then click **Test & compare** and add B. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/point_nine`.
+- **Start with A** (CTR review 2026-12-10: challenges the title; B repeats it), then click **Test & compare** and add B. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/point_nine`.
 
 ## Vertical trailer (a YouTube Short)
 - **`point_nine_vertical.mp4`**: the hook (0:00–0:30): the nines chase 1, "a hair short?", "It is one. Exactly.", and the doubt.
 - Upload it as a Short and set its **Related video** to the full video.
 
 ## Pinned comment
-`Before the jaws closed at 2:24, did you still believe the gap was there? Which test convinced you? 👇`
+`Which test finally convinced you: the thirds, the gap no jaw can measure, or the two names? Or are you still holding out?`
 
 ## Settings
 Category **Education** · Audience **No, not made for kids** · Language English · Altered/synthetic content: **No**

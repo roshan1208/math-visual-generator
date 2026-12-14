@@ -1,0 +1,299 @@
+{
+ "title": "One Tile That Never Repeats",
+ "scene_class": "EinsteinTile",
+ "output": "einstein_tile.mp4",
+ "rate": "-2%",
+ "caption_italic": [],
+ "structure": "steady",
+ "mix": {
+  "duck_db": -21.0
+ },
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 1.2,
+   "lead": 0.0,
+   "text": "This is one tile. [0.4] And here are thousands of copies of it, fitted together with no gaps. [0.4] Look for the place where the pattern starts over. [0.5] Can you see one? [0.8] You won't. [0.3] However far this floor runs, it never repeats. [0.4] For about sixty years, mathematicians wondered if a shape like this could exist. [0.3] Then, in 2022, one was found. [0.3] Not by a professor, [0.3] but by a retired print technician, playing with shapes for fun."
+  },
+  {
+   "id": "twist",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "Notice the darker tiles? [0.3] About one in eight. [0.3] Hold on to that. [0.3] It's the twist at the end of this story."
+  },
+  {
+   "id": "myth",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "Every tiled floor you've ever walked on works the other way. [0.3] Squares. Hexagons. Bricks. [0.4] Trace one patch, slide the tracing along, and at some point it lands exactly on the floor again. [0.4] That's what repeating means. [0.3] The whole floor lines up with itself."
+  },
+  {
+   "id": "messy",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "Now, you can lay almost any tile messily. [0.3] Shift each row of bricks by a random amount, and that wall won't repeat either. [0.4] But that was your choice. [0.3] The same bricks can always go down the neat way. [0.5] The real question is harder. [0.3] Is there a shape that leaves you no choice? [0.3] One where every way of covering the floor never repeats?"
+  },
+  {
+   "id": "problem",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "It sounds impossible. [0.3] One shape can only meet its neighbours in a handful of ways. [0.3] Lay enough of them, and surely some arrangement comes round again. [0.3] Once it does, you just copy it forever. [1.2] Mathematicians thought so too.",
+   "hit": "impossible"
+  },
+  {
+   "id": "wang",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "In 1961, a logician played this game with square tiles, edges painted in colours that must match. [0.4] His guess: any set of these tiles that can cover a floor can cover it in a repeating way. [0.5] Five years later, his own student proved him wrong. [0.3] With a catch. [0.4] The floor that never repeats needed twenty thousand, four hundred and twenty-six different tiles.",
+   "hit": "wrong"
+  },
+  {
+   "id": "shrink",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "Then the pile began to shrink. [0.3] Six tiles, by 1971. [0.4] Then in the 1970s, the physicist Roger Penrose got it down to two: [0.3] a kite and a dart. [0.4] And in 1982, a scientist found that same kind of order inside a metal: [0.3] atoms in perfect order, that never repeats. [0.3] Quasicrystals, which won the 2011 Nobel Prize in Chemistry."
+  },
+  {
+   "id": "einstein",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "So, could one shape do it alone? [0.4] Mathematicians called that dream tile an einstein. [0.3] Not after the physicist. [0.3] In German, \"ein Stein\" means \"one stone\". [0.4] For decades, two plain shapes was the best anyone had."
+  },
+  {
+   "id": "smith",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "Then, in November 2022, David Smith, from Yorkshire in England, was doing what he did in his spare time: [0.3] trying shapes in a puzzle program, and cutting them out of card. [0.4] One shape, made of eight little kites, looked a bit like a hat. [0.4] He laid copy after copy, [0.3] and couldn't find a pattern that repeats. [0.3] But he couldn't get it stuck, either."
+  },
+  {
+   "id": "kaplan",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "So he emailed a computer scientist in Canada, Craig Kaplan. [0.3] Kaplan's software wrapped the hat in sixteen rings of copies, without a gap. [0.4] But is software that never gets stuck a proof? [0.4] No. [0.3] A floor could still start repeating a mile further on. [0.4] Two more mathematicians joined them, [0.3] and on the twentieth of March, 2023, the four posted their proof online."
+  },
+  {
+   "id": "clusters",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "Here's the heart of it, [0.3] and you can see it in the floor itself. [0.4] Colour the hats by how they sit together, and they fall into four little groups: [0.3] clusters of four, two kinds of pairs, and loners."
+  },
+  {
+   "id": "supers",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "Now step back. [0.4] Those clusters fit together into bigger clusters, [0.3] in the very same four shapes. [0.4] Step back again. [0.3] Same four shapes, bigger still, [0.3] each time about two and a half times wider. [0.4] And it never ends.",
+   "hit": "bigger"
+  },
+  {
+   "id": "proof",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "That's what stops the floor from repeating. [0.3] Suppose it did, say every ten metres. [0.4] Slide the floor ten metres, and every tile lands on a copy of itself. [0.3] So does every cluster, at every size. [0.4] But a few levels up, the clusters are wider than ten metres. [0.4] One would land on its own copy, just ten metres away, [0.3] overlapping it. [0.4] Tiles can't overlap.",
+   "hit": "overlapping"
+  },
+  {
+   "id": "payoff",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "So no slide ever works. [0.3] Not ten metres, not a mile. [0.4] Small patches do turn up again and again, [0.3] but the whole floor never lines up with itself. [0.4] And the team proved that every hat floor is built this way. [0.3] Clusters inside clusters, forever."
+  },
+  {
+   "id": "flipped",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "Now, those darker tiles I asked you to watch. [0.4] They're hats too, [0.3] just flipped over. [0.3] Mirror images. [0.4] Every hat floor needs some. [0.3] For each flipped one, there are about six point eight five ordinary ones: [0.3] the golden ratio, to the fourth power."
+  },
+  {
+   "id": "glove",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "On card, that's fine. [0.3] Flip a cut-out, and it still looks like a hat. [0.4] But think of a left glove and a right glove. [0.3] Same shape? [0.4] Make this floor in glazed ceramic, and you'd need two moulds: [0.3] one for the hat, and one for its mirror image. [0.6] So is there a shape that never needs its mirror?"
+  },
+  {
+   "id": "family",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "The way in was the hat's edges. [0.3] They come in two lengths. [0.4] Change those lengths, and the hat slides into a whole family of shapes. [0.3] Smith had already found another one in December: [0.3] the turtle. [0.4] Almost every shape in this family never repeats. [0.4] But right in the middle, where every edge is the same length, [0.3] sits a strange one."
+  },
+  {
+   "id": "tile11",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "Allow it mirror copies, and it tiles a boring, repeating floor. [0.4] Ban the mirror copies, [0.3] and the only floors left are ones that never repeat. [0.4] Days after the hat went online, Smith wrote to the team about this very shape."
+  },
+  {
+   "id": "spectre",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "The last step was to make the ban automatic. [0.3] Bend every straight edge into a curve, [0.3] so a mirror copy no longer fits against the others. [0.4] On the twenty-eighth of May, 2023, they posted it: [0.4] the spectre. [0.6] One shape. [0.3] No mirror images. [0.3] And a floor that never repeats.",
+   "hit": "spectre"
+  },
+  {
+   "id": "ending",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "So here's the floor again. [0.4] One shape. [0.3] Clusters inside clusters, all the way out. [0.4] About sixty years of searching, [0.3] and the shape was found by a man who liked cutting them out of card. [0.6] Slide this floor as far as you like. [0.3] It will never land on itself.",
+   "hit": "floor"
+  }
+ ],
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#EDE6D8",
+   "INK": "#1E1B16",
+   "DIM": "#7A7163",
+   "GRID": "#DCD3C2",
+   "AXIS": "#B9AE99",
+   "AMBER": "#C2410C",
+   "ICE": "#0F766E",
+   "ROSE": "#B91C1C",
+   "LIME": "#4D7C0F"
+  },
+  "math_font": "Baskerville Old Face",
+  "mono_font": "Tahoma",
+  "bg_texture": "paper",
+  "bg_inner": [
+   246,
+   240,
+   228
+  ],
+  "bg_outer": [
+   212,
+   202,
+   184
+  ],
+  "bg_center": [
+   0.53,
+   0.47
+  ],
+  "bg_spread": 0.87,
+  "dust": false,
+  "camera_drift": 1.0,
+  "bg_grid": [
+   -4,
+   -4,
+   -4
+  ],
+  "transition": "wipe_up"
+ },
+ "grade": {
+  "bloom": 0.15,
+  "threshold": 0.7,
+  "vignette": 0.25,
+  "grain": 8,
+  "eq": "eq=saturation=0.9"
+ },
+ "captions": {
+  "font": "Rockwell",
+  "size": 50,
+  "pop": 114,
+  "highlight": "#C2410C",
+  "color": "#FFFFFF",
+  "outline": "#111111",
+  "num_color": "#0F766E",
+  "fade_in": 160,
+  "rise": 12,
+  "shadow": 2.2,
+  "bold": -1,
+  "upper": true,
+  "spacing": 1.0
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/ROCKB.TTF",
+  "C:/Windows/Fonts/ROCK.TTF"
+ ],
+ "music": "../../music/Anno Domini Beats - Dark Tranquility.mp3",
+ "trailer": {
+  "layout": "poster"
+ },
+ "bpm": 80.0,
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 0.75,
+    "loop": [
+     6.75,
+     84.75
+    ],
+    "gain": 0.42
+   },
+   {
+    "src": 84.75,
+    "loop": [
+     84.75,
+     96.75
+    ],
+    "gain": 0.0,
+    "fade": 0.8
+   },
+   {
+    "src": 6.75,
+    "loop": [
+     6.75,
+     84.75
+    ],
+    "gain": 0.72
+   },
+   {
+    "src": 84.75,
+    "loop": [
+     84.75,
+     96.75
+    ],
+    "gain": 0.3,
+    "fade": 1.5
+   },
+   {
+    "src": 96.75,
+    "loop": [
+     96.75,
+     129.75
+    ],
+    "gain": 0.6
+   },
+   {
+    "src": 132.75,
+    "loop": [
+     132.75,
+     159.75
+    ],
+    "gain": 0.75
+   },
+   {
+    "end_at": 183.0,
+    "gain": 0.6
+   }
+  ]
+ },
+ "shots3d": [
+  {
+   "comp": "einstein_tile_hook",
+   "start": 0.0,
+   "end": "myth",
+   "fade": 0.5,
+   "props": {}
+  },
+  {
+   "comp": "einstein_tile_flip",
+   "start": "flipped",
+   "end": "glove",
+   "fade": 0.5,
+   "props": {}
+  },
+  {
+   "comp": "einstein_tile_spectre",
+   "start": "spectre:twenty-eighth",
+   "end": "ending",
+   "fade": 0.5,
+   "props": {}
+  },
+  {
+   "comp": "einstein_tile_finale",
+   "start": "ending",
+   "end": 423.0,
+   "fade": 0.5,
+   "props": {}
+  }
+ ]
+}

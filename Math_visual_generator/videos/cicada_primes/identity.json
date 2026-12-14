@@ -1,0 +1,100 @@
+{
+ "identity": {
+  "palette": "mono_red",
+  "texture": "grid",
+  "fonts": "Book Antiqua / Lucida Sans Unicode",
+  "captions": "verdana_box_caps",
+  "transition": "none",
+  "camera": "scale_journey",
+  "hits": "sparks",
+  "structure": "classic",
+  "opening": 0,
+  "ending": 3,
+  "grade": 4,
+  "story": "race",
+  "narration": "storyteller",
+  "voice": "kokoro:am_michael",
+  "music": "French Fuse - Rain Fuse.mp3",
+  "trailer": "stack"
+ },
+ "brief": {
+  "camera": "One continuous zoom through scale (micro to cosmic or back); the zoom IS the explanation.",
+  "hits": "hit(): flash + ring + sparks + punch on the drop/hit words.",
+  "transitions": "Hard cuts only, motivated by motion (match cuts).",
+  "structure": "Classic solver: pre-drop → drop → suspense → reveal → finale.",
+  "opening": "Payoff-first cold open: show the impossible end image for 2 s, then snap back to the start.",
+  "ending": "Freeze on the payoff number/image with a one-line title card that fades to the background.",
+  "story": "Story shape: race. Narration style: storyteller. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "fonts": "Lucida Console swapped for Lucida Sans Unicode: Pango on this machine cannot load Lucida Console (silent fallback to Sans)."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#0A0A0A",
+    "INK": "#F5F5F5",
+    "DIM": "#8A8A8A",
+    "GRID": "#1A1A1A",
+    "AXIS": "#333333",
+    "AMBER": "#FF3B30",
+    "ICE": "#D9D9D9",
+    "ROSE": "#FF3B30",
+    "LIME": "#FFFFFF"
+   },
+   "math_font": "Book Antiqua",
+   "mono_font": "Lucida Sans Unicode",
+   "bg_texture": "grid",
+   "bg_inner": [
+    28,
+    28,
+    28
+   ],
+   "bg_outer": [
+    4,
+    4,
+    4
+   ],
+   "bg_center": [
+    0.54,
+    0.46
+   ],
+   "bg_spread": 0.85,
+   "dust": false,
+   "camera_drift": 0.4,
+   "bg_grid": [
+    16,
+    16,
+    16
+   ]
+  },
+  "grade": {
+   "bloom": 0.15,
+   "threshold": 0.7,
+   "vignette": 0.25,
+   "grain": 8,
+   "eq": "eq=saturation=0.9"
+  },
+  "captions": {
+   "font": "Verdana",
+   "bold": -1,
+   "size": 40,
+   "upper": true,
+   "box": true,
+   "pop": 106,
+   "outline_w": 7,
+   "highlight": "#FF3B30",
+   "color": "#F5F5F5",
+   "outline": "#0A0A0A",
+   "num_color": "#D9D9D9"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/verdanab.ttf"
+  ],
+  "music": "../../music/French Fuse - Rain Fuse.mp3",
+  "trailer": {
+   "layout": "stack"
+  }
+ }
+}

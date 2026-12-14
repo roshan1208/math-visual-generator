@@ -1,0 +1,8 @@
+[
+ {"name": "A", "concept": "object close-up: the Reuleaux bit sitting in the glowing square hole it just cut",
+  "text": "IT ONLY|*SPINS*", "box": [0.03, 0.05, 0.42, 0.44], "scrim": false, "crop": [0.6, 0.52, 1.16]},
+ {"name": "B", "concept": "the mystery: a perfect-looking square hole, loupe on the one corner the bit can't reach",
+  "text": "ALL BUT", "box": [0.60, 0.04, 0.95, 0.19], "text2": "*1%*", "box2": [0.60, 0.17, 0.95, 0.47],
+  "scrim": false, "crop": [0.5, 0.5, 1.0],
+  "loupe": {"c": [915, 525], "r": 165, "src": [688, 380, 30], "rot": -78}}
+]

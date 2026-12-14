@@ -1,0 +1,79 @@
+[
+ {
+  "name": "A",
+  "concept": "the Sun moving through space with the planets' trails as tilted helices behind it (the part the viral clip got right)",
+  "comp": "thumb-solar",
+  "props": {
+   "view": "helix",
+   "keyI": 0.0,
+   "env": 0.2,
+   "hemi": 0.1
+  },
+  "backdrop": [
+   "#050816",
+   "#120A2E",
+   [
+    0.72,
+    0.5,
+    0.35
+   ]
+  ],
+  "stars": true,
+  "text": "THE SPIRAL|IS *REAL*",
+  "box": [
+   0.03,
+   0.06,
+   0.44,
+   0.42
+  ],
+  "accent": "#FFB13B"
+ },
+ {
+  "name": "B",
+  "concept": "the Sun-centred school picture as a brass orrery: not wrong, just one point of view",
+  "comp": "thumb-solar",
+  "props": {
+   "view": "orrery",
+   "key": [
+    -3,
+    7,
+    5
+   ],
+   "keyI": 2.6,
+   "env": 0.8,
+   "sunI": 0,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      4
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#14B8A6",
+   "#9AF0E2",
+   [
+    0.66,
+    0.4,
+    0.5
+   ]
+  ],
+  "text": "NOT|*WRONG*",
+  "box": [
+   0.03,
+   0.08,
+   0.36,
+   0.5
+  ],
+  "accent": "#FFE45C",
+  "crop": [
+   0.58,
+   0.55,
+   1.3
+  ]
+ }
+]

@@ -1,0 +1,291 @@
+{
+  "title": "Your screen has never shown you yellow",
+  "scene_class": "ScreenYellow",
+  "output": "screen_yellow.mp4",
+  "rate": "-2%",
+  "caption_italic": [],
+  "caption_subs": {},
+  "sections": [
+    {
+      "id": "hook",
+      "voice_at": 0.6,
+      "lead": 0.0,
+      "text": "One block. [0.4] The average colour of a famous picture. [0.5] Four blocks. [0.4] Sixteen. [0.4] Say what it is the moment you know. [0.6] Sixty-four. [1.5] Two hundred and fifty-six."
+    },
+    {
+      "id": "name",
+      "gap": 0.9,
+      "lead": 0.0,
+      "hit": "Mona",
+      "text": "Most people get it here. [0.4] The Mona Lisa. [0.6] Nothing but flat squares of colour. [0.3] No eyes. No smile. Not one sharp line."
+    },
+    {
+      "id": "promise",
+      "gap": 0.7,
+      "lead": 0.3,
+      "text": "Remember that number. It comes back. [0.4] Because the screen you're watching pulls the same trick on every colour it shows you. [0.4] Including one it has never actually made. [0.6] Yellow."
+    },
+    {
+      "id": "problem",
+      "gap": 0.9,
+      "lead": 0.3,
+      "text": "First, the blocks. [0.3] How did you know? [1.2] Look at any single block. One colour. Nothing inside. [0.4] Her eye is a brown square. Her smile is two. [0.4] On paper, this isn't a face at all."
+    },
+    {
+      "id": "stir",
+      "gap": 0.8,
+      "lead": 0.3,
+      "text": "Here's what's in a block. [0.3] Take every speck of paint inside its square, and stir them together. [0.4] Dark hair, pale skin, a bit of sky. [0.3] Stirred, they make one colour. [0.5] So one block knows exactly one thing about the picture. Its average. [0.4] Each slice cuts every block into four. Every new average covers a smaller patch."
+    },
+    {
+      "id": "ladder",
+      "gap": 0.7,
+      "lead": 0.3,
+      "text": "One block: a muddy brown. [0.3] Four: dark at the sides, light in the middle. [0.3] Sixteen: a pale shape, centred. [0.3] Sixty-four: a head on shoulders. [0.4] Two hundred and fifty-six: a face you've seen a thousand times. [0.6] No detail. Just averages, in the right places."
+    },
+    {
+      "id": "squint",
+      "gap": 0.9,
+      "lead": 0.3,
+      "text": "Now try this. [0.3] Squint at the blocks. [0.4] Or lean back from your screen. [0.4] What happens? [1.0] She gets clearer. [0.5] Blurring made the picture better. [0.3] That should be backwards."
+    },
+    {
+      "id": "edges",
+      "gap": 0.7,
+      "lead": 0.3,
+      "text": "Squinting does what the slab did. It averages nearby light. [0.4] So it melts the hard edges between the blocks. [0.3] And those edges were the problem. [0.4] They're loud, sharp lines that were never part of the face. They drown out the soft shading that is."
+    },
+    {
+      "id": "harmon",
+      "gap": 0.9,
+      "lead": 0.3,
+      "text": "In 1973, an engineer named Leon Harmon blocked a face just like this. [0.3] Abraham Lincoln, taken from a five-dollar bill. [0.5] People still knew him. [0.4] And Harmon and a colleague showed the same twist. Blur the blocks, and the face comes back."
+    },
+    {
+      "id": "familiar",
+      "gap": 0.8,
+      "lead": 0.3,
+      "text": "So how few blocks can a face survive? [0.9] For a face you know well, studies land at roughly sixteen by sixteen. [0.3] A few hundred averages. [0.4] For a stranger's face, the same blocks are mostly a blur. [0.3] Your memory does part of the work."
+    },
+    {
+      "id": "payoff",
+      "gap": 0.9,
+      "lead": 0.3,
+      "hit": "averaging",
+      "text": "So here's the answer. [0.4] You never saw the blocks as blocks. [0.3] Your eye collects the light from each small patch of the world, and averages it. [0.5] A picture doesn't need detail. It needs the right averages, in the right places. [0.6] Your eye is an averaging machine."
+    },
+    {
+      "id": "screen",
+      "gap": 1.2,
+      "lead": 0.3,
+      "text": "Now, the screen. [0.4] It doesn't just use this trick. It's built on it. [0.4] Here's something yellow. Van Gogh's sunflowers, on a phone. [0.6] Let's go inside a single yellow pixel."
+    },
+    {
+      "id": "inside",
+      "gap": 0.8,
+      "lead": 0.3,
+      "text": "Every pixel is three tiny lights. [0.3] Red. [0.3] Green. [0.3] Blue. [0.6] On this petal, red is on. Green is on. Blue is off. [1.0] That's it. There's no yellow light in here. [0.4] Not in this pixel. Not anywhere on the screen. [0.5] Some phones set the lights in diamonds, or share them between pixels. [0.3] It's still only red, green and blue."
+    },
+    {
+      "id": "pullback",
+      "gap": 0.8,
+      "lead": 0.3,
+      "hit": "Yellow",
+      "text": "Now back away. [0.5] A whole pixel is about as wide as a thin hair. [0.4] Soon the lights are too small for your eye to tell apart. [0.5] And red and green stop being red and green. [1.0] Yellow."
+    },
+    {
+      "id": "same",
+      "gap": 0.9,
+      "lead": 0.3,
+      "text": "It's the slab again. [0.3] Your eye averaged a patch of light. [0.3] Only this time, it turned two colours into a third."
+    },
+    {
+      "id": "chord",
+      "gap": 0.8,
+      "lead": 0.3,
+      "text": "And that's stranger than it sounds. [0.4] Play two notes on a piano at once, and you hear both. [0.5] Shine red and green light at once, and you don't see both. [0.3] You see one colour that is neither. [0.6] Your ear pulls sounds apart. [0.3] Your eye can't do that with colour. [0.4] Why not?"
+    },
+    {
+      "id": "cones",
+      "gap": 1.0,
+      "lead": 0.3,
+      "text": "Because of what's at the back of your eye. [0.3] Three kinds of colour sensors, called cones. [0.4] One likes long, reddish light. One likes the middle. One likes short, bluish light. [0.5] And each one reports a single number. How strongly it was tickled. [0.4] Not which colour did the tickling. Just how much."
+    },
+    {
+      "id": "match",
+      "gap": 0.8,
+      "lead": 0.3,
+      "hit": "Same",
+      "text": "Real yellow light tickles the long cone a lot, the middle one less, and the short one barely at all. [0.5] Now mix red and green. [0.3] Red works the long cone. Green works the middle one. [0.4] Get the mix right, and all three numbers come out the same as yellow's. [0.6] Same three numbers. [0.3] Same colour. [0.4] Your brain has nothing left to tell them apart with."
+    },
+    {
+      "id": "doctors",
+      "gap": 0.8,
+      "lead": 0.3,
+      "text": "Eye doctors use exactly this. [0.3] You turn a dial, mixing red and green light, until it matches a yellow. [0.4] Most people stop at almost the same mix. [0.3] Stop somewhere else, and your cones are built differently. [0.3] It's a standard test for red-green colour blindness."
+    },
+    {
+      "id": "three",
+      "gap": 0.9,
+      "lead": 0.3,
+      "hit": "Sixteen",
+      "text": "So a screen needs exactly three lights. [0.3] Three sensors, three numbers. Set those, and you set the colour. [0.5] On most screens, each light has two hundred and fifty-six brightness levels. [0.4] That number again. [0.6] Two hundred and fifty-six, times itself, times itself. [0.5] Sixteen million, seven hundred and seventy-seven thousand, two hundred and sixteen colours. [0.5] Not one of them uses a yellow light."
+    },
+    {
+      "id": "ending",
+      "gap": 1.0,
+      "lead": 0.3,
+      "tail": 4.0,
+      "text": "Back to the slab. [0.4] On your screen, every block was three lights too small to see. [0.4] So you did the averaging twice. [0.3] Three lights into one colour. [0.3] A few hundred colours into a face. [0.8] Next time you see yellow on a screen, lean in close. [0.6] It isn't there."
+    }
+  ],
+  "voice": "kokoro:af_heart",
+  "style": {
+    "palette": {
+      "BG": "#101418",
+      "INK": "#E6EAED",
+      "DIM": "#7D8A94",
+      "GRID": "#1B2229",
+      "AXIS": "#33404B",
+      "AMBER": "#C6F432",
+      "ICE": "#6FD3FF",
+      "ROSE": "#FF6B5B",
+      "LIME": "#C6F432"
+    },
+    "math_font": "Bodoni MT",
+    "mono_font": "Franklin Gothic Medium",
+    "bg_texture": "stars",
+    "bg_inner": [
+      30,
+      38,
+      46
+    ],
+    "bg_outer": [
+      7,
+      9,
+      11
+    ],
+    "bg_center": [
+      0.54,
+      0.44
+    ],
+    "bg_spread": 0.95,
+    "dust": false,
+    "camera_drift": 0.0,
+    "bg_grid": [
+      11,
+      14,
+      17
+    ],
+    "transition": "wipe"
+  },
+  "grade": {
+    "bloom": 0.55,
+    "threshold": 0.38,
+    "vignette": 0.5,
+    "grain": 4,
+    "eq": ""
+  },
+  "captions": {
+    "font": "Rockwell",
+    "bold": -1,
+    "size": 50,
+    "upper": true,
+    "spacing": 1.0,
+    "pop": 114,
+    "highlight": "#C6F432",
+    "color": "#E6EAED",
+    "outline": "#101418",
+    "num_color": "#6FD3FF"
+  },
+  "caption_font_files": [
+    "C:/Windows/Fonts/ROCKB.TTF",
+    "C:/Windows/Fonts/ROCK.TTF"
+  ],
+  "music": "../../music/TrackTribe - The Thought of You.mp3",
+  "trailer": {
+    "layout": "stack",
+    "start": 0.0,
+    "end": 23.4,
+    "title": "Who is it? Say it the moment you *know*"
+  },
+  "structure": "steady",
+  "bpm": 130.04,
+  "song": {
+    "start_at": 0.0,
+    "parts": [
+      {
+        "src": 2.94,
+        "loop": [
+          2.94,
+          19.55
+        ],
+        "gain": 0.35
+      },
+      {
+        "src": 23.24,
+        "loop": [
+          23.24,
+          47.23
+        ],
+        "gain": 0.42,
+        "fade": 1.0
+      },
+      {
+        "src": 74.91,
+        "loop": [
+          74.91,
+          108.14
+        ],
+        "gain": 0.55
+      },
+      {
+        "src": 139.51,
+        "loop": [
+          139.51,
+          170.89
+        ],
+        "gain": 0.6
+      },
+      {
+        "src": 91.52,
+        "loop": [
+          91.52,
+          108.14
+        ],
+        "gain": 0.3,
+        "fade": 2.0
+      },
+      {
+        "end_at": 248.4,
+        "gain": 0.85
+      }
+    ]
+  },
+  "shots3d": [
+    {
+      "comp": "screen_yellow_slab",
+      "start": 0,
+      "end": "promise",
+      "fade": 0.5,
+      "props": {}
+    },
+    {
+      "comp": "screen_yellow_dive",
+      "start": "screen",
+      "end": "same:Your",
+      "fade": 0.5,
+      "props": {}
+    },
+    {
+      "comp": "screen_yellow_finale",
+      "start": "ending",
+      "end": 341.4,
+      "fade": 0.6,
+      "props": {}
+    }
+  ],
+  "mix": {
+    "duck_db": -21
+  }
+}

@@ -1,0 +1,57 @@
+---
+name: reel
+description: Build the next NUMBERSTRUCK reel (or a named one) for Math_visual_generator videos — plans it if REELS.md has no entry, then builds with core/reel/. Use when the user types /reel, "/reel next", "/reel <video>", "/reel status", or asks to make the next reel.
+argument-hint: "[next | status | <video folder> | fix <video folder>]"
+disable-model-invocation: true
+---
+
+# /reel: one command per reel
+
+Argument: `next` (default when empty), `status`, a video folder name under `Math_visual_generator/videos/`, or `fix <video>` (upgrade a finished reel to the v2 satisfaction checklist; see below).
+
+## Queue (REELS.md order; later new videos are appended when their wrap-up plans a reel)
+1 chaos_pendulum · 2 square_drill · 3 sunflower · 4 planets_gap · 5 paper_fold · 6 monty_hall · 7 wagon_wheel ·
+8 fourier_draw · 9 fourth_dimension · 10 coin_rotation · 11 infinite_jar · 12 why_three · 13 birthday ·
+14 infinite_hotel · 15 point_nine · 16 bayes_test · 17 card_shuffle ·
+18 the-moon-doesn-t-orbit-earth-the-way-you-picture-it (name: moon_path) · 19 gravity_tunnel ·
+20 the-closest-planet-to-earth-isn-t-venus (name: closest_planet) · 21 cicada_primes · 22 benford · 23 time_dilation ·
+24 lagrange_points · 25 line_universe · 26 antipodes ·
+27 that-famous-solar-system-animation-is-wrong (name: solar_motion; re-judge, see its Dropped line in REELS.md) ·
+28 einstein_tile
+Then any video in `videos/SERIES.md` marked built that isn't in this list (with or without a REELS.md entry: step 1 plans it if it has none). Never: screen_yellow (has slice_einstein).
+
+Status of a video, from its `reel/` folder:
+- **done**: `reel/UPLOAD.md` and a `reel/*_reel.mp4` exist.
+- **in progress**: `reel/` exists but isn't done (another chat may be on it; don't touch it unless the user named this video).
+- **todo**: no `reel/` folder.
+
+## Steps
+1. `status`: print the queue as a short table (done / in progress / todo) and stop.
+2. `next`: pick the first **todo** video in the queue. A named video: use it, and if it is in progress, read what is already in `reel/` and continue from there instead of starting over.
+3. Say in one line which video you're building, whether it's 3D or Manim, and the suggested effort (3D: high, Manim: medium). If it's 3D and the session effort is lower, tell the user to consider `/effort high`, then carry on.
+4. Create `reel/` at once (so parallel `/reel next` chats skip it), then follow the brief below.
+
+## Brief
+Make the reel for `Math_visual_generator/videos/<video>/` into its `reel/` subfolder. The rules and plans are in `videos/REELS.md`. The goals, in order: **easy to understand, satisfying (the v2 checklist), stunning to look at, premium quality**. Follow the rules at its top: **Reel v2: satisfaction first** (it overrides anything older in the file and in this video's entry: if the entry ends on a new question or puts the payoff in the last 2 s, adapt it to the checklist and say so), the first 3 s hook, Clarity, Premium look, frame 0 = feed thumbnail.
+
+**Keep the context small (cost):** REELS.md is long. Read its top part fully (up to `## Ranked plan`), then only this video's entry (find it with Grep and read just that range) and the Look register; don't read the other entries. For a 3D reel also read `videos/VISUAL_STANDARD.md` (short) and follow it. Open one finished reel as a code reference (the closest engine), not all of them.
+
+1. **Plan check.** If REELS.md has an entry for this video, use it (no re-planning). If it has none, or the video is listed under "Dropped", re-judge it from the finished video (script.json, scene, renders) and write its entry in the same format (mechanic, frame 0, first 3 s, on-screen line, clarity, comment bait, payoff, loop, beat, 3D or Manim, effort, viral score), respecting the Mechanic check. Show the user the entry and **stop**. If it scores under 6, say so; if the user agrees to skip it, move it to "Dropped" and delete the empty `reel/`.
+2. **Look first.** Read this video's identity in `videos/identities.json` and the **Look register** in REELS.md. If finished reels are missing from the register, backfill their rows from their reel.json, thumbnail and audio. Then choose this reel's setting, camera, sound palette and text animation so that it differs from every finished reel on at least 2 of those 4, and from the last 3 finished reels on both camera and sound. Write its row in the register. Variety never costs quality: if a different choice would look or sound worse, vary another axis instead.
+3. **Build** with the shared kit in `core/reel/` (beats.py, onsets.py, synth.py, render.py with reel.json, mux.py, checks.py); `screen_yellow/slice_einstein` is the reference build, and finished reels in other `videos/*/reel/` folders are further examples. If the reel is Manim and core/reel hasn't yet confirmed Manim's colour conversion (BT.601), confirm it first with a flat colour card and record the result in core/reel. New footage only; the long video's models may be reused.
+4. **Deliver:**
+   - `<name>_reel.mp4`: self-contained, our own synthesized sound, −14 LUFS.
+   - No trendsync variant unless the user asks for a specific trend (cost; one export per reel since 2026-12-14).
+   - `verify.py`: the reel's maths plus the kit checks (cuts, loop if the reel loops, format, loudness, frame-0 thumb, safe zones).
+   - `UPLOAD.md` in slice_einstein's format: titles, description with sources, hashtags, pinned comment, a cover frame that doesn't give the answer away, Related video = the long video (and a pinned comment linking it), and the description ends with the reel form of the "HOW THIS VIDEO WAS MADE" line from `videos/AUTHENTICITY.md`.
+
+   `<name>` is the folder name, or the short name from the queue.
+5. **Stop** for the user twice:
+   - After the peek sheet. It shows frame 0 at feed size, stills at 0.5 s, 1.5 s and 3 s, the 50% moment, the payoff, and the frames either side of the loop seam. Give the one-sentence stranger test for the 3 s still and the payoff still, and the **satisfaction test** (one word for how a stranger feels in the last 2 s; "so?"/"huh?" fails). Also give the **feed row**: this reel's frame 0 beside every finished reel's frame 0, at feed size, with a one-line verdict on whether it looks like a sibling of any of them.
+   - After the 480p draft with sound: repeat the satisfaction test, and say where the payoff lands (s and % of the reel), how long it is held, and whether the sound ends on a hit or a fade.
+
+   Then render HD and run verify.py.
+6. **`fix <video>` mode** (a finished reel): read its reel folder, timeline and REELS.md entry, then grade it against the v2 satisfaction checklist (bet in second one, visible progress, payoff as an event, one-picture why, held landing, few big words, quiet full-video line). Propose the smallest set of changes that makes it pass (e.g. show the cut happening, enlarge the payoff, replace the closing question with the held answer, end on a hit) and **stop for the user's OK**. Then re-render into the same folder, keeping the old files as `*_v1.*` until the user approves the new draft. Re-run verify.py and update UPLOAD.md (and say if the reel was already posted: then it goes up as a new Short only if the change is big).
+7. **Finish:** if the build changed the plan, add a short "Built" note under its REELS.md entry. End with "Next: `/reel next` → <next todo video>".
+
+Quality first, no compromises; keep the chat lean.

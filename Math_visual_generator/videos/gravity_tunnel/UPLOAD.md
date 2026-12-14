@@ -1,5 +1,12 @@
 # YouTube upload: gravity_tunnel
 
+> **Quick upload (thumbnail overhaul 2026-12-13).** Use these when you upload.
+> - **Title:** Fall Through the Earth and You Pop Out in 42 Minutes
+> - **Thumbnail to upload first:** `thumbnail_v2_A.jpg` ("JUMP IN?": the Earth cut in half, a tunnel straight through the centre, a capsule falling)
+> - **Add in Test & compare:** `thumbnail_v2_B.jpg` ("ANY TUNNEL. SAME TIME": short and long tunnels, a capsule in each, all at the same point of the trip)
+> - Title kept: it has the number. A dares the viewer; B adds the second surprise (London to Paris takes the same 42 minutes).
+> - Old `thumbnail_A/B.jpg` are kept but superseded. The files are in this folder. Leave the test running 1–2 weeks.
+
 - **File:** `gravity_tunnel.mp4` (7:03, 1920×1080 landscape: a regular video, not a Short)
 - **Playlist:** Physics you can feel
 
@@ -42,7 +49,12 @@ The math in this video
 • The real Earth's dense core makes gravity grow on the way down (nearly 10% stronger at the core). The trip through the centre takes about 38 minutes (Klotz, American Journal of Physics, 2015). Shallow tunnels, like London–Paris, still take about 42.
 Ignored, honestly: air, heat, and the Earth's spin. It's a thought experiment.
 
-Every number is checked before it's animated. Narrated with a synthetic voice.
+HOW THIS VIDEO WAS MADE
+• My part: I choose the topic, check the facts against the sources above, review and approve the script, and review every scene before it goes out.
+• Visuals: every animation is made by me for this video. No AI-generated images or video.
+• Maths: every number on screen is calculated and double-checked before it's animated.
+• Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.
+
 Music: Patrick Patrikios – Away
 
 #physics #gravity #space
@@ -54,14 +66,14 @@ gravity train, tunnel through the earth, hole through the earth, falling through
 ## Thumbnail (A/B test)
 - **`thumbnail_A.jpg`**: "JUMP IN?" (frame at 0:08: the whole cut-away Earth, the trip timer on 42:12)
 - **`thumbnail_B.jpg`**: "ANY TUNNEL. SAME TIME" (frame at 4:44: every chord's traveller arriving at once)
-- Upload A as the thumbnail, then click **Test & compare** and add B. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/gravity_tunnel`.
+- **Start with B** (CTR review 2026-12-10: adds the any-tunnel surprise the title doesn't give), then click **Test & compare** and add A. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/gravity_tunnel`.
 
 ## Vertical trailer (a YouTube Short)
 - **`gravity_tunnel_vertical.mp4`**: the hook and the promise (0:00–0:30), ending on "keeping time with you all along" (poster layout).
 - Upload it as a Short and set its **Related video** to the full video.
 
 ## Pinned comment
-`Before 3:59: how long did you guess the London–Paris tunnel would take? 👇`
+`Every straight tunnel takes the same 42 minutes. Which two cities would you dig between?`
 
 ## Settings
 Category **Education** · Audience **No, not made for kids** · Language English · Altered/synthetic content: **No**

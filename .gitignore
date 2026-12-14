@@ -70,3 +70,24 @@ Thumbs.db
 prototype/out/
 studio_public/
 media_*/
+
+# Big downloaded or regenerated assets (re-fetch from the source named in each prep script / credits.json)
+*.npy
+*.npz
+*.tif
+*.tiff
+*.exr
+*.hdr
+**/assets/src/
+**/real/
+.thumb_bundle/
+# Images (NASA maps, textures, thumbnails, frames): rebuilt or re-downloaded, never pushed (user, 2026-12-14)
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+# Fonts copied from C:/Windows/Fonts for the 3D shots: copy again on a new machine, never pushed
+*.ttf
+*.otf

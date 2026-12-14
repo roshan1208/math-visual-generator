@@ -1,12 +1,18 @@
 # YouTube upload: infinite_hotel
 
+> **LIVE: thumbnail test (overhaul 2026-12-13).** The video is already up; this is what to change in Studio.
+> - **Title:** keep "The One Guest an Infinite Hotel Can't Fit" (no change).
+> - **Studio steps:** Content → click the video → Details → Thumbnail → *Test & compare* → keep the current thumbnail (thumbnail_C.jpg) as the first one → add `thumbnail_v2_A.jpg` and `thumbnail_v2_B.jpg` from this folder → Done → Save. If a test is already running on this video, let it finish first.
+> - New A: "ALWAYS ROOM?": an endless hotel corridor, every door taken. New B: "FULL. STILL ROOM?": a key rack running off forever, every hook empty.
+> - Leave the test until Studio names a winner (up to 2 weeks), then keep the winner. If Studio doesn't offer Test & compare on this video, switch to `thumbnail_v2_A.jpg` and compare click-through rate over the next 14 days in Analytics → Reach.
+
 - **File:** `infinite_hotel_v2_final.mp4` (4:05, 1920×1080 landscape: a regular video, not a Short)
 - **Playlist:** Infinity & Beyond
 
 ## Title (pick one)
-1. **The Hotel That's Full, and Still Has Room (Hilbert's Hotel)** ← recommended
-2. Some Infinities Are Bigger Than Others: Hilbert's Hotel
-3. A Full Hotel With Room for Infinitely Many Guests
+1. **The One Guest an Infinite Hotel Can't Fit** ← recommended (CTR review 2026-12-10: the live title "Hilbert's Hotel: The Hotel That's Full, and Still Has Room" opened with jargon and repeated the thumbnail; change it in Studio)
+2. Some Infinities Are Bigger Than Others (Hilbert's Hotel)
+3. The Hotel That's Full, and Still Has Room (Hilbert's Hotel)
 
 ## Description (paste as is)
 ```
@@ -31,7 +37,12 @@ The math in this video
 • The counting numbers are "countable". Endless 0/1 strings (like the real numbers) are "uncountable".
 The hotel is David Hilbert's thought experiment (1924); the diagonal argument is Georg Cantor's.
 
-Every number is checked before it's animated. Narrated with a synthetic voice.
+HOW THIS VIDEO WAS MADE
+• My part: I choose the topic, check the facts against the sources above, review and approve the script, and review every scene before it goes out.
+• Visuals: every animation is made by me for this video. No AI-generated images or video.
+• Maths: every number on screen is calculated and double-checked before it's animated.
+• Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.
+
 Music: Aakash Gandhi – The Rising
 
 #math #infinity #HilbertsHotel
@@ -43,10 +54,12 @@ hilbert's hotel, hilbert hotel paradox, infinite hotel, infinity, sizes of infin
 ## Thumbnail (A/B test)
 - **`thumbnail_A.jpg`**: "FULL. STILL ROOM?" (frame at 0:05)
 - **`thumbnail_B.jpg`**: "∞>∞" (frame at 0:50)
-- Upload A as the thumbnail, then click **Test & compare** in the thumbnail section and add B. YouTube shows both and keeps the one with more watch time (takes days to 2 weeks). Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/infinite_hotel`.
+- **`thumbnail_C.jpg`**: "ONE GUEST CAN'T FIT" (the endless corridor, frame at 0:50): pairs with title 1
+- Live now: `hilbert_thumbnail.jpg` (hand-made, off the channel template: replace it)
+- **Start with C** (CTR review 2026-12-10: matches the new title; then add B as well (Test & compare takes up to 3)), then click **Test & compare** and add B. YouTube shows both and keeps the one with more watch time (takes days to 2 weeks). Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/infinite_hotel`.
 
 ## Pinned comment
-`Before the diagonal trick: did you think every infinity was the same size? 👇`
+`Still my favourite of the ones I've made. Did the diagonal trick convince you, or does a bigger infinity still feel wrong?`
 
 ## Settings
 Category **Education** · Audience **No, not made for kids** · Language English · Altered/synthetic content: **No**

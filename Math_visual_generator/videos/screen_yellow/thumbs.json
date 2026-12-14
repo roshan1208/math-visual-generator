@@ -1,0 +1,26 @@
+[
+ {
+  "name": "A",
+  "t": 13.0,
+  "scrim": false,
+  "text": "WHO IS IT?|*256 BLOCKS*",
+  "box": [
+   0.67,
+   0.1,
+   0.98,
+   0.42
+  ]
+ },
+ {
+  "name": "B",
+  "t": 177.5,
+  "scrim": true,
+  "text": "ZOOM IN:|*RED + GREEN*",
+  "box": [
+   0.04,
+   0.06,
+   0.5,
+   0.4
+  ]
+ }
+]

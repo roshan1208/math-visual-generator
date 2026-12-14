@@ -1,0 +1,314 @@
+{
+ "title": "A 1 cm line has as many points as the whole universe",
+ "scene_class": "LineUniverse",
+ "output": "line_universe.mp4",
+ "rate": "-2%",
+ "caption_italic": [],
+ "caption_subs": {},
+ "structure": "steady",
+ "mix": {
+  "duck_db": -21.0
+ },
+ "sections": [
+  {
+   "id": "hook",
+   "text": "One centimetre. [0.3] About the width of your fingernail. [0.5] Now pull back. A room. A city. The whole Earth. [0.4] Out past the stars, to the edge of everything we can see. [0.8] Here's a claim that sounds absurd. That tiny centimetre holds exactly as many points as the entire universe. [0.5] Not roughly. Exactly.",
+   "voice_at": 1.4,
+   "lead": 0.0
+  },
+  {
+   "id": "gut",
+   "text": "Your gut says no. [0.4] Counting the centimetres across the universe takes a number twenty-nine digits long. [0.4] And the universe isn't a thin line. It has width, height and depth. [0.5] More room should mean more points. [1.2]",
+   "gap": 0.9,
+   "lead": 0.3
+  },
+  {
+   "id": "promise",
+   "hit": "drawn",
+   "text": "Let's test that belief on bigger and bigger spaces, and see where it breaks. [0.4] And by the end, you'll watch one line, drawn without lifting the pen, cover a whole square.",
+   "gap": 0.8,
+   "lead": 0.3
+  },
+  {
+   "id": "point",
+   "text": "A point isn't a dot of ink. It's a perfect position, with no size at all. [0.4] Zoom in as far as you like, and you never run out of them. [0.5] So both sides are infinite. [0.4] But remember the infinite hotel: infinities come in different sizes. [0.3] The points of this centimetre are that bus the hotel could never fit. [0.6] So which infinity is bigger?",
+   "gap": 1.1,
+   "lead": 0.3
+  },
+  {
+   "id": "pairing",
+   "text": "How do you compare two crowds you can't count? [0.4] Like musical chairs. One person, one chair. [0.4] Nobody left standing, no chair left empty? Same size. [0.3] No counting needed.",
+   "gap": 1.0,
+   "lead": 0.3
+  },
+  {
+   "id": "shadow",
+   "text": "So let's pair points. A short stick, a long one, and a lamp above. [0.4] Each point of the short stick casts its shadow on one point of the long one. And each point of the long one is the shadow of exactly one. [0.6] A perfect pairing. [0.4] Make the long stick a light-year. It still works. [0.3] Length doesn't add points. It spreads them out.",
+   "gap": 0.9,
+   "lead": 0.3
+  },
+  {
+   "id": "bowl",
+   "hit": "forever",
+   "text": "Fine. But a line that never ends? [0.6] Bend the centimetre into a little bowl, with the lamp at its centre. [0.4] Near the bottom, shadows land close by. Toward the rim, they race away. [0.5] The whole endless line comes from one bent centimetre. Forever, from a fingernail. [0.4] The two rim tips cast no shadow? The hotel's trick, everyone one door up, makes room for them.",
+   "gap": 1.0,
+   "lead": 0.3
+  },
+  {
+   "id": "square",
+   "hit": "Surely",
+   "text": "So length doesn't matter. [0.5] But a square is a line's worth of lines, stacked side by side, each one as full as our whole centimetre. [0.7] Surely now, the square has more. [1.3]",
+   "gap": 1.1,
+   "lead": 0.3
+  },
+  {
+   "id": "cantor",
+   "text": "In 1874, Georg Cantor asked a friend that exact question, expecting the answer no. [0.4] For three more years, he thought it couldn't be done. [0.6] Then he found a way.",
+   "gap": 0.9,
+   "lead": 0.3
+  },
+  {
+   "id": "address",
+   "text": "Every point of the square has an address: how far across, and how far up. Two numbers between zero and one, with endless digits. [0.4] Across, point two five one. Up, point seven three nine.",
+   "gap": 1.0,
+   "lead": 0.3
+  },
+  {
+   "id": "zip",
+   "hit": "one",
+   "text": "Now zip them together, like the teeth of a zipper. [0.4] First digit of across, first of up. Then the second of each. [0.4] Two, seven. Five, three. One, nine. [0.6] Out comes a single number. [0.4] One point on our centimetre.",
+   "gap": 0.7,
+   "lead": 0.3
+  },
+  {
+   "id": "unzip",
+   "text": "It runs backwards, too. Pick any point on the centimetre and unzip it. [0.4] Odd places give across. Even places give up. [0.5] Every point of the square gets one point of the line, and the other way round. [0.7] Nobody left standing. No chair left empty.",
+   "gap": 0.9,
+   "lead": 0.3
+  },
+  {
+   "id": "snag",
+   "text": "But there is one honest snag. Some numbers have two spellings, like point nine recurring, and one. [0.4] His friend spotted it within days. Zipping in small chunks instead of single digits fixes it.",
+   "gap": 0.9,
+   "lead": 0.3
+  },
+  {
+   "id": "quote",
+   "text": "So did Cantor believe it? [0.6] Until his friend checked the proof, he wrote, in French, in a German letter: [0.6] I see it, [0.3] but I don't believe it. [1.0]",
+   "gap": 0.8,
+   "lead": 0.3
+  },
+  {
+   "id": "space",
+   "hit": "fingernail",
+   "text": "And it doesn't stop at a square. A point in space needs three numbers: across, up, and out. Zip three at a time. [0.5] Stretch each direction with the lamp, to the edge of the universe, or forever. [0.7] Every point in the universe, paired with one point of this centimetre. [0.8] Your fingernail, and the whole universe. [0.4] The same number of points.",
+   "gap": 1.1,
+   "lead": 0.3
+  },
+  {
+   "id": "tear",
+   "text": "But this pairing hides something ugly. [0.5] Take two neighbours on the centimetre. Point four nine nine nine, and point five zero zero one. [0.4] Unzip them. [0.6] One lands near the top of the square, the other near the bottom. [0.4] The zipper doesn't fold the line. It shreds it into dust.",
+   "gap": 1.6,
+   "lead": 0.3
+  },
+  {
+   "id": "challenge",
+   "hit": "pen",
+   "text": "So here's a harder question. [0.4] Could a line fill a square without tearing? One unbroken stroke. The pen never lifts. And it passes through every single point. [0.6] A line has no width. A square has area. [0.4] It seems you'd always miss something. [1.3]",
+   "gap": 1.0,
+   "lead": 0.3
+  },
+  {
+   "id": "peano",
+   "text": "In 1890, Giuseppe Peano proved it can be done, in a paper with no picture at all. [0.5] A year later, another mathematician drew one. Let's build his, step by step.",
+   "gap": 1.0,
+   "lead": 0.3
+  },
+  {
+   "id": "build",
+   "text": "Cut the square into four rooms. Visit them in a horseshoe: up, across, down. [0.5] Now cut every room into four, with a smaller horseshoe in each, turned so they join end to end. [0.5] Again. [0.6] And again. [0.6] Like mowing a lawn in tighter and tighter turns, so no blade is missed.",
+   "gap": 0.9,
+   "lead": 0.3
+  },
+  {
+   "id": "stamp",
+   "text": "Each step doubles the path and creeps closer to every spot. [0.4] How close? [0.5] Do it twenty times on a postage stamp one centimetre wide, and the path is about ten kilometres long. [0.4] No spot on the stamp is farther from it than a few millionths of a millimetre.",
+   "gap": 0.9,
+   "lead": 0.3
+  },
+  {
+   "id": "limit",
+   "hit": "every",
+   "text": "Now imagine the steps never stop. The paths settle into one final curve. [0.5] It's unbroken. Points close together on the line stay close together in the square. [0.4] And it passes through every point. [0.5] Not nearly every. [0.6] Every. [0.8] A line, with no width at all, covering a whole square.",
+   "gap": 1.0,
+   "lead": 0.3
+  },
+  {
+   "id": "price",
+   "text": "So the curve did what the zipper couldn't. [0.5] But it pays a price. It visits some points of the square more than once. [0.4] And no drawing, however clever, can avoid that.",
+   "gap": 1.0,
+   "lead": 0.3
+  },
+  {
+   "id": "why",
+   "hit": "Never",
+   "text": "Here's why. [0.4] Snip a string anywhere, and you get two pieces. [0.4] Poke a hole in a sheet of paper, and it's still one sheet. [0.5] A pairing with no tearing would have to match the snip to the hole, and turn two pieces into one. [0.5] It can't. [0.6] So you choose. Pair every point once, by tearing. [0.3] Or draw one unbroken stroke, and visit some points twice. [0.6] Never both.",
+   "gap": 0.9,
+   "lead": 0.3
+  },
+  {
+   "id": "finale",
+   "text": "Look again at one centimetre of ruler. [0.4] Think about what it holds. [0.5] Not as many points as a city. Or a planet. [0.5] As many as everything there is. [0.6] Mathematicians call this size the continuum. [0.6] And one centimetre of it [0.3] is enough to hold it all.",
+   "gap": 1.4,
+   "lead": 0.3,
+   "tail": 3.5
+  }
+ ],
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#0A2219",
+   "INK": "#F4EBDD",
+   "DIM": "#86A898",
+   "GRID": "#123528",
+   "AXIS": "#2E5A47",
+   "AMBER": "#E9C46A",
+   "ICE": "#8FD3C1",
+   "ROSE": "#D9534F",
+   "LIME": "#A7D676"
+  },
+  "math_font": "Garamond",
+  "mono_font": "Gill Sans MT",
+  "bg_texture": "grid",
+  "bg_inner": [
+   24,
+   78,
+   57
+  ],
+  "bg_outer": [
+   4,
+   20,
+   14
+  ],
+  "bg_center": [
+   0.59,
+   0.48
+  ],
+  "bg_spread": 0.91,
+  "dust": true,
+  "camera_drift": 0.4,
+  "bg_grid": [
+   8,
+   19,
+   15
+  ],
+  "transition": "shutter"
+ },
+ "grade": {
+  "bloom": 0.35,
+  "threshold": 0.5,
+  "vignette": 0.35,
+  "grain": 2,
+  "eq": "eq=contrast=1.05"
+ },
+ "captions": {
+  "font": "Trebuchet MS",
+  "bold": -1,
+  "size": 44,
+  "upper": true,
+  "spacing": 1.5,
+  "pop": 112,
+  "highlight": "#E9C46A",
+  "color": "#F4EBDD",
+  "outline": "#0A2219",
+  "num_color": "#8FD3C1"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/trebucbd.ttf",
+  "C:/Windows/Fonts/trebuc.ttf"
+ ],
+ "music": "../../music/Silent Partner - How it Began.mp3",
+ "trailer": {
+  "layout": "under",
+  "title": "1 cm holds as many points as the *universe*"
+ },
+ "bpm": 127.02,
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 0.612,
+    "loop": [
+     0.612,
+     176.33
+    ],
+    "gain": 0.5
+   },
+   {
+    "src": 30.84,
+    "loop": [
+     0.612,
+     176.33
+    ],
+    "gain": 0.3,
+    "fade": 1.5
+   },
+   {
+    "src": 15.73,
+    "loop": [
+     0.612,
+     176.33
+    ],
+    "gain": 0.55
+   },
+   {
+    "src": 61.07,
+    "loop": [
+     0.612,
+     176.33
+    ],
+    "gain": 0.0,
+    "fade": 1.0
+   },
+   {
+    "src": 91.31,
+    "loop": [
+     0.612,
+     176.33
+    ],
+    "gain": 0.35,
+    "fade": 2.0
+   },
+   {
+    "src": 45.96,
+    "loop": [
+     0.612,
+     176.33
+    ],
+    "gain": 0.85
+   },
+   {
+    "src": 121.54,
+    "loop": [
+     0.612,
+     176.33
+    ],
+    "gain": 0.28,
+    "fade": 1.5
+   },
+   {
+    "src": 15.73,
+    "loop": [
+     0.612,
+     176.33
+    ],
+    "gain": 0.9
+   },
+   {
+    "end_at": 178.22,
+    "gain": 0.6,
+    "fade": 1.5
+   }
+  ]
+ }
+}

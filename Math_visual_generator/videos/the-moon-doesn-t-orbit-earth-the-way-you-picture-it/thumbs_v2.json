@@ -1,0 +1,78 @@
+[
+ {
+  "name": "A",
+  "concept": "the familiar picture the video tests: the Moon looping along Earth's path round the Sun",
+  "comp": "thumb-solar",
+  "props": {
+   "view": "loops",
+   "keyI": 0.0,
+   "env": 0.25,
+   "hemi": 0.15,
+   "sunI": 30,
+   "orbit": [
+    10.5,
+    90,
+    0,
+    34
+   ],
+   "look": [
+    1.4,
+    0.6,
+    0
+   ]
+  },
+  "backdrop": [
+   "#04050E",
+   "#0B1030",
+   [
+    0.55,
+    0.15,
+    0.4
+   ]
+  ],
+  "stars": true,
+  "text": "IS IT|*THIS?*",
+  "box": [
+   0.03,
+   0.5,
+   0.34,
+   0.92
+  ],
+  "accent": "#FFB13B"
+ },
+ {
+  "name": "B",
+  "concept": "the Moon by day, its real path a gentle curve: it never loops",
+  "comp": "thumb-solar",
+  "props": {
+   "view": "moon",
+   "key": [
+    -5,
+    3,
+    6
+   ],
+   "keyI": 3.0,
+   "env": 0.4,
+   "hemi": 0.4,
+   "sky": "#BFE3FF",
+   "sunI": 0
+  },
+  "backdrop": [
+   "#2F86E8",
+   "#9FD2FF",
+   [
+    0.3,
+    0.3,
+    0.5
+   ]
+  ],
+  "text": "IT NEVER|*LOOPS*",
+  "box": [
+   0.55,
+   0.06,
+   0.97,
+   0.42
+  ],
+  "accent": "#FFD23F"
+ }
+]

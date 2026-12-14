@@ -1,0 +1,4 @@
+[
+ {"name": "A", "src": "paper_fold.mp4", "t": 74.0, "zoom": 1.35, "focus": [0.30, 0.45], "mask": [[0.74, 0.0, 1.0, 1.0]], "text": "PAPER|TO THE|*MOON*", "box": [0.64, 0.22, 0.98, 0.80]},
+ {"name": "B", "src": "paper_fold.mp4", "t": 82.0, "zoom": 1.35, "focus": [0.30, 0.45], "mask": [[0.74, 0.0, 1.0, 1.0]], "text": "ONE FOLD.|*HALF* THE|WAY.", "box": [0.63, 0.22, 0.98, 0.80]}
+]

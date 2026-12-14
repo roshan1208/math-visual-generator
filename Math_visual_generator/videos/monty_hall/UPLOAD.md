@@ -1,5 +1,11 @@
 # YouTube upload: monty_hall
 
+> **LIVE: thumbnail test (overhaul 2026-12-13).** The video is already up; this is what to change in Studio.
+> - **Title:** keep "The Game Show Question That Fooled Mathematicians" (no change).
+> - **Studio steps:** Content → click the video → Details → Thumbnail → *Test & compare* → keep the current thumbnail (thumbnail_A.jpg) as the first one → add `thumbnail_v2_A.jpg` and `thumbnail_v2_B.jpg` from this folder → Done → Save. If a test is already running on this video, let it finish first.
+> - New A: "STILL 50/50?": three stage doors, yours marked, a goat behind door 3. New B: "NOW SWITCH?": the video's 100 doors, 98 opened, two left shut.
+> - Leave the test until Studio names a winner (up to 2 weeks), then keep the winner. If Studio doesn't offer Test & compare on this video, switch to `thumbnail_v2_A.jpg` and compare click-through rate over the next 14 days in Analytics → Reach.
+
 - **File:** `monty_hall.mp4` (4:00, 1920×1080 landscape: a regular video, not a Short)
 - **Playlist:** Probability Traps
 
@@ -33,7 +39,12 @@ The math in this video
 • It only works because the host knows where the car is and always opens a goat door. A host who opens doors at random really would leave you at fifty-fifty.
 The puzzle is named after Monty Hall, host of "Let's Make a Deal". Even Paul Erdős wasn't convinced until he saw a computer simulation.
 
-Every number is checked before it's animated. Narrated with a synthetic voice.
+HOW THIS VIDEO WAS MADE
+• My part: I choose the topic, check the facts against the sources above, review and approve the script, and review every scene before it goes out.
+• Visuals: every animation is made by me for this video. No AI-generated images or video.
+• Maths: every number on screen is calculated and double-checked before it's animated.
+• Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.
+
 Music: Dyalla – GTA Type Beat
 
 #math #probability #MontyHall
@@ -45,10 +56,10 @@ monty hall problem, monty hall, three doors problem, switch or stay, probability
 ## Thumbnail (A/B test)
 - **`thumbnail_A.jpg`**: "STAY OR SWITCH?" (frame at 0:20)
 - **`thumbnail_B.jpg`**: "NOT 50/50" (frame at 3:02)
-- Upload A as the thumbnail, then click **Test & compare** in the thumbnail section and add B. YouTube shows both and keeps the one with more watch time (takes days to 2 weeks). Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/monty_hall`.
+- **Start with A** (CTR review 2026-12-10: already a good pair with the title), then click **Test & compare** and add B. YouTube shows both and keeps the one with more watch time (takes days to 2 weeks). Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/monty_hall`.
 
 ## Pinned comment
-`Be honest: before the video, would you have switched? 👇`
+`Would you have switched, before the 100 doors? Try it with three cups and a friend: twenty rounds is enough to see it.`
 
 ## Settings
 Category **Education** · Audience **No, not made for kids** · Language English · Altered/synthetic content: **No**

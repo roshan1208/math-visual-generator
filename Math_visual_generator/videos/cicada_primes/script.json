@@ -1,0 +1,195 @@
+{
+ "title": "Why some insects count in prime numbers",
+ "scene_class": "CicadaPrimes",
+ "output": "cicada_primes.mp4",
+ "rate": "-8%",
+ "caption_italic": [],
+ "caption_subs": {},
+ "structure": "steady",
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 2.4,
+   "lead": 0.0,
+   "text": "Every summer, you hear cicadas. [0.3] The same insects, back every year. [0.5] But in the forests of the eastern United States, some cicadas stay underground for seventeen years. [0.4] Others, for thirteen. [0.5] Not twelve. Not fifteen. [0.4] Thirteen and seventeen. [0.6] Both prime numbers."
+  },
+  {
+   "id": "promise",
+   "gap": 0.8,
+   "text": "A prime number splits evenly only by one and itself. [0.4] An insect can't do arithmetic. [0.4] So why would it wait a prime number of years? [1.2] The best answer we have is a race, run over centuries. [0.4] And in 2024, two of these prime clocks went off in the same spring, for the first time since 1803. [0.5] By the end, you'll see why that took two hundred and twenty one years. [0.3] And why it might change the answer.",
+   "hit": "race"
+  },
+  {
+   "id": "nymph",
+   "gap": 1.0,
+   "text": "It starts with one tiny cicada. [0.3] It hatches on a twig, drops to the ground, and digs. [0.4] Down there, it sips sap from a tree root. In the dark. For seventeen years. [0.5] So how does it know when the time is up? [1.0] Every spring, the tree wakes, and the sap in its roots changes. [0.3] The cicada seems to count those springs. [0.4] Scientists once tricked peach trees into blooming twice a year. [0.3] The cicadas on their roots came out a year early."
+  },
+  {
+   "id": "swarm",
+   "gap": 0.9,
+   "text": "When the count is done, they come up together, on warm spring nights. [0.4] Not a few. [0.3] In the densest woods ever measured, up to about one and a half million on a single acre. [0.5] Why all at once? [0.8] Think of a buffet that feeds a whole town at once. [0.3] The guests are full long before the food runs out. [0.4] Birds eat until they can't, and most of the crowd survives. [0.4] But a crowd only saves you if nobody hungry is already waiting."
+  },
+  {
+   "id": "race",
+   "gap": 1.0,
+   "text": "So let's hold a race. [0.3] Seven broods, each on its own clock. Twelve years, thirteen, fourteen, all the way to eighteen. [0.4] And one hunter. [0.3] Imagine a predator whose numbers boom every six years. [0.4] Whenever a brood comes up in a boom year, it walks into a crowd of hungry mouths. [0.3] This time, the buffet is them."
+  },
+  {
+   "id": "twelve",
+   "gap": 0.8,
+   "hit": "Caught",
+   "text": "Watch Twelve first. [0.3] Year twelve. The hunter booms in year six, and again in twelve. [0.4] Caught. [0.4] Year twenty four. Caught again. [0.3] Every single time Twelve comes up, the hunter is there. [0.5] Now Thirteen. [0.3] Year thirteen. The hunter booms in twelve, then eighteen. [0.4] Missed. [0.3] Twenty six. Missed. Thirty nine, fifty two, sixty five. [0.4] Missed, missed, missed. [0.6] Thirteen and the hunter first meet in year seventy eight."
+  },
+  {
+   "id": "why",
+   "gap": 0.9,
+   "text": "Why such a difference? [0.6] Picture two friends on different work schedules. [0.3] One works every sixth day, the other every twelfth. [0.4] They share a shift every twelve days, because six fits into twelve. [0.4] Now make it every thirteenth day. Six doesn't fit into thirteen at all, [0.3] so they don't share a shift until six times thirteen. Day seventy eight. [0.5] Mathematicians call that the least common multiple. [0.4] And it isn't only six. [0.3] Twelve splits by two, three, four and six, so a hunter on any of those clocks can meet it every single time. [0.4] Thirteen splits by nothing but one and itself. [0.3] No shortcut, for any hunter."
+  },
+  {
+   "id": "score",
+   "gap": 1.0,
+   "text": "So run the full race. [0.3] Three hundred years. Hunters on every clock from two to six years. [0.4] Who do you think wins? [1.2] Twelve runs into a hunter a hundred and five times. [0.4] The others, forty nine to sixty five. [0.4] Thirteen, thirty. [0.3] Seventeen, just twenty two. [0.5] And every time a non-prime brood came up, at least one hunter was waiting. [0.4] Only the primes ever climbed out into an empty forest."
+  },
+  {
+   "id": "payoff",
+   "gap": 0.8,
+   "hit": "primes",
+   "text": "So that's the race. [0.4] The winners are the clocks that share no factor with any hunter's. [0.5] The primes. [0.6] No cicada knows what a prime is. [0.3] The idea is that broods on other clocks were eaten a little more often, generation after generation, until the prime ones were what was left. [0.5] It's the leading explanation. [0.4] But it has a hole."
+  },
+  {
+   "id": "hole",
+   "gap": 0.9,
+   "text": "Nobody has found the hunter. [0.5] No bird, wasp or fungus has been clearly shown to boom on a short, fixed cycle that tracks the cicadas. [0.4] Is our hunter imaginary? [0.6] So far, yes. [0.4] So maybe primes protect cicadas from something else. [0.6] For a clue, go back to 2024."
+  },
+  {
+   "id": "y2024",
+   "gap": 1.0,
+   "hit": "hundred",
+   "text": "That spring, two broods came up at once. [0.4] Brood Nineteen, on a thirteen-year clock, across the American South. [0.3] Brood Thirteen, on a seventeen-year clock, in northern Illinois. [0.4] And in central Illinois, their ranges touch. [0.5] The last time those two shared a spring was 1803. Thomas Jefferson was president. [0.5] Why so long? The same shift rule. [0.3] Thirteen and seventeen share no factor, so they line up once every thirteen times seventeen years. [0.6] Two hundred and twenty one. [0.5] 1803, plus two twenty one, gives 2024. [0.3] Add it again: 2245."
+  },
+  {
+   "id": "hybrid",
+   "gap": 0.9,
+   "text": "Now picture the edge where their woods meet. [0.4] A thirteen-year cicada mates with a seventeen-year one. [0.4] Their young might inherit a clock that's neither. Fifteen, say. [0.5] Those young come up alone. A few at a time. Out of step with everyone. [0.4] No crowd. No buffet. [0.3] Eaten. [0.6] That's the rival idea. [0.3] Maybe primes protect cicadas less from hunters, and more from each other. [0.4] Broods on twelve and eighteen year clocks would meet every thirty six years and blur together. [0.4] Thirteen and seventeen stay apart for centuries."
+  },
+  {
+   "id": "verdict",
+   "gap": 0.9,
+   "text": "So which is it? [0.6] Both ideas point to the same two numbers, and biologists haven't settled it. [0.4] Maybe hunters. Maybe each other. Maybe both. [0.4] That's why 2024 mattered: a rare spring when a thirteen and a seventeen could actually meet, along one thin edge in central Illinois."
+  },
+  {
+   "id": "ending",
+   "gap": 1.0,
+   "text": "Next summer, when you hear cicadas, [0.3] think of the quiet ones underground. [0.4] Sipping sap. Counting springs. [0.5] Waiting for a number nobody else is waiting for."
+  }
+ ],
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#0A0A0A",
+   "INK": "#F5F5F5",
+   "DIM": "#8A8A8A",
+   "GRID": "#1A1A1A",
+   "AXIS": "#333333",
+   "AMBER": "#FF3B30",
+   "ICE": "#D9D9D9",
+   "ROSE": "#FF3B30",
+   "LIME": "#FFFFFF"
+  },
+  "math_font": "Book Antiqua",
+  "mono_font": "Lucida Sans Unicode",
+  "bg_texture": "grid",
+  "bg_inner": [
+   28,
+   28,
+   28
+  ],
+  "bg_outer": [
+   4,
+   4,
+   4
+  ],
+  "bg_center": [
+   0.54,
+   0.46
+  ],
+  "bg_spread": 0.85,
+  "dust": true,
+  "camera_drift": 1.0,
+  "bg_grid": [
+   16,
+   16,
+   16
+  ]
+ },
+ "grade": {
+  "bloom": 0.15,
+  "threshold": 0.7,
+  "vignette": 0.25,
+  "grain": 8,
+  "eq": "eq=saturation=0.9"
+ },
+ "captions": {
+  "font": "Verdana",
+  "bold": -1,
+  "size": 40,
+  "upper": true,
+  "box": true,
+  "pop": 106,
+  "outline_w": 7,
+  "highlight": "#FF3B30",
+  "color": "#F5F5F5",
+  "outline": "#0A0A0A",
+  "num_color": "#D9D9D9"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/verdanab.ttf"
+ ],
+ "music": "../../music/French Fuse - Rain Fuse.mp3",
+ "trailer": {
+  "layout": "stack"
+ },
+ "bpm": 120.0,
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 0.035,
+    "loop": [
+     0.035,
+     16.03
+    ],
+    "gain": 0.3
+   },
+   {
+    "src": 16.03,
+    "loop": [
+     16.03,
+     64.03
+    ],
+    "gain": 0.32,
+    "fade": 1.2
+   },
+   {
+    "src": 64.03,
+    "loop": [
+     64.03,
+     96.03
+    ],
+    "gain": 0.5
+   },
+   {
+    "src": 76.03,
+    "loop": [
+     64.03,
+     96.03
+    ],
+    "gain": 0.7
+   },
+   {
+    "end_at": 101.0,
+    "gain": 0.6
+   }
+  ]
+ }
+}

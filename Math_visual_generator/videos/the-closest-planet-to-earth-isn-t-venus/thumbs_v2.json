@@ -1,0 +1,69 @@
+[
+ {
+  "name": "A",
+  "concept": "Earth and Venus with a tape measure stretched between them",
+  "comp": "thumb-solar",
+  "props": {
+   "view": "tape",
+   "key": [
+    -3,
+    5,
+    7
+   ],
+   "keyI": 2.8,
+   "env": 0.6,
+   "sunI": 0
+  },
+  "backdrop": [
+   "#8E7CFF",
+   "#D8CCFF",
+   [
+    0.6,
+    0.4,
+    0.5
+   ]
+  ],
+  "text": "ON|*AVERAGE?*",
+  "box": [
+   0.36,
+   0.04,
+   0.7,
+   0.3
+  ],
+  "accent": "#FFD23F"
+ },
+ {
+  "name": "B",
+  "concept": "one small grey planet with a line to every other planet: everyone's nearest neighbour",
+  "comp": "thumb-solar",
+  "props": {
+   "view": "neighbour",
+   "key": [
+    -4,
+    4,
+    8
+   ],
+   "keyI": 2.4,
+   "env": 0.3,
+   "sunI": 0
+  },
+  "backdrop": [
+   "#070A1A",
+   "#141A3A",
+   [
+    0.5,
+    0.5,
+    0.3
+   ]
+  ],
+  "stars": true,
+  "text": "EVERYONE'S|*NEIGHBOUR*",
+  "box": [
+   0.03,
+   0.04,
+   0.46,
+   0.3
+  ],
+  "accent": "#FFD23F"
+ }
+]

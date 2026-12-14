@@ -1,0 +1,52 @@
+[
+ {
+  "name": "A",
+  "concept": "an endless hotel corridor, every door taken",
+  "comp": "thumb-live2",
+  "props": {
+   "view": "corridor",
+   "keyI": 0.2,
+   "env": 0.5,
+   "hemi": 0.6
+  },
+  "backdrop": [
+   "#F3E3C3",
+   "#F3E3C3"
+  ],
+  "text": "ALWAYS|*ROOM?*",
+  "box": [
+   0.03,
+   0.06,
+   0.34,
+   0.46
+  ],
+  "accent": "#FFD23F"
+ },
+ {
+  "name": "B",
+  "concept": "a reception key rack running off forever, every hook empty",
+  "comp": "thumb-live2",
+  "props": {
+   "view": "keys",
+   "key": [
+    -3,
+    6,
+    6
+   ],
+   "keyI": 2.4,
+   "env": 0.7
+  },
+  "backdrop": [
+   "#2A6F6F",
+   "#7FC8C8"
+  ],
+  "text": "FULL.|*STILL ROOM?*",
+  "box": [
+   0.03,
+   0.04,
+   0.44,
+   0.34
+  ],
+  "accent": "#FFD23F"
+ }
+]

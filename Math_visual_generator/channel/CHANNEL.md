@@ -24,13 +24,19 @@ channel brand is just the mark, the gold and the tagline.
 Fold a sheet of paper 42 times and it reaches the Moon. Shuffle a deck of cards and you're holding an order no
 one in history has ever held. A hotel with every room full can still fit infinitely many new guests.
 
-NUMBERSTRUCK makes short, beautifully animated videos about math and physics facts that sound impossible, and
-then proves every one of them on screen. Every number is checked before it's animated.
+NUMBERSTRUCK turns the most surprising ideas in math and physics into animated stories. I pick every topic,
+check every fact against real sources, and review every script and scene before it goes out. Every animation is
+made by me from scratch for its topic (no AI-generated images or video), and every number is double-checked
+before it's animated. AI helps me draft scripts and assists with production; the narration is a synthetic voice.
 
-New Shorts every week: probability, infinity, scale, chaos, geometry and the strangest physics in our universe.
+A new video every other day: probability, infinity, scale, chaos, geometry and the strangest physics in our
+universe.
 
-If a number has ever made you say "wait, that can't be right", subscribe. It probably is right, and we'll show
+If a number has ever made you say "wait, that can't be right", subscribe. It probably is right, and I'll show
 you why.
+
+(Same wording as the About text in `videos/AUTHENTICITY.md`; keep the two in step. First person throughout: the
+channel is one person's work, so never "we".)
 
 ## Channel keywords (Settings → Channel → Basic info)
 math shorts, physics shorts, mind blowing math, math facts, science facts, probability, infinity, paradox,
@@ -42,10 +48,10 @@ fourth dimension, geometry, space facts, STEM
 - Audience: **No, it's not made for kids**
 - Upload defaults (Settings → Upload defaults): the title and description templates below; tags = the keywords
   above; licence: Standard YouTube; comments: allow all, hold potentially inappropriate ones for review
-- Altered or synthetic content: the narration is text-to-speech over clearly animated graphics, which YouTube's
-  disclosure rule normally doesn't cover (it targets realistic content that could be mistaken for real people or
-  events). Check YouTube's current policy when uploading. Adding "Narrated with a synthetic voice." to the
-  description is a cheap way to stay transparent.
+- Altered or synthetic content: **No**, as `videos/AUTHENTICITY.md` decides (text-to-speech over clearly
+  animated graphics and real space photos; YouTube's rule targets realistic content that could be mistaken for
+  real people or events). Check YouTube's current policy when uploading. The synthetic voice is stated in every
+  description's "HOW THIS VIDEO WAS MADE" block.
 
 ## Playlists (create these to start)
 1. **Impossible Numbers**: paper_fold, card_shuffle, planets_gap
@@ -63,13 +69,17 @@ fourth dimension, geometry, space facts, STEM
 <one sentence: how the video proves it>
 
 Every number in this video is checked. Sources and the math: <optional link>
-Narrated with a synthetic voice.
+
+<the HOW THIS VIDEO WAS MADE block from videos/AUTHENTICITY.md>
 
 #Shorts #math #<topic tag> #<topic tag>
 ```
 
-**Pinned comment** (a question pulls viewers into the comments):
-`Before you watched: how many folds did you guess? 👇`
+**Pinned comment** (a question pulls viewers into the comments). Write it fresh for each video, in first person,
+about something only this topic has. Rotate the form: a challenge to try at home ("count the first digits on a
+receipt"), a question about the viewer's own life ("have you heard a 17-year emergence?"), which step convinced
+them, or a true note about making it. There's no fixed opener, and the 👇 is optional. The old
+`Before …: what did you guess? 👇` template ended up on 15 videos; don't reuse it.
 
 **Hashtags:** 3–5 per video. Always use #Shorts and #math (or #physics), plus 1–3 topic tags such as
 #probability #infinity #space.

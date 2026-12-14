@@ -270,7 +270,7 @@ def background_png() -> str:
     tex = STYLE.get("bg_texture", "plain")
     import hashlib
 
-    keys = ("bg_texture", "bg_inner", "bg_outer", "bg_center", "bg_spread", "bg_grid")
+    keys = ("bg_texture", "bg_inner", "bg_outer", "bg_center", "bg_spread", "bg_grid", "bg_nebula_a", "bg_nebula_b", "bg_plaster", "bg_band")
     sig = hashlib.sha1(json.dumps({k: STYLE.get(k) for k in keys}, sort_keys=True).encode()).hexdigest()[:8]
     path = VIDEO / "build" / f"bg_{w}x{h}_{tex}_{sig}.png"  # palette changes must not reuse a stale image
     if not path.exists():
@@ -300,6 +300,47 @@ def background_png() -> str:
             img = img + line[..., None] * np.array(STYLE.get("bg_grid", [10, 14, 20]))
         elif tex == "lines":  # fine horizontal lines, like a monitor
             img = img * (1 - 0.05 * ((yy // max(1, h // 360)) % 2))[..., None]
+        elif tex == "stars":  # deep space: faint two-tone nebula clouds + a resolution-independent star field
+            from scipy.ndimage import gaussian_filter
+            k = h / 1080
+            for tint, seed, sig in ((STYLE.get("bg_nebula_a", [34, 52, 110]), 3, 9), (STYLE.get("bg_nebula_b", [80, 36, 92]), 5, 6)):
+                r2 = np.random.default_rng(seed)
+                cl = gaussian_filter(r2.normal(0, 1, (-(-h // 16), -(-w // 16))), sigma=sig)
+                cl = np.kron(np.clip(cl / cl.std() - 0.4, 0, None), np.ones((16, 16)))[:h, :w]
+                cl = gaussian_filter(cl, 6 * k)
+                img = img + (0.28 * cl / max(cl.max(), 1e-6))[..., None] * np.array(tint)
+            sr = np.random.default_rng(21)
+            n = int(1700 * w * h / (1920 * 1080))
+            sx, sy = sr.uniform(0, w, n), sr.uniform(0, h, n)
+            mag = sr.pareto(2.2, n) * 0.18 + 0.08  # most faint, a few bright
+            col = np.array([[255, 236, 214], [214, 228, 255], [255, 255, 255]])[sr.integers(0, 3, n)]
+            star = np.zeros((h, w, 3))
+            for x, y, m, c in zip(sx, sy, np.minimum(mag, 1.6), col):
+                rad = max(0.6, (0.7 + 1.4 * m) * k)
+                x0, x1, y0, y1 = int(max(0, x - 3 * rad)), int(min(w, x + 3 * rad + 1)), int(max(0, y - 3 * rad)), int(min(h, y + 3 * rad + 1))
+                gy, gx = np.mgrid[y0:y1, x0:x1]
+                star[y0:y1, x0:x1] += np.exp(-((gx - x) ** 2 + (gy - y) ** 2) / (2 * (rad * 0.55) ** 2))[..., None] * c * min(m, 1.0) * 0.8
+            img = img + star
+        if STYLE.get("bg_plaster"):  # a lit plaster wall: soft blotches + fine trowel grain (magenta: 2D on the room's wall)
+            from scipy.ndimage import gaussian_filter
+            k, amt = h / 1080, float(STYLE["bg_plaster"])
+            big = gaussian_filter(rng.normal(0, 1, (h, w)), 38 * k); big /= big.std()
+            mid = gaussian_filter(rng.normal(0, 1, (h, w)), (3 * k, 9 * k)); mid /= mid.std()
+            fine = gaussian_filter(rng.normal(0, 1, (h, w)), 0.9 * k); fine /= fine.std()
+            img = img * (1 + amt * (0.07 * big + 0.03 * mid + 0.022 * fine))[..., None]
+        if STYLE.get("bg_band"):  # the rainbow band's glow spilling down the wall from above the frame
+            from scipy.ndimage import gaussian_filter
+            b = STYLE["bg_band"]  # {"y": 0..1 of height, "x0", "x1": 0..1, "o": strength}
+            band = np.zeros((h, w, 3))
+            stops = np.array([[255, 40, 20], [255, 150, 0], [240, 240, 30], [40, 230, 80], [30, 120, 255], [120, 40, 255]], float)
+            x0, x1 = int(b["x0"] * w), int(b["x1"] * w)
+            f = np.clip((xx[0] - x0) / max(1, x1 - x0), 0, 1)
+            col = np.stack([np.interp(f * 5, np.arange(6), stops[:, j]) for j in range(3)], -1)
+            inside = ((xx[0] >= x0) & (xx[0] <= x1)).astype(float)
+            yb = int(b["y"] * h)
+            band[max(0, yb - int(0.02 * h)):yb + int(0.02 * h)] = (col * inside[:, None])[None]
+            band = gaussian_filter(band, (0.09 * h, 0.05 * w, 0))
+            img = img + band / max(band.max(), 1e-6) * 255 * float(b.get("o", 0.12))
         Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).save(path)
     return str(path)
 

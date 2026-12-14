@@ -1,0 +1,77 @@
+[
+ {
+  "name": "A",
+  "concept": "two identical wristwatches, one a little behind (the title's watch)",
+  "comp": "thumb-live1",
+  "props": {
+   "view": "watches",
+   "key": [
+    -3,
+    7,
+    5
+   ],
+   "keyI": 2.8,
+   "env": 0.9,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      4
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#FF6B6B",
+   "#FFB4A2",
+   [
+    0.66,
+    0.4,
+    0.5
+   ]
+  ],
+  "text": "ONE IS|*BEHIND*",
+  "box": [
+   0.03,
+   0.06,
+   0.38,
+   0.46
+  ],
+  "accent": "#FFE45C"
+ },
+ {
+  "name": "B",
+  "concept": "a GPS satellite over the Earth: its clock falls ~7 microseconds behind every day (the video's proof)",
+  "comp": "thumb-live1",
+  "props": {
+   "view": "gps",
+   "key": [
+    -6,
+    4,
+    8
+   ],
+   "keyI": 3,
+   "env": 0.4
+  },
+  "backdrop": [
+   "#050816",
+   "#102050",
+   [
+    0.3,
+    0.9,
+    0.5
+   ]
+  ],
+  "stars": true,
+  "text": "7 µs LATE|*EVERY DAY*",
+  "box": [
+   0.03,
+   0.06,
+   0.46,
+   0.4
+  ],
+  "accent": "#FFC94A"
+ }
+]

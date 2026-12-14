@@ -1,0 +1,28 @@
+{
+ "source": "own 120 BPM grid (no trend sound measured)",
+ "bpm": 120.0,
+ "kinds": [
+  "release",
+  "text",
+  "text",
+  "speeds",
+  "mid",
+  "bar",
+  "approach",
+  "finish",
+  "text",
+  "return"
+ ],
+ "cuts": [
+  0.0,
+  1.0,
+  2.0,
+  4.0,
+  8.0,
+  12.0,
+  14.0,
+  16.0,
+  17.5,
+  19.5
+ ]
+}

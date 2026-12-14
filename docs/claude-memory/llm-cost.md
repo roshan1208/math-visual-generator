@@ -38,3 +38,5 @@ Measured 2026-12-10: the newer 5–8 min videos cost about $9.5–12 per chat (b
 coin_rotation $12.2, infinite_jar $10.3 and still running). 3D-core videos are expected to cost more. The pipeline
 planning chat reached $73: start fresh chats for planning too. Recommendation given: Opus 5.5 for builds; Sonnet 5.5
 only for mechanical follow-ups.
+
+**Pipeline cost cuts (2026-12-14, user: "anything that saves cost without losing quality"):** no trailer for new videos (the reel is the one Short); one reel export (trendsync only on request); the reel is planned in its own /reel chat, not at the end of the huge video chat; reading budget in NEXT_VIDEO.md (grep own rows; don't read card_shuffle/paper_fold scenes whole); /reel reads only REELS.md rules + own entry; lean single-video /authenticity (scripts + grep); /effort medium for wrap-up text. Why: files read early are re-sent every turn, and late turns in a big chat cost the most.

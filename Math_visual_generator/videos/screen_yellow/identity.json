@@ -1,0 +1,101 @@
+{
+ "identity": {
+  "palette": "slate_lime",
+  "texture": "stars",
+  "fonts": "Bodoni MT / Franklin Gothic Medium",
+  "captions": "rockwell_caps",
+  "transition": "wipe",
+  "camera": "locked",
+  "hits": "ring",
+  "structure": "steady",
+  "opening": 4,
+  "ending": 1,
+  "grade": 0,
+  "story": "scale_ladder",
+  "narration": "deadpan",
+  "voice": "kokoro:af_heart",
+  "music": "TrackTribe - The Thought of You.mp3",
+  "trailer": "stack"
+ },
+ "brief": {
+  "camera": "Composed, mostly still frames like an editorial illustration: drift 0, a move only at act changes, cuts instead of glides. Let the objects do the moving.",
+  "hits": "hit(sparks=False, flash=False): crisp shockwave rings only, plus punch.",
+  "transitions": "Default transition: wipe (2-4 per video). Changed from wipe_up (too close to benford) and then dip (too close to gravity_tunnel once structure became steady).",
+  "structure": "steady (song parts cut on hit words), not classic: a 7-min two-act video needs music only where it helps (NEXT_VIDEO 'Music only where it helps'); the drop template is built for short videos.",
+  "opening": "A counter racing upward from frame 0, stopping on the shocking number.",
+  "ending": "Pull out to reveal the whole picture the video was built on, then hold.",
+  "story": "Story shape: scale_ladder. Narration style: deadpan. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "trailer": "stack (changed from under: with steady music the identity was too close to benford; poster clashed with gravity_tunnel/why_three)."
+ },
+ "script_patch": {
+  "voice": "kokoro:af_heart",
+  "style": {
+   "palette": {
+    "BG": "#101418",
+    "INK": "#E6EAED",
+    "DIM": "#7D8A94",
+    "GRID": "#1B2229",
+    "AXIS": "#33404B",
+    "AMBER": "#C6F432",
+    "ICE": "#6FD3FF",
+    "ROSE": "#FF6B5B",
+    "LIME": "#C6F432"
+   },
+   "math_font": "Bodoni MT",
+   "mono_font": "Franklin Gothic Medium",
+   "bg_texture": "stars",
+   "bg_inner": [
+    30,
+    38,
+    46
+   ],
+   "bg_outer": [
+    7,
+    9,
+    11
+   ],
+   "bg_center": [
+    0.54,
+    0.44
+   ],
+   "bg_spread": 0.95,
+   "dust": false,
+   "camera_drift": 0.0,
+   "bg_grid": [
+    11,
+    14,
+    17
+   ],
+   "transition": "wipe"
+  },
+  "grade": {
+   "bloom": 0.55,
+   "threshold": 0.38,
+   "vignette": 0.5,
+   "grain": 4,
+   "eq": ""
+  },
+  "captions": {
+   "font": "Rockwell",
+   "bold": -1,
+   "size": 50,
+   "upper": true,
+   "spacing": 1.0,
+   "pop": 114,
+   "highlight": "#C6F432",
+   "color": "#E6EAED",
+   "outline": "#101418",
+   "num_color": "#6FD3FF"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/ROCKB.TTF",
+   "C:/Windows/Fonts/ROCK.TTF"
+  ],
+  "music": "../../music/TrackTribe - The Thought of You.mp3",
+  "trailer": {
+   "layout": "stack"
+  }
+ }
+}

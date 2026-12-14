@@ -1,0 +1,101 @@
+{
+ "identity": {
+  "palette": "felt",
+  "texture": "grid",
+  "fonts": "Garamond / Gill Sans MT",
+  "captions": "trebuchet_caps",
+  "transition": "shutter",
+  "camera": "scale_journey",
+  "hits": "light",
+  "structure": "steady",
+  "opening": 2,
+  "ending": 2,
+  "grade": 2,
+  "story": "escalating_challenge",
+  "narration": "awe",
+  "voice": "kokoro:am_michael",
+  "music": "Silent Partner - How it Began.mp3",
+  "trailer": "under"
+ },
+ "brief": {
+  "camera": "One continuous zoom through scale (micro to cosmic or back); the zoom IS the explanation.",
+  "hits": "hit(sparks=False): a soft flash and ring only; calm and premium.",
+  "transitions": "Default transition: shutter (2-4 per video).",
+  "structure": "steady (music only where it helps; song.parts gains), swapped from classic like the other long-form videos.",
+  "opening": "An object already in motion at frame 0 (falling, spinning, racing); the narration catches up.",
+  "ending": "Callback: the opening centimetre returns, transformed by what we learned (now holding the universe).",
+  "story": "Story shape: escalating_challenge (swapped from myth_buster: point_nine, the last infinity video, was myth_buster; and the pairing claim literally survives harder spaces, line -> endless line -> square -> universe, until the tear breaks the zipper). Narration style: awe.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "texture": "grid (swapped from mottled to pass the TOO CLOSE check; graph paper suits points with addresses)"
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#0A2219",
+    "INK": "#F4EBDD",
+    "DIM": "#86A898",
+    "GRID": "#123528",
+    "AXIS": "#2E5A47",
+    "AMBER": "#E9C46A",
+    "ICE": "#8FD3C1",
+    "ROSE": "#D9534F",
+    "LIME": "#A7D676"
+   },
+   "math_font": "Garamond",
+   "mono_font": "Gill Sans MT",
+   "bg_texture": "grid",
+   "bg_inner": [
+    24,
+    78,
+    57
+   ],
+   "bg_outer": [
+    4,
+    20,
+    14
+   ],
+   "bg_center": [
+    0.59,
+    0.48
+   ],
+   "bg_spread": 0.91,
+   "dust": true,
+   "camera_drift": 0.4,
+   "bg_grid": [
+    8,
+    19,
+    15
+   ],
+   "transition": "shutter"
+  },
+  "grade": {
+   "bloom": 0.35,
+   "threshold": 0.5,
+   "vignette": 0.35,
+   "grain": 2,
+   "eq": "eq=contrast=1.05"
+  },
+  "captions": {
+   "font": "Trebuchet MS",
+   "bold": -1,
+   "size": 44,
+   "upper": true,
+   "spacing": 1.5,
+   "pop": 112,
+   "highlight": "#E9C46A",
+   "color": "#F4EBDD",
+   "outline": "#0A2219",
+   "num_color": "#8FD3C1"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/trebucbd.ttf",
+   "C:/Windows/Fonts/trebuc.ttf"
+  ],
+  "music": "../../music/Silent Partner - How it Began.mp3",
+  "trailer": {
+   "layout": "under"
+  }
+ }
+}

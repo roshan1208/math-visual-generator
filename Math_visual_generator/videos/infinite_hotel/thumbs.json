@@ -1,4 +1,5 @@
 [
  {"name": "A", "t": 5.0, "scrim": false, "text": "FULL.|STILL *ROOM?*", "box": [0.40, 0.45, 0.94, 0.86]},
- {"name": "B", "t": 50.0, "scrim": false, "text": "∞*>*∞", "box": [0.34, 0.50, 0.92, 0.88]}
+ {"name": "B", "t": 50.0, "scrim": false, "text": "∞*>*∞", "box": [0.34, 0.50, 0.92, 0.88]},
+ {"name": "C", "t": 50.0, "scrim": false, "text": "ONE GUEST|*CAN'T* FIT", "box": [0.40, 0.60, 0.88, 0.87]}
 ]

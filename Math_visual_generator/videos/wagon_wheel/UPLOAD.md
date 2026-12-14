@@ -1,13 +1,20 @@
 # YouTube upload: wagon_wheel
 
+> **Quick upload (thumbnail overhaul 2026-12-13).** Use these when you upload.
+> - **Title:** Car Wheels Spin Backwards on Camera. They Never Do.
+> - **Thumbnail to upload first:** `thumbnail_v2_A.jpg` ("WHICH WAY?": red car moving forward, alloy wheel turning backwards)
+> - **Add in Test & compare:** `thumbnail_v2_B.jpg` ("NOT SPINNING?": helicopter in flight, blades frozen)
+> - Why this title: it is the phrase people search, it contradicts itself without naming the cause (the old pick, "The Wheel Isn't Lying. The Camera Is.", gave the answer away). A asks the direction question; B brings the second surprise.
+> - Old `thumbnail_A/B.jpg` are kept but superseded. The files are in this folder. Leave the test running 1–2 weeks.
+
 - **File:** `wagon_wheel.mp4` (5:52, 1920×1080 landscape: a regular video, not a Short)
 - **Playlist:** Everyday Physics, Explained
 - **Trailer:** `wagon_wheel_vertical.mp4`: upload it as a Short and set its **Related video** to the full video.
 
 ## Title (pick one)
-1. **Why Car Wheels Spin Backwards on Camera** ← recommended
+1. **Car Wheels Spin Backwards on Camera. They Never Do.** ← recommended (thumbnail overhaul 2026-12-13)
 2. The Wheel Isn't Lying. The Camera Is.
-3. How a Camera Freezes a Spinning Helicopter Rotor
+3. How to Freeze a Helicopter Rotor With a Camera
 
 ## Description (paste as is)
 ```
@@ -39,7 +46,12 @@ The math in this video
 • 50 Hz lights flicker 100 times a second; at 33⅓ rpm, a ring of 180 dots moves exactly one dot per flicker and stands still.
 This is the wagon-wheel effect, a kind of aliasing.
 
-Every number is checked before it's animated. Narrated with a synthetic voice.
+HOW THIS VIDEO WAS MADE
+• My part: I choose the topic, check the facts against the sources above, review and approve the script, and review every scene before it goes out.
+• Visuals: every animation is made by me for this video. No AI-generated images or video.
+• Maths: every number on screen is calculated and double-checked before it's animated.
+• Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.
+
 Music: Vibe Tracks – Beat Your Competition
 
 #physics #math #wagonwheeleffect
@@ -51,10 +63,10 @@ wagon wheel effect, why wheels spin backwards, car wheels backwards on camera, s
 ## Thumbnail (A/B test)
 - **`thumbnail_A.jpg`**: "WRONG WAY?" (frame at 0:01, the backwards wheel close up)
 - **`thumbnail_B.jpg`**: "SPINNING. FROZEN." (frame at 1:39, the frozen wheel and its identical photos)
-- Upload A as the thumbnail, then click **Test & compare** in the thumbnail section and add B. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/wagon_wheel`.
+- **Start with B** (CTR review 2026-12-10: adds a second surprise to the title), then click **Test & compare** and add A. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/wagon_wheel`.
 
 ## Pinned comment
-`Before the second guess: which way did you think the wheel would go? 👇`
+`Ever seen wheels or fan blades stand still under LED lights? Same idea, with the light doing the blinking instead of the camera.`
 
 ## Settings
 Category **Education** · Audience **No, not made for kids** · Language English · Altered/synthetic content: **No**

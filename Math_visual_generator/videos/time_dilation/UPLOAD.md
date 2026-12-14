@@ -1,11 +1,17 @@
 # YouTube upload: time_dilation
 
+> **LIVE: thumbnail test (overhaul 2026-12-13).** The video is already up; this is what to change in Studio.
+> - **Title:** keep "Your Watch Ticks Slower When You Run" (no change).
+> - **Studio steps:** Content → click the video → Details → Thumbnail → *Test & compare* → keep the current thumbnail (thumbnail_D.jpg) as the first one → add `thumbnail_v2_A.jpg` and `thumbnail_v2_B.jpg` from this folder → Done → Save. If a test is already running on this video, let it finish first.
+> - New A: "ONE IS BEHIND": two identical wristwatches, one a little behind. New B: "7 µs LATE EVERY DAY": a GPS satellite over the Earth (the video's proof).
+> - Leave the test until Studio names a winner (up to 2 weeks), then keep the winner. If Studio doesn't offer Test & compare on this video, switch to `thumbnail_v2_A.jpg` and compare click-through rate over the next 14 days in Analytics → Reach.
+
 - **File:** `time_dilation.mp4` (4:22, 1920×1080 landscape: a regular video, not a Short)
 - **Playlist:** Impossible Physics (new playlist; chaos_pendulum joins it later)
 
 ## Title (pick one)
-1. **Why Moving Clocks Run Slow (and How Muons Prove It)** ← recommended
-2. Time Slows Down When You Move. Here's the Proof.
+1. **Your Watch Ticks Slower When You Run** ← recommended (2026-12-13: four other titles opened with "Why")
+2. Why Moving Clocks Run Slow (and How Muons Prove It)
 3. The Particle That Shouldn't Reach the Ground
 
 ## Description (paste as is)
@@ -33,7 +39,12 @@ The math in this video
 • A muon at 99.8% of light speed: its 2.2 µs lifetime stretches to about 35 µs, enough to cross over 10 km.
 • GPS satellites: their speed alone makes their clocks fall behind by about 7 µs a day.
 
-Every number is checked before it's animated. Narrated with a synthetic voice.
+HOW THIS VIDEO WAS MADE
+• My part: I choose the topic, check the facts against the sources above, review and approve the script, and review every scene before it goes out.
+• Visuals: every animation is made by me for this video. No AI-generated images or video.
+• Maths: every number on screen is calculated and double-checked before it's animated.
+• Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.
+
 Music: Reflective Realm Retreat – Our Last Moments
 
 #physics #relativity #timedilation
@@ -45,7 +56,9 @@ time dilation, special relativity, why moving clocks run slow, muon experiment, 
 ## Thumbnail (A/B test)
 - **`thumbnail_A.jpg`**: "TIME SLOWS DOWN" (frame at 1:45)
 - **`thumbnail_B.jpg`**: "IT SHOULD BE DEAD" (frame at 0:20)
-- Upload A as the thumbnail, then click **Test & compare** in the thumbnail section and add B. YouTube shows both and keeps the one with more watch time (takes days to 2 weeks). Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/time_dilation`.
+- **`thumbnail_C.jpg`**: "ONE IS SLOWER" (the two wristwatches, frame at 4:04): the test partner (review 2026-12-11: A and B were too abstract at phone size)
+- **`thumbnail_D.jpg`**: "THEY SHOULDN'T REACH YOU" (muons raining through a person, frame at 0:46): **start with D** (2026-12-13: under the new title, C's "slower" would repeat it; D adds the muons)
+- Upload D, then click **Test & compare** and add C. C and D come from `time_dilation.mp4` (`src`), with the burned caption masked. YouTube shows both and keeps the one with more watch time (takes days to 2 weeks). Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/time_dilation`.
 
 ## Pinned comment
 `If time slows when you move, why don't you feel it? (Hint: you would, at 99% of light speed.) 👇`

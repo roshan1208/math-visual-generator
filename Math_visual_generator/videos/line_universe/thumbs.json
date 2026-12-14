@@ -1,0 +1,4 @@
+[
+ {"name": "A", "t": 372.6, "scrim": true, "text": "ONE LINE|FILLS *THIS*", "box": [0.02, 0.06, 0.27, 0.42]},
+ {"name": "B", "t": 22.0, "scrim": true, "text": "SAME|*SIZE*?", "box": [0.03, 0.04, 0.40, 0.34]}
+]

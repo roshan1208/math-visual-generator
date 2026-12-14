@@ -1,0 +1,309 @@
+{
+ "title": "Magenta isn't in the rainbow",
+ "scene_class": "Magenta",
+ "output": "magenta.mp4",
+ "rate": "-2%",
+ "caption_italic": [],
+ "caption_subs": {},
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 1.2,
+   "lead": 0.0,
+   "text": "One beam of white light. One block of glass. [0.5] Every colour of the rainbow. [0.4] Your job: find magenta in it. [0.3] The hot pink of a highlighter pen. [0.3] Point at it the moment you spot it."
+  },
+  {
+   "id": "search",
+   "gap": 0.7,
+   "lead": 0.3,
+   "text": "Red. [0.3] Orange. [0.3] Yellow. [0.3] Green. [0.3] Blue. [0.3] Violet. [1.1] And past violet, just a dark wall."
+  },
+  {
+   "id": "claim",
+   "gap": 0.7,
+   "lead": 0.4,
+   "text": "Nobody finds it. [0.4] Magenta isn't in the rainbow. No single kind of light, anywhere, looks magenta. [0.6] Your brain invents it. [0.4] Stick around and watch it happen, and watch this band bend into a ring.",
+   "hit": "invents"
+  },
+  {
+   "id": "sort",
+   "gap": 0.7,
+   "lead": 0.4,
+   "text": "White light is a mix of waves of every length. [0.3] The glass bends short ones more, so long waves land at red, short ones at violet. [0.4] One stripe, one wavelength. That's all of them. [0.4] Every rainbow in the sky is the same sort. Raindrops do what the glass did. [0.4] So when a flower looks magenta, what's hitting your eye? [1.3] Take a guess."
+  },
+  {
+   "id": "cones",
+   "gap": 0.7,
+   "lead": 0.4,
+   "text": "It happens inside you. [0.3] Your eye has three types of light-catching cell, called cones: long, middle and short. [0.4] All a cone can tell your brain is how hard it's being hit. [0.4] Your brain never sees the light itself. Only those three readings."
+  },
+  {
+   "id": "walk",
+   "gap": 0.7,
+   "lead": 0.4,
+   "text": "Walk along the rainbow and watch them. [0.3] Red: long, almost alone. [0.3] Yellow: long and middle. [0.3] Green: the middle leads. [0.3] Blue: the short one takes over. [0.3] Violet: short, almost alone."
+  },
+  {
+   "id": "missing",
+   "gap": 0.7,
+   "lead": 0.4,
+   "text": "See the pair that never shows up? [1.2] Long and short together, [0.3] with the middle one quiet. [0.5] No rainbow light can do that. The middle cone sits between the other two, so light that reaches both ends hits it too."
+  },
+  {
+   "id": "mix",
+   "gap": 0.7,
+   "lead": 0.4,
+   "text": "But two lights can. [0.3] Shine red and violet on one spot. [0.4] Long cone: awake. Short cone: awake. Middle: barely stirs. [0.8] No rainbow ever sent that pattern, [0.3] so the brain gives it a colour of its own. [0.6] Magenta.",
+   "hit": "Magenta"
+  },
+  {
+   "id": "ring",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "Now watch where it belongs. [0.3] Magenta is part red, part violet. Both ends at once. [0.4] So bend the rainbow until its ends meet, [0.7] and magenta fills the gap. [1.3] That's why a colour wheel is a wheel. [0.3] Light runs in a straight line, from red to violet. The circle is closed inside your head.",
+   "hit": "gap"
+  },
+  {
+   "id": "screen",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Your phone does this every time it shows you magenta. [0.3] Zoom right in: red lights on, blue lights on, green off. [0.4] Long plus short. No middle."
+  },
+  {
+   "id": "printer",
+   "gap": 0.8,
+   "lead": 0.4,
+   "text": "Your printer knows it too. Its colour inks are cyan, yellow, [0.3] and magenta. [0.4] Magenta ink swallows the middle light and throws back red and blue. Long plus short again, on paper."
+  },
+  {
+   "id": "tryit",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Test the rainbow side yourself. [0.3] Tilt an old CD under a lamp. [0.3] The shiny side splits light into rainbows, like the glass. [0.4] Follow one band from red to violet, and hunt for pink. [0.9] It isn't there. [0.4] If you spot purple where two bands overlap, that's two lights mixing. The same trick again."
+  },
+  {
+   "id": "turn",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "So magenta is made up. [0.4] Here's the harder part. [0.3] What about red? [1.0] Red light is real. It's a wave of a certain length. [0.3] But nothing on that wave is coloured. [0.4] Red is your brain's name for one pattern of three numbers. [0.5] Every colour is invented. Magenta is just the one that got caught."
+  },
+  {
+   "id": "brown",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "Want one that's stranger? [0.3] Brown. [0.4] There's no brown light either. [0.3] Here's an orange patch, alone in the dark. [0.4] Watch the patch while the room around it gets brighter. [1.0] Same light from the patch. [0.3] Now it looks brown. [0.4] Brown is orange, next to something brighter. It takes the neighbours to make it.",
+   "hit": "brown"
+  },
+  {
+   "id": "birds",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "And you're not the only one inventing. [0.3] Most birds have a fourth cone that reaches into ultraviolet. [0.4] In 2020, researchers tested wild hummingbirds with feeders under coloured lights. [0.4] The birds could pick out mixes like ultraviolet plus green. [0.5] To a hummingbird, that's probably a colour of its own. [0.3] One you can't even picture."
+  },
+  {
+   "id": "ending",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "Back to the dark room. [0.4] One beam of white light. One block of glass. [0.4] Every colour of the rainbow came out of it. [0.5] Except one. [0.8] That one never came from the beam. [0.6] It came from you.",
+   "hit": "you"
+  },
+  {
+   "id": "next",
+   "gap": 1.6,
+   "lead": 0.4,
+   "text": "Episode three: we tire out your cones on purpose, and a grey photo fills with colour.",
+   "tail": 3.0
+  }
+ ],
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#0B0A1F",
+   "INK": "#ECEBFF",
+   "DIM": "#8C89B8",
+   "GRID": "#17153A",
+   "AXIS": "#2E2A66",
+   "AMBER": "#FF3FD2",
+   "ICE": "#7FE7FF",
+   "ROSE": "#FF5D8F",
+   "LIME": "#9BF6B0",
+   "WARM": "#FFC857"
+  },
+  "math_font": "Garamond",
+  "mono_font": "Gill Sans MT",
+  "bg_texture": "lines",
+  "bg_inner": [
+   60,
+   44,
+   104
+  ],
+  "bg_outer": [
+   18,
+   13,
+   40
+  ],
+  "bg_center": [
+   0.55,
+   0.36
+  ],
+  "bg_spread": 0.95,
+  "dust": true,
+  "camera_drift": 1.0,
+  "bg_grid": [
+   12,
+   11,
+   27
+  ],
+  "transition": "wipe",
+  "bg_plaster": 1.0,
+  "bg_band": {
+   "y": -0.04,
+   "x0": 0.08,
+   "x1": 0.62,
+   "o": 0.16
+  }
+ },
+ "grade": {
+  "bloom": 0.55,
+  "threshold": 0.38,
+  "vignette": 0.42,
+  "grain": 4,
+  "eq": "curves=all='0/0.035 0.5/0.52 1/1'"
+ },
+ "captions": {
+  "font": "Century Gothic",
+  "bold": -1,
+  "size": 44,
+  "upper": true,
+  "spacing": 2.5,
+  "pop": 110,
+  "highlight": "#FF3FD2",
+  "color": "#ECEBFF",
+  "outline": "#0B0A1F",
+  "num_color": "#7FE7FF"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/GOTHICB.TTF",
+  "C:/Windows/Fonts/GOTHIC.TTF"
+ ],
+ "music": "../../music/Matt Harris - Strange Stuff.mp3",
+ "structure": "steady",
+ "bpm": 79.92,
+ "mix": {
+  "duck_db": -21
+ },
+ "song": {
+  "start_at": 0.017,
+  "parts": [
+   {
+    "src": 0.017,
+    "loop": [
+     12.029,
+     87.104
+    ],
+    "gain": 0.5
+   },
+   {
+    "src": 12.029,
+    "loop": [
+     12.029,
+     87.104
+    ],
+    "gain": 0.22,
+    "fade": 1.6
+   },
+   {
+    "src": 24.04,
+    "loop": [
+     12.029,
+     87.104
+    ],
+    "gain": 0.6,
+    "fade": 0.3
+   },
+   {
+    "src": 36.05,
+    "loop": [
+     12.029,
+     87.104
+    ],
+    "gain": 1.0
+   },
+   {
+    "src": 48.06,
+    "loop": [
+     12.029,
+     87.104
+    ],
+    "gain": 0.32,
+    "fade": 1.4
+   },
+   {
+    "end_at": 105.0,
+    "gain": 0.9
+   }
+  ]
+ },
+ "shots3d": [
+  {
+   "comp": "magenta_room",
+   "start": 0,
+   "end": "cones",
+   "fade": [
+    0,
+    0
+   ],
+   "props": {}
+  },
+  {
+   "comp": "magenta_ring",
+   "start": "mix",
+   "end": "screen",
+   "fade": [
+    0.6,
+    0
+   ],
+   "props": {}
+  },
+  {
+   "comp": "magenta_phone",
+   "start": "screen",
+   "end": "printer",
+   "fade": [
+    0,
+    0.6
+   ],
+   "props": {}
+  },
+  {
+   "comp": "magenta_cd",
+   "start": "tryit",
+   "end": "turn",
+   "fade": [
+    0.6,
+    0
+   ],
+   "props": {}
+  },
+  {
+   "comp": "magenta_brown",
+   "start": "brown",
+   "end": "birds",
+   "fade": [
+    0.6,
+    0
+   ],
+   "props": {}
+  },
+  {
+   "comp": "magenta_finale",
+   "start": "ending",
+   "end": 294.31,
+   "fade": [
+    0,
+    0
+   ],
+   "props": {}
+  }
+ ]
+}

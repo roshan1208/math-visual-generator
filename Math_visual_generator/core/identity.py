@@ -32,23 +32,23 @@ PALETTES = {  # BG, INK, DIM, GRID, AXIS, accent (AMBER slot), ICE, ROSE, LIME, 
     "indigo": ("#0B0A1F", "#ECEBFF", "#8C89B8", "#17153A", "#2E2A66", "#FFC857", "#7FE7FF", "#FF5D8F", "#9BF6B0", [28, 24, 74], [5, 4, 14], False),
     "paper": ("#EDE6D8", "#1E1B16", "#7A7163", "#DCD3C2", "#B9AE99", "#C2410C", "#0F766E", "#B91C1C", "#4D7C0F", [246, 240, 228], [212, 202, 184], True),
 }
-TEXTURES = ["plain", "felt", "mottled", "paper", "grid", "lines"]
+TEXTURES = ["plain", "felt", "mottled", "paper", "grid", "lines", "stars"]
 FONT_PAIRS = [  # (math/title font, number font): installed Windows families
     ("Cambria", "Consolas"), ("Palatino Linotype", "Bahnschrift"), ("Georgia", "Segoe UI Semibold"),
     ("Century Gothic", "Century Gothic"), ("Rockwell", "Consolas"), ("Garamond", "Gill Sans MT"),
-    ("Constantia", "Corbel"), ("Bodoni MT", "Franklin Gothic Medium"), ("Book Antiqua", "Lucida Console"),
+    ("Constantia", "Corbel"), ("Bodoni MT", "Franklin Gothic Medium"), ("Book Antiqua", "Lucida Sans Unicode"),
     ("Candara", "Candara"), ("Baskerville Old Face", "Tahoma"),
 ]
-CAPTIONS = {  # name: (captions dict, font files in C:/Windows/Fonts)
+CAPTIONS = {  # name: (captions dict, font files in C:/Windows/Fonts); sizes ≥ 46 for phone viewing (2026-12-14)
     "segoe": ({"font": "Segoe UI Semibold", "size": 52, "pop": 112}, ["seguisb.ttf"]),
-    "trebuchet_caps": ({"font": "Trebuchet MS", "bold": -1, "size": 44, "upper": True, "spacing": 1.5, "pop": 112}, ["trebucbd.ttf", "trebuc.ttf"]),
+    "trebuchet_caps": ({"font": "Trebuchet MS", "bold": -1, "size": 50, "upper": True, "spacing": 1.5, "pop": 112}, ["trebucbd.ttf", "trebuc.ttf"]),
     "calibri_box": ({"font": "Calibri", "bold": -1, "size": 50, "box": True, "pop": 108, "rise": 18, "outline_w": 6}, ["calibrib.ttf", "calibri.ttf"]),
     "impact_punch": ({"font": "Impact", "size": 60, "upper": True, "spacing": 1.0, "pop": 125, "pop_ms": 120, "outline_w": 4.2}, ["impact.ttf"]),
     "georgia_soft": ({"font": "Georgia", "size": 50, "pop": 105, "fade_in": 160, "rise": 12, "shadow": 2.2}, ["georgia.ttf", "georgiab.ttf"]),
-    "gothic_wide": ({"font": "Century Gothic", "bold": -1, "size": 44, "upper": True, "spacing": 2.5, "pop": 110}, ["GOTHICB.TTF", "GOTHIC.TTF"]),
+    "gothic_wide": ({"font": "Century Gothic", "bold": -1, "size": 50, "upper": True, "spacing": 2.5, "pop": 110}, ["GOTHICB.TTF", "GOTHIC.TTF"]),
     "franklin": ({"font": "Franklin Gothic Medium", "size": 56, "pop": 118, "rise": 10}, ["framd.ttf"]),
     "inkfree_hand": ({"font": "Ink Free", "size": 58, "pop": 115, "fade_in": 120}, ["Inkfree.ttf"]),
-    "verdana_box_caps": ({"font": "Verdana", "bold": -1, "size": 40, "upper": True, "box": True, "pop": 106, "outline_w": 7}, ["verdanab.ttf"]),
+    "verdana_box_caps": ({"font": "Verdana", "bold": -1, "size": 46, "upper": True, "box": True, "pop": 106, "outline_w": 7}, ["verdanab.ttf"]),
     "rockwell_caps": ({"font": "Rockwell", "bold": -1, "size": 50, "upper": True, "spacing": 1.0, "pop": 114}, ["ROCKB.TTF", "ROCK.TTF"]),
 }
 TRANSITIONS = ["wipe", "wipe_up", "shutter", "iris", "dip", "none"]

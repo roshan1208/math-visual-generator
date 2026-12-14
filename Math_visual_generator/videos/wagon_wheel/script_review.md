@@ -80,3 +80,13 @@ All numbers checked in verify.py (ALL PASS): 72° gap; 4.8 turns/s → ~34 km/h,
 Hedged on screen: "about 24", "roughly 35 km/h", "near seventy", "can look like it's barely moving".
 
 Approved by user: 2026-12-08
+
+## Authenticity audit (2026-12-13)
+`core/ai_phrases.py` now flags one HARD phrase in **five_spokes**: "Here's the catch." The video was approved and
+rendered before that check existed, so the narration is unchanged; a re-narration of that one line is listed
+as a proposal for the user. Suggested replacement: "Now a real wheel. Five spokes, all the same. [0.4] And all
+five look alike. Your brain can't tell them apart..."
+**Done 2026-12-13 (user approved):** the line is now "Which spoke is which?" (cue words Five / same / apart / lazy /
+nearest unchanged). Re-narrated without --freeze, HD re-render + finish; sections before 41 s are identical, so the
+vertical trailer was not remade. Thumbnail A's text box moved above the arrow; B untouched. The previous video,
+narration, thumbnails and thumbs.json are in build/pre_audit_2026-12-13/.

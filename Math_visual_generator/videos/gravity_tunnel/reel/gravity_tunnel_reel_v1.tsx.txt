@@ -1,0 +1,418 @@
+/** gravity_tunnel: a 22 s vertical reel, "Which ball wins?". The Earth is cut in half along the great circle through
+ * London and Paris; three straight tunnels lie in the cut face: (1) London -> Paris, 344 km, at the upper-left rim,
+ * magnified 8x by a loupe; (2) through the centre, 12,742 km; (3) an 8,000 km off-centre chord. Three balls are
+ * dropped together (uniform-density Earth, no air, no friction): each moves in simple harmonic motion with the same
+ * period, so all three arrive together at 42:12. Then they fall back (the next half-period, sped up) and reach their
+ * mouths exactly at the seam: frame 0 is the next race's start.
+ * Timing and geometry: data/gravity_tunnel_reel_tl.json (videos/gravity_tunnel/reel/timeline.py): `m` is the true race
+ * time (minutes) at every frame; positions, speeds and the clock all come from it. */
+import React, {useMemo} from 'react';
+import {AbsoluteFill, cancelRender, continueRender, delayRender, staticFile} from 'remotion';
+import {ThreeCanvas} from '@remotion/three';
+import {useThree} from '@react-three/fiber';
+import * as THREE from 'three';
+import {SANS, ShotProps, Stars, useStars, useT} from '../lib';
+import {Glow} from './gravity_tunnel_common';
+import TLJ from './data/gravity_tunnel_reel_tl.json';
+
+// ------------------------------------------------------------------------------------------------ data
+const TL = TLJ as typeof TLJ;
+const DUR = TL.dur, FPS = 60, TRIP = TL.trip_m;
+type Lane = {n: number; name: string; a: number[]; b: number[]; km: number; vmax_kmh: number};
+const LANES = TL.lanes as Lane[];
+const BG = '#05080D', INK = '#F2F6FA', DIM = '#8C99A6', ICE = '#9ADCFF', LIME = '#C6F432';
+const KEY = new THREE.Vector3(-0.55, 0.5, 0.67).normalize();      // key light: upper-left, in front of the face
+const ZOOM = 8;                                                   // the loupe's magnification
+
+const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const smoother = (x: number) => { const a = clamp01(x); return a * a * a * (a * (a * 6 - 15) + 10); };
+const S = (t: number, a: number, b: number) => smoother((t - a) / (b - a));
+const fade = (t: number, a: number, b: number, f = 0.35) => clamp01((t - a) / f) * clamp01((b - t) / f);
+const bump = (t: number, a: number, b: number) => (t <= a || t >= b ? 0 : Math.sin((Math.PI * (t - a)) / (b - a)) ** 2);
+
+/** Race minutes at video time t (any real t; the loop is one full swing there and back). */
+const raceM = (t: number) => {
+  const n = TL.m.length, x = (((t % DUR) + DUR) % DUR) * FPS, i = Math.floor(x), k = x - i;
+  const a = TL.m[i % n], b = i + 1 < n ? TL.m[i + 1] : 2 * TRIP;
+  return lerp(a, b, k);
+};
+const lanePos = (ln: Lane, m: number) => {
+  const c = Math.cos((Math.PI * m) / TRIP);
+  const mx = (ln.a[0] + ln.b[0]) / 2, my = (ln.a[1] + ln.b[1]) / 2;
+  return new THREE.Vector3(mx + (ln.a[0] - mx) * c, my + (ln.a[1] - my) * c, 0);
+};
+const speedKmh = (ln: Lane, m: number) => ln.vmax_kmh * Math.abs(Math.sin((Math.PI * m) / TRIP));
+const clock = (m: number) => {
+  const s = Math.round(Math.max(0, m) * 60);
+  return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+};
+const V = (p: number[], z = 0) => new THREE.Vector3(p[0], p[1], z);
+
+// ------------------------------------------------------------------------------------------------ camera
+type Cam = {pos: THREE.Vector3; look: THREE.Vector3; fov: number; shiftX: number; shiftY: number};
+/** Periodic: every move is an S-curve that returns, plus slow sine drift, so the camera runs straight through the seam. */
+const camAt = (t: number): Cam => {
+  const w = (2 * Math.PI * t) / DUR;
+  const az = -45 + 7 * S(t, 3.5, 7.5) - 13 * S(t, 9.5, 13.5) + 6 * S(t, 19.4, 21.9) + 1.4 * Math.sin(w);
+  const el = 12 + 4 * S(t, 9.5, 13.5) - 4 * S(t, 19.4, 21.9) + 0.8 * Math.sin(w + 1);
+  const ld = Math.log(9.4) - 0.05 * S(t, 3.5, 7.5) - 0.035 * S(t, 14, 16.2) + 0.085 * S(t, 19.4, 21.9) - 0.02 * bump(t, 0, 0.6)
+    + 0.006 * Math.sin(2 * w + 0.5);
+  const a = (az * Math.PI) / 180, e = (el * Math.PI) / 180, d = Math.exp(ld);
+  return {pos: new THREE.Vector3(Math.sin(a) * Math.cos(e), Math.sin(e), Math.cos(a) * Math.cos(e)).multiplyScalar(d),
+    look: new THREE.Vector3(0, 0, 0), fov: 30, shiftX: 70 / 1080, shiftY: 28 / 1920};
+};
+const threeCam = (c: Cam, w: number, h: number, fov = c.fov, look = c.look, shift = c.shiftX, shiftY = c.shiftY) => {
+  const cam = new THREE.PerspectiveCamera(fov, w / h, 0.01, 2000);
+  cam.position.copy(c.pos); cam.lookAt(look);
+  if (shift || shiftY) cam.setViewOffset(w, h, shift * w, shiftY * h, w, h);
+  cam.updateMatrixWorld(); cam.updateProjectionMatrix();
+  return cam;
+};
+const RigV: React.FC<{c: Cam; fov?: number; look?: THREE.Vector3; shift?: number}> = ({c, fov, look, shift}) => {
+  const {camera, size} = useThree();
+  const p = camera as THREE.PerspectiveCamera, ref = threeCam(c, size.width, size.height, fov, look, shift, shift === 0 ? 0 : c.shiftY);
+  p.fov = ref.fov; p.near = 0.01; p.far = 2000; p.position.copy(ref.position); p.quaternion.copy(ref.quaternion);
+  if (ref.view) p.setViewOffset(size.width, size.height, ref.view.offsetX, ref.view.offsetY, size.width, size.height); else p.clearViewOffset();
+  p.updateProjectionMatrix(); p.updateMatrixWorld();
+  return null;
+};
+const proj = (v: THREE.Vector3, cam: THREE.PerspectiveCamera, w: number, h: number) => {
+  const p = v.clone().project(cam);
+  return {x: (p.x * 0.5 + 0.5) * w, y: (-p.y * 0.5 + 0.5) * h};
+};
+
+// ------------------------------------------------------------------------------------------------ textures
+const useTexM = (file: string) => {
+  const [tex, setTex] = React.useState<THREE.Texture | null>(null);
+  const [handle] = React.useState(() => delayRender(`texture ${file}`, {timeoutInMilliseconds: 120000}));
+  React.useEffect(() => {
+    new THREE.TextureLoader().load(staticFile(file), (t) => {
+      t.colorSpace = THREE.NoColorSpace; t.generateMipmaps = true; t.anisotropy = 8;
+      t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.wrapS = THREE.RepeatWrapping;
+      setTex(t);
+    }, undefined, (e) => cancelRender(e));
+  }, [file]);
+  React.useEffect(() => { if (tex) continueRender(handle); }, [tex, handle]);
+  return tex;
+};
+
+// ------------------------------------------------------------------------------------------------ materials
+const VERT = `varying vec3 vW; varying vec3 vN; void main(){ vec4 w = modelMatrix*vec4(position,1.0); vW = w.xyz;
+  vN = normalize(mat3(modelMatrix)*normal); gl_Position = projectionMatrix*viewMatrix*w; }`;
+const NOISE = `
+float hash(vec3 p){ p = fract(p*0.3183099 + 0.1); p *= 17.0; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }
+float noise(vec3 x){ vec3 i = floor(x); vec3 f = fract(x); f = f*f*(3.0-2.0*f);
+  return mix(mix(mix(hash(i+vec3(0,0,0)),hash(i+vec3(1,0,0)),f.x), mix(hash(i+vec3(0,1,0)),hash(i+vec3(1,1,0)),f.x),f.y),
+             mix(mix(hash(i+vec3(0,0,1)),hash(i+vec3(1,0,1)),f.x), mix(hash(i+vec3(0,1,1)),hash(i+vec3(1,1,1)),f.x),f.y), f.z); }
+float fbm(vec3 p){ float s = 0.0, a = 0.5; for (int i = 0; i < 5; i++){ s += a*noise(p); p *= 2.03; a *= 0.5; } return s; }`;
+
+const w2g = () => {
+  const B = TL.basis;                       // rows: world x, y, z in geo coordinates; world -> geo is B^T
+  return new THREE.Matrix3().set(B[0][0], B[1][0], B[2][0], B[0][1], B[1][1], B[2][1], B[0][2], B[1][2], B[2][2]);
+};
+
+const skinMat = (earth: THREE.Texture, eur: THREE.Texture) => new THREE.ShaderMaterial({
+  uniforms: {uE: {value: earth}, uEu: {value: eur}, uM: {value: w2g()}, uL: {value: KEY}},
+  vertexShader: VERT,
+  fragmentShader: `uniform sampler2D uE, uEu; uniform mat3 uM; uniform vec3 uL; varying vec3 vW; varying vec3 vN;
+  void main(){
+    if (vW.z > 0.0) discard;                                   // the near half is cut away
+    vec3 n = normalize(vW), g = uM*n;
+    float lat = asin(clamp(g.z,-1.0,1.0)), lon = atan(g.y, g.x);
+    vec3 c = texture2D(uE, vec2(lon/6.2831853 + 0.5, lat/3.14159265 + 0.5)).rgb;
+    float ld = degrees(lon), la = degrees(lat);
+    vec2 ue = vec2((ld + 12.0)/28.0, (la - 40.0)/20.0);
+    float we = smoothstep(0.0, 0.04, ue.x)*smoothstep(1.0, 0.96, ue.x)*smoothstep(0.0, 0.05, ue.y)*smoothstep(1.0, 0.95, ue.y);
+    if (we > 0.0) c = mix(c, texture2D(uEu, ue).rgb, we);
+    c = pow(c, vec3(2.2));
+    vec3 V = normalize(cameraPosition - vW);
+    float ndl = dot(n, uL);
+    float day = smoothstep(-0.12, 0.35, ndl);
+    float ocean = smoothstep(0.02, 0.10, c.b - max(c.r, c.g)*0.9);
+    vec3 col = c*(0.035 + 1.35*day*max(ndl, 0.0) + 0.25*day);
+    vec3 H = normalize(uL + V);
+    col += vec3(0.75,0.85,1.0)*pow(max(dot(n,H),0.0), 60.0)*ocean*0.35*day;
+    float fr = pow(1.0 - max(dot(n,V),0.0), 2.5);
+    col = mix(col, vec3(0.20,0.45,0.85)*(0.15 + 0.85*day), fr*0.55);
+    gl_FragColor = vec4(col, 1.0);
+    #include <colorspace_fragment>
+  }`,
+});
+
+/** The cut face: crust, mantle, outer core, inner core (true radii), lit by the key light, the core glowing. */
+const faceMat = () => new THREE.ShaderMaterial({
+  uniforms: {uL: {value: KEY}, uT: {value: 0}},
+  vertexShader: VERT,
+  fragmentShader: `uniform vec3 uL; uniform float uT; varying vec3 vW; varying vec3 vN;
+  ${NOISE}
+  void main(){
+    float r = length(vW.xy);
+    vec3 p = vW*3.0;
+    float n1 = fbm(p*2.0 + vec3(0.0,0.0,uT*0.02)), n2 = noise(p*24.0), n3 = noise(p*90.0);
+    // radii (fractions of 6,371 km): inner core 1,220 km, outer core 3,480 km, 660 km discontinuity, crust ~35 km
+    float ic = 0.1915, oc = 0.5462, lm = 0.8964, cr = 0.9945;
+    vec3 crust = vec3(0.16,0.14,0.13)*(0.8 + 0.4*n2);
+    vec3 q = p*1.6 + vec3(fbm(p*1.3), fbm(p*1.3 + 5.2), 0.0)*1.8;               // domain-warped convection
+    float cv = fbm(q*1.7);
+    vec3 um = mix(vec3(0.17,0.065,0.035), vec3(0.10,0.045,0.03), smoothstep(lm, cr, r));
+    vec3 lmC = mix(vec3(0.40,0.095,0.03), vec3(0.17,0.06,0.035), smoothstep(oc, lm, r));
+    vec3 ocC = mix(vec3(1.05,0.46,0.10), vec3(0.72,0.22,0.045), smoothstep(ic, oc, r));
+    vec3 icC = mix(vec3(1.55,1.12,0.55), vec3(1.2,0.72,0.25), smoothstep(0.0, ic, r));
+    float strat = 0.5 + 0.5*sin(r*38.0 + cv*9.0);
+    vec3 c = crust;
+    c = mix(um*(0.8 + 0.25*strat + 0.3*cv), c, smoothstep(cr - 0.002, cr + 0.002, r));
+    c = mix(lmC*(0.62 + 0.6*cv + 0.1*strat), c, smoothstep(lm - 0.004, lm + 0.004, r));
+    c = mix(ocC*(0.7 + 0.55*cv), c, smoothstep(oc - 0.006, oc + 0.006, r));
+    c = mix(icC*(0.9 + 0.2*n1), c, smoothstep(ic - 0.01, ic + 0.01, r));
+    float rock = smoothstep(oc - 0.006, oc + 0.006, r);
+    c *= mix(1.0, 0.82 + 0.25*n3, rock);
+    float ndl = max(uL.z, 0.0);
+    vec3 lit = c*mix(1.0, 0.30 + 0.95*ndl, rock);
+    lit += vec3(1.0,0.35,0.08)*0.22*exp(-pow((r - oc)/0.05, 2.0));             // heat at the core-mantle boundary
+    lit += vec3(0.85,0.9,1.0)*0.5*smoothstep(0.996, 0.9995, r);                 // the cut edge catches the light
+    vec3 V = normalize(cameraPosition - vW), Hh = normalize(uL + V);
+    lit += vec3(1.0,0.95,0.9)*0.06*pow(max(Hh.z, 0.0), 24.0)*rock;              // a soft polished-stone sheen
+    gl_FragColor = vec4(lit, 1.0);
+    #include <colorspace_fragment>
+  }`,
+  side: THREE.FrontSide,
+});
+
+const atmoMat = () => new THREE.ShaderMaterial({
+  uniforms: {uC: {value: new THREE.Color('#5FA8FF')}, uL: {value: KEY}},
+  vertexShader: `varying vec3 vN; varying vec3 vV; varying vec3 vW; void main(){ vec4 mv = modelViewMatrix*vec4(position,1.0);
+    vN = normalize(normalMatrix*normal); vV = normalize(-mv.xyz); vW = (modelMatrix*vec4(position,1.0)).xyz; gl_Position = projectionMatrix*mv; }`,
+  fragmentShader: `uniform vec3 uC; uniform vec3 uL; varying vec3 vN; varying vec3 vV; varying vec3 vW;
+    void main(){ if (vW.z > 0.0) discard;
+      float f = pow(1.0 - abs(dot(normalize(vN), normalize(vV))), 4.0);
+      float lit = 0.35 + 0.65*smoothstep(-0.4, 0.6, dot(normalize(vW), uL));
+      gl_FragColor = vec4(uC*f*0.75*lit, 1.0);
+      #include <colorspace_fragment>
+    }`,
+  transparent: true, depthWrite: false, side: THREE.BackSide, blending: THREE.AdditiveBlending,
+});
+
+/** Polished steel: a procedural studio environment (cool sky above, the core's warm glow below, a key highlight). */
+const ballMat = () => new THREE.ShaderMaterial({
+  uniforms: {uL: {value: KEY}},
+  vertexShader: VERT,
+  fragmentShader: `uniform vec3 uL; varying vec3 vW; varying vec3 vN;
+  void main(){
+    vec3 n = normalize(vN), V = normalize(cameraPosition - vW), R = reflect(-V, n);
+    vec3 env = mix(vec3(0.05,0.07,0.10), vec3(0.55,0.68,0.85), smoothstep(-0.1, 0.9, R.y));
+    env += vec3(1.2,0.5,0.15)*0.6*smoothstep(0.2, -0.8, R.y);
+    env += vec3(0.9,0.95,1.0)*smoothstep(0.985, 0.998, dot(R, uL))*6.0;
+    env += vec3(0.7,0.85,1.0)*smoothstep(0.75, 0.95, dot(R, normalize(vec3(0.8,0.2,-0.4))))*0.8;
+    float fr = 0.6 + 0.4*pow(1.0 - max(dot(n,V),0.0), 3.0);
+    vec3 c = env*fr*vec3(0.92,0.95,1.0);
+    gl_FragColor = vec4(c, 1.0);
+    #include <colorspace_fragment>
+  }`,
+});
+
+// ------------------------------------------------------------------------------------------------ 3D pieces
+const Tube: React.FC<{a: THREE.Vector3; b: THREE.Vector3; r: number; color: string; o: number; additive?: boolean; order?: number}> =
+  ({a, b, r, color, o, additive = false, order = 2}) => {
+  if (o <= 0.002) return null;
+  const mid = a.clone().add(b).multiplyScalar(0.5), len = a.distanceTo(b);
+  const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize());
+  return (
+    <mesh position={mid} quaternion={q} renderOrder={order}>
+      <cylinderGeometry args={[r, r, len, 12, 1, false]} />
+      <meshBasicMaterial color={color} transparent opacity={o} depthWrite={!additive} blending={additive ? THREE.AdditiveBlending : THREE.NormalBlending} />
+    </mesh>
+  );
+};
+
+type SceneProps = {t: number; k: number; earth: THREE.Texture; eur: THREE.Texture; stars?: THREE.BufferGeometry};
+/** The whole world. k scales the markers (balls, bores, glows): 1 in the main view, ~1/ZOOM-ish in the loupe. */
+const World: React.FC<SceneProps> = ({t, k, earth, eur, stars}) => {
+  const skin = useMemo(() => skinMat(earth, eur), [earth, eur]);
+  const face = useMemo(faceMat, []);
+  const atmo = useMemo(atmoMat, []);
+  const steel = useMemo(ballMat, []);
+  const faceGeo = useMemo(() => new THREE.CircleGeometry(1, 384), []);
+  face.uniforms.uT.value = t;
+  const m = raceM(t);
+  const zl = 0.0025 * k;                                   // bores sit just proud of the face
+  const pulse = (t >= 0 && t < 0.9) ? t / 0.9 : -1;        // the release pulse runs mouth -> exit
+  const flash = t >= 0 && t < 1.2 ? Math.min(1, t / 0.05) * Math.exp(-t * 3.2) : 0;   // 0 on frame 0 itself (seam)
+  const finA = (t - TL.finish) / 1.1;
+  return (
+    <group>
+      {stars && <Stars geo={stars} opacity={0.5} />}
+      <mesh renderOrder={0}><sphereGeometry args={[1, 256, 192]} /><primitive object={skin} attach="material" /></mesh>
+      <mesh geometry={faceGeo} renderOrder={1}><primitive object={face} attach="material" /></mesh>
+      <mesh scale={1.028}><sphereGeometry args={[1, 128, 96]} /><primitive object={atmo} attach="material" /></mesh>
+      <Glow pos={new THREE.Vector3(0, 0, 0.02)} scale={1.4} color={'#FF7A2E'} opacity={0.10} depth />
+      <Glow pos={new THREE.Vector3(0, 0, 0.02)} scale={0.55} color={'#FFD38A'} opacity={0.10} depth />
+      {LANES.map((ln) => {
+        const A = V(ln.a, zl), B = V(ln.b, zl), p = lanePos(ln, m);
+        p.z = 0.016 * k + zl;
+        const trail = Array.from({length: 12}, (_, i) => { const q = lanePos(ln, raceM(t - (i + 1) / 90)); q.z = p.z; return q; });
+        const spd = clamp01(trail[0].distanceTo(p) / (0.004 * k));
+        const ps = pulse >= 0 ? lerpV(A, B, 1 - (1 - pulse) ** 2) : null;
+        return (
+          <group key={ln.n}>
+            <Tube a={A} b={B} r={0.0034 * k} color={'#DDF3FF'} o={0.95} />
+            <Tube a={A} b={B} r={0.011 * k} color={ICE} o={0.22 + 0.6 * flash} additive order={3} />
+            <Tube a={A} b={B} r={0.026 * k} color={ICE} o={0.07 + 0.25 * flash} additive order={3} />
+            <Glow pos={A} scale={0.06 * k} color={ICE} opacity={0.9} />
+            <Glow pos={B} scale={0.05 * k} color={ICE} opacity={0.6} />
+            {t > 14 && t < 19.8 && <Tube a={B.clone().add(perp(ln, 0.06 * k))} b={B.clone().sub(perp(ln, 0.06 * k))} r={0.0045 * k} color={LIME}
+              o={fade(t, 14.0, 19.8, 0.5)} order={4} />}
+            {ps && <><Glow pos={ps} scale={0.42 * k} color={ICE} opacity={Math.min(1, pulse * 8) * (1 - pulse) ** 0.7} />
+              <Glow pos={ps} scale={0.12 * k} color={'#ffffff'} opacity={Math.min(1, pulse * 8) * (1 - pulse) ** 0.7} /></>}
+            {flash > 0 && <Glow pos={A} scale={0.5 * k * (1 + t)} color={ICE} opacity={flash} />}
+            {trail.map((q, i) => <Glow key={i} pos={q} scale={0.07 * k * (1 - i / 12)} color={ICE} opacity={0.4 * spd * (1 - i / 12) ** 1.5} />)}
+            <sprite position={p.clone().add(new THREE.Vector3(0.012 * k, -0.012 * k, -0.014 * k))} scale={[0.12 * k, 0.12 * k, 1]} renderOrder={5}>
+              <spriteMaterial map={shadowTex()} color={'#000000'} transparent opacity={0.75} depthWrite={false} />
+            </sprite>
+            <mesh position={p} renderOrder={6}><sphereGeometry args={[0.038 * k, 48, 32]} /><primitive object={steel} attach="material" /></mesh>
+            <Glow pos={p} scale={0.2 * k} color={ICE} opacity={0.42} />
+            {finA > 0 && finA < 1 && <Glow pos={B} scale={0.5 * k * (0.4 + finA)} color={LIME} opacity={(1 - finA) ** 1.5} />}
+            {Math.abs(t - TL.mid) < 0.6 && <Glow pos={lerpV(A, B, 0.5)} scale={0.14 * k} color={'#ffffff'} opacity={0.6 * bump(t, TL.mid - 0.6, TL.mid + 0.6)} />}
+          </group>
+        );
+      })}
+    </group>
+  );
+};
+const lerpV = (a: THREE.Vector3, b: THREE.Vector3, k: number) => a.clone().lerp(b, k);
+let _sh: THREE.Texture | null = null;
+/** Soft contact shadow (alpha falloff) for the balls resting in their grooves. */
+const shadowTex = () => {
+  if (_sh) return _sh;
+  const c = document.createElement('canvas'); c.width = c.height = 128;
+  const g = c.getContext('2d')!, gr = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+  gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(0.35, 'rgba(255,255,255,0.7)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 128, 128);
+  _sh = new THREE.CanvasTexture(c); return _sh;
+};
+const perp = (ln: Lane, s: number) => {
+  const d = new THREE.Vector3(ln.b[0] - ln.a[0], ln.b[1] - ln.a[1], 0).normalize();
+  return new THREE.Vector3(-d.y, d.x, 0).multiplyScalar(s);
+};
+
+// ------------------------------------------------------------------------------------------------ 2D
+const shadow = '0 2px 18px rgba(0,0,0,0.85), 0 0 4px rgba(0,0,0,0.6)';
+const Txt: React.FC<{x: number; y: number; o: number; size: number; weight?: number; color?: string; align?: 'left' | 'center' | 'right';
+  children: React.ReactNode; spacing?: number; rise?: number}> = ({x, y, o, size, weight = 700, color = INK, align = 'center', children, spacing = 0, rise = 0}) =>
+  o <= 0.003 ? null : (
+    <div style={{position: 'absolute', left: x, top: y, transform: `translate(${align === 'center' ? '-50%' : align === 'right' ? '-100%' : '0'},-50%) translateY(${(1 - o) * rise}px)`,
+                 opacity: o, fontFamily: SANS, fontSize: size, fontWeight: weight, color, letterSpacing: spacing, whiteSpace: 'nowrap',
+                 textShadow: shadow, fontVariantNumeric: 'tabular-nums', lineHeight: 1.05}}>{children}</div>
+  );
+const Badge: React.FC<{n: number; size: number; color?: string; fill?: string}> = ({n, size, color = INK, fill = 'rgba(8,12,18,0.72)'}) => (
+  <div style={{width: size, height: size, borderRadius: '50%', border: `${size * 0.07}px solid ${color}`, background: fill, color,
+               display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontFamily: SANS, fontWeight: 700, fontSize: size * 0.56,
+               boxShadow: '0 0 14px rgba(0,0,0,0.6)', flex: 'none'}}>{n}</div>
+);
+const LaneTag: React.FC<{x: number; y: number; ln: Lane; u: number; side?: 'left' | 'right'}> = ({x, y, ln, u, side = 'right'}) => (
+  <div style={{position: 'absolute', left: x, top: y, transform: `translate(${side === 'right' ? '0' : '-100%'},-50%)`, display: 'flex',
+               alignItems: 'center', gap: 12 * u, flexDirection: side === 'right' ? 'row' : 'row-reverse'}}>
+    <Badge n={ln.n} size={46 * u} />
+    <div style={{fontFamily: SANS, textShadow: shadow, textAlign: side === 'right' ? 'left' : 'right'}}>
+      <div style={{fontSize: 19 * u, fontWeight: 500, letterSpacing: 2.2 * u, color: DIM, whiteSpace: 'nowrap'}}>{ln.name}</div>
+      <div style={{fontSize: 31 * u, fontWeight: 700, color: INK, whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums'}}>
+        {Math.round(ln.km).toLocaleString('en-US')} km</div>
+    </div>
+  </div>
+);
+
+// ------------------------------------------------------------------------------------------------ the shot
+export const GravityTunnelReel: React.FC<ShotProps> = (p) => {
+  const t = useT(p);
+  const W = p.width, H = p.height, u = W / 1080;
+  const earth = useTexM('gtr_earth.jpg'), eur = useTexM('gtr_europe.jpg');
+  const stars = useStars(2200, 400, 23);
+  const c = camAt(t);
+  const cam = threeCam(c, W, H);
+  const m = raceM(t);
+  const L1 = LANES[0], L2 = LANES[1], L3 = LANES[2];
+
+  // loupe: an in-place 10x magnifier centred on the London -> Paris lane
+  const l1mid = new THREE.Vector3((L1.a[0] + L1.b[0]) / 2, (L1.a[1] + L1.b[1]) / 2, 0);
+  const lc = proj(l1mid, cam, W, H);
+  const LR = 136 * u;
+  const fovL = (2 * Math.atan(Math.tan((c.fov * Math.PI) / 360) * ((2 * LR) / ZOOM) / H) * 180) / Math.PI;
+  const lcam = threeCam(c, 2 * LR, 2 * LR, fovL, l1mid, 0, 0);
+  const lp = (v: THREE.Vector3) => proj(v, lcam, 2 * LR, 2 * LR);
+
+  const hookO = Math.max(clamp01((t - TL.hook[0]) / 0.5), clamp01((6.5 - t) / 0.45));
+  const s1 = fade(t, TL.setup1, TL.setup_out), s2 = fade(t, TL.setup2, TL.setup_out);
+  const clockO = fade(t, TL.clock[0], TL.clock[1], 0.4), spdO = fade(t, TL.speeds[0], TL.speeds[1], 0.4);
+  const fin = t >= TL.finish && t < TL.ret + 0.6;
+  const finFlash = t >= TL.finish ? Math.exp(-(t - TL.finish) * 2.5) : 0;
+  const payO = fade(t, TL.payoff[0], TL.payoff[1], 0.3), ctaO = fade(t, TL.cta[0], TL.cta[1], 0.3);
+  const midPulse = bump(t, TL.mid - 0.5, TL.mid + 0.7);
+
+  const tag2 = proj(V(L2.a), cam, W, H), tag3 = proj(V(L3.a), cam, W, H);
+  const cells = [160, 470, 780].map((x) => x * u);
+
+  return (
+    <AbsoluteFill style={{background: `radial-gradient(ellipse at 44% 50%, #0C1420 0%, ${BG} 62%)`}}>
+      {earth && eur && <>
+        <ThreeCanvas width={W} height={H} gl={{antialias: true, alpha: true}} flat linear={false}>
+          <RigV c={c} />
+          <World t={t} k={1} earth={earth} eur={eur} stars={stars} />
+        </ThreeCanvas>
+        {/* the loupe */}
+        <div style={{position: 'absolute', left: lc.x - LR, top: lc.y - LR, width: 2 * LR, height: 2 * LR, borderRadius: '50%', overflow: 'hidden',
+                     background: BG, boxShadow: `0 0 0 ${3 * u}px rgba(230,240,250,0.9), 0 0 0 ${7 * u}px rgba(20,28,38,0.85), 0 ${10 * u}px ${40 * u}px rgba(0,0,0,0.8)`}}>
+          <ThreeCanvas width={2 * LR} height={2 * LR} gl={{antialias: true, alpha: true}} flat linear={false}>
+            <RigV c={c} fov={fovL} look={l1mid} shift={0} />
+            <World t={t} k={0.13} earth={earth} eur={eur} />
+          </ThreeCanvas>
+          <div style={{position: 'absolute', inset: 0, borderRadius: '50%', background: 'radial-gradient(circle at 30% 22%, rgba(255,255,255,0.16), rgba(255,255,255,0) 42%)'}} />
+          {[[L1.a, 'LONDON'], [L1.b, 'PARIS']].map(([q, name]) => {
+            const s = lp(V(q as number[]).multiplyScalar(1.0075));
+            return <Txt key={name as string} x={s.x} y={s.y} o={1} size={19 * u} weight={700} spacing={2 * u}>{name as string}</Txt>;
+          })}
+        </div>
+      </>}
+
+      {/* lane tags (always on: part of frame 0): a header row, each with a leader to its mouth */}
+      {[L1, L2, L3].map((ln, i) => {
+        const tx = [62, 360, 712][i] * u, ty = 486 * u;
+        const mouth = i === 0 ? {x: lc.x - LR * 0.2, y: lc.y - LR * 0.98} : proj(V(ln.a), cam, W, H);
+        const lx = tx + 23 * u, ly = ty + 26 * u;
+        const len = Math.hypot(mouth.x - lx, mouth.y - ly), ang = Math.atan2(mouth.y - ly, mouth.x - lx);
+        return (
+          <React.Fragment key={ln.n}>
+            <div style={{position: 'absolute', left: lx, top: ly, width: Math.max(0, len - 10 * u), height: 1.5 * u, background: 'rgba(230,240,250,0.55)',
+                         transformOrigin: '0 50%', transform: `rotate(${ang}rad)`}} />
+            <LaneTag x={tx} y={ty} ln={ln} u={u} />
+          </React.Fragment>
+        );
+      })}
+      <div style={{position: 'absolute', left: lc.x + LR * 0.72, top: lc.y + LR * 0.86, fontFamily: SANS, fontSize: 17 * u, fontWeight: 700,
+                   color: INK, background: 'rgba(8,12,18,0.8)', padding: `${2 * u}px ${7 * u}px`, borderRadius: 10 * u}}>×{ZOOM}</div>
+
+      {/* hook, setup */}
+      <Txt x={470 * u} y={282 * u} o={hookO} size={86 * u} rise={18 * u}>Which ball wins?</Txt>
+      <Txt x={470 * u} y={360 * u} o={s1} size={36 * u} weight={500} rise={14 * u}>Tunnels through Earth.</Txt>
+      <Txt x={470 * u} y={404 * u} o={s2} size={36 * u} weight={500} color={'#D6DEE6'} rise={14 * u}>Drop all three. No air, no friction.</Txt>
+
+      {/* race clock + live speeds -> photo finish */}
+      <Txt x={470 * u} y={1372 * u} o={clockO} size={20 * u} weight={500} color={fin ? LIME : DIM} spacing={5 * u}>{fin ? 'PHOTO FINISH' : midPulse > 0.05 ? 'TOP SPEED' : 'RACE CLOCK'}</Txt>
+      <div style={{position: 'absolute', left: 470 * u, top: 1420 * u, transform: `translate(-50%,-50%) scale(${1 + 0.08 * finFlash})`, opacity: clockO,
+                   fontFamily: SANS, fontSize: 66 * u, fontWeight: 700, color: fin ? LIME : INK, fontVariantNumeric: 'tabular-nums',
+                   textShadow: fin ? `0 0 ${24 + 40 * finFlash}px rgba(198,244,50,0.55), ${shadow}` : shadow}}>{clock(t >= TL.finish && t < TL.ret + 0.6 ? TRIP : m)}</div>
+      {LANES.map((ln, i) => (
+        <div key={ln.n} style={{position: 'absolute', left: cells[i], top: 1478 * u, transform: `translate(-50%,-50%) scale(${1 + 0.06 * midPulse})`,
+                                opacity: spdO, display: 'flex', alignItems: 'center', gap: 10 * u}}>
+          <Badge n={ln.n} size={34 * u} color={fin ? LIME : INK} />
+          <div style={{fontFamily: SANS, fontWeight: 700, fontSize: 30 * u, color: fin ? LIME : INK, fontVariantNumeric: 'tabular-nums', textShadow: shadow, whiteSpace: 'nowrap'}}>
+            {fin ? clock(TRIP) : Math.round(speedKmh(ln, m)).toLocaleString('en-US')}
+            <span style={{fontWeight: 500, fontSize: 18 * u, color: DIM, marginLeft: 6 * u}}>{fin ? '' : 'km/h'}</span></div>
+        </div>
+      ))}
+
+      {/* payoff */}
+      <Txt x={470 * u} y={282 * u} o={payO} size={78 * u} rise={18 * u}><span style={{color: LIME}}>Dead heat:</span> 42 minutes.</Txt>
+      <Txt x={470 * u} y={360 * u} o={ctaO} size={36 * u} weight={500} rise={14 * u}>Every straight tunnel. Why? <span style={{color: ICE}}>Full video</span></Txt>
+    </AbsoluteFill>
+  );
+};

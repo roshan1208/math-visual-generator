@@ -1,11 +1,18 @@
 # YouTube upload: benford
 
+> **Quick upload (thumbnail overhaul 2026-12-13).** Use these when you upload.
+> - **Title:** Why Do 30% of Real Numbers Start With a 1?
+> - **Thumbnail to upload first:** `thumbnail_v2_A.jpg` ("WHY ARE THESE DIRTY?": Newcomb's 1881 clue, a logarithm-table book with grubby first pages)
+> - **Add in Test & compare:** `thumbnail_v2_B.jpg` ("NOT FAIR": nine blocks at Benford's heights, the 1 towering)
+> - Title kept: it states the 30% fact. A is the historical mystery that leads to it; B shows the lopsided result without the explanation.
+> - Old `thumbnail_A/B.jpg` are kept but superseded. The files are in this folder. Leave the test running 1–2 weeks.
+
 - **File:** `benford.mp4` (7:52, 1920×1080 landscape: a regular video, not a Short)
 - **Playlist:** Impossible Numbers
 
 ## Title (pick one)
 1. **Why Do 30% of Real Numbers Start With a 1?** ← recommended
-2. The Digit 1 Is Everywhere. Here's Why.
+2. The Digit 1 Shows Up Far More Than It Should
 3. The Math Trick That Catches Fake Numbers
 
 ## Description (paste as is)
@@ -45,7 +52,12 @@ The math in this video
 • Raffle tickets numbered 1 to 999: every first digit gets exactly one ninth.
 Simon Newcomb noticed it in worn logarithm tables (1881). Frank Benford tested 20,229 numbers, including rivers, street addresses and baseball statistics (1938). Mark Nigrini made it popular for forensic accounting in the 1990s. Rauch, Göttsche, Brähler and Engel (German Economic Review, 2011) found that Greece's 1999–2009 deficit-related data strayed furthest from Benford's law of all EU countries; Eurostat had already reported misreporting of Greek deficit and debt data. The two expense reports and the company charts in the video are illustrations.
 
-Every number is checked before it's animated. Narrated with a synthetic voice.
+HOW THIS VIDEO WAS MADE
+• My part: I choose the topic, check the facts against the sources above, review and approve the script, and review every scene before it goes out.
+• Visuals: every animation is made by me for this video. No AI-generated images or video.
+• Maths: every number on screen is calculated and double-checked before it's animated.
+• Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.
+
 Music: Silent Partner – Dog and Pony Show
 
 #math #benfordslaw #statistics
@@ -57,14 +69,14 @@ benford's law, benfords law, first digit law, newcomb benford, why numbers start
 ## Thumbnail (A/B test)
 - **`thumbnail_A.jpg`**: "THE 1 WINS" (frame at 4:23, the Digit Wheel with the 1-slice popped out at 30.1%)
 - **`thumbnail_B.jpg`**: "CAUGHT BY A DIGIT" (frame at 7:26, the Greece card stamped MISREPORTED, the wheel pointing at it)
-- Upload A as the thumbnail, then click **Test & compare** and add B. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/benford`.
+- **Start with B** (CTR review 2026-12-10: adds a second hook, the fraud case, that the title doesn't give), then click **Test & compare** and add A. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/benford`.
 
 ## Vertical trailer (a YouTube Short)
 - **`benford_vertical.mp4`**: the hook and the promise (0:00–0:37), ending on "a whole country's accounts fail the test".
 - Upload it as a Short and set its **Related video** to the full video.
 
 ## Pinned comment
-`What was your guess at 0:55: why would a 1 be special? 👇`
+`Grab a receipt or a bank statement and count the first digits. How many 1s did you get, and how many 9s?`
 
 ## Settings
 Category **Education** · Audience **No, not made for kids** · Language English · Altered/synthetic content: **No**

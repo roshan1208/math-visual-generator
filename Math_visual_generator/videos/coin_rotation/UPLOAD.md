@@ -1,5 +1,12 @@
 # YouTube upload: coin_rotation
 
+> **Quick upload (thumbnail overhaul 2026-12-13).** Use these when you upload.
+> - **Title:** The SAT Question With No Right Answer
+> - **Thumbnail to upload first:** `thumbnail_v2_A.jpg` ("HOW MANY TURNS?": a small coin with an arrow at the start of its roll round a coin three times as wide)
+> - **Add in Test & compare:** `thumbnail_v2_B.jpg` ("PICK ONE": the five choices the 1982 question offered, on a plain (unbranded) answer sheet)
+> - Title kept: strong, specific, true. A poses the question itself; B shows the choices, none of which is right.
+> - Old `thumbnail_A/B.jpg` are kept but superseded. The files are in this folder. Leave the test running 1–2 weeks.
+
 - **File:** `coin_rotation.mp4` (4:45, 1920×1080 landscape: a regular video, not a Short)
 - **Vertical trailer:** `coin_rotation_vertical.mp4`: upload it as a Short and set its **Related video** to the full video.
 - **Playlist:** Shapes & Space
@@ -41,7 +48,12 @@ The math in this video
 • The Earth spins about 366.24 times a year against the stars, one more than its 365.24 solar days. A spin against the stars (a sidereal day) is 23 h 56 min 4 s, about 3.9 minutes shorter than a day; over a year those minutes add up to one whole day.
 • The Moon keeps one face towards the Earth, so against the stars it turns once per orbit.
 • May 1982 SAT: three students pointed out that no listed answer was correct, and about 300,000 tests were scored again.
-Every number is checked by simulation before it's animated. Narrated with a synthetic voice.
+HOW THIS VIDEO WAS MADE
+• My part: I choose the topic, check the facts against the sources above, review and approve the script, and review every scene before it goes out.
+• Visuals: every animation is made by me for this video. No AI-generated images or video.
+• Maths: every number on screen is calculated and double-checked before it's animated.
+• Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.
+
 Music: Positive Music – The Universe
 
 #math #puzzle #SAT
@@ -53,10 +65,10 @@ coin rotation paradox, SAT question no right answer, 1982 SAT, coin rolling arou
 ## Thumbnail (A/B test)
 - **`thumbnail_A.jpg`**: "NOT 3" (the small coin on top of the big one with its four north stamps, the TURNS 4 = 3 +1 counter, the faint 366 orbit teaser, 0:36)
 - **`thumbnail_B.jpg`**: "ONE MORE SPIN" (the Sun, the Earth on its orbit inside the ring of 366 star-spin ticks, DAYS 365 vs SPINS 366, 3:42)
-- Upload A as the thumbnail, then click **Test & compare** and add B. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/coin_rotation`.
+- **Start with A** (CTR review 2026-12-10: answers the "no right answer" title), then click **Test & compare** and add B. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/coin_rotation`.
 
 ## Pinned comment
-`Be honest: did you say three? Try it with two coins on your desk right now 👇`
+`Two equal coins on a desk, roll one all the way around the other: how many turns? Try it before you answer. (It isn't one.)`
 
 ## Settings
 Category **Education** · Audience **No, not made for kids** · Language English · Altered/synthetic content: **No**

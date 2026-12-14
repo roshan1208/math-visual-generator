@@ -80,6 +80,17 @@ def ass_time(t: float) -> str:
     return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
 
 
+BOLD_FILES = {"verdana": "verdanab.ttf", "segoe ui semibold": "seguisb.ttf", "segoe ui": "segoeuib.ttf",
+              "arial": "arialbd.ttf", "tahoma": "tahomabd.ttf", "trebuchet ms": "trebucbd.ttf"}
+
+
+def card_width(text: str, font: str) -> float:
+    """Approximate rendered width at size 88 (bold, plus outline), measured with the font's bold file."""
+    path = Path("C:/Windows/Fonts") / BOLD_FILES.get(font.lower(), "")
+    f = ImageFont.truetype(str(path) if path.is_file() else FONT, 88)
+    return ImageDraw.Draw(Image.new("L", (1, 1))).textlength(text, font=f) + 10
+
+
 def captions(words, t0, t1, cap: dict, path: Path, cap_y: int):
     """Big 1-3 word cards, the spoken word highlighted, numbers in num_color."""
     font = cap.get("font", "Segoe UI Semibold")
@@ -114,7 +125,9 @@ def captions(words, t0, t1, cap: dict, path: Path, cap_y: int):
                 txt = x["text"].upper()
                 c = numc if is_number(x["text"]) else (hi if k == j else color)
                 parts.append(f"{{\\c&H{bgr(c)}&}}{txt}")
-            pos = f"{{\\an5\\pos(540,{cap_y})}}"
+            # WrapStyle 2 never wraps: shrink a card that would overflow (wide Verdana caps). libass draws ~0.8x PIL width.
+            fs = min(88, int(88 * 1180 / max(1.0, card_width(" ".join(x["text"].upper() for x in card), font))))
+            pos = f"{{\\an5\\pos(540,{cap_y})\\fs{fs}}}"
             lines.append(f"Dialogue: 0,{ass_time(a - t0)},{ass_time(min(b, t1) - t0)},Cap,,0,0,0,,{pos}{' '.join(parts)}")
     path.write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
 
@@ -231,7 +244,8 @@ def main():
     cmd = [ffmpeg(), "-y", "-v", "error",
            "-ss", f"{t0:.3f}", "-t", f"{dur:.3f}", "-i", str(silent),
            "-ss", f"{t0:.3f}", "-t", f"{dur:.3f}", "-i", str(final),
-           "-i", "title.png", "-i", "end.png", "-loop", "1", "-i", "bg.png",
+           # -framerate: a looped image defaults to 25 fps, and as the overlay's main input it sets the output rate
+           "-i", "title.png", "-i", "end.png", "-loop", "1", "-framerate", "60", "-i", "bg.png",
            "-filter_complex", fc, "-map", "[vout]", "-map", "[a]",
            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-b:a", "192k", "-t", f"{dur:.3f}", "-movflags", "+faststart", str(out)]

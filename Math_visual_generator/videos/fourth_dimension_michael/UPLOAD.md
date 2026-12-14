@@ -1,5 +1,14 @@
 # YouTube upload: fourth_dimension_michael (am_michael voice)
 
+> **This is the version to upload (decided 2026-12-13).** `fourth_dimension` is the same video in the af_heart voice: don't upload that one too (duplicate content). If the af_heart version is already live, skip this one.
+
+> **Quick upload (thumbnail overhaul 2026-12-13).** Use these when you upload.
+> - **Title:** What a 4D Cube Really Looks Like
+> - **Thumbnail to upload first:** `thumbnail_v2_A.jpg` ("NOT A 4D CUBE": the familiar cube-in-cube picture as a gold wire sculpture)
+> - **Add in Test & compare:** `thumbnail_v2_B.jpg` ("ONLY A SHADOW": the video's lamp analogy, a wire cube casting a square-in-square shadow)
+> - Title kept: it is what people search. A contradicts the picture they know; B hints at the answer's shape (a shadow) without explaining it.
+> - Old `thumbnail_A/B.jpg` are kept but superseded. The files are in this folder. Leave the test running 1–2 weeks.
+
 - **File:** `fourth_dimension_michael.mp4` (6:50, 1920×1080 landscape: a regular video, not a Short)
 - **Playlist:** Shapes & Space
 
@@ -39,7 +48,12 @@ The math in this video
 • A turn through the fourth direction keeps every edge length and right angle; only the shadow stretches.
 • Corner first, a cube's slices go dot → triangle → hexagon → triangle → dot; a tesseract's go point → tetrahedron → octahedron → tetrahedron → point.
 
-Every number is checked before it's animated. Narrated with a synthetic voice.
+HOW THIS VIDEO WAS MADE
+• My part: I choose the topic, check the facts against the sources above, review and approve the script, and review every scene before it goes out.
+• Visuals: every animation is made by me for this video. No AI-generated images or video.
+• Maths: every number on screen is calculated and double-checked before it's animated.
+• Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.
+
 Music: Fotwik – Hub kun
 
 #math #4D #tesseract
@@ -51,7 +65,7 @@ tesseract, 4d cube, fourth dimension, hypercube, what does a 4d cube look like, 
 ## Thumbnail (A/B test)
 - **`thumbnail_A.jpg`**: "NOT A 4D CUBE" (the cube-in-a-cube shadow, 0:04)
 - **`thumbnail_B.jpg`**: "INSIDE OUT" (the turning tesseract, 4:45)
-- Upload A as the thumbnail, then click **Test & compare** and add B. Remake: edit `thumbs.json`, run
+- **Start with A** (CTR review 2026-12-10: contradicts the title, the strongest kind of pair), then click **Test & compare** and add B. Remake: edit `thumbs.json`, run
   `python core/thumbnail.py videos/fourth_dimension_michael`.
 
 ## Vertical trailer (Short)
@@ -59,7 +73,7 @@ tesseract, 4d cube, fourth dimension, hypercube, what does a 4d cube look like, 
   **Related video** to the full video.
 
 ## Pinned comment
-`Before the turn at 4:33: what did you guess the shadow would do? 👇`
+`Which clue made the tesseract click for you: building it by dragging, or the shadows?`
 
 ## Settings
 Category **Education** · Audience **No, not made for kids** · Language English · Altered/synthetic content: **No**

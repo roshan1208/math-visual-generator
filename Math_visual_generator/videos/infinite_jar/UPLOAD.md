@@ -1,12 +1,19 @@
 # YouTube upload: infinite_jar
 
+> **Quick upload (thumbnail overhaul 2026-12-13).** Use these when you upload.
+> - **Title:** Add 10, Remove 1, Forever: How Many Are Left?
+> - **Thumbnail to upload first:** `thumbnail_v2_A.jpg` ("ENDS UP EMPTY?": a glass jar packed with numbered balls, ten dropping in, one leaving)
+> - **Add in Test & compare:** `thumbnail_v2_B.jpg` ("∞ OR 0?": midnight, the jar empty, the balls all around it, the clock at 12)
+> - Title kept: it poses the puzzle. A hints at the impossible answer as a question; B shows the two answers that both seem right.
+> - Old `thumbnail_A/B.jpg` are kept but superseded. The files are in this folder. Leave the test running 1–2 weeks.
+
 - **File:** `infinite_jar.mp4` (5:39, 1920×1080 landscape: a regular video, not a Short)
 - **Playlist:** Infinity & Beyond (after infinite_hotel)
 
 ## Title (pick one)
-1. **Ten Balls In, One Out, Forever. The Jar Ends Up Empty.** ← recommended
-2. The Jar That Fills Forever and Ends Up Empty
-3. Add 10, Remove 1, Forever: How Many Are Left?
+1. **Add 10, Remove 1, Forever: How Many Are Left?** ← recommended (CTR review 2026-12-10: the old pick gave away the ending that the thumbnail teases)
+2. Ten Balls In, One Out, Forever. The Jar Ends Up Empty.
+3. The Jar That Fills Forever and Ends Up Empty
 
 ## Description (paste as is)
 ```
@@ -36,7 +43,12 @@ The math in this video
 • Take out ball n+1 at step n: the counts are identical, and only ball 1 stays.
 J. E. Littlewood posed the puzzle (A Mathematician's Miscellany, 1953); Sheldon Ross sharpened it (A First Course in Probability, 1976). Philosophers call it a supertask, and they still debate what "the jar at midnight" means.
 
-Every number is checked before it's animated. Narrated with a synthetic voice.
+HOW THIS VIDEO WAS MADE
+• My part: I choose the topic, check the facts against the sources above, review and approve the script, and review every scene before it goes out.
+• Visuals: every animation is made by me for this video. No AI-generated images or video.
+• Maths: every number on screen is calculated and double-checked before it's animated.
+• Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.
+
 Music: Vibe Tracks – Faith
 
 #math #infinity #paradox
@@ -48,14 +60,14 @@ ross littlewood paradox, infinite jar, balls and vase problem, supertask, infini
 ## Thumbnail (A/B test)
 - **`thumbnail_A.jpg`**: "ENDS UP EMPTY?" (frame at 0:19, the full jar while the counter races)
 - **`thumbnail_B.jpg`**: "SAME COUNT. ∞ OR 0" (frame at 4:14, the lifeline chart with the jar filled to infinity)
-- Upload A as the thumbnail, then click **Test & compare** and add B. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/infinite_jar`.
+- **Start with A** (CTR review 2026-12-10: teases the ending that the question title leaves open), then click **Test & compare** and add B. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/infinite_jar`.
 
 ## Vertical trailer (a YouTube Short)
 - **`infinite_jar_vertical.mp4`**: the hook and the promise (0:00–0:37), ending on "without changing a single count".
 - Upload it as a Short and set its **Related video** to the full video.
 
 ## Pinned comment
-`What was your guess at 1:29: infinitely many, some number, or zero? 👇`
+`Infinitely many, some number, or zero: which did you pick at 1:29? People still argue about what "at midnight" should mean here.`
 
 ## Settings
 Category **Education** · Audience **No, not made for kids** · Language English · Altered/synthetic content: **No**

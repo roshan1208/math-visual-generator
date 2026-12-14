@@ -1,0 +1,104 @@
+{
+ "identity": {
+  "palette": "indigo",
+  "texture": "lines",
+  "fonts": "Garamond / Gill Sans MT",
+  "captions": "gothic_wide",
+  "transition": "wipe",
+  "camera": "travelling",
+  "hits": "flash",
+  "structure": "steady",
+  "opening": 3,
+  "ending": 2,
+  "grade": 0,
+  "story": "thought_experiment",
+  "narration": "coach",
+  "voice": "kokoro:am_michael",
+  "music": "Matt Harris - Strange Stuff.mp3",
+  "trailer": "under"
+ },
+ "brief": {
+  "camera": "Lay the story out on one wide canvas and let the camera travel across it from idea to idea (long lateral pans); each section is a place you arrive at.",
+  "hits": "hit(sparks=False, ring=False): a bloom of light and a shake; no geometry.",
+  "transitions": "Default transition: wipe (2-4 per video).",
+  "structure": "Classic solver: pre-drop → drop → suspense → reveal → finale.",
+  "opening": "An extreme close-up of a detail that pulls out to reveal what it is.",
+  "ending": "Callback: the opening object returns, transformed by what we learned.",
+  "story": "Story shape: thought_experiment. Narration style: coach. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "Swapped paper -> indigo + lines (felt/mottled/plain each made it share 5 axes with card_shuffle/monty_hall/infinite_jar) (content first): the topic is a dark room and glowing light; on paper the magenta glow would be weak, and paper/paper made it share 5 axes with infinite_hotel. Accent overridden to magenta (the hero colour); amber kept as the warm support.",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "music": "Swapped Thunderstorm (a rain/thunder ambience with no music) for Strange Stuff (unused, curious/mysterious); structure classic -> steady because the track has no drop/breakdown, so the shape comes from part gains.",
+  "also2": "After structure became steady: hits sparks->flash, grade 4->0 (bloom suits the dark glowing room), ending loop->callback (the script's ending returns to the room, changed) to clear the 5-axis gate."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#0B0A1F",
+    "INK": "#ECEBFF",
+    "DIM": "#8C89B8",
+    "GRID": "#17153A",
+    "AXIS": "#2E2A66",
+    "AMBER": "#FF3FD2",
+    "ICE": "#7FE7FF",
+    "ROSE": "#FF5D8F",
+    "LIME": "#9BF6B0",
+    "WARM": "#FFC857"
+   },
+   "math_font": "Garamond",
+   "mono_font": "Gill Sans MT",
+   "bg_texture": "lines",
+   "bg_inner": [
+    28,
+    24,
+    74
+   ],
+   "bg_outer": [
+    5,
+    4,
+    14
+   ],
+   "bg_center": [
+    0.46,
+    0.47
+   ],
+   "bg_spread": 0.71,
+   "dust": true,
+   "camera_drift": 0.5,
+   "bg_grid": [
+    12,
+    11,
+    27
+   ],
+   "transition": "wipe"
+  },
+  "grade": {
+   "bloom": 0.55,
+   "threshold": 0.38,
+   "vignette": 0.5,
+   "grain": 4,
+   "eq": ""
+  },
+  "captions": {
+   "font": "Century Gothic",
+   "bold": -1,
+   "size": 44,
+   "upper": true,
+   "spacing": 2.5,
+   "pop": 110,
+   "highlight": "#FF3FD2",
+   "color": "#ECEBFF",
+   "outline": "#0B0A1F",
+   "num_color": "#7FE7FF"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/GOTHICB.TTF",
+   "C:/Windows/Fonts/GOTHIC.TTF"
+  ],
+  "music": "../../music/Matt Harris - Strange Stuff.mp3",
+  "trailer": {
+   "layout": "under"
+  },
+  "structure": "steady"
+ }
+}

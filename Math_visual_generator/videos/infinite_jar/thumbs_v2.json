@@ -1,0 +1,94 @@
+[
+ {
+  "name": "A",
+  "concept": "a glass jar packed with numbered balls; ten more dropping in, one leaving",
+  "comp": "thumb-infinite-jar",
+  "props": {
+   "view": "A",
+   "key": [
+    -3,
+    7,
+    5
+   ],
+   "keyI": 2.6,
+   "env": 1.2,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      4
+     ]
+    ],
+    [
+     "#FF8FB1",
+     [
+      -8,
+      3,
+      3
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#D6336C",
+   "#FF8FB1",
+   [
+    0.68,
+    0.4,
+    0.5
+   ]
+  ],
+  "text": "ENDS UP|*EMPTY?*",
+  "box": [
+   0.03,
+   0.06,
+   0.4,
+   0.44
+  ],
+  "accent": "#FFE45C"
+ },
+ {
+  "name": "B",
+  "concept": "midnight: the jar empty, numbered balls everywhere around it, the clock at 12",
+  "comp": "thumb-infinite-jar",
+  "props": {
+   "view": "B",
+   "key": [
+    -3,
+    7,
+    5
+   ],
+   "keyI": 2.4,
+   "env": 0.6,
+   "panels": [
+    [
+     "#7FA8FF",
+     [
+      0,
+      9,
+      4
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#1C2541",
+   "#0B132B",
+   [
+    0.4,
+    0.45,
+    0.5
+   ]
+  ],
+  "text": "∞ OR *0*?",
+  "box": [
+   0.03,
+   0.04,
+   0.42,
+   0.3
+  ],
+  "accent": "#FFB13B"
+ }
+]

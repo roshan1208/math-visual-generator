@@ -10,6 +10,8 @@ of huge text fitted into a box. Variants live in videos/<name>/thumbs.json:
   text   "|" breaks lines, *word* = accent colour (the palette's AMBER)
   box    x0, y0, x1, y1 as frame fractions: the text is fitted inside and centred
   align  "center" (default) or "left";  scrim: false to skip the soft panel behind the text
+  src    optional video path inside the folder (default build/render/silent.mp4)
+  mask   optional list of [x0, y0, x1, y1] boxes blended into the background (hides half-cropped labels)
 
 Usage: python core/thumbnail.py videos/<name>
 Writes videos/<name>/thumbnail_<name>.jpg per variant and build/thumbs_preview.png (full size + phone size).
@@ -79,10 +81,26 @@ def fit(lines, box) -> int:
     return size
 
 
-def render(video_dir: Path, v: dict, pal: dict) -> Image.Image:
-    img = frame(video_dir / "build" / "render" / "silent.mp4", v).convert("RGBA")
-    bg, ink, accent = rgb(pal.get("BG", "#0B0E14")), rgb(pal.get("INK", "#ECE8E1")), rgb(pal.get("AMBER", "#FFB13B"))
-    light = luminance(bg) > 0.5
+def render(video_dir: Path, v: dict, pal: dict, img: Image.Image | None = None) -> Image.Image:
+    """img: a ready 1280x720 background (e.g. a 3D still from core/thumb3d.py) instead of a video frame.
+    v["accent"] / v["ink"] override the palette's colours for this variant."""
+    # "src": another video in the folder, for builds whose silent render is gone (zoom past burned captions)
+    img = (img.resize((W, H), Image.LANCZOS) if img is not None
+           else frame(video_dir / v.get("src", "build/render/silent.mp4"), v)).convert("RGBA")
+    bg, ink = rgb(pal.get("BG", "#0B0E14")), rgb(v.get("ink", pal.get("INK", "#ECE8E1")))
+    accent = rgb(v.get("accent", pal.get("AMBER", "#FFB13B")))
+    light = v.get("light", luminance(bg) > 0.5)   # "light": false forces white text with a dark stroke
+    for m in v.get("mask", []):  # feathered background-colour patches over half-cropped labels
+        x0, y0, x1, y1 = m[0] * W, m[1] * H, m[2] * W, m[3] * H
+        ring = [(x, y) for x in (x0 - 6, (x0 + x1) / 2, x1 + 6) for y in (y0 - 6, (y0 + y1) / 2, y1 + 6)
+                if (x, y) != ((x0 + x1) / 2, (y0 + y1) / 2)]
+        ring = [img.getpixel((min(max(int(x), 0), W - 1), min(max(int(y), 0), H - 1)))[:3] for x, y in ring]
+        col = tuple(sorted(c[i] for c in ring)[len(ring) // 2] for i in range(3))  # median of the surroundings
+        alpha = Image.new("L", img.size, 0)
+        ImageDraw.Draw(alpha).rectangle([x0, y0, x1, y1], fill=255)
+        patch = Image.new("RGBA", img.size, (*col, 0))
+        patch.putalpha(alpha.filter(ImageFilter.GaussianBlur(18)))  # feather the alpha only: no dark halo
+        img = Image.alpha_composite(img, patch)
     lines, box = parse(v["text"]), v["box"]
     size = fit(lines, box)
     font, widths, lh = layout(lines, box, size)

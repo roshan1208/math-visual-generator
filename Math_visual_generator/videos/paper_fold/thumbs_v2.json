@@ -1,0 +1,83 @@
+[
+ {
+  "name": "A",
+  "concept": "one folded sheet rising from a desk through the sky to the Moon",
+  "comp": "thumb-live1",
+  "props": {
+   "view": "paper_tower",
+   "key": [
+    -4,
+    8,
+    6
+   ],
+   "keyI": 2.6,
+   "env": 0.8,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      4
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#3A8DFF",
+   "#CDE6FF",
+   [
+    0.6,
+    0.2,
+    0.4
+   ]
+  ],
+  "text": "ONE|*SHEET?*",
+  "box": [
+   0.03,
+   0.1,
+   0.36,
+   0.6
+  ],
+  "accent": "#FFD23F"
+ },
+ {
+  "name": "B",
+  "concept": "a real sheet folded 7 times: as thick as a notebook, where most hands give up",
+  "comp": "thumb-live1",
+  "props": {
+   "view": "paper_wad",
+   "key": [
+    -3,
+    7,
+    5
+   ],
+   "keyI": 2.6,
+   "env": 0.8,
+   "orbit": [
+    3.6,
+    58,
+    20,
+    30
+   ],
+   "look": [
+    0.1,
+    0.2,
+    0
+   ],
+   "exposure": 0.85
+  },
+  "backdrop": [
+   "#F4A261",
+   "#FFD8B0"
+  ],
+  "text": "MOST HANDS|*QUIT AT 7*",
+  "box": [
+   0.03,
+   0.04,
+   0.48,
+   0.36
+  ],
+  "accent": "#E63946"
+ }
+]

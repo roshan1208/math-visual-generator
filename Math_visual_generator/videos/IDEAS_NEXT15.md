@@ -1,3 +1,28 @@
+# Image & movie mini-series (decided 2026-12-11)
+
+Five videos on how pictures and movies really work, one idea each. Build #33 first (right after square_drill), the
+rest later, spread between other topics. Each episode owns its idea: never spend a later episode's idea early.
+
+| # | Folder | Title | The one idea | Its 3D |
+|---|---|---|---|---|
+| 33 | `screen_yellow` | Your screen has never shown you yellow | Your eye is an averaging machine: a pixel is the average of its patch (a face reads at ~16×16 blocks), and a screen fakes every colour with red, green and blue lights too small to separate | core: a glass slab sliced by a light beam into averaged blocks (the guessing game); a dive into a phone screen's subpixels, then a pull-back where red + green blend into yellow |
+| — | `jpeg_secret` | Your photos throw away 90% of themselves | JPEG: 8×8 blocks rebuilt from a few smooth waves; what it discards and why you can't tell | hero shot: a photo peeling apart into its wave layers |
+| — | `camera_guess` | Your camera sees in black and white | The Bayer filter: each sensor pixel sees one colour, and two thirds of every photo's colour is filled in by a guess | core: light falling through a colour-filter grid onto a sensor |
+| — | `movie_frames` | A movie never moves | 24 still frames a second, and why the brain fills the gaps (and why games want 60) | hero shot: a film strip unspooling into a flipbook (not wagon_wheel's aliasing: that video owns it) |
+| — | `ray_tracing` | How a game draws one frame | Light traced backwards from your eye: every pixel is a ray asking "what do I see?" | core: rays fired from a camera through a pixel grid into a scene |
+
+**Pinned for #33** (the build chat checks each against sources in verify.py and the description):
+- Face recognition from very coarse images (Harmon 1973 blocked Lincoln portrait, Harmon & Julesz 1973; later studies put
+  faces at roughly 16×16 pixels): hedge the exact number.
+- Screens: each pixel is red, green and blue subpixels; 8 bits each, so 256³ = 16,777,216 colours. Some phone screens
+  use other layouts (e.g. shared subpixels): one honest line.
+- Three cone types; spectral yellow (~580 nm) and red + green light look identical (metamerism).
+- Owned by later episodes, so NOT in #33: JPEG and compression (one line in the description at most), camera sensors
+  and the Bayer filter, frame rate, ray tracing.
+- Pictures: public-domain only (e.g. NASA's Apollo 17 Earth, a pre-1928 portrait), credited; a generic phone, no brand.
+- Inspired by a viral "guess the animal" slicing Short: borrow nothing of its look (no wooden board, knife, animal or
+  caption style). Ours is glass, light and maths.
+
 # Final 15 v2 (#18–32, decided 2026-12-10)
 
 Picked for two audiences at once: curious general viewers (an everyday hook, every step visual) and experts or
@@ -116,6 +141,10 @@ Notes:
 ## 3D shots (decided 2026-12-09; the prompts are in PROMPTS.md)
 `core/shot3d.py` splices GPU 3D shots (three.js, `three/`) into the Manim render (see NEXT_VIDEO "3D shots").
 The rule: 3D where depth *is* the explanation or the wow; 2D where a flat view explains it more clearly.
+**Upgrade (2026-12-13, the user: "use 3D where possible to make videos more visually appealing"):** every new video gets at least
+hero 3D shots (the hook, key reveals, the finale), even when its explanation stays 2D. A 3D shot may never make a step
+harder to follow: where flat reads better, render the 3D camera locked side-on or top-down (premium materials and light,
+flat readability).
 | Video | 3D | What |
 |---|---|---|
 | infinite_jar | no | A jar and balls read best flat, like the hotel |
@@ -127,12 +156,14 @@ The rule: 3D where depth *is* the explanation or the wow; 2D where a flat view e
 | line_universe | no | The mappings are clearest flat |
 | cicada_primes | no | Timelines read best flat |
 | falling_slinky | core | The helix hanging, released, collapsing in slow motion |
-| braess | no | A road map and springs read best flat |
+| braess | hero shots | The hook: a miniature-city diorama at dusk, headlight streams on the two routes; the new road is built and the jam forms. Act 2: the real spring-and-string rig in 3D, cut the string, the weight *rises*. The route maths stays a flat 2D map |
 | antipodes | core | The spinning globe, its temperature field, opposite pointers; the Act 2 sphere |
-| brachistochrone | no | The race must read side-on, where the curve's shape *is* the answer |
+| brachistochrone | core, locked side-on | The wooden ramp workshop in 3D (real wood, steel balls, light), the camera locked side-on so the curve's shape still reads as the answer; slow-motion photo-finish. Snell's-law layers and the tautochrone proof in 2D |
 | coastline | hero shot | The hook: a camera diving from high above toward a procedural fractal island; the coast keeps sprouting detail. The rulers and Koch stay 2D |
 | rope_earth | core | The rope around a lit Earth, then lifted at one point. The 121 m geometry stays 2D |
 | point_nine | no | A number line is flat |
+| einstein_tile | hero shots | The hook and finale: a vast floor of glazed ceramic hat tiles, low camera gliding to the horizon, never repeating; the mirror tiles in a second glaze. The tiling logic stays 2D, top-down |
+| turing_spots | core | The real simulation mapped onto 3D shapes: a stylised fish and a tapering tail (cone) growing their pattern live; on the cone, spots on the wide end turn to stripes on the narrow end (Murray's rule: depth *is* the explanation). Parameter sweeps stay 2D. Stylised, never a realistic animal |
 
 ## Act 2: the depth section per video (for 5–8 min, see SCRIPT_GUIDE "Long and gripping")
 Starting points. The script writer may find a better one; it must raise the stakes, not recap. ✓ = checked by
@@ -206,3 +237,42 @@ Benched for variety and audience (good ideas, ready to build later with these ro
 | galton_board | hero shot | The hook and finale: a lit, tilted pegboard with thousands of real balls. Paths and Pascal stay 2D |
 | friendship_paradox | no | A network reads best flat |
 | block_stack | hero shot | The hook and finale: the leaning stack with real light and shadow, the camera circling to prove it stands. Centre-of-mass reasoning stays 2D side-on |
+
+## How pictures really work: episodes 2–5 (added 2026-12-13, after screen_yellow passed 900 views in 24 h)
+screen_yellow is episode 1 (its UPLOAD.md says "episode 1 of 5"). Each episode grows out of something the previous
+one taught, so a viewer who finishes one wants the next. Each ends by pointing to the next episode. Same playlist.
+Every episode gets its own identity (no shared intro, outro or look; see AUTHENTICITY.md), and 3D is core in all four.
+
+| Ep | Folder | Title (click line) | One persistent world | Payoff (verify.py) | Act 2 | 3D |
+|---|---|---|---|---|---|---|
+| 2 | `magenta` | Magenta isn't in the rainbow | A dark room, a prism, one beam of white light | The rainbow runs red → violet and stops; magenta appears only when the long- and short-wave cones fire without the middle one, so the brain *invents* it to close the colour circle | Why the colour wheel is a wheel at all: the cone-response curves, and other "impossible" mixes (hedge any claim about other animals' colour vision) | core: the prism splitting light, the rainbow bending into a ring, magenta filling the gap; the cone curves in 2D |
+| 3 | `afterimage_colour` | Stare for 20 seconds and this photo turns colour | One black-and-white photo of an everyday scene (our own render or public domain) | Staring tires each cone type where its colour was strong (adaptation); on the grey photo the tired channels under-report, and opponent channels (red–green, blue–yellow) swing to the opposite colour | Why it fades in seconds and drifts with your eyes (it's on the retina, not the screen); the same mechanism in everyday life (a white wall after a bright screen). Viewer test in the video: on screen, with a clear countdown | core: inside the eye, a 3D carpet of cone cells glowing and dimming as they tire; the opponent channels in 2D. Safety: no flashing or strobing |
+| 4 | `blind_spot` | There's a hole in your vision right now | One card with a cross and a dot, held at arm's length (the viewer's own test) | The optic disc, where the nerve leaves the eye, has no photoreceptors: a hole about 15° from centre and about 5° wide in each eye; the two eyes cover each other's holes, and the brain fills in the pattern around it | Filling-in: a line across the hole looks unbroken; the inverted retina (wiring in front of the sensors), and why an octopus's eye has no blind spot (hedge, and source it) | core: a camera flies into a 3D eyeball to the optic disc, where the cone carpet stops; the geometry of the test in 2D |
+| 5 | `jpeg_missing` | Your photos are 90% missing | One photo, cut back into episode 1's blocks | JPEG splits a photo into 8×8 blocks, rewrites each as a mix of 64 simple wave patterns (the DCT), and throws away the fine waves your eye barely sees; typical photos shrink about 10:1 with little visible loss (hedge: it depends on the image and quality) | Why colour is squeezed harder than brightness (the eye resolves brightness detail better than colour detail, so chroma subsampling), and why over-compressed pictures show blocks and ringing | core: the photo as a 3D height landscape; the 64 wave patterns as 3D surfaces stacking up block by block until the photo reappears; the maths in 2D |
+
+Sources to start from (check, cite, date): magenta and the cone-response curves (standard colour-science texts;
+CIE colour matching); afterimages (cone adaptation and opponent-process theory: Hering; Hurvich and Jameson,
+1957); the blind spot (Mariotte, 1660s; optic disc size from physiology texts); JPEG (ITU-T T.81 / ISO 10918-1,
+1992; Wallace, "The JPEG still picture compression standard", 1991).
+
+
+## Famous-claim checks (the planets_gap formula, added 2026-12-14, after its reel passed 17k views)
+Each video tests a claim people have already heard, with real objects at true scale, and grows out of a reel built on
+the planets_gap formula (REELS.md "The famous-claim formula"; the reel plans are REELS.md #26–29, and orange_stack's
+reel is #30). Build the video first, then `/reel <folder>`. **Visual bar: `VISUAL_STANDARD.md`** (look-dev stills
+approved before animating, real data, HDRI light, physics-computed motion, true motion blur, supersampled hero shots).
+3D across most of the runtime; Manim only for the explanations that read better flat.
+
+| Folder | Title (click line) | Promise and bet (first 15 s) | Payoff by ~40% (verify.py) | Act 2 / Act 3 | 3D (max quality) | Try-it |
+|---|---|---|---|---|---|---|
+| `saturn_float` | Only one planet would float | Bet: "Drop every planet in water. Which floats?" | Archimedes: a body floats if it's less dense than water. Only Saturn (0.687 g/cm³) is; it floats with ~69% submerged (waterline 0.25 R above the centre). Sink order from a drag model: Uranus slowest | Act 2: what would really happen (a fluid planet: the core sinks, the gas mixes; the rings are mostly ice and would float). Act 3: why ice floats, the rare solid lighter than its own liquid, and why lakes freeze from the top so fish survive winter (hedge the list of other such substances: silicon, gallium, bismuth…) | core: the daylight ocean and the planet drops (reel world), underwater light shafts and caustics; Saturn floating; a steel ship hull displacing water; ice crystal lattice (the open hexagonal structure) in 3D | an egg sinks in fresh water and floats after stirring in lots of salt (or two unopened cans of the same soda, diet and regular: the diet one usually floats; no brand shown) |
+| `jump_space` | You could jump off this asteroid | Bet: "Where could you jump into space?" | Escape speed: v = √(2GM/R). A 3 m/s standing jump (46 cm on Earth): Moon 2.8 m, Ceres 16 m, Deimos 2.4 km and back an hour later (escape 5.6 m/s), Bennu gone forever (escape ~0.20 m/s) | Act 2: Newton's cannon (his own thought experiment, our render): faster throws fall around the Earth; orbit vs escape; why direction doesn't matter for escape (energy) but does for orbits; Earth's 11.2 km/s. Act 3: your jump sets the biggest asteroid you could leave (about 5 km across for a 46 cm jump, rock density ~2–2.6 g/cm³) | core: the four worlds from real shape models and mosaics (LRO, Dawn, Viking/HiRISE, OSIRIS-REx), computed trajectories and vacuum dust arcs, Newton's cannon on a true-scale Earth | measure your own standing jump, get your take-off speed (v = √(2gh)), and your personal asteroid size (on-screen table) |
+| `water_ball` | All of Earth's water fits in this ball | Bet: "All Earth's water in one ball: bigger than the Moon?" | USGS volumes: all water ≈ 1.386 billion km³ → a ball ~1,385 km across, less than half the Moon's 3,475 km. Why: the ocean averages 3.7 km deep on a 12,742 km planet, a film thinner than paper on a basketball (0.07 mm) | Act 2: the drained planet from ETOPO 2022: the 65,000 km mid-ocean ridge, the Challenger Deep (~10,935 m) vs Everest (8,849 m) as a *height* comparison only (Everest is far too wide at sea level to sink into the trench; say so), Mauna Kea base to peak. Act 3: the fresh-water ball (273 km) and the lakes-and-rivers bead (56 km) | core: the sea level falling shell by shell on a true-scale Earth (computed from ETOPO), the water gathering into its ball, the Moon beside it, low-sun flyovers of the real seafloor | wet a basketball: that thin shine is about as thick, at scale, as the whole ocean |
+| `all_gold` | Your gold is older than the Sun | Bet: "All the gold ever mined: will it fill this stadium?" | The cube: ~216,000 t ÷ 19.32 t/m³ ≈ 11,200 m³ → 22.4 m on a side. Then the promise: gold can't be made in stars like the Sun; it needs a flood of neutrons (the r-process), most likely in neutron-star collisions, which happened before the Sun formed | Act 2: the 2017 collision seen in gravitational waves and light (GW170817 and its kilonova: heavy elements seen, gold inferred; hedge: some gold may come from rare supernovae). Act 3: why it's rare at the surface (most sank to the core; hedge the late-meteorite delivery) and why it's yellow (relativity shifts its electrons so it absorbs blue light) | core: the stadium and the growing cube (USGS production data), real gold material; two neutron stars spiralling and merging; a dive to Earth's core; electron orbitals for the colour | put gold and silver jewellery side by side: the yellow is relativity at work (then the on-screen why) |
+
+Sources to start from (check, cite, date): NASA Planetary Fact Sheet (densities, diameters, Moon/Mars/Deimos);
+NASA Saturn facts ("float in a bathtub"); Archimedes, *On Floating Bodies*; ice density 0.917 g/cm³. Ceres (Dawn: GM,
+radius); Bennu (Lauretta et al. 2019; Scheeres et al. 2019); Newton, *A Treatise of the System of the World* (1728,
+the cannon). USGS Water Science School "How much water is there on Earth?" (Shiklomanov's data); NOAA ETOPO 2022;
+mean ocean depth (Charette and Smith, 2010). World Gold Council above-ground stocks; USGS historical gold statistics;
+GW170817 (Abbott et al. 2017) and kilonova papers (e.g. Kasen et al. 2017); Pyykkö on relativistic effects in gold.

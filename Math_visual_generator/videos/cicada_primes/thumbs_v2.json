@@ -1,0 +1,81 @@
+[
+ {
+  "name": "A",
+  "concept": "a soil cross-section: a nymph in its chamber beside a tree root, years underground",
+  "comp": "thumb-cicada-primes",
+  "props": {
+   "view": "A",
+   "key": [
+    -3,
+    6,
+    6
+   ],
+   "keyI": 2.6,
+   "env": 0.6
+  },
+  "backdrop": [
+   "#7ED957",
+   "#C9F2A8",
+   [
+    0.6,
+    0.2,
+    0.5
+   ]
+  ],
+  "text": "17 YEARS|*DOWN HERE*",
+  "box": [
+   0.03,
+   0.04,
+   0.46,
+   0.3
+  ],
+  "accent": "#FFD23F"
+ },
+ {
+  "name": "B",
+  "concept": "two periodical cicadas on one twig: a 13-year and a 17-year brood meeting",
+  "comp": "thumb-cicada-primes",
+  "props": {
+   "view": "B",
+   "key": [
+    -2,
+    6,
+    6
+   ],
+   "keyI": 2.8,
+   "env": 0.7,
+   "panels": [
+    [
+     "#B8F28E",
+     [
+      0,
+      8,
+      4
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#2E7D32",
+   "#A5D66B",
+   [
+    0.6,
+    0.35,
+    0.55
+   ]
+  ],
+  "text": "LAST MET|*IN 1803*",
+  "box": [
+   0.03,
+   0.05,
+   0.44,
+   0.38
+  ],
+  "accent": "#FFD23F",
+  "crop": [
+   0.55,
+   0.55,
+   1.2
+  ]
+ }
+]

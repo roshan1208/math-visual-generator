@@ -1,0 +1,95 @@
+[
+ {
+  "name": "A",
+  "concept": "a cake with 23 lit candles (one per guest); two flames joined by a glowing thread",
+  "comp": "thumb-birthday",
+  "props": {
+   "view": "A",
+   "look": [
+    -1.0,
+    0.75,
+    0
+   ],
+   "key": [
+    -3,
+    7,
+    5
+   ],
+   "keyI": 2.4,
+   "env": 0.8,
+   "panels": [
+    [
+     "#FFC46B",
+     [
+      0,
+      8,
+      4
+     ]
+    ],
+    [
+     "#FFFFFF",
+     [
+      -8,
+      4,
+      3
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#FF7B00",
+   "#FFC46B",
+   [
+    0.66,
+    0.38,
+    0.5
+   ]
+  ],
+  "text": "WHICH|*TWO?*",
+  "box": [
+   0.03,
+   0.08,
+   0.38,
+   0.48
+  ],
+  "accent": "#FFF27A",
+  "crop": [
+   0.6,
+   0.5,
+   1.25
+  ]
+ },
+ {
+  "name": "B",
+  "concept": "a year calendar on cork: 23 pins for 23 birthdays, two pins in the same square",
+  "comp": "thumb-birthday",
+  "props": {
+   "view": "B",
+   "key": [
+    -2,
+    5,
+    6
+   ],
+   "keyI": 2.6,
+   "env": 0.7,
+   "soft": 3
+  },
+  "backdrop": [
+   "#B98A55",
+   "#8A6238"
+  ],
+  "text": "SAME|*DAY?*",
+  "box": [
+   0.6,
+   0.02,
+   0.97,
+   0.3
+  ],
+  "accent": "#FFC300",
+  "crop": [
+   0.6,
+   0.55,
+   1.6
+  ]
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "name": "A",
+  "concept": "object close-up: a five-spoke alloy on a moving red car, spokes pin-sharp, arrow says it turns backwards",
+  "text": "WHICH|*WAY?*",
+  "box": [
+   0.03,
+   0.04,
+   0.4,
+   0.42
+  ],
+  "scrim": false,
+  "accent": "#FFD23F",
+  "crop": [
+   0.6,
+   0.6,
+   1.22
+  ],
+  "arrows": [
+   {
+    "c": [
+     770,
+     345
+    ],
+    "r": 288,
+    "from": -18,
+    "to": -158,
+    "color": "#FFD23F"
+   }
+  ],
+  "straight": [
+   {
+    "x0": 110,
+    "y": 636,
+    "x1": 470,
+    "color": "#FFFFFF"
+   }
+  ]
+ },
+ {
+  "name": "B",
+  "concept": "the impossible moment: a helicopter in flight, its five blades frozen dead still",
+  "text": "NOT|*SPINNING?*",
+  "box": [
+   0.03,
+   0.08,
+   0.46,
+   0.46
+  ],
+  "scrim": false,
+  "accent": "#FFD23F",
+  "crop": [
+   0.5,
+   0.5,
+   1.0
+  ]
+ }
+]

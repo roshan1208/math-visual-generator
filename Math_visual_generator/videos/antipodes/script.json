@@ -1,0 +1,277 @@
+{
+ "title": "Two opposite places on Earth have the same temperature right now",
+ "scene_class": "Antipodes",
+ "output": "antipodes.mp4",
+ "rate": "-5%",
+ "caption_italic": [],
+ "caption_subs": {
+  "Borsuk-Ulam": "Borsuk–Ulam"
+ },
+ "structure": "steady",
+ "mix": {
+  "duck_db": -21.0
+ },
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 2.4,
+   "lead": 0.0,
+   "text": "Right now, two places on exact opposite sides of the Earth have the same temperature. [0.4] Not roughly the same. [0.3] Exactly. [0.5] Quick guess: how rare is that? [1.0] It isn't rare at all. [0.3] It's true every second of every day. [0.4] And I can prove it without checking a single thermometer."
+  },
+  {
+   "id": "promise",
+   "gap": 0.8,
+   "lead": 0.3,
+   "text": "And there's an even stranger pair out there. [0.3] One that matches twice: the same temperature and the same air pressure, at the same moment. [0.4] We'll track it down with one small idea about two things swapping places."
+  },
+  {
+   "id": "skewer",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "First, what counts as opposite? [0.3] Push a skewer straight through the centre of the Earth. [0.3] Where it pokes out is called the antipode. [0.4] Start in Madrid, and you come out in New Zealand. [0.3] Start in the middle of the United States, and you don't reach China. [0.3] You end up in the Indian Ocean."
+  },
+  {
+   "id": "problem",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "Opposite places are opposite in almost everything. [0.3] When it's noon by the Sun at one, it's midnight at the other. [0.3] June is summer in Spain, and winter in New Zealand. [0.4] So why should two opposite spots ever agree on temperature? [1.2] And not just roughly. [0.3] Down to the last decimal. [0.4] With a whole planet of weather in between, that sounds like a wild coincidence.",
+   "hit": "agree"
+  },
+  {
+   "id": "lifts",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Here's the one idea we need. [0.3] Picture two lifts in a tall building. [0.3] One starts at the top floor, the other on the ground floor. [0.4] A minute later, they've swapped. [0.3] Were they ever at the same height? [1.0] They must have been. [0.3] To swap, they had to pass each other. [0.3] Lifts don't teleport."
+  },
+  {
+   "id": "rule",
+   "gap": 0.6,
+   "lead": 0.2,
+   "text": "Hold on to that rule. [0.3] If two things swap places, and neither one jumps, [0.3] then at some moment, they're level."
+  },
+  {
+   "id": "equator",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Now back to the Earth. [0.3] Lay the skewer along the equator, and read the temperature at both ends. [0.3] Let's say it's 27 degrees at this end, [0.2] and 22 at the other. [0.4] Now turn the skewer slowly, always through the centre. [0.3] Both ends slide along the equator, [0.3] and both readings wander up and down."
+  },
+  {
+   "id": "swap",
+   "gap": 0.6,
+   "lead": 0.3,
+   "hit": "swapped",
+   "text": "Keep turning until the skewer has made exactly half a turn. [0.4] Pause and guess: what does each end read now? [1.3] Each end is sitting exactly where the other one started. [0.4] So this end reads 22, [0.3] and that end reads 27. [0.5] The two readings have swapped. [0.4] Just like the lifts."
+  },
+  {
+   "id": "cross",
+   "gap": 0.8,
+   "lead": 0.3,
+   "hit": "One",
+   "text": "Here's what the two ends recorded on the way, drawn like an old weather station, with two pens on a turning paper drum. [0.4] And temperature doesn't jump. [0.3] Walk across a town, and the air never leaps from 20 degrees to 25 without passing 21, 22, 23 on the way. [0.4] So the two lines started apart, and finished swapped. [0.3] Somewhere in between, they had to cross. [0.6] Right there, both ends of the skewer read the same temperature. [0.5] Two opposite places. [0.3] One temperature."
+  },
+  {
+   "id": "anywhere",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "And nothing here was special about the equator. [0.3] Tilt the skewer's path any way you like: over the poles, or through Madrid. [0.3] As long as it turns through the centre, the ends swap after half a turn. [0.3] So every one of those paths has its own matching pair. [0.4] There isn't just one pair. [0.3] There are matches all over the planet."
+  },
+  {
+   "id": "catch",
+   "gap": 0.8,
+   "lead": 0.3,
+   "text": "There's a catch, though. [0.3] The proof never tells you where the pair is. [0.4] It promises it's there, and stops. [0.3] And as the weather shifts, the pairs drift across the globe with it. [0.4] You know the treasure exists. [0.3] You just don't get the map."
+  },
+  {
+   "id": "pressure",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "Now let's get greedy. [0.4] Weather isn't just temperature. [0.3] There's air pressure too: the highs and lows on every weather map. [0.4] Could two opposite places match in both, at the very same moment? [1.2] That sounds like two coincidences stacked on top of each other. [0.3] And our skewer trick matches one thing at a time. [0.3] Turn it until the temperatures agree, and the pressures are almost certainly off."
+  },
+  {
+   "id": "seam",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "So let's look somewhere smarter. [0.3] Light up every place on Earth whose temperature matches its own antipode. [0.4] We already know every one of those skewer paths crosses at least one of them. [0.3] So they can't all fit in one half of the globe. [0.3] Here, they form a glowing line that snakes all the way around the world. [0.4] And if a place is on the line, so is its antipode. [0.3] They match each other, after all."
+  },
+  {
+   "id": "walk",
+   "gap": 0.8,
+   "lead": 0.3,
+   "text": "Now slide the skewer along that line. [0.3] Both ends stay on the line, so the temperatures always agree. [0.4] Now watch the pressure. [0.3] Keep sliding until the near end reaches the spot where the far end began. [0.4] What happens to the pressure there? [1.0] The ends have swapped again. [0.3] Higher pressure was over here. [0.3] Now it's over there."
+  },
+  {
+   "id": "level",
+   "gap": 0.6,
+   "lead": 0.3,
+   "hit": "Right",
+   "text": "On the drum, the two temperature pens draw a single line. They always agree. [0.4] But the pressure pens swap, [0.3] so somewhere along the way, they cross. [0.6] At that spot, everything matches. [0.4] Same temperature. Same pressure. [0.3] Two opposite places on Earth. [0.3] Right now."
+  },
+  {
+   "id": "name",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "This isn't a quirk of our made-up weather. [0.3] It's a theorem, proved in 1933: the Borsuk-Ulam theorem. [0.4] Take any two quantities that change without jumps over a ball's surface. [0.3] Some opposite pair matches in both. [0.4] Our sliding picture is the idea. The full proof handles even the wildest weather. [0.4] And two is the limit. [0.3] With three quantities, you can cook up weather that no skewer can match."
+  },
+  {
+   "id": "ending",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "So right now, while you watch this, [0.3] a skewer could pass straight through the Earth [0.3] and find the same temperature, and the same pressure, at both ends. [0.4] Nobody knows where. [0.3] But it's there. [0.4] A second from now, it'll be somewhere else. [0.3] Still there.",
+   "hit": "watch"
+  }
+ ],
+ "bpm": 73.46,
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 1.38,
+    "loop": [
+     1.38,
+     27.52
+    ],
+    "gain": 0.6
+   },
+   {
+    "src": 14.45,
+    "loop": [
+     1.38,
+     27.52
+    ],
+    "gain": 0.12,
+    "fade": 1.2
+   },
+   {
+    "src": 27.52,
+    "loop": [
+     27.52,
+     50.39
+    ],
+    "gain": 0.7
+   },
+   {
+    "src": 1.38,
+    "loop": [
+     1.38,
+     27.52
+    ],
+    "gain": 0.28,
+    "fade": 1.5
+   },
+   {
+    "src": 56.92,
+    "loop": [
+     56.92,
+     76.52
+    ],
+    "gain": 0.5
+   },
+   {
+    "end_at": 89.59,
+    "gain": 0.75
+   }
+  ]
+ },
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#160C1C",
+   "INK": "#F2E8F5",
+   "DIM": "#9A87A6",
+   "GRID": "#26162F",
+   "AXIS": "#4A2E5A",
+   "AMBER": "#FF5FA8",
+   "ICE": "#B49BFF",
+   "ROSE": "#FF8E6B",
+   "LIME": "#8CE7C4"
+  },
+  "math_font": "Georgia",
+  "mono_font": "Segoe UI Semibold",
+  "bg_texture": "mottled",
+  "bg_inner": [
+   42,
+   20,
+   54
+  ],
+  "bg_outer": [
+   9,
+   4,
+   12
+  ],
+  "bg_center": [
+   0.58,
+   0.49
+  ],
+  "bg_spread": 0.78,
+  "dust": true,
+  "camera_drift": 0.6,
+  "bg_grid": [
+   16,
+   10,
+   19
+  ],
+  "transition": "iris"
+ },
+ "grade": {
+  "bloom": 0.55,
+  "threshold": 0.38,
+  "vignette": 0.5,
+  "grain": 4,
+  "eq": ""
+ },
+ "captions": {
+  "font": "Franklin Gothic Medium",
+  "size": 56,
+  "pop": 118,
+  "fade_in": 120,
+  "highlight": "#FF5FA8",
+  "color": "#F2E8F5",
+  "outline": "#160C1C",
+  "rise": 10
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/framd.ttf"
+ ],
+ "music": "../../music/Patrick Patrikios - The Awakening.mp3",
+ "trailer": {
+  "layout": "poster",
+  "title": "Two opposite places on Earth have the *same* temperature right now"
+ },
+ "shots3d": [
+  {
+   "comp": "antipodes_globe",
+   "start": 0.0,
+   "end": "lifts",
+   "fade": 0.5,
+   "props": {}
+  },
+  {
+   "comp": "antipodes_turn",
+   "start": "equator",
+   "end": "cross",
+   "fade": 0.5,
+   "props": {}
+  },
+  {
+   "comp": "antipodes_circles",
+   "start": "anywhere",
+   "end": "pressure",
+   "fade": 0.5,
+   "props": {}
+  },
+  {
+   "comp": "antipodes_seam",
+   "start": "seam",
+   "end": "level",
+   "fade": 0.5,
+   "props": {}
+  },
+  {
+   "comp": "antipodes_finale",
+   "start": "ending",
+   "end": 382.2,
+   "fade": 0.5,
+   "props": {}
+  }
+ ]
+}

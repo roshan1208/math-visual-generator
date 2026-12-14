@@ -644,20 +644,38 @@ def write_youtube(script, chap_marks, run_dir: Path, media: dict, series: str, n
         m, s = divmod(int(sec), 60)
         return f"{m}:{s:02d}"
 
-    chapters = ["0:00 Intro"] + [f"{ts(t)} {title}" for t, title in chap_marks]
-    srcs = [f"- {s.get('source', '')[:90]}: {s['url']}" for s in script.get("sources", []) if s.get("url")][:15]
+    # Channel authenticity rules (Math_visual_generator/videos/AUTHENTICITY.md): the hook is the episode's own opening
+    # words (not the "By the end you'll know" promise), the first chapter has a real name, credits and the music are
+    # listed, the disclosure is first person, and the pinned comment is written by hand for each episode.
+    beats = [b for b in (script.get("sections") or [{}])[0].get("beats", []) if b.get("text")]
+    hook = " ".join(b["text"] for b in beats[:2])[:320] or script.get("promise", "")
+    first = (beats[0].get("visual") or {}).get("tag") if beats else None
+    chapters = [f"0:00 {first or script['title']}"] + [f"{ts(t)} {title}" for t, title in chap_marks]
+    srcs = [f"- {s.get('source', '')}: {s['url']}" for s in script.get("sources", []) if s.get("url")][:15]
     credits = sorted({(m.get("credit") or "").strip() for m in media.values() if m and m.get("source") in ("nasa", "wikimedia")} - {""})
     pex = any(m and m.get("source") == "pexels" for m in media.values())
-    desc = (f"{script.get('promise', '')}\n\nCHAPTERS\n" + "\n".join(chapters) + "\n\nSOURCES\n" + "\n".join(srcs) +
+    look = run_dir / "work" / "look.json"
+    track = json.loads(look.read_text(encoding="utf-8")).get("music") if look.exists() else None
+    music = f"\n\nMusic: {Path(track).stem.replace(' - ', ' – ', 1)}" if track else ""
+    photos = ("; photos are real space imagery, credited above" if credits else "") + ("; some stock clips from Pexels" if pex else "")
+    how = ("HOW THIS VIDEO WAS MADE\n"
+           "• My part: I choose the topic, check every claim against the sources above, review and approve the script, "
+           "and review every scene before it goes out.\n"
+           f"• Visuals: the 3D scenes and charts are made by me for this video{photos}. No AI-generated images or video.\n"
+           "• Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.")
+    desc = (f"{hook}\n\nCHAPTERS\n" + "\n".join(chapters) + "\n\nSOURCES\n" + "\n".join(srcs) +
             "\n\nIMAGE & FOOTAGE CREDITS\n" + "\n".join(f"- {c}" for c in credits[:25]) + ("\n- Stock footage: Pexels" if pex else "") +
-            "\n\nNASA imagery is used for information purposes and does not imply NASA endorsement." +
-            "\nDisclosure: narration is AI-generated; research, script and editing are by the channel.")
+            "\n- 3D animations and charts: made by me" +
+            ("\n\nNASA imagery is used for information purposes and does not imply NASA endorsement." if credits else "") +
+            "\n\n" + how + music)
+    pin = script.get("pinned_question") or ("WRITE BY HAND: one question only this episode can ask, first person, no template "
+                                            "(see Math_visual_generator/videos/AUTHENTICITY.md)")
     (run_dir / "youtube.json").write_text(json.dumps({
         "title": script["title"], "title_options": script.get("title_options"), "series": series, "next_episode": nxt,
-        "description": desc, "altered_or_synthetic_content": True, "captions_file": "captions.srt",
+        "description": desc, "altered_or_synthetic_content": False, "captions_file": "captions.srt",
         "end_screen": "Last 16 s: place the NEXT EPISODE video element over the left frame, a playlist over the right frame, add Subscribe.",
-        "pinned_comment": f"Next episode: {nxt.get('title', '')}. Which part surprised you most?",
-        "note": "Set 'Altered or synthetic content' = YES (AI voice). Upload captions.srt as English subtitles."},
+        "pinned_comment": pin,
+        "note": "Set 'Altered or synthetic content' = No (see Math_visual_generator/videos/AUTHENTICITY.md). Upload captions.srt as English subtitles."},
         indent=1, ensure_ascii=False), encoding="utf-8")
 
 
@@ -675,7 +693,7 @@ def write_upload_md(run_dir: Path):
 {opts}
 3. **Thumbnails**: upload `thumbnail_A.jpg` ({th.get('A', '')}) and `thumbnail_B.jpg` ({th.get('B', '')}) in **Test & compare**.
 4. **Description**: paste from `youtube.json` -> `description` (chapters, sources, credits, disclosure are already in it).
-5. **Altered or synthetic content**: set to **YES** (AI narration).
+5. **Altered or synthetic content**: **No** (animated graphics and real space photos, not realistic people or events; the synthetic voice is stated in the description). Rule: Math_visual_generator/videos/AUTHENTICITY.md.
 6. **Subtitles**: upload `captions.srt` as English (exact script text, word-timed).
 7. **End screen** (last 16 s): put the NEXT EPISODE video element over the left frame, a playlist/series element over the right frame, add Subscribe.
    Next episode planned: **{nxt.get('title', '')}** - {nxt.get('hook', '')}

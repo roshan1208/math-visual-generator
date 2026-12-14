@@ -1,5 +1,11 @@
 # YouTube upload: bayes_test
 
+> **LIVE: thumbnail test (overhaul 2026-12-13).** The video is already up; this is what to change in Studio.
+> - **Title:** keep "A 99% Accurate Test Says You're Sick. You Probably Aren't." (no change).
+> - **Studio steps:** Content → click the video → Details → Thumbnail → *Test & compare* → keep the current thumbnail (whichever thumbnail is live now) as the first one → add `thumbnail_v2_A.jpg` and `thumbnail_v2_B.jpg` from this folder → Done → Save. If a test is already running on this video, let it finish first.
+> - New A: "TRUST IT?": a 99%-accurate rapid test showing positive. New B: "WHO'S SICK?": a town of 1,000, one truly sick, about ten false alarms.
+> - Leave the test until Studio names a winner (up to 2 weeks), then keep the winner. If Studio doesn't offer Test & compare on this video, switch to `thumbnail_v2_A.jpg` and compare click-through rate over the next 14 days in Analytics → Reach.
+
 - **File:** `bayes_test.mp4` (5:06, 1920×1080 landscape: a regular video, not a Short)
 - **Vertical trailer:** `bayes_test_vertical.mp4`: upload it as a Short and set its **Related video** to the full video.
 - **Playlist:** Probability Surprises
@@ -37,7 +43,12 @@ The math in this video
 • A 99% face scanner looking for 1 person among 50,000 fans raises about 500 false alarms.
 • In a 1978 study at Harvard Medical School hospitals, 11 of 60 doctors and students answered a question like this correctly (Casscells, Schoenberger & Graboys). Thomas Bayes' essay was published in 1763.
 
-Every number is checked before it's animated. Narrated with a synthetic voice.
+HOW THIS VIDEO WAS MADE
+• My part: I choose the topic, check the facts against the sources above, review and approve the script, and review every scene before it goes out.
+• Visuals: every animation is made by me for this video. No AI-generated images or video.
+• Maths: every number on screen is calculated and double-checked before it's animated.
+• Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.
+
 Music: Cheel – Sunday Rain
 
 #math #probability #BayesTheorem
@@ -49,10 +60,10 @@ bayes theorem, bayes rule, false positive, base rate fallacy, medical test accur
 ## Thumbnail (A/B test)
 - **`thumbnail_A.jpg`**: "PROBABLY FINE" (the town at night, your window lit amber with its POSITIVE letter, and the glowing 9%, 0:20)
 - **`thumbnail_B.jpg`**: "ONLY ONE IS SICK" (the reveal: one glowing rose figure among ten blue ones, all holding letters, 1:45)
-- Upload A as the thumbnail, then click **Test & compare** and add B. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/bayes_test`.
+- **Start with B** (CTR review 2026-12-10: A/B test already ran on the live video: keep whichever Studio picked. If it was a draw, use B: A's "PROBABLY FINE" repeats the title), then click **Test & compare** and add A. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/bayes_test`.
 
 ## Pinned comment
-`Be honest: what was your first guess, before the town? 99%? 👇`
+`I rebuilt the first 30 seconds of this one after the first cut felt too slow. What made the 9% click for you: the town of 1,000, or the stadium?`
 
 ## Settings
 Category **Education** · Audience **No, not made for kids** · Language English · Altered/synthetic content: **No**

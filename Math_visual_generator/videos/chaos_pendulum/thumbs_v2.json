@@ -1,0 +1,114 @@
+[
+ {
+  "name": "A",
+  "concept": "two identical chrome double pendulums, same start; their light trails have split apart",
+  "comp": "thumb-chaos-pendulum",
+  "hook": "thumb_props.py:props",
+  "props": {
+   "t": 19.6,
+   "tail": 2.4,
+   "exposure": 1.0,
+   "env": 0.9,
+   "key": [
+    2,
+    7,
+    6
+   ],
+   "shadow": 0.18,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      4
+     ]
+    ],
+    [
+     "#BFD4E6",
+     [
+      0,
+      3,
+      9
+     ]
+    ]
+   ],
+   "orbit": [
+    6.0,
+    90,
+    4,
+    30
+   ],
+   "look": [
+    0,
+    1.85,
+    0
+   ],
+   "trailR": 0.03
+  },
+  "backdrop": [
+   "#FFFFFF",
+   "#D3DAE3",
+   [
+    0.5,
+    0.45,
+    0.6
+   ]
+  ],
+  "text": "SAME *START*",
+  "box": [
+   0.14,
+   0.0,
+   0.86,
+   0.17
+  ],
+  "accent": "#18B8F0",
+  "crop": [
+   0.5,
+   0.4,
+   1.3
+  ]
+ },
+ {
+  "name": "B",
+  "concept": "a thousand pendulums from one start (36 shown), fanned into a rainbow",
+  "comp": "thumb-chaos-pendulum",
+  "hook": "thumb_props.py:props",
+  "props": {
+   "t": 15.2,
+   "tail": 0.35,
+   "k": 36,
+   "orbit": [
+    5.2,
+    90,
+    4,
+    30
+   ],
+   "look": [
+    0.6,
+    1.4,
+    0
+   ],
+   "exposure": 1.05,
+   "env": 0.7,
+   "shadow": 0.0
+  },
+  "backdrop": [
+   "#0F4152",
+   "#061820",
+   [
+    0.65,
+    0.35,
+    0.55
+   ]
+  ],
+  "text": "NOBODY|*TOUCHED IT*",
+  "box": [
+   0.03,
+   0.06,
+   0.42,
+   0.42
+  ],
+  "accent": "#FFD23F"
+ }
+]

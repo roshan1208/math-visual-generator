@@ -1,0 +1,61 @@
+[
+ {
+  "name": "A",
+  "concept": "three stage doors, yours marked, door 3 open on a goat",
+  "comp": "thumb-live2",
+  "props": {
+   "view": "doors3",
+   "key": [
+    -3,
+    6,
+    6
+   ],
+   "keyI": 1.6,
+   "env": 0.5
+  },
+  "backdrop": [
+   "#7B1E3A",
+   "#E05A47",
+   [
+    0.62,
+    0.35,
+    0.5
+   ]
+  ],
+  "text": "STILL|*50/50?*",
+  "box": [
+   0.03,
+   0.06,
+   0.34,
+   0.5
+  ],
+  "accent": "#FFD23F"
+ },
+ {
+  "name": "B",
+  "concept": "the video's 100 doors: the host has opened 98, two stay shut",
+  "comp": "thumb-live2",
+  "props": {
+   "view": "doors100",
+   "key": [
+    -3,
+    8,
+    6
+   ],
+   "keyI": 2.2,
+   "env": 0.6
+  },
+  "backdrop": [
+   "#1B4D8C",
+   "#7FB2F0"
+  ],
+  "text": "NOW|*SWITCH?*",
+  "box": [
+   0.03,
+   0.04,
+   0.36,
+   0.36
+  ],
+  "accent": "#FFD23F"
+ }
+]

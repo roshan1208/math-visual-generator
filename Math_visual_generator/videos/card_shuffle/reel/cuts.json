@@ -1,0 +1,34 @@
+{
+ "source": "own 120 BPM grid (no trend sound measured)",
+ "bpm": 120.0,
+ "kinds": [
+  "cascade",
+  "round1",
+  "round2",
+  "cascade",
+  "round3",
+  "round4",
+  "cascade",
+  "spin",
+  "drop",
+  "payoff",
+  "cta",
+  "cascade",
+  "wipe"
+ ],
+ "cuts": [
+  0.0,
+  1.0,
+  3.0,
+  4.0,
+  5.0,
+  7.0,
+  8.0,
+  10.0,
+  12.0,
+  14.5,
+  15.5,
+  16.0,
+  17.0
+ ]
+}

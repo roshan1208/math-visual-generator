@@ -1,0 +1,45 @@
+  hook       at    0.60
+  name       at   14.70  hit 'Mona' → part cut
+  promise    at   23.79
+  problem    at   35.78
+  stir       at   49.23
+  ladder     at   69.74
+  squint     at   87.70
+  edges      at   99.60
+  harmon     at  115.03
+  familiar   at  131.74
+  payoff     at  147.42  hit 'averaging' → part cut
+  screen     at  164.59
+  inside     at  175.96
+  pullback   at  198.60  hit 'Yellow' → part cut
+  same       at  212.01
+  chord      at  219.57
+  cones      at  236.96
+  match      at  255.15  hit 'Same' → part cut
+  doctors    at  277.92
+  three      at  294.65  hit 'Sixteen' → part cut
+  ending     at  320.84
+cuts [0.0, 16.61, 162.41, 210.4, 269.46, 311.9]  end 341.43
+hook       start    0.60  voice    0.60 →   13.61  ok
+name       start   14.70  voice   14.70 →   22.93  ok
+promise    start   23.49  voice   23.79 →   34.71  ok
+problem    start   35.48  voice   35.77 →   48.26  ok
+stir       start   48.93  voice   49.22 →   68.87  ok
+ladder     start   69.44  voice   69.74 →   86.63  ok
+squint     start   87.40  voice   87.68 →   98.73  ok
+edges      start   99.30  voice   99.60 →  113.97  ok
+harmon     start  114.73  voice  115.03 →  130.77  ok
+familiar   start  131.44  voice  131.73 →  146.36  ok
+payoff     start  147.12  voice  147.42 →  163.19  ok
+screen     start  164.29  voice  164.59 →  174.96  ok
+inside     start  175.66  voice  175.96 →  197.60  ok
+pullback   start  198.30  voice  198.60 →  210.74  ok
+same       start  211.71  voice  212.01 →  218.40  ok
+chord      start  219.27  voice  219.52 →  235.58  ok
+cones      start  236.66  voice  236.94 →  253.97  ok
+match      start  254.85  voice  255.15 →  276.38  ok
+doctors    start  277.62  voice  277.91 →  293.01  ok
+three      start  294.35  voice  294.65 →  319.84  ok
+ending     start  320.54  voice  320.84 →  337.00  ok
+engagement ok: longest stretch without a question or hit is 55s (limit 60s)
+end 341.43s  suspense 0 bars  finale 16 bars  287 caption cards  edits 17  narration ok

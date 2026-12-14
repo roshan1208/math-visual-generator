@@ -1,0 +1,4 @@
+[
+ {"name": "A", "t": 2.0, "scrim": false, "text": "SAME|*PRESSURE*|TOO", "box": [0.02, 0.05, 0.34, 0.52]},
+ {"name": "B", "t": 40.0, "scrim": false, "text": "NO *DATA*|NEEDED", "box": [0.02, 0.05, 0.34, 0.55]}
+]

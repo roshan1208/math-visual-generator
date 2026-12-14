@@ -1,4 +1,6 @@
 [
  {"name": "A", "t": 105.0, "text": "TIME|*SLOWS* DOWN", "box": [0.44, 0.06, 0.97, 0.62]},
- {"name": "B", "t": 20.0, "text": "IT SHOULD|BE *DEAD*", "box": [0.08, 0.55, 0.84, 0.90]}
+ {"name": "B", "t": 20.0, "text": "IT SHOULD|BE *DEAD*", "box": [0.08, 0.55, 0.84, 0.9]},
+ {"name": "C", "src": "time_dilation.mp4", "t": 244.0, "mask": [[0.15, 0.86, 0.85, 1.0]], "text": "ONE IS *SLOWER*", "box": [0.1, 0.78, 0.9, 0.96]},
+ {"name": "D", "src": "time_dilation.mp4", "t": 46.0, "zoom": 1.2, "focus": [0.5, 0.5], "text": "THEY|*SHOULDN'T*|REACH YOU", "box": [0.03, 0.18, 0.44, 0.82]}
 ]

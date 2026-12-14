@@ -1,0 +1,71 @@
+[
+ {
+  "name": "A",
+  "concept": "Earth, the seven other planets in a row, then the Moon, to scale",
+  "comp": "thumb-live1",
+  "props": {
+   "view": "planets_row",
+   "keyI": 0.5,
+   "env": 0.4,
+   "gap": 395000,
+   "orbit": [
+    13.5,
+    90,
+    4,
+    34
+   ],
+   "look": [
+    4.9,
+    0.9,
+    0
+   ]
+  },
+  "backdrop": [
+   "#0B0F2E",
+   "#2A1450",
+   [
+    0.5,
+    0.5,
+    0.5
+   ]
+  ],
+  "stars": true,
+  "text": "*ALL* OF|THEM?",
+  "box": [
+   0.03,
+   0.05,
+   0.4,
+   0.36
+  ],
+  "accent": "#FFB13B"
+ },
+ {
+  "name": "B",
+  "concept": "Neptune pressed against the Moon at the average distance: about 4,000 km too big",
+  "comp": "thumb-live1",
+  "props": {
+   "view": "neptune",
+   "keyI": 0.5,
+   "env": 0.4,
+   "gap": 376000
+  },
+  "backdrop": [
+   "#06091E",
+   "#101A3E",
+   [
+    0.6,
+    0.5,
+    0.4
+   ]
+  ],
+  "stars": true,
+  "text": "TOO|*TIGHT?*",
+  "box": [
+   0.03,
+   0.08,
+   0.34,
+   0.5
+  ],
+  "accent": "#FF4D6D"
+ }
+]

@@ -1,0 +1,102 @@
+{
+ "identity": {
+  "palette": "navy_cyan",
+  "texture": "stars",
+  "fonts": "Book Antiqua / Lucida Sans Unicode",
+  "captions": "georgia_soft",
+  "transition": "wipe_up",
+  "camera": "travelling",
+  "hits": "light",
+  "structure": "steady",
+  "opening": 1,
+  "ending": 1,
+  "grade": 3,
+  "story": "escalating_challenge",
+  "narration": "coach",
+  "voice": "kokoro:am_michael",
+  "music": "Vibe Tracks - Universal.mp3",
+  "trailer": "under"
+ },
+ "brief": {
+  "camera": "Lay the story out on one wide canvas and let the camera travel across it from idea to idea (long lateral pans); each section is a place you arrive at.",
+  "hits": "hit(sparks=False): a soft flash and ring only; calm and premium.",
+  "transitions": "Default transition: wipe_up (2-4 per video).",
+  "structure": "Steady solver (\"structure\": \"steady\"): hit words land on bar cuts.",
+  "opening": "A question typed on screen word by word, then answered by an object appearing.",
+  "ending": "Pull out to reveal the whole picture the video was built on, then hold.",
+  "story": "Story shape: escalating_challenge. Narration style: coach. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "why_swaps": "Content first: steady (not classic) because a 7-8 min two-act video needs music only where it helps (classic's single drop suits shorts); 'Universal' (quiet 36 s intro, clear build/breakdown/return, 4 min) instead of 'Gaiety in the Golden Age' (an old-time ragtime feel that fights a space documentary, the why_three v1 music lesson). Steady made it TOO CLOSE to time_dilation/fourier_draw/benford/point_nine, so ending -> 1 (pull out to the whole landscape: fits the topic), grade -> 3 (more bloom for glowing space), captions -> georgia_soft."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#0B1220",
+    "INK": "#E8ECF4",
+    "DIM": "#7F8BA3",
+    "GRID": "#16213A",
+    "AXIS": "#2A3A5C",
+    "AMBER": "#4FD1FF",
+    "ICE": "#9FB7FF",
+    "ROSE": "#FF6B8B",
+    "LIME": "#B5F06A"
+   },
+   "math_font": "Book Antiqua",
+   "mono_font": "Lucida Sans Unicode",
+   "bg_texture": "stars",
+   "bg_inner": [
+    20,
+    32,
+    58
+   ],
+   "bg_outer": [
+    5,
+    8,
+    16
+   ],
+   "bg_center": [
+    0.51,
+    0.46
+   ],
+   "bg_spread": 0.81,
+   "dust": false,
+   "camera_drift": 0.5,
+   "bg_grid": [
+    11,
+    15,
+    26
+   ],
+   "transition": "wipe_up"
+  },
+  "grade": {
+   "bloom": 0.7,
+   "threshold": 0.32,
+   "vignette": 0.7,
+   "grain": 3,
+   "eq": "eq=saturation=1.12"
+  },
+  "captions": {
+   "font": "Georgia",
+   "size": 50,
+   "pop": 105,
+   "fade_in": 160,
+   "rise": 12,
+   "shadow": 2.2,
+   "highlight": "#4FD1FF",
+   "color": "#E8ECF4",
+   "outline": "#0B1220",
+   "num_color": "#9FB7FF"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/georgia.ttf",
+   "C:/Windows/Fonts/georgiab.ttf"
+  ],
+  "music": "../../music/Vibe Tracks - Universal.mp3",
+  "trailer": {
+   "layout": "under"
+  },
+  "structure": "steady"
+ }
+}

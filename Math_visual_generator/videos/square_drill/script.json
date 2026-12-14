@@ -1,0 +1,325 @@
+{
+ "title": "A drill that makes square holes",
+ "scene_class": "SquareDrill",
+ "output": "square_drill.mp4",
+ "rate": "-2%",
+ "caption_italic": [],
+ "caption_subs": {},
+ "structure": "steady",
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 1.2,
+   "lead": 0.0,
+   "text": "Can a drill make a square hole? [0.8] Every drill spins. [0.3] And anything that spins cuts a circle. [0.6] So watch this one."
+  },
+  {
+   "id": "reveal",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "It turns. [0.3] It cuts. [0.6] And it leaves a square. [0.5] Four straight sides, from a bit that only ever turns.",
+   "hit": "square"
+  },
+  {
+   "id": "promise",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "The trick is a shape that isn't a circle, but acts like one in every way that matters. [0.4] And stay for the race at the end: five different shapes that always finish in a perfect tie. [0.3] Every single time.",
+   "rate": "-9%"
+  },
+  {
+   "id": "rollers",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "Let's start where wheels started. [0.3] Moving something heavy on rollers. [0.3] A round log works because it's the same width whichever way it turns. [0.4] So the plank on top never rises and never dips."
+  },
+  {
+   "id": "race1",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "So, a race. [0.3] Four rollers, four planks. [0.3] A circle, a square, a triangle, and this odd, puffy triangle. [0.6] Which planks stay perfectly flat? [1.2] Make your guess."
+  },
+  {
+   "id": "result1",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "The square kicks its plank up at every corner. [0.4] The triangle is even worse. [0.4] The circle glides, of course. [0.6] And the puffy triangle? [0.8] Dead level. The whole way.",
+   "hit": "level"
+  },
+  {
+   "id": "jaws",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "Here's why. [0.3] Grip it between two jaws, like a giant ruler, and turn it. [0.5] The jaws never move. [0.4] It's the same width in every direction, just like a circle. [0.4] Try that with the square, and the jaws get shoved apart at every corner, to forty-one percent wider."
+  },
+  {
+   "id": "build",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "You can draw one yourself. [0.3] Start with a triangle whose sides are all equal. [0.3] Put a compass point on one corner, stretch it to the other two, and draw the arc between them. [0.4] Repeat from each corner. [0.4] Every point on each arc sits exactly one side-length from the opposite corner. [0.4] That's why the width can never change. [0.4] It's called a Reuleaux triangle."
+  },
+  {
+   "id": "wheel",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "So, triangle wheels for your bike? [0.8] Not quite. [0.4] Watch its middle. [0.4] The plank stays flat, but the centre bobs up and down, three times every turn. [0.3] Put an axle there, and you'd bounce down the street. [0.5] That wobble looks like a fatal flaw. [0.4] Remember it. [0.3] The drill needs it."
+  },
+  {
+   "id": "box",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "Now add two more jaws, crosswise, the same distance apart. [0.3] That's a square box, exactly one width across. [0.4] A coin fits inside, but it only touches each wall at the very middle. [0.4] The puffy triangle fits too. [0.4] And as it turns, it keeps touching all four walls. [0.3] All the time.",
+   "hit": "touching"
+  },
+  {
+   "id": "carve",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "So, give both of them sharp edges, and race them. [0.3] Which one carves more of the square? [0.8] The round bit can't reach the corners. [0.3] It clears about seventy-nine percent. [0.6] The triangle's tips sweep right into them. [0.6] Almost ninety-nine percent.",
+   "hit": "ninety-nine"
+  },
+  {
+   "id": "wander",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "But there's a catch. [0.3] A normal drill spins around one fixed point. [0.3] This one can't. [0.4] Its centre has to drift in a small loop, built from four pieces of ellipses. [0.4] Three laps around, the opposite way, for every turn of the bit. [0.4] Sound familiar? [0.4] It's the wobble that ruined the wheel. [0.4] Here, it's the whole trick."
+  },
+  {
+   "id": "watts",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "In 1917, an engineer named Harry Watts, from Pennsylvania, patented the two pieces that make it work. [0.3] A bit that turns inside a guide, with the hole's shape cut through it. [0.3] And a chuck that lets the bit float, so its centre is free to wander. [0.4] The Watts Brothers' square-hole bits are this triangle, with grooves carved in to make cutting edges."
+  },
+  {
+   "id": "corners",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "So, is it a perfect square? [0.8] Close, but no. [0.3] The triangle's tips are a little blunt, a hundred and twenty degrees. [0.3] A square's corner is ninety. [0.4] So a tiny sliver survives in each corner. [0.4] A little over one percent of the square is never cut."
+  },
+  {
+   "id": "race3",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "Now, the race I promised. [0.4] Five shapes, all exactly the same width. [0.3] A coin. Our triangle. A five-sided one. A seven-sided one, the shape of the British fifty pence. [0.3] And a lumpy one, with no pattern at all. [0.4] Each rolls exactly one full turn. [0.6] Which one goes furthest? [1.2]"
+  },
+  {
+   "id": "doubts",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "The triangle has sharp tips. Surely it loses ground. [0.4] The coin is perfectly smooth. [0.3] It should win. [0.4] Let's see."
+  },
+  {
+   "id": "tie",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "[0.4] They all stop on the same line. [0.6] Exactly the same.",
+   "hit": "line"
+  },
+  {
+   "id": "tape",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "One full turn lays the shape's whole edge down on the floor, like unrolling a tape measure. [0.4] So each distance is a perimeter. [0.3] And a coin's edge is about three point one four times its width. [0.4] Pi. [0.5] So somehow, all five edges are exactly pi widths long. [0.8] Why?"
+  },
+  {
+   "id": "slices",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "Take the triangle. [0.3] Its edge is three arcs, and each one was drawn by a compass opened to the full width. [0.4] So each arc is a slice of a big circle, one-sixth of the way round. [0.4] Gather the three slices together. [0.5] They make exactly half of that big circle. [0.4] And half the edge of a circle twice as wide as the coin [0.6] is the coin's whole edge.",
+   "rate": "-9%"
+  },
+  {
+   "id": "fifty",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "Now the fifty pence. [0.3] Seven arcs. [0.3] So how big is each slice? [0.8] One-fourteenth of the way round. [0.4] Seven fourteenths. [0.4] Half again. [0.5] The five-sided one, same story. [0.3] The slices always fill exactly half a circle. [0.4] So the edges always match the coin."
+  },
+  {
+   "id": "barbier",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "In 1860, a French mathematician, Joseph Barbier, proved it for every shape of this kind. [0.3] Even the lumpy one. [0.4] If it's the same width in every direction, its edge is exactly pi times that width. [0.4] No exceptions.",
+   "hit": "exceptions"
+  },
+  {
+   "id": "fence",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "Where they do differ is the space inside. [0.3] Same length of fence, different field. [0.4] The coin holds the most. [0.3] The triangle holds the least, about ten percent less."
+  },
+  {
+   "id": "coins",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "And it's why that fifty pence can be seven-sided. [0.3] Coin machines measure width. [0.4] However it tumbles in, it reads the same."
+  },
+  {
+   "id": "manhole",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "It's also one reason manhole covers are round. [0.4] A square lid can tip on its edge and slide straight through, along the diagonal. [0.4] A round one can't. It's never narrower than its hole. [0.4] And a lid shaped like our triangle couldn't fall in either."
+  },
+  {
+   "id": "ending",
+   "gap": 0.8,
+   "lead": 0.0,
+   "text": "So, can a drill make a square hole? [0.8] Almost. [0.4] Ninety-nine percent of one. [0.4] With a shape as wide as a circle in every direction, [0.3] that rolls exactly as far as a circle, [0.4] and still has corners sharp enough to reach where a circle never can."
+  }
+ ],
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#120C0A",
+   "INK": "#F3E9E1",
+   "DIM": "#9C8578",
+   "GRID": "#241812",
+   "AXIS": "#4A3226",
+   "AMBER": "#FF8A3D",
+   "ICE": "#FFD08A",
+   "ROSE": "#E2483D",
+   "LIME": "#C9D66B"
+  },
+  "math_font": "Candara",
+  "mono_font": "Candara",
+  "bg_texture": "lines",
+  "bg_inner": [
+   40,
+   23,
+   16
+  ],
+  "bg_outer": [
+   8,
+   5,
+   4
+  ],
+  "bg_center": [
+   0.42,
+   0.45
+  ],
+  "bg_spread": 0.88,
+  "dust": false,
+  "camera_drift": 1.0,
+  "bg_grid": [
+   18,
+   12,
+   8
+  ],
+  "transition": "dip"
+ },
+ "grade": {
+  "bloom": 0.22,
+  "threshold": 0.62,
+  "vignette": 0.62,
+  "grain": 6,
+  "eq": "eq=saturation=1.06"
+ },
+ "captions": {
+  "font": "Franklin Gothic Medium",
+  "bold": -1,
+  "size": 56,
+  "upper": true,
+  "spacing": 1.0,
+  "pop": 118,
+  "highlight": "#FF8A3D",
+  "color": "#F3E9E1",
+  "outline": "#120C0A",
+  "rise": 10
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/framd.ttf"
+ ],
+ "music": "../../music/Silent Partner - Event Departure.mp3",
+ "trailer": {
+  "layout": "stack",
+  "start": 0.0,
+  "end": 37.0,
+  "title": "This drill cuts *square* holes"
+ },
+ "bpm": 70.44,
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 0.83,
+    "loop": [
+     0.83,
+     24.68
+    ],
+    "gain": 0.6
+   },
+   {
+    "src": 24.68,
+    "loop": [
+     24.68,
+     79.19
+    ],
+    "gain": 0.75
+   },
+   {
+    "src": 82.6,
+    "loop": [
+     82.6,
+     113.27
+    ],
+    "gain": 0.35,
+    "fade": 1.5
+   },
+   {
+    "src": 38.31,
+    "loop": [
+     24.68,
+     79.19
+    ],
+    "gain": 0.55
+   },
+   {
+    "src": 55.34,
+    "loop": [
+     24.68,
+     79.19
+    ],
+    "gain": 0.4,
+    "fade": 1.5
+   },
+   {
+    "src": 86.01,
+    "loop": [
+     82.6,
+     113.27
+    ],
+    "gain": 0.3,
+    "fade": 1.0
+   },
+   {
+    "end_at": 120.08,
+    "gain": 0.85
+   }
+  ]
+ },
+ "shots3d": [
+  {
+   "comp": "square_drill_hook",
+   "start": 0,
+   "end": "promise:shape",
+   "fade": 0.5,
+   "props": {}
+  },
+  {
+   "comp": "square_drill_float",
+   "start": "wander:Its",
+   "end": "corners",
+   "fade": 0.5,
+   "props": {}
+  },
+  {
+   "comp": "square_drill_finale",
+   "start": "ending",
+   "end": 425.84,
+   "fade": 0.5,
+   "props": {}
+  }
+ ],
+ "mix": {
+  "duck_db": -21.0
+ }
+}

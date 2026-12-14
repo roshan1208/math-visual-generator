@@ -1,0 +1,91 @@
+[
+ {
+  "name": "A",
+  "concept": "the test question as objects: a small coin with an arrow about to roll round one three times as wide",
+  "comp": "thumb-coin-rotation",
+  "props": {
+   "view": "A",
+   "at": 0.75,
+   "face": 0,
+   "look": [
+    -0.7,
+    0,
+    -0.1
+   ],
+   "key": [
+    -3,
+    8,
+    4
+   ],
+   "keyI": 3,
+   "env": 0.9,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      3
+     ]
+    ],
+    [
+     "#FFE7B0",
+     [
+      -8,
+      3,
+      2
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#0E8A55",
+   "#0B5E3A"
+  ],
+  "text": "HOW MANY|*TURNS?*",
+  "box": [
+   0.03,
+   0.05,
+   0.44,
+   0.42
+  ],
+  "accent": "#FFD23F"
+ },
+ {
+  "name": "B",
+  "concept": "the five answer choices the 1982 question offered (none is right), with the two coins",
+  "comp": "thumb-coin-rotation",
+  "props": {
+   "view": "B",
+   "key": [
+    -3,
+    8,
+    5
+   ],
+   "keyI": 2.6,
+   "env": 0.9,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      3
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#EDE6D8",
+   "#CDBFA6"
+  ],
+  "text": "PICK|*ONE*",
+  "box": [
+   0.62,
+   0.06,
+   0.97,
+   0.46
+  ],
+  "accent": "#E63946"
+ }
+]

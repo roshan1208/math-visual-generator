@@ -1,0 +1,100 @@
+{
+ "identity": {
+  "palette": "ember",
+  "texture": "lines",
+  "fonts": "Candara / Candara",
+  "captions": "franklin",
+  "transition": "dip",
+  "camera": "breathing",
+  "hits": "light",
+  "structure": "steady",
+  "opening": 1,
+  "ending": 2,
+  "grade": 1,
+  "story": "race",
+  "narration": "curious_friend",
+  "voice": "kokoro:am_michael",
+  "music": "Silent Partner - Event Departure.mp3",
+  "trailer": "stack"
+ },
+ "brief": {
+  "camera": "Slow handheld life: drift 1.0, gentle creeps toward what is named, wide when the layout grows.",
+  "hits": "hit(sparks=False): a soft flash and ring only; calm and premium.",
+  "transitions": "Default transition: dip (2-4 per video).",
+  "structure": "Steady solver (\"structure\": \"steady\"): hit words land on bar cuts. Swapped from classic: a 7-min, 25-section video needs song.parts music (silence on wonder beats), like every long-form video in the series.",
+  "opening": "A question typed on screen word by word, then answered by an object appearing.",
+  "ending": "Callback: the opening object returns, transformed by what we learned.",
+  "story": "Story shape: race. Narration style: curious_friend. Both are defined in videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "texture": "lines (swapped from stars): reads as brushed, machined steel, which suits a drill; stars was why_three's, mottled made it TOO CLOSE to coin_rotation.",
+  "grade": "grade 1 (swapped from 0): 0 made it TOO CLOSE to fourier_draw once the texture changed.",
+  "captions": "franklin (swapped from rockwell_caps): with texture lines, rockwell was TOO CLOSE to birthday."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#120C0A",
+    "INK": "#F3E9E1",
+    "DIM": "#9C8578",
+    "GRID": "#241812",
+    "AXIS": "#4A3226",
+    "AMBER": "#FF8A3D",
+    "ICE": "#FFD08A",
+    "ROSE": "#E2483D",
+    "LIME": "#C9D66B"
+   },
+   "math_font": "Candara",
+   "mono_font": "Candara",
+   "bg_texture": "lines",
+   "bg_inner": [
+    40,
+    23,
+    16
+   ],
+   "bg_outer": [
+    8,
+    5,
+    4
+   ],
+   "bg_center": [
+    0.42,
+    0.45
+   ],
+   "bg_spread": 0.88,
+   "dust": false,
+   "camera_drift": 1.0,
+   "bg_grid": [
+    18,
+    12,
+    8
+   ],
+   "transition": "dip"
+  },
+  "grade": {
+   "bloom": 0.22,
+   "threshold": 0.62,
+   "vignette": 0.62,
+   "grain": 6,
+   "eq": "eq=saturation=1.06"
+  },
+  "captions": {
+   "font": "Franklin Gothic Medium",
+   "size": 56,
+   "pop": 118,
+   "rise": 10,
+   "highlight": "#FF8A3D",
+   "color": "#F3E9E1",
+   "outline": "#120C0A"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/framd.ttf"
+  ],
+  "music": "../../music/Silent Partner - Event Departure.mp3",
+  "trailer": {
+   "layout": "stack"
+  },
+  "structure": "steady"
+ }
+}

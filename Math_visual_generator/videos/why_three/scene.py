@@ -98,9 +98,9 @@ def panel(c, wdt, hgt, op=0.85, color=None) -> VGroup:
     return VGroup(shadow(r, (0.03, -0.06), 0.1, 0.35 * op), r)
 
 
-BRASS_D, BRASS_L = "#6E5320", "#FFF0C2"
+BRASS_D, BRASS_L = "#7A4E12", "#FFE9B8"
 EARTH = "#7FB8E6"
-PAPER, PAPER_INK = "#EFE5D2", "#1C3A2E"
+PAPER, PAPER_INK = "#EFE5D2", "#1B2233"
 HUD_DIAL = (V(-5.85, 2.70), 1.85)  # matches the 3D shots' dial (x 170 px, y 175 px, 250 px wide)
 
 
@@ -117,7 +117,7 @@ def dial(c, size, value, struck=None, lit=0.0, label="SPACE", op=1.0, rings=None
     g.add(Arc(radius=R * 0.93, start_angle=100 * DEGREES, angle=70 * DEGREES, stroke_color=BRASS_L,
               stroke_width=size * 3, stroke_opacity=0.55 * op).shift(c))
     g.add(disc(c, R * 0.86, mix(BG, "#000000", 0.5), op))
-    g.add(disc(c + V(0, 0.08 * R), R * 0.62, mix(BG, "#1D5A43", 0.6), 0.5 * op))
+    g.add(disc(c + V(0, 0.08 * R), R * 0.62, mix(BG, "#24324F", 0.6), 0.5 * op))
     near = int(round(value))
     for d in range(10):
         s = struck.get(d, 0.0)
@@ -173,7 +173,7 @@ class WhyThree(BaseScene):
         ids = [p["id"] for p in NARR["phrases"]]
         self.E = {a: PH[b] for a, b in zip(ids, ids[1:])}
         self.E[ids[-1]] = END
-        self.win3d = [(0.0, PH["promise"]), (w("four", "They"), w("four", "Paul")), (PH["knot"], w("knot", "Too")),
+        self.win3d = [(0.0, PH["promise"]), (w("spread", "Start"), PH["fight"]), (w("four", "They"), w("four", "Paul")), (PH["knot"], w("knot", "Too")),
                       (w("clap", "three"), w("clap", "So")), (w("ending", "Meanwhile"), END)]
         self.t_worse = w("four", "Worse")
         self.t_lingers = w("odd", "lingers")
@@ -392,9 +392,17 @@ class WhyThree(BaseScene):
             return
         L = V(-5.4, 0.1)
         sun = sm((t - w("spread", "Gravity") + 0.2) / 0.8)
+        four_q = gate(t, a + 0.4, a + 1.0, w("spread", "lamp") - 0.3, w("spread", "lamp") + 0.2)
+        if four_q > 0.01:
+            g.add(halo(V(0, 0.3), 1.6, ROSE, 0.3 * four_q))
+            g.add(serif("4", 180, ROSE, four_q, at=V(-0.3, 0.3)), serif("?", 120, INK, four_q, at=V(1.0, 0.6)))
+            g.add(txt("WHY FOUR IS FATAL", 24, DIM, four_q).move_to(V(0, -1.4)))
         lamp_on = sm((t - w("spread", "lamp") + 0.1) / 0.5) * o
         if lamp_on < 0.01:
             return
+        fl = bump(t, w("spread", "lamp") - 0.05, 0.7)
+        if fl > 0.01:
+            g.add(halo(L, 2.6, AMBER, 0.5 * fl))
         col = mix(AMBER, "#FFD27A", sun)
         g.add(halo(L, 1.0 + 0.5 * sun, AMBER, 0.35 * lamp_on))
         g.add(disc(L, 0.26 + 0.12 * sun, col, lamp_on))
@@ -525,11 +533,15 @@ class WhyThree(BaseScene):
         S = V(-5.3, -0.1)
         R0 = 3.7
         r = self.r_fight(t) if t < PH["four"] else 1.0
-        E_ = S + V(R0 * r, 0)
+        th = 0.10 * math.sin(0.45 * (t - PH["fight"]))
+        E_ = S + R0 * r * V(math.cos(th), math.sin(th))
         g.add(halo(S, 1.3, AMBER, 0.4 * o), disc(S, 0.42, "#FFE7A8", o))
         g.add(Arc(radius=R0, start_angle=-28 * DEGREES, angle=56 * DEGREES, stroke_color=DIM, stroke_width=2,
                   stroke_opacity=0.35 * o).shift(S))
         g.add(halo(E_, 0.35, EARTH, 0.35 * o), disc(E_, 0.16, EARTH, o))
+        qq = gate(t, w("fight", "Why") - 0.2, w("fight", "Why") + 0.3, w("fight", "slip") - 0.6, w("fight", "slip")) * o
+        if qq > 0.01 and t < PH["four"]:
+            g.add(serif("why doesn't the Earth just fall in?", 44, INK, qq, at=V(2.4, 2.35)))
         pull = 1.25 / r ** 2 if law == 3 else 1.25 / r ** 3
         fling = 1.25 / r ** 3
         pa = sm((t - w("fight", "Gravity") + 0.1) / 0.5) * o
@@ -609,7 +621,7 @@ class WhyThree(BaseScene):
         self.paper(g, po)
         q = gate(t, w("flat", "Guess") - 0.1, w("flat", "Guess") + 0.4, w("flat", "Not") - 0.2, w("flat", "Not") + 0.2)
         if q > 0.01:
-            g.add(serif("?", 110, PAPER_INK, q * po, at=V(0.6, 0.0)))
+            g.add(serif("?", 110 + 60 * bump(t, w("flat", "Guess") - 0.05, 0.5), PAPER_INK, q * po, at=V(0.6, 0.0)))
         oo = gate(t, w("flat", "Not") - 0.1, w("flat", "Not") + 0.5, b - 0.6, b)
         if oo > 0.01:
             S = V(-1.6, 0.0)
@@ -620,7 +632,7 @@ class WhyThree(BaseScene):
                     g.add(Circle(radius=rr, stroke_color=PAPER_INK, stroke_width=2.5, stroke_opacity=0.6 * k).move_to(S))
                     g.add(txt(lab, 20, PAPER_INK, k).move_to(S + V(rr * 0.75, rr * 0.75)))
             hk = sm((t - w("flat", "half")) / 0.4) * oo
-            g.add(txt("FLAT: TWICE AS FAR → ½ PULL", 22, PAPER_INK, hk).move_to(V(-1.0, -2.0)))
+            g.add(txt("FLAT: TWICE AS FAR = ½ THE PULL", 22, PAPER_INK, hk).move_to(V(-1.0, -2.0)))
             # the little orbit still wobbles and stays
             ok = sm((t - w("flat", "slips") + 0.3) / 0.5) * oo
             if ok > 0.01:
@@ -836,6 +848,10 @@ class WhyThree(BaseScene):
         o = gate(t, a, a + 0.6, b - 0.8, b - 0.1)
         if o <= 0:
             return
+        q = gate(t, a, a + 0.4, w("line", "Stack") - 0.2, w("line", "Stack") + 0.4) * o
+        if q > 0.01:
+            g.add(serif("why does a flat world ring on?", 50, INK, q, at=V(0, 1.6)))
+            g.add(poly([V(x, -0.3 + 0.25 * math.exp(-0.25 * max(x + 3, 0)) * math.sin(5 * x - 6 * t) * (x > -3)) for x in np.linspace(-5, 5, 160)], ICE, q, 4))
         X0, XL = -3.4, 1.7
         dy = 0.48
         n_side = 10
@@ -846,8 +862,10 @@ class WhyThree(BaseScene):
             if k <= 0.01 or abs(y) > 4.6:
                 continue
             fade = 1 - min(abs(j) / (n_side + 1), 1) * 0.6
-            g.add(Line(V(-7.4, y), V(2.7, y), stroke_color=ICE if j == 0 else DIM, stroke_width=3 if j == 0 else 1.5,
-                       stroke_opacity=(0.9 if j == 0 else 0.45) * k * fade))
+            g.add(Line(V(-7.4, y), V(2.7, y), stroke_color=ICE if j == 0 else mix(DIM, ICE, 0.3), stroke_width=4 if j == 0 else 2.4,
+                       stroke_opacity=(0.95 if j == 0 else 0.6) * k * fade))
+            if j == 3 and k > 0.5:
+                g.add(txt("A STACK OF FLAT WORLDS", 18, DIM, k).move_to(V(0.2, y + 0.22)))
         tc = w("line", "moment")
         clap_on = sm((t - tc + 0.1) / 0.3) * o
         line_k = sm((t - w("line", "line")) / 0.6) * o

@@ -1,0 +1,116 @@
+[
+ {
+  "name": "A",
+  "concept": "a freshly shuffled deck fanned on casino felt: an order that has probably never existed",
+  "comp": "thumb-card-shuffle",
+  "props": {
+   "view": "A",
+   "look": [
+    -0.6,
+    0,
+    0.2
+   ],
+   "key": [
+    -2,
+    7,
+    5
+   ],
+   "keyI": 2.6,
+   "env": 0.8,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      3
+     ]
+    ]
+   ],
+   "orbit": [
+    4.2,
+    90,
+    50,
+    30
+   ],
+   "hand": [
+    0.15,
+    0.35,
+    1.15
+   ]
+  },
+  "backdrop": [
+   "#0B6B3A",
+   "#064424"
+  ],
+  "text": "FIRST IN|*HISTORY*",
+  "box": [
+   0.03,
+   0.06,
+   0.44,
+   0.44
+  ],
+  "accent": "#FFD23F"
+ },
+ {
+  "name": "B",
+  "concept": "all 52 cards fanned into a wheel: the number of possible orders",
+  "comp": "thumb-card-shuffle",
+  "props": {
+   "view": "B",
+   "look": [
+    1.6,
+    0,
+    0.2
+   ],
+   "key": [
+    -2,
+    7,
+    4
+   ],
+   "keyI": 2.6,
+   "env": 0.8,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      3
+     ]
+    ],
+    [
+     "#B388FF",
+     [
+      -8,
+      3,
+      3
+     ]
+    ]
+   ],
+   "orbit": [
+    5.6,
+    90,
+    48,
+    30
+   ]
+  },
+  "backdrop": [
+   "#5B2A86",
+   "#2E0F4F",
+   [
+    0.7,
+    0.5,
+    0.5
+   ]
+  ],
+  "text": "8 WITH|*67 ZEROS*",
+  "box": [
+   0.03,
+   0.08,
+   0.42,
+   0.46
+  ],
+  "accent": "#FFD23F"
+ }
+]

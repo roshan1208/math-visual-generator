@@ -1,0 +1,97 @@
+[
+ {
+  "name": "A",
+  "concept": "the video's knot as real rope; one crossing lit where it slips through in the 4th direction",
+  "comp": "thumb-why-three",
+  "hook": "thumb_props.py:props",
+  "props": {
+   "view": "A",
+   "look": [
+    -2.2,
+    2.6,
+    0
+   ],
+   "key": [
+    -3,
+    9,
+    6
+   ],
+   "keyI": 2.8,
+   "env": 0.45,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      4
+     ]
+    ]
+   ],
+   "ropeC": "#E8620C",
+   "exposure": 0.92
+  },
+  "backdrop": [
+   "#FFFFFF",
+   "#DDE4EC",
+   [
+    0.65,
+    0.4,
+    0.55
+   ]
+  ],
+  "text": "UNTIED.|*NOTHING CUT.*",
+  "box": [
+   0.03,
+   0.08,
+   0.46,
+   0.44
+  ],
+  "accent": "#6BC21A"
+ },
+ {
+  "name": "B",
+  "concept": "the Earth's seven-lap death spiral into the Sun when space has four directions",
+  "comp": "thumb-why-three",
+  "hook": "thumb_props.py:props",
+  "props": {
+   "view": "B",
+   "keyI": 0.0,
+   "rimI": 0.0,
+   "hemi": 0.08,
+   "env": 0.15,
+   "orbit": [
+    9,
+    80,
+    30,
+    30
+   ],
+   "look": [
+    0.3,
+    0,
+    0.2
+   ],
+   "earthR": 0.42,
+   "upto": 0.9,
+   "side": -70
+  },
+  "backdrop": [
+   "#04050B",
+   "#0A0E1C",
+   [
+    0.55,
+    0.52,
+    0.18
+   ]
+  ],
+  "stars": true,
+  "text": "7 LAPS.|*GONE.*",
+  "box": [
+   0.03,
+   0.06,
+   0.42,
+   0.42
+  ],
+  "accent": "#FFB13B"
+ }
+]
