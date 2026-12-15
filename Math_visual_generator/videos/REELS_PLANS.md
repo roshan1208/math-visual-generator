@@ -282,6 +282,7 @@ Rules live in `cards/REEL_CARD.md`. Built reels (entry + build notes) moved to `
 - **Loop:** answer → bet cut: the held ring with its magenta gap hard-cuts back to frame 0's straight rainbow and "FIND THIS PINK". A seamless unbend would dilute the ending.
 - **Look:** 3D, reusing `magenta_room` (prism, beam, wall band) and `magenta_ring` (the bend). New: the eyedropper ring, the two chips, a pull-back for the bend. Indigo palette, accent magenta #FF3FD2 used only for the target and the answer.
 - **Full-video line (quiet, after the hold):** "Brown doesn't exist either → full video".
+- **Built (2026-12-15):** spec-first (`reel/shots.json`, hero `three/src/shots/magenta_reel.tsx`, look plum_velvet over the indigo identity), 20.5 s, payoff 14.5 s (71%), held 3 s. Changes from the plan: the bet reads pink ≠ ? (empty chip until the picker lands); a "≠" sign between the chips jolts each step and pops to "="; the way out says "RED + VIOLET = PINK", and "NOW BEND THE RAINBOW" announces the bend; the band is 2.2× thicker than the long video's; the gap's magenta is the reel's own soft arc (`GapArc`), feathered into both rainbow ends (the long video's `RingBand` gap showed hard radial seams at this ribbon width); lamp bodies dropped (the beams enter from off-frame).
 
 
 ### Dropped (score under 6)
@@ -310,6 +311,7 @@ Rules live in `cards/REEL_CARD.md`. Built reels (entry + build notes) moved to `
 | bayes_test | midnight / lines (reel: a night skyline of exactly 1,000 ice-blue windows and its reflection; amber = tested positive; red only for the one truly sick) | real place (a city at night) | truck (slow side-pan along the skyline), a push as the lineup forms, a punch on the drop | hospital monitor: test beeps, heartbeat thumps, a scan sweep, falling 'negative' blips, a warm analog pad that turns D minor into D major | flicker-on (each line switches on like a window light) |
 | black_hole (backfilled 2026-12-15) | event_horizon / plain (reel: GPU-traced disk on black, warm white-gold gas) | sky or space (a black hole) | orbit (slow arc on the bent disk, one push-in, small jolts) | glass pings, low drone, soft kicks, bell chord on the reveal | fade-up |
 | sunlight_age | felt / stars (reel: ember_forge light over deep felt-green space; real SDO Sun; ICE only for the photon and its distance, AMBER for the answer) | inside a star (the real Sun, then cut open to the core) | plunge-through (push into the Sun, zoom into the core, pull back out along the beam; the tail returns to frame 0) | solar furnace: plasma drone, a fizz of bounce ticks, rising plucks, a 6.5 s riser, sun-flare boom + sub drop, C minor turning C major | fade-up + a slamming clock |
+| magenta | indigo / lines (reel: plum_velvet look over the indigo identity; the long video's dark room, a thickened rainbow on the wall; MAG #FF3FD2 only for the target and the answer) | real place (a dark room, one wall) | follow (an eyedropper ring walks the band; the camera trails it into the dark), then a pull-back to the ring and a slow push | music box: one tine per colour rising, reverse swells, a dull thud for "not there", an open octave (red + violet, the middle missing) that completes into Eb major at the payoff | fade-up + chip swap ("≠" jolts each step, pops to "=") |
 
 ## Loop summary
 | Loop type | Reels |
@@ -324,7 +326,7 @@ Rules live in `cards/REEL_CARD.md`. Built reels (entry + build notes) moved to `
 stop-the-knife (done) · wait-for-the-split · x-ray reveal · tune-the-dial · Tetris fit · ride-the-stack · pick-then-tally ·
 perception poll · single-line draw · shell game · count-along · predict-the-number · settings toggle · lottery drum ·
 domino wave · infinite zoom · find-the-real-one · higher-or-lower · A/B/C quiz · bet-on-a-lane · leaderboard race ·
-rhythm game · bar-chart race · doomed countdown · redline the speedometer · snap the stencil · fast-forward the clock.
+rhythm game · bar-chart race · doomed countdown · redline the speedometer · snap the stencil · fast-forward the clock · eyedropper hunt.
 
 ## Shared kit: `core/reel/` (extract after approval)
 | From slice_einstein | Becomes | Generalised to |

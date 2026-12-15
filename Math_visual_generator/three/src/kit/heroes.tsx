@@ -8,6 +8,7 @@ import {Curve, curves, sm} from './curve';
 import {ev, Num, Vars} from './expr';
 import {BH, BHCanvas} from '../shots/black_hole_proof';
 import {SunlightReel} from '../shots/sunlight_age_reel';
+import {MagentaReel} from '../shots/magenta_reel';
 
 export type HeroParams = {camera?: Record<string, Curve>; switches?: Record<string, string | [Num, Num]>; at?: [Num, Num]; [k: string]: unknown};
 export type HeroCtx = {p: ShotProps; t: number; k: number; vars: Vars; hp: HeroParams; W: number; H: number};
@@ -42,4 +43,7 @@ const None: Hero = {
 // ---- sunlight_reel: the sunlight_age reel (custom: shots/sunlight_age_reel.tsx); camera and beats from the events ----
 const SunlightReelHero: Hero = {Comp: (c) => <SunlightReel {...c} />};
 
-export const HEROES: Record<string, Hero> = {black_hole_disk: BlackHoleDisk, sunlight_reel: SunlightReelHero, none: None};
+// ---- magenta_reel: the magenta reel (custom: shots/magenta_reel.tsx); beats from the events ----
+const MagentaReelHero: Hero = {Comp: (c) => <MagentaReel {...c} />};
+
+export const HEROES: Record<string, Hero> = {black_hole_disk: BlackHoleDisk, sunlight_reel: SunlightReelHero, magenta_reel: MagentaReelHero, none: None};

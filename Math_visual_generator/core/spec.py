@@ -18,7 +18,7 @@ CORE = Path(__file__).resolve().parent
 LOOKS = CORE / "looks"
 ROOT = CORE.parent
 TEMPLATES = {"text", "arrow", "note", "pin"}          # three/src/kit/SpecShot.tsx
-HEROES = {"black_hole_disk", "sunlight_reel", "none"}                   # three/src/kit/heroes.tsx
+HEROES = {"black_hole_disk", "sunlight_reel", "magenta_reel", "none"}                   # three/src/kit/heroes.tsx
 SAFE = {"top": 220, "bottom": 1500, "right": 940}      # 1080x1920: top 220, bottom 420, right 140 px stay clear
 
 

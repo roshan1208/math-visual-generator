@@ -106,5 +106,7 @@
   ],
   "music_style": "dreamy; swells instead of hits until the payoff"
  },
- "used_by": []
+ "used_by": [
+  "magenta/reel"
+ ]
 }

@@ -1,0 +1,117 @@
+{
+ "name": "brass_dome",
+ "about": "Warm Panthéon stone and brass under a dome oculus; deep ember shadows, gentle film grain; soft clock ticks, long bell tones.",
+ "identity": {
+  "palette": "ember",
+  "fonts": "Cambria / Consolas",
+  "captions": "segoe",
+  "voice": "kokoro:am_michael",
+  "grade": 3
+ },
+ "palette": {
+  "bg": "#120C0A",
+  "main": "#F3E9E1",
+  "accent": "#FF8A3D",
+  "dim": "#9C8578",
+  "swing": "#FFD08A",
+  "ground": "#C9D66B",
+  "myth": "#E2483D"
+ },
+ "light": {
+  "kind": "interior_dome",
+  "key": {
+   "color": "#fff1dc",
+   "intensity": 3.0,
+   "dir": [
+    0.15,
+    1.0,
+    0.1
+   ],
+   "note": "shaft from the dome oculus, nearly overhead"
+  },
+  "rim": {
+   "color": "#ffd08a",
+   "intensity": 1.1
+  },
+  "env": "warm limestone interior, low bounce",
+  "shadows": "soft from the oculus, long contact shadow under the bob"
+ },
+ "grade": {
+  "expo": 0.1,
+  "bloom": 0.35,
+  "grain": 3,
+  "vignette": 0.7,
+  "haze": 0.12
+ },
+ "text": {
+  "headline": {
+   "font": "Consolas",
+   "weight": 700,
+   "size": 74,
+   "lineHeight": 1.08,
+   "letterSpacing": 1,
+   "color": "#F3E9E1",
+   "shadow": {
+    "dy": 3,
+    "blur": 18,
+    "a": 0.85,
+    "glow": 40,
+    "ga": 0.6
+   },
+   "rise": 14
+  },
+  "subline": {
+   "font": "Cambria",
+   "weight": 500,
+   "italic": true,
+   "size": 46,
+   "lineHeight": 1.15,
+   "color": "#e6d3c3",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.7
+   }
+  },
+  "cta": {
+   "font": "Consolas",
+   "weight": 700,
+   "size": 58,
+   "letterSpacing": 2,
+   "color": "#FF8A3D",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.7
+   }
+  }
+ },
+ "arrow": {
+  "color": "#FFD08A",
+  "width": 4,
+  "head": 22
+ },
+ "note": {
+  "color": "#9C8578",
+  "font": "Consolas"
+ },
+ "sound": {
+  "bpm": 124,
+  "key": "F major",
+  "palette": [
+   "soft clock tick",
+   "long bell tone",
+   "stone room reverb",
+   "brass swell",
+   "low pulse"
+  ],
+  "music_style": "steady, curious pulse; silence on the wonder beat, one full lift at the proof"
+ },
+ "used_by": [
+  "foucault"
+ ]
+}

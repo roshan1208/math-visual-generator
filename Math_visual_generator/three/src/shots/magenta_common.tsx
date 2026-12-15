@@ -462,8 +462,8 @@ export const WallBand: React.FC<{o: number; dy?: number}> = ({o, dy = 0}) => {
 
 /** The band as a free ribbon that can bend into a ring. k = bend (0 straight on the wall .. 1 closed ring minus gap),
  * fill = how much of the gap magenta has filled (0..1), o = opacity, w = ribbon width. */
-export const RingBand: React.FC<{k: number; fill: number; o: number; gap?: number; glowMag?: number; w?: number}> =
-  ({k, fill, o, gap = 0.2, glowMag = 0, w = BAND.h}) => {
+export const RingBand: React.FC<{k: number; fill: number; o: number; gap?: number; glowMag?: number; w?: number; flat?: number}> =
+  ({k, fill, o, gap = 0.2, glowMag = 0, w = BAND.h, flat = 0}) => {
   const N = 240, M = 60;  // ribbon segments; gap segments
   const geo = useMemo(() => {
     const g = new THREE.BufferGeometry();
@@ -502,7 +502,7 @@ export const RingBand: React.FC<{k: number; fill: number; o: number; gap?: numbe
   // the rainbow part, s 0..1
   for (let j = 0; j <= N; j++) {
     const s = j / N; const fr = ringFrame(s, k, gap);
-    put(fr.pos, fr.normal.clone().multiplyScalar(k > 1e-3 ? 1 : 0).add(new THREE.Vector3(0, k > 1e-3 ? 0 : 1, 0)), ringRGB(s, gap), 1);
+    put(fr.pos, fr.normal.clone().multiplyScalar(k > 1e-3 ? 1 : 0).add(new THREE.Vector3(0, k > 1e-3 ? 0 : 1, 0)), flat > 0 ? wlRGB(fNm(s)).map((v) => v * lerp(0.35 + 0.65 * envF(s), 1, flat)) : ringRGB(s, gap), 1);
   }
   // the gap: from the violet end round to the red end, filled from both ends towards the middle by `fill`
   const span = Math.max(1e-4, k * 2 * Math.PI * (1 - gap));

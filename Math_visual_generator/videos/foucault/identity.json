@@ -1,0 +1,96 @@
+{
+ "identity": {
+  "palette": "ember",
+  "texture": "plain",
+  "fonts": "Cambria / Consolas",
+  "captions": "segoe",
+  "transition": "wipe",
+  "camera": "scale_journey",
+  "hits": "ring",
+  "structure": "classic",
+  "opening": 0,
+  "ending": 3,
+  "grade": 3,
+  "story": "myth_buster",
+  "narration": "deadpan",
+  "voice": "kokoro:am_michael",
+  "music": "Wayne Jones - Brain Trust.mp3",
+  "trailer": "under"
+ },
+ "brief": {
+  "camera": "One continuous zoom through scale (micro to cosmic or back); the zoom IS the explanation.",
+  "hits": "hit(sparks=False, flash=False): crisp shockwave rings only, plus punch.",
+  "transitions": "Default transition: wipe (2-4 per video).",
+  "structure": "Classic solver: pre-drop → drop → suspense → reveal → finale.",
+  "opening": "Payoff-first cold open: show the impossible end image for 2 s, then snap back to the start.",
+  "ending": "Freeze on the payoff number/image with a one-line title card that fades to the background.",
+  "story": "Story shape: myth_buster. Narration style: deadpan. Both are defined in videos/cards/SCRIPT_CARD.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "identity_fix": "assign gave mottled/iris/grade 0 (TOO CLOSE to why_three, antipodes, monty_hall, coin_rotation, time_dilation); changed to plain texture, wipe transition, grade 3."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#120C0A",
+    "INK": "#F3E9E1",
+    "DIM": "#9C8578",
+    "GRID": "#241812",
+    "AXIS": "#4A3226",
+    "AMBER": "#FF8A3D",
+    "ICE": "#FFD08A",
+    "ROSE": "#E2483D",
+    "LIME": "#C9D66B"
+   },
+   "math_font": "Cambria",
+   "mono_font": "Consolas",
+   "bg_texture": "plain",
+   "bg_inner": [
+    40,
+    23,
+    16
+   ],
+   "bg_outer": [
+    8,
+    5,
+    4
+   ],
+   "bg_center": [
+    0.48,
+    0.45
+   ],
+   "bg_spread": 0.91,
+   "dust": true,
+   "camera_drift": 0.4,
+   "bg_grid": [
+    18,
+    12,
+    8
+   ],
+   "transition": "wipe"
+  },
+  "grade": {
+   "bloom": 0.7,
+   "threshold": 0.32,
+   "vignette": 0.7,
+   "grain": 3,
+   "eq": "eq=saturation=1.12"
+  },
+  "captions": {
+   "font": "Segoe UI Semibold",
+   "size": 52,
+   "pop": 112,
+   "highlight": "#FF8A3D",
+   "color": "#F3E9E1",
+   "outline": "#120C0A"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/seguisb.ttf"
+  ],
+  "music": "../../music/Wayne Jones - Brain Trust.mp3",
+  "trailer": {
+   "layout": "under"
+  }
+ }
+}

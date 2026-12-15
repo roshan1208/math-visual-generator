@@ -2,6 +2,19 @@
 
 A curious 12-year-old must understand something surprising and feel it. References: `planets_gap/script.json`, `infinite_hotel/script.json`.
 
+## Opening gate (channel data 2026-12-15; overrides anything softer below)
+Retention showed we lose 35–40 of 100 viewers by 0:30 (target ≥ 70% still watching), and screen_yellow got dislikes
+because its title's promise (a yellow pixel) first appeared at 2:44. Check with `python core/opening_check.py videos/<name>`:
+1. **First spoken sentence = the title's claim** (or the belief it breaks). The familiar problem comes after it, not before.
+2. **0:00–0:03:** the thumbnail's hero image is on screen (real or photoreal, already moving).
+3. **By 0:30:** the proof is visibly underway: the animation is doing something, not illustrating talk.
+4. **By 0:40:** the title/thumbnail promise is *shown* (the what). The *why* stays the payoff at 55–75%.
+5. **By 2:30:** the second layer starts (real-world consequence, common misconception, or the bigger version).
+   It is the reason the video is longer than a Short. No honest second layer → reel/Short only, no long video.
+- A new visual or logical turn every 30–40 s; no stretch where the narration only describes what's already on screen.
+- Titles: the claim, < 60 chars, the searched phrase in it. Absolute words ("never", "exactly", "no") only if they
+  survive a pedant; otherwise soften ("only three lights", not "exactly three"). Over-promising costs likes.
+
 ## Spine
 1. **Hook (first 5 s):** a familiar belief broken, or the impossible claim. No greeting, no "in this video". The opening frame shows it.
    - First 45 s (the user is pickiest): world on screen and moving from frame one, never typed text alone; surprising answer lands by ~0:20; nothing said twice and no pause over 1 s before 0:45; main world fully running by ~0:40; steady 2.3–2.8 words/s.
@@ -13,7 +26,7 @@ A curious 12-year-old must understand something surprising and feel it. Referenc
 5. **Payoff:** answers the hook's exact question in one line, with the visual proving it. Hardest idea gets the most time, never faster.
    - The claim lands ~0:20; the *proof the viewer sees* is the biggest visual moment at ~55–75% of runtime, works with sound off, music lands on it, held beat `[1.0]`+ after.
    - Bet/task in the first 15 s; visible progress; open the title's promise in 15 s, pay it before ~40% of runtime; 4–6 min unless every minute earns it; one try-it-yourself moment.
-6. **Ending lands:** never a new unanswered question or teaser as the last beat (a one-line pointer may follow). Last 20 s add no new information; final image = opening image seen differently; last line pays the title in ≤ 12 words; music resolves on it (chord, not fade); hold 2–3 s before any end card. Closing gesture is topic-specific. Retired, never reuse: "So next time you…", "Mathematicians call this…", "By the end, you'll see…", "Think about it for a…", "Not roughly. Exactly.", repeated "Most people say…".
+6. **Ending lands:** never a new unanswered question or teaser as the last beat (a one-line pointer may follow). Last 20 s add no new information; final image = opening image seen differently; last line pays the title in ≤ 12 words; music resolves on it (chord, not fade); hold 2–3 s before any end card. Closing gesture is topic-specific. After the hold, one spoken line may name an **already published** video's claim (its end-screen card); never "like and subscribe". Retired, never reuse: "So next time you…", "Mathematicians call this…", "By the end, you'll see…", "Think about it for a…", "Not roughly. Exactly.", repeated "Most people say…".
 
 ## Easy to follow (above style and spectacle)
 One question per section, asked aloud. One new thing per picture. Cue picture to word within ~0.2 s; nothing moves that the narration ignores. One colour = one meaning all video; accent only for the answer. Picture before name; ≤ 3 new terms per video; maths one line at a time with its picture. Real before abstract (match-cut to the diagram). Breathe 1–1.5 s after each "aha"; never two new ideas back to back. One-picture recap (3–5 s) before Act 2 and every twist. Numbers one at a time, rounded. Fresh-eyes check before scene work: haiku subagent gets only narration + one-line picture descriptions, quotes every line where a curious 13-year-old gets lost; fix or justify each.
@@ -29,4 +42,4 @@ Shapes and styles: see `identity.py`.
 
 ## Gate: `script_review.md`
 Full narration + score each criterion 1–5 with one line of evidence; **all ≥ 4**; show the user, wait for OK, then add `Approved by user: <date>`.
-1 Hook · 2 Problem · 3 Example · 4 Why-not-what · 5 No leaps · 6 Tension · 7 Payoff · 8 Ending · 9 Language (ai_phrases passes, 2.4–2.6 w/s) · 10 Shape & style · 11 Gripping · 12 Everyone-to-the-end (last third as easy as first; ONE big idea after the payoff; ≤ 2 named scientists; caveats one line) · 13 Satisfaction (bet early; payoff ~55–75%, held; ending lands; feel "wow", not "ok") · 14 Easy to follow (opens on real thing, fresh-eyes check passed).
+1 Hook · 2 Problem · 3 Example · 4 Why-not-what · 5 No leaps · 6 Tension · 7 Payoff · 8 Ending · 9 Language (ai_phrases passes, 2.4–2.6 w/s) · 10 Shape & style · 11 Gripping · 12 Everyone-to-the-end (last third as easy as first; ONE big idea after the payoff; ≤ 2 named scientists; caveats one line) · 13 Satisfaction (bet early; payoff ~55–75%, held; ending lands; feel "wow", not "ok") · 14 Easy to follow (opens on real thing, fresh-eyes check passed) · 15 Opening gate (paste the `opening_check.py` output; all 5 points met, each with its time).

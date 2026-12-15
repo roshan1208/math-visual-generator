@@ -19,3 +19,4 @@
 - [thumbnail overhaul](thumbnail-overhaul.md) — v2 A/B thumbnails + titles for all math videos: bright real 3D object, thumb3d tooling, batch progress
 - [real world + motion](math-series-real-world-and-motion.md) — magenta draft: no black void bg, no static holds, real photos/cases + on-screen credibility numbers
 - [black hole long-form](black-hole-longform.md) — planned 10-min black hole video; 'Interstellar wrong on purpose' angle; proof shot (gravity switches on) gates everything
+- [channel retention rules](channel-retention-rules.md) — 2026-12-15 YouTube data: opening gate (claim first, promise shown by 0:40), exact-script SRT, US-time scheduling; which openings fail

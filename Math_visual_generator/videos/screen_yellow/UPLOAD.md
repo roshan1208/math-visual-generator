@@ -64,6 +64,13 @@ why screens have no yellow, rgb subpixels, how screens make colour, pixels expla
 - **Start with A.** The title promises the yellow mystery; A adds a second surprise (a face from 256 squares) instead of repeating it, and the blocked Mona Lisa reads at phone size. B is the visual answer to the title, so it's the stronger test variant once the title has done its work.
 - Upload A as the thumbnail, then click **Test & compare** and add B. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/screen_yellow`.
 
+### LIVE: thumbnail test (2026-12-15)
+- The lemon thumbnail is live and won its last test (37% vs 25%). Keep it.
+- New challenger: **`thumbnail_v2_A.jpg`**, "NO YELLOW IN HERE": a phone showing a lemon, with a loupe revealing only
+  red and green lights. Remake: `python core/thumb_make.py videos/screen_yellow` (`thumbs_v2.json`,
+  `three/src/shots/thumb_screen_yellow.tsx`).
+- Studio > the video > Thumbnail > **Test & compare**: the live lemon + `thumbnail_v2_A.jpg`. Keep whichever wins.
+
 ## Vertical trailer (a YouTube Short)
 - **`screen_yellow_vertical.mp4`** (23 s): the guessing game from one block to "Not one sharp line" (stack layout), title "Who is it? Say it the moment you know".
 - Upload it as a Short and set its **Related video** to the full video.

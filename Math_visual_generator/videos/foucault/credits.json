@@ -1,0 +1,25 @@
+{
+ "footage": [
+  {"file": "real/pantheon_pendulum.ogv", "use": "hook (bob over the Panthéon scale, 10:12 / 10:17 close-ups), finale callback; centre 9:16 crop removes the burnt-in camcorder date (lower left) and the 'FizFilm' mark (lower right)",
+   "source": "https://commons.wikimedia.org/wiki/File:Foucault_pendulum.ogv",
+   "author": "Zátonyi Sándor (ifj.), FizFilm", "licence": "CC BY 4.0 (file is dual GFDL / CC BY 4.0; we use CC BY 4.0)",
+   "credit": "Foucault's pendulum in the Panthéon: Zátonyi Sándor (ifj.), CC BY 4.0, via Wikimedia Commons",
+   "date_checked": "2026-12-15", "note": "filmed 12 July 1999, 1920x1080 theora (SD upscale), 159 s, silent"},
+  {"file": "real/floor_2023.jpg", "use": "hook 'Watch the floor' (bob, floor rosette, hour scale); match-cut to the 3D floor ring",
+   "source": "https://commons.wikimedia.org/wiki/File:Foucault_pendulum_at_Panth%C3%A9on_de_Paris,_August_2023.JPG",
+   "author": "Benoît Prieur", "licence": "CC0 1.0", "credit": "Benoît Prieur, CC0, via Wikimedia Commons",
+   "date_checked": "2026-12-15", "note": "downloaded at 1600 px wide (original 4032x3024)"},
+  {"file": "real/floor_2023b.jpg", "use": "spare: floor and scale, closer",
+   "source": "https://commons.wikimedia.org/wiki/File:Foucault_pendulum_at_Panth%C3%A9on_de_Paris,_August_2023_(2).JPG",
+   "author": "Benoît Prieur", "licence": "CC0 1.0", "credit": "Benoît Prieur, CC0, via Wikimedia Commons",
+   "date_checked": "2026-12-15", "note": "downloaded at 1600 px wide (original 3024x4032)"},
+  {"file": "real/dome_2016.jpg", "use": "history: tilt up from the floor ring to the dome on 'hung this ball from the Panthéon's dome'; crop the right-edge credit text",
+   "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Panth%C3%A9on_de_Paris_(30929753715).jpg",
+   "author": "Willem van Valkenburg", "licence": "CC BY 2.0 (Flickr review passed)",
+   "credit": "Interior of Panthéon de Paris: Willem van Valkenburg, CC BY 2.0, via Wikimedia Commons",
+   "date_checked": "2026-12-15", "note": "downloaded at 1600 px wide (original 3456x5184)"}
+ ],
+ "data": [
+  {"what": "Earth texture for the 3D globe", "source": "NASA Blue Marble Next Generation", "licence": "public domain (NASA)", "credit": "NASA Earth Observatory, Blue Marble Next Generation"}
+ ]
+}

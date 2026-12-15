@@ -1,0 +1,11 @@
+{
+ "name": "magenta_reel",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 20.5,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {
+  "concurrency": "4"
+ }
+}

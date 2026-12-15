@@ -488,5 +488,23 @@
   "ending": 0,
   "story": "scale_ladder",
   "narration": "storyteller"
+ },
+ "foucault": {
+  "palette": "ember",
+  "texture": "plain",
+  "fonts": "Cambria / Consolas",
+  "captions": "segoe",
+  "transition": "wipe",
+  "structure": "steady",
+  "grade": 3,
+  "voice": "kokoro:am_michael",
+  "music": "Wayne Jones - Brain Trust.mp3",
+  "trailer": "under",
+  "camera": "scale_journey",
+  "hits": "ring",
+  "opening": 0,
+  "ending": 3,
+  "story": "myth_buster",
+  "narration": "deadpan"
  }
 }

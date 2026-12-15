@@ -17,7 +17,7 @@ Argument: `next` (default when empty), `status`, a video folder name under `Math
 20 the-closest-planet-to-earth-isn-t-venus (name: closest_planet) · 21 cicada_primes · 22 benford · 23 time_dilation ·
 24 lagrange_points · 25 line_universe · 26 antipodes ·
 27 that-famous-solar-system-animation-is-wrong (name: solar_motion; re-judge, see its Dropped line in cards/REEL_CARD.md) ·
-28 einstein_tile · 29 magenta · 30 sunlight_age
+28 einstein_tile · 29 magenta · 30 sunlight_age · 31 foucault
 Then any video in `videos/SERIES.md` marked built that isn't in this list (with or without a REELS_PLANS.md entry: step 1 plans it if it has none). Never: screen_yellow (has slice_einstein).
 
 Status of a video, from its `reel/` folder:

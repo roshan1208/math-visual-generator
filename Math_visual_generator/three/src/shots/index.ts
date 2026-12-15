@@ -20,6 +20,7 @@ import {ThumbWagonWheel} from './thumb_wagon_wheel';
 import {ThumbChaosPendulum} from './thumb_chaos_pendulum';
 import {ThumbSunflower} from './thumb_sunflower';
 import {ThumbSunlightAge} from './thumb_sunlight_age';
+import {ThumbFoucault} from './thumb_foucault';
 import {ThumbFourthDimension} from './thumb_fourth_dimension';
 import {ThumbCoinRotation} from './thumb_coin_rotation';
 import {ThumbWhyThree} from './thumb_why_three';
@@ -37,6 +38,7 @@ import {ThumbSolar} from './thumb_solar';
 import {ThumbLive1} from './thumb_live1';
 import {ThumbLive2} from './thumb_live2';
 import {ThumbMagenta} from './thumb_magenta';
+import {ThumbScreenYellow} from './thumb_screen_yellow';
 import {ScreenYellowSlab} from './screen_yellow_slab';
 import {ScreenYellowDive} from './screen_yellow_dive';
 import {ScreenYellowFinale} from './screen_yellow_finale';
@@ -68,6 +70,8 @@ import {MagentaFinale} from './magenta_finale';
 import {SunlightAgeHook} from './sunlight_age_hook';
 import {SunlightAgeCut} from './sunlight_age_cut';
 import {SunlightAgeTank} from './sunlight_age_tank';
+import {FoucaultGlobe} from './foucault_globe';
+import {FoucaultReal} from './foucault_real';
 // spec-driven shots (core/SPEC.md): one component renders any shots.json
 import {SpecShot} from '../kit/SpecShot';
 
@@ -84,6 +88,8 @@ export const SHOTS = {
   sunlight_age_hook: SunlightAgeHook,
   sunlight_age_cut: SunlightAgeCut,
   sunlight_age_tank: SunlightAgeTank,
+  foucault_globe: FoucaultGlobe,
+  foucault_real: FoucaultReal,
   einstein_tile_hook: EinsteinTileHook,
   einstein_tile_flip: EinsteinTileFlip,
   einstein_tile_spectre: EinsteinTileSpectre,
@@ -109,6 +115,7 @@ export const SHOTS = {
   thumb_chaos_pendulum: ThumbChaosPendulum,
   thumb_sunflower: ThumbSunflower,
   thumb_sunlight_age: ThumbSunlightAge,
+  thumb_foucault: ThumbFoucault,
   thumb_fourth_dimension: ThumbFourthDimension,
   thumb_coin_rotation: ThumbCoinRotation,
   thumb_why_three: ThumbWhyThree,
@@ -126,6 +133,7 @@ export const SHOTS = {
   thumb_live1: ThumbLive1,
   thumb_live2: ThumbLive2,
   thumb_magenta: ThumbMagenta,
+  thumb_screen_yellow: ThumbScreenYellow,
   why_three_orbits: WhyThreeOrbits,
   why_three_clap: WhyThreeClap,
   why_three_knot: WhyThreeKnot,
