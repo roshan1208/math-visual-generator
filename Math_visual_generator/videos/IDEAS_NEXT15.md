@@ -1,3 +1,24 @@
+# Everyday track (decided 2026-12-15)
+
+Goal: a real audience and earnings. Topics people meet every day, which also help them: a claim title, a real object,
+the promise shown by 0:40, and a second layer by 2:30 (SCRIPT_CARD "Opening gate"). Order: SERIES.md "Build queue".
+Every number below is a starting point: verify.py checks and hedges each one at build time.
+
+| Folder | Series | Second layer (by 2:30) | Real footage / 3D |
+|---|---|---|---|
+| `braess` | Why traffic is weird, ep 1 | Real cases where closing a road sped traffic up (Seoul's Cheonggyecheon, 2003; hedge) | Aerial city traffic; 3D town map |
+| `phantom_jam` | Why traffic is weird, ep 2 | One car keeping a steady gap damps the wave (Stern et al. 2018) | Ring-road experiment footage if licensable, else our 3D ring |
+| `crash_floors` | | Crumple zones and airbags: same energy, longer stop, smaller force | Crash-test stock; 3D car + building side by side |
+| `gps_relativity` | | Satellite clocks are set slow on purpose before launch | Phone map; 3D Earth and GPS constellation |
+| `compound_72` | | The same rule against you: 24% card debt doubles in 3 years | Coins/jars macro; no brands, not financial advice |
+| `noise_cancel` | | Why voices still get through (high, sudden sounds) | Headphones macro; 3D waves meeting |
+| `microwave_spots` | | Measure the speed of light with a chocolate bar | Real chocolate test (film or stock); 3D standing waves |
+| `battery_lie` | | What really helps a battery last (source every claim) | Phone in the cold; 3D cell cutaway |
+| `wifi_room` | | Where to put the router | 3D floor plan with signal heat map |
+
+Picture-series slots in the queue use the planned episodes 3–5 (`afterimage_colour`, `blind_spot`, `jpeg_missing`).
+`camera_guess` (Bayer filter) and `ray_tracing` stay optional episodes 6–7.
+
 # Image & movie mini-series (decided 2026-12-11)
 
 Five videos on how pictures and movies really work, one idea each. Build #33 first (right after square_drill), the

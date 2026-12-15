@@ -25,3 +25,22 @@ Review on 2026-12-15: every verify.py passes. Openings that fail the gate: scree
 Decision (user, 2026-12-15): built videos stay as they are, with no opening rewrites. The gate applies to new videos only. Built videos get only cheap packaging fixes: pinned comment with a timestamp, captions, a title that matches the opening.
 time_dilation (live), infinite_hotel (live), sunflower, cicada_primes. Related: [[math-series-storytelling]],
 [[math-series-opening-buildup]], [[thumbnail-overhaul]].
+
+**Everyday track (user, 2026-12-15):** the goal is a real audience and earning as a second income. New ideas favour
+everyday maths and physics that help people. SERIES.md now opens with a "Build queue" that chat A follows:
+1. braess
+2. phantom_jam
+3. crash_floors
+4. afterimage_colour
+5. gps_relativity
+6. compound_72
+7. blind_spot
+8. noise_cancel
+9. jpeg_missing
+10. microwave_spots
+11. battery_lie
+12. wifi_room
+13. turing_spots
+
+falling_slinky and brachistochrone are Short/reel only. coastline and orange_stack are parked. The second layer for
+each idea is in IDEAS_NEXT15.md under "Everyday track".

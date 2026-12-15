@@ -10,6 +10,27 @@ Selection test, all four required:
    photos or cinematic 3D to look good.
 4. **Its key frame would work as a thumbnail on its own.**
 
+## Build queue (decided 2026-12-15: useful everyday maths and physics first)
+Chat A takes the first entry here that isn't `built` and has no HANDOFF.md in progress. The goal is a real audience:
+topics people meet daily, a claim title, a second layer by 2:30 (SCRIPT_CARD "Opening gate"), and series that binge.
+
+1. `braess` (Why traffic is weird, ep 1)
+2. `phantom_jam` (Why traffic is weird, ep 2)
+3. `crash_floors`
+4. `afterimage_colour` (How pictures really work, ep 3)
+5. `gps_relativity`
+6. `compound_72`
+7. `blind_spot` (How pictures really work, ep 4)
+8. `noise_cancel`
+9. `jpeg_missing` (How pictures really work, ep 5)
+10. `microwave_spots`
+11. `battery_lie`
+12. `wifi_room`
+13. `turing_spots`
+- Short/reel only (visual, already well covered as long videos): `falling_slinky`, `brachistochrone`.
+- Famous-claim checks (#38–41) stay as planned with their reels.
+- Parked, last: `coastline`, `orange_stack` (abstract, low search, widely covered).
+
 | # | Folder | Title (click line) | The visual that sells it | Payoff | Status |
 |---|---|---|---|---|---|
 | 1 | `paper_fold` | Fold paper 42 times and it reaches the Moon | A paper tower zooming from a desk past Everest, the ISS and up to the Moon | 0.1 mm × 2⁴² ≈ 440,000 km | built (v2 pipeline) |
@@ -39,11 +60,11 @@ Selection test, all four required:
 | 25 | `braess` | Adding a road made traffic worse | A town map with thousands of car dots choosing routes | 4,000 drivers: 65 min each; add a free shortcut and everyone takes 80 (Braess, 1968) | idea |
 | 26 | `why_three` | Why does space have exactly 3 dimensions? | The universe with a dimension dial reading D = 3 | Orbits are stable only in D ≤ 3 (Ehrenfest, 1917); sharp, echo-free sound needs odd D ≥ 3 (Huygens' principle, Hadamard); only D = 3 does both; Tegmark 1997 leaves 3+1 | built |
 | 27 | `turing_spots` | How the leopard gets its spots | A blank skin where two chemicals react and spread, live | Reaction–diffusion: a short-range activator and a long-range inhibitor make spots and stripes by themselves (Turing, 1952) | idea |
-| 28 | `falling_slinky` | Drop a slinky, and its bottom floats in mid-air | A stretched slinky hanging from a hand, released, slowed down | The bottom feels nothing until the collapse wave arrives (about 0.3 s for a toy slinky: hedge) | idea |
-| 29 | `brachistochrone` | The fastest slide isn't a straight line | A wooden ramp workshop: straight ramp, steep dive, curve | The cycloid wins: in our race (drop 2, width π) the straight ramp is 18.5% slower; Johann Bernoulli's 1696 challenge | idea |
+| 28 | `falling_slinky` | Drop a slinky, and its bottom floats in mid-air | A stretched slinky hanging from a hand, released, slowed down | The bottom feels nothing until the collapse wave arrives (about 0.3 s for a toy slinky: hedge) | idea (Short/reel only) |
+| 29 | `brachistochrone` | The fastest slide isn't a straight line | A wooden ramp workshop: straight ramp, steep dive, curve | The cycloid wins: in our race (drop 2, width π) the straight ramp is 18.5% slower; Johann Bernoulli's 1696 challenge | idea (Short/reel only) |
 | 30 | `foucault` | The pendulum that proves the Earth spins | A pendulum on a turning globe, its swing drifting against the floor | The swing turns once every 23.9 h ÷ sin(latitude): once a day at the pole, about 32 h in Paris, never at the equator (Foucault, Panthéon, 1851) | built |
-| 31 | `coastline` | How long is Britain's coastline? Infinite. | Rulers shrinking along a coast; a Koch snowflake growing spikes | Shorter ruler, longer coast; the Koch snowflake has infinite perimeter but only 1.6× its triangle's area | idea |
-| 32 | `orange_stack` | A grocer's orange pyramid took 400 years to prove | A market stall, oranges stacked layer by layer | Kepler (1611): nothing beats the pyramid's 74.05% (π/√18); Hales proved it by computer (1998), formally checked in 2014 | idea |
+| 31 | `coastline` | How long is Britain's coastline? Infinite. | Rulers shrinking along a coast; a Koch snowflake growing spikes | Shorter ruler, longer coast; the Koch snowflake has infinite perimeter but only 1.6× its triangle's area | parked (low priority, 2026-12-15) |
+| 32 | `orange_stack` | A grocer's orange pyramid took 400 years to prove | A market stall, oranges stacked layer by layer | Kepler (1611): nothing beats the pyramid's 74.05% (π/√18); Hales proved it by computer (1998), formally checked in 2014 | parked (low priority, 2026-12-15) |
 | 33 | `screen_yellow` | Your screen has never shown you yellow | A glass slab sliced by a beam of light, each block the average colour of a hidden face; then a dive into a phone screen's red, green and blue lights | A face is recognisable from a few hundred averaged blocks; a screen makes every colour from three lights your eye can't separate (256³ = 16,777,216) | built |
 | 34 | `magenta` | Magenta isn't in the rainbow | A prism in a dark room fans out the rainbow; the rainbow bends into a ring and the gap where red meets violet glows magenta | No single wavelength looks magenta: it is what the brain reports when the long- and short-wave cones fire and the middle one doesn't | built (How pictures really work, ep 2) |
 | 35 | `afterimage_colour` | Stare for 20 seconds and this photo turns colour | A strange negative image; the viewer stares, then a black-and-white photo looks full colour | Tired cones (adaptation) plus opponent colour channels paint the missing colour; it fades in seconds | planned (How pictures really work, ep 3) |
@@ -53,6 +74,14 @@ Selection test, all four required:
 | 39 | `jump_space` | You could jump off this asteroid | The same standing jump on the Moon, Ceres, Deimos and Bennu | Escape speed √(2GM/R): Deimos 2.4 km and back in an hour, Bennu gone forever (~0.2 m/s) | planned (famous-claim check; reel REELS #27) |
 | 40 | `water_ball` | All of Earth's water fits in this ball | The sea level falls on a true-scale Earth; the water gathers into a ball beside the Moon | ~1,385 km across, under half the Moon's width: the ocean is a film 3.7 km thick on a 12,742 km planet | planned (famous-claim check; reel REELS #28) |
 | 41 | `all_gold` | Your gold is older than the Sun | All the gold ever mined grows into a 22 m cube in a stadium; two neutron stars collide | ~216,000 t → a 22.4 m cube; gold needs the r-process, most likely neutron-star mergers before the Sun formed | planned (famous-claim check; reel REELS #29) |
+| 42 | `phantom_jam` | Traffic jams that start from nothing | 22 cars evenly spaced on a circular track; one brakes a little and a stop-and-go wave forms and runs backwards | Sugiyama et al. (2008): 22 cars on a ~230 m circle jammed with no bottleneck; small over-reactions to braking grow into a wave travelling against the traffic. Second layer: one car keeping a steady gap damps it (Stern et al. 2018, one automated car in a ring) | idea (Why traffic is weird, ep 2) |
+| 43 | `crash_floors` | A 50 km/h crash is a fall from 3 floors | The same car driving at 50 km/h and dropped from a third-floor window, hitting at the same speed | h = v²/2g: 50 km/h = 13.9 m/s, so 9.8 m, about 3 floors; 100 km/h is 4× the height (~39 m). Second layer: crumple zones and airbags stop you over a longer distance, so the force drops | idea |
+| 44 | `gps_relativity` | Without Einstein, your GPS would drift 10 km a day | A phone's blue dot sliding off the map; satellite clocks ticking 20,000 km up | Satellite clocks run ~45 µs/day fast (weaker gravity) and ~7 µs/day slow (speed): net ~38 µs/day, × the speed of light ≈ 11 km/day of range error if uncorrected (hedge how it shows in position). Second layer: the clocks are set slow on purpose before launch | idea |
+| 45 | `compound_72` | Save from 25, not 35, and you end with twice as much | Two jars of coins growing year by year, one started 10 years later | Rule of 72: at 7% a year money doubles about every 10 years; the same monthly saving from 25 to 65 vs 35 to 65 ends ~2.1× bigger (pure maths, illustrative rate, not financial advice). Second layer: the same rule against you, 24% card debt doubles in 3 years | idea |
+| 46 | `noise_cancel` | Your headphones fight sound with sound | A sound wave meeting its upside-down twin and flattening to silence | A wave plus its inverse adds to zero; it works best on steady low sounds like engine hum, because sudden high sounds change too fast to predict (hedge the frequency limit). Second layer: why voices still get through | idea |
+| 47 | `microwave_spots` | Why your microwave leaves cold spots | A chocolate bar melting in spots about 6 cm apart; standing waves filling the box | 2.45 GHz gives a 12.2 cm wavelength; hot spots of the standing wave sit about half a wavelength apart, and the turntable carries food through them. Second layer: spot spacing × 2 × frequency ≈ the speed of light, measured with chocolate | idea |
+| 48 | `battery_lie` | Why your phone dies at 15% | A battery gauge beside the battery's real voltage curve, in the cold | The % is an estimate from voltage; a lithium-ion curve is flat in the middle and steep at the ends, and cold or an aged battery sags under load, so the phone shuts down early (source every claim in verify.py). Second layer: what really helps it last | idea |
+| 49 | `wifi_room` | Why WiFi dies in one room | Waves spreading from a router through walls, a dead zone behind the fridge | Signal weakens with distance and each wall; 5 GHz carries more data but walls block it more than 2.4 GHz; metal and water reflect or absorb it (hedge the numbers). Second layer: where to put the router | idea |
 
 Built so far (all v2 pipeline, 2026-12-08): `paper_fold` (uploaded), `card_shuffle` (final = `card_shuffle_v2.mp4`),
 `planets_gap`, `infinite_hotel` (final = `infinite_hotel_v2_final.mp4`, the user's favourite), `time_dilation`.
