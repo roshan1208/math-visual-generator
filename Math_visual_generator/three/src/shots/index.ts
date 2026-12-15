@@ -19,6 +19,7 @@ import {ThumbSquareDrill} from './thumb_square_drill';
 import {ThumbWagonWheel} from './thumb_wagon_wheel';
 import {ThumbChaosPendulum} from './thumb_chaos_pendulum';
 import {ThumbSunflower} from './thumb_sunflower';
+import {ThumbSunlightAge} from './thumb_sunlight_age';
 import {ThumbFourthDimension} from './thumb_fourth_dimension';
 import {ThumbCoinRotation} from './thumb_coin_rotation';
 import {ThumbWhyThree} from './thumb_why_three';
@@ -35,6 +36,7 @@ import {ThumbLineUniverse} from './thumb_line_universe';
 import {ThumbSolar} from './thumb_solar';
 import {ThumbLive1} from './thumb_live1';
 import {ThumbLive2} from './thumb_live2';
+import {ThumbMagenta} from './thumb_magenta';
 import {ScreenYellowSlab} from './screen_yellow_slab';
 import {ScreenYellowDive} from './screen_yellow_dive';
 import {ScreenYellowFinale} from './screen_yellow_finale';
@@ -55,20 +57,33 @@ import {EinsteinTileFlip} from './einstein_tile_flip';
 import {EinsteinTileSpectre} from './einstein_tile_spectre';
 import {EinsteinTileFinale} from './einstein_tile_finale';
 
+import {BlackHoleProof} from './black_hole_proof';
+import {BlackHoleReel} from './black_hole_reel';
 import {MagentaRoom} from './magenta_room';
 import {MagentaRing} from './magenta_ring';
 import {MagentaPhone} from './magenta_phone';
 import {MagentaCd} from './magenta_cd';
 import {MagentaBrown} from './magenta_brown';
 import {MagentaFinale} from './magenta_finale';
+import {SunlightAgeHook} from './sunlight_age_hook';
+import {SunlightAgeCut} from './sunlight_age_cut';
+import {SunlightAgeTank} from './sunlight_age_tank';
+// spec-driven shots (core/SPEC.md): one component renders any shots.json
+import {SpecShot} from '../kit/SpecShot';
 
 export const SHOTS = {
+  spec_shot: SpecShot,
+  black_hole_proof: BlackHoleProof,
+  black_hole_reel: BlackHoleReel,
   magenta_room: MagentaRoom,
   magenta_ring: MagentaRing,
   magenta_phone: MagentaPhone,
   magenta_cd: MagentaCd,
   magenta_brown: MagentaBrown,
   magenta_finale: MagentaFinale,
+  sunlight_age_hook: SunlightAgeHook,
+  sunlight_age_cut: SunlightAgeCut,
+  sunlight_age_tank: SunlightAgeTank,
   einstein_tile_hook: EinsteinTileHook,
   einstein_tile_flip: EinsteinTileFlip,
   einstein_tile_spectre: EinsteinTileSpectre,
@@ -93,6 +108,7 @@ export const SHOTS = {
   thumb_wagon_wheel: ThumbWagonWheel,
   thumb_chaos_pendulum: ThumbChaosPendulum,
   thumb_sunflower: ThumbSunflower,
+  thumb_sunlight_age: ThumbSunlightAge,
   thumb_fourth_dimension: ThumbFourthDimension,
   thumb_coin_rotation: ThumbCoinRotation,
   thumb_why_three: ThumbWhyThree,
@@ -109,6 +125,7 @@ export const SHOTS = {
   thumb_solar: ThumbSolar,
   thumb_live1: ThumbLive1,
   thumb_live2: ThumbLive2,
+  thumb_magenta: ThumbMagenta,
   why_three_orbits: WhyThreeOrbits,
   why_three_clap: WhyThreeClap,
   why_three_knot: WhyThreeKnot,

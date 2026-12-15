@@ -69,7 +69,8 @@ export const MagentaRing: React.FC<ShotProps> = (p) => {
   cam = mixCam(cam, c2, smoother((t - tNow + 0.2) / 1.8));
   cam = mixCam(cam, c3, smoother((t - tBend + 0.3) / (tMeet + 1.2 - tBend)));
   cam = mixCam(cam, c4, smoother((t - tCircle + 0.3) / (T - tCircle + 0.2)));
-  cam = {pos: cam.pos.clone().add(new THREE.Vector3(0.05 * Math.sin(t * 0.33), 0.03 * Math.sin(t * 0.27), 0)), look: cam.look, fov: cam.fov};
+  const dolly = 1 - smooth((t - tBend) / 1.5);   // a slow lateral dolly while the lamps work (never a still frame)
+  cam = {pos: cam.pos.clone().add(new THREE.Vector3(0.05 * Math.sin(t * 0.33) + 0.55 * dolly * Math.sin(t * 0.21), 0.03 * Math.sin(t * 0.27) + 0.12 * dolly * Math.sin(t * 0.16), 0.3 * dolly * Math.cos(t * 0.19))), look: cam.look, fov: cam.fov};
   cam = shakeCam(cam, shake(t, tMag, 0.03).add(shake(t, tGap, 0.035)));
 
   // ---------------- HUD
@@ -136,7 +137,7 @@ export const MagentaRing: React.FC<ShotProps> = (p) => {
       <Tag at={gapPt.clone().add(new THREE.Vector3(0, -0.36, 0))} cam={cam} W={W} H={H} text="no wavelength here" o={gapTag} side="d" P={P} color="#ffb8ec" />
       <Tag at={bandPt(-0.01, -2.35)} cam={cam} W={W} H={H} text="red" o={ghost} side="l" P={P} color={wlHex(650)} />
       <Tag at={bandPt(1.01, -2.35)} cam={cam} W={W} H={H} text="violet" o={ghost} side="r" P={P} color={wlHex(420)} />
-      <Note text="SPREAD EXAGGERATED" o={1 - smooth((t - tBend) / 0.8)} P={P} W={W} />
+      <Note text="SPREAD EXAGGERATED" o={(1 - smooth((t - tBend) / 0.8)) * (1 - triO)} P={P} W={W} />
       <div style={{position: 'absolute', inset: 0, background: MAG, opacity: 0.0 * lerp(0, 1, smooth((t - tHead) / 1.2)), mixBlendMode: 'screen'}} />
     </AbsoluteFill>
   );

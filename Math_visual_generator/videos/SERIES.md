@@ -1,7 +1,7 @@
 # Math & physics series: 10 videos (v3 list: click-through AND top-tier visuals only)
 
 Each video has its own `script.json`, `scene.py` and `verify.py`, and shares the engine in `../core/`. Each one
-must look, sound and move differently from the others (see the identity table in `NEXT_VIDEO.md`).
+must look, sound and move differently from the others (see the identity table in `cards/BUILD_CARD.md`).
 
 Selection test, all four required:
 1. The title is a question anyone understands in 2 seconds, and it sounds impossible or wrong.
@@ -35,7 +35,7 @@ Selection test, all four required:
 | 21 | `line_universe` | A 1 cm line has as many points as the whole universe | One centimetre of ruler, mapped onto a line, a square, all of space | Pair the points by interleaving digits (Cantor, 1877) | built |
 | 22 | `antipodes` | Two opposite places on Earth have the same temperature right now | The globe, its temperature field, two opposite pointers turning | The opposite-point difference flips sign along any great circle, so it must hit zero | built |
 | 23 | `einstein_tile` | The shape mathematicians hunted for 60 years | One floor, tiled piece by piece, that never repeats | 2022: David Smith, a retired print technician, found the "hat": one tile that covers the plane but never repeats (paper with Myers, Kaplan, Goodman-Strauss, 2023) | built |
-| 24 | `sunlight_age` | The sunlight on your skin is thousands of years old | The Sun cut open, one photon zigzagging out from the core, then 8 minutes to Earth | A random walk of N steps only gets about √N steps away, so escaping takes thousands of years or more | idea |
+| 24 | `sunlight_age` | The sunlight on your skin is thousands of years old | The Sun cut open, one photon zigzagging out from the core, then 8 minutes to Earth | A random walk of N steps only gets about √N steps away, so escaping takes thousands of years or more | built |
 | 25 | `braess` | Adding a road made traffic worse | A town map with thousands of car dots choosing routes | 4,000 drivers: 65 min each; add a free shortcut and everyone takes 80 (Braess, 1968) | idea |
 | 26 | `why_three` | Why does space have exactly 3 dimensions? | The universe with a dimension dial reading D = 3 | Orbits are stable only in D ≤ 3 (Ehrenfest, 1917); sharp, echo-free sound needs odd D ≥ 3 (Huygens' principle, Hadamard); only D = 3 does both; Tegmark 1997 leaves 3+1 | built |
 | 27 | `turing_spots` | How the leopard gets its spots | A blank skin where two chemicals react and spread, live | Reaction–diffusion: a short-range activator and a long-range inhibitor make spots and stripes by themselves (Turing, 1952) | idea |
@@ -45,7 +45,7 @@ Selection test, all four required:
 | 31 | `coastline` | How long is Britain's coastline? Infinite. | Rulers shrinking along a coast; a Koch snowflake growing spikes | Shorter ruler, longer coast; the Koch snowflake has infinite perimeter but only 1.6× its triangle's area | idea |
 | 32 | `orange_stack` | A grocer's orange pyramid took 400 years to prove | A market stall, oranges stacked layer by layer | Kepler (1611): nothing beats the pyramid's 74.05% (π/√18); Hales proved it by computer (1998), formally checked in 2014 | idea |
 | 33 | `screen_yellow` | Your screen has never shown you yellow | A glass slab sliced by a beam of light, each block the average colour of a hidden face; then a dive into a phone screen's red, green and blue lights | A face is recognisable from a few hundred averaged blocks; a screen makes every colour from three lights your eye can't separate (256³ = 16,777,216) | built |
-| 34 | `magenta` | Magenta isn't in the rainbow | A prism in a dark room fans out the rainbow; the rainbow bends into a ring and the gap where red meets violet glows magenta | No single wavelength looks magenta: it is what the brain reports when the long- and short-wave cones fire and the middle one doesn't | planned (How pictures really work, ep 2) |
+| 34 | `magenta` | Magenta isn't in the rainbow | A prism in a dark room fans out the rainbow; the rainbow bends into a ring and the gap where red meets violet glows magenta | No single wavelength looks magenta: it is what the brain reports when the long- and short-wave cones fire and the middle one doesn't | built (How pictures really work, ep 2) |
 | 35 | `afterimage_colour` | Stare for 20 seconds and this photo turns colour | A strange negative image; the viewer stares, then a black-and-white photo looks full colour | Tired cones (adaptation) plus opponent colour channels paint the missing colour; it fades in seconds | planned (How pictures really work, ep 3) |
 | 36 | `blind_spot` | There's a hole in your vision right now | Close one eye, look at the cross: the dot vanishes; a dive into a 3D eye to where the optic nerve leaves | The optic disc has no photoreceptors (about 15° from centre, about 5° wide); the brain fills the hole in | planned (How pictures really work, ep 4) |
 | 37 | `jpeg_missing` | Your photos are 90% missing | A photo becomes a 3D landscape; simple wave patterns stack up block by block until the photo reappears | JPEG keeps 8×8 blocks of simple waves and drops the fine detail your averaging eye won't miss (often ~10:1 with little visible loss: hedge) | planned (How pictures really work, ep 5) |
@@ -97,4 +97,4 @@ python core/render.py videos/<name> --quality l|h        # parallel Manim render
 python core/finish.py videos/<name>                      # music fit, voice polish, SFX, grade, captions
 python core/identity.py check|register videos/<name>     # variety gate, then record it
 ```
-Full playbook: `NEXT_VIDEO.md`. Script standard and gate: `SCRIPT_GUIDE.md`.
+Full playbook: `cards/BUILD_CARD.md`. Script standard and gate: `cards/SCRIPT_CARD.md`.

@@ -776,6 +776,32 @@ class BaseScene(MovingCameraScene):
         """A rule card pinned on screen: the step just shown, summed up in symbols (it appears AFTER the action)."""
         return self.win(self.pin(self.card(mob)), t_in, t_out, fade)
 
+    def counter(self, t0: float, t1: float, v0: float, v1: float, pos, size: float = 64, color=None, fmt="{:,.0f}",
+                fade: float = 0.3, t_out: float | None = None, end_color=None, glow: bool = True, log: bool = False,
+                font: str = MONO) -> VGroup:
+        """Template (core/SHOT_LIBRARY.md): a number counting v0 -> v1 over t0..t1, eased (log=True: through orders of
+        magnitude), fading in over `fade` before t0 and out after t_out; on landing it turns end_color and glows.
+        fmt is a format string or a function of the value. Returns the redraw group (already added; pin() it for HUD)."""
+        color = AMBER if color is None else color
+        end_color = color if end_color is None else end_color
+
+        def fn():
+            t = self.t()
+            a = ease((t - t0 + fade) / fade) if t_out is None else gate(t, t0 - fade, t0, t_out, t_out + fade)
+            if a <= 0:
+                return VGroup()
+            k = ease((t - t0) / max(1e-6, t1 - t0))
+            v = 10 ** (math.log10(v0) + (math.log10(v1) - math.log10(v0)) * k) if log else v0 + (v1 - v0) * k
+            s = fmt(v) if callable(fmt) else fmt.format(v)
+            g = glyphs(s, size, end_color if k >= 1 else color, font).move_to(pos)
+            if k >= 1 and glow and a > 0.999:
+                return lit(g, end_color, 0.25, 0.35)
+            return g.set_opacity(a)
+
+        box = redraw(fn)
+        self.add(box)
+        return box
+
     def world(self, mob: Mobject) -> Mobject:
         """Mark world text the camera may crop on purpose (door numbers down a corridor, a ruler's ticks), so the
         text-clip check in qa.py ignores it. Never use it on signs, labels, rule cards or numbers the viewer reads."""

@@ -1,0 +1,9 @@
+{
+ "name": "kit_preview",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 2.0,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {}
+}

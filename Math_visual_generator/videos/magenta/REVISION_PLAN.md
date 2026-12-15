@@ -82,6 +82,34 @@ push-in. Wikimedia Commons first; Pexels only if PEXELS_API_KEY is set. Put down
   into the ring, magenta fills the gap, FOUND stamps, flash, and the camera pulls back to the whole lit room and HOLDS
   ~2 s with the music resolving; then the episode-3 pointer card.
 
+## Progress (2026-12-14, second chat)
+- §1 done: script.json (new hook, sort line, `printer` section, new ending, hit "you"), ai_phrases PASS, identity OK,
+  script_review.md updated; re-narrated (4:54; "Magenta." at 43%). narrate.py warns: 62 s without a re-hook from 141 s
+  (ring end → printer → tryit). Not fixed (wording is approved); ask the user.
+- §2 done: verify.py ALL PASS (27 checks). Birds number used: "≈ 3,300 plumage and plant colours" (PNAS abstract);
+  "19 experiments / 3 summers" NOT confirmed, not used.
+- §3 done: media/photos/*.jpg + CREDITS.json (licence, author, page); copies in three/public/mg_*.jpg.
+- §4/§5/§6: 3D kit v2 (plaster walls, right wall + curtained window at WIN_X 6.5, Spill, RoomDust, Print, Chip, Fact);
+  base.py bg_plaster + bg_band (opt-in style keys); grade eq lifts blacks. Room/ring/phone/cd/brown/finale updated;
+  scene.py: screen-pinned HUD (scr), photo layers, camera_plan, printer section, hummingbird photo.
+  No @remotion/motion-blur installed: no true motion blur.
+- New 480p draft: build/preview_480p.mp4 (4:54). final_check: only the 480p format FAIL (−14.1 LUFS, no dead air).
+  Frame-diff stillness (scratchpad stillness.py, 10 fps, diff < 0.6): only the end card 290–294 s (intended hold).
+  QA: HOOK/EMPTY/HIT/SPARSE flags are inside 3D stretches (QA sees only the 2D render); CAPTION 'LONG' 0.5 s at 71 s
+  (fly-in, accepted); CLIP 'SHORT' 0.8 s at 204 s fixed in scene.py after the draft (zoom 1.07 → 1.045), not re-rendered.
+- NEXT: the user reviews the draft (first 45 s especially), then HD (render --quality h, shot3d, finish) and §7.
+- User review: CD flicker at 3:05–3:15 fixed (locked-band soft centroid). HD rendered: final_check PASS (294.3 s,
+  −14.1 LUFS, peak −1.4 dBFS). Stillness scan flags six 3.5–5.3 s stretches; checked by eye, all are narrated builds
+  under slow drift (labels/dots/triangle appearing), not frozen holds.
+- Done: identity check OK + registered; UPLOAD.md; v2 thumbnails A "FIND MAGENTA" / B "NO RAINBOW HAS THIS" (start A);
+  SERIES.md row 34 `built`; magenta added to the /reel queue (#29); pinned comment reworded (shared "Try it before
+  you…" opener with coin_rotation).
+- **Licence problem found in the authenticity check:** rainbow (Shellcreek), wood (Shadowmeld) and hummingbird
+  (Reynolds) are CC BY-SA, which VISUAL_CARD §9 forbids. Replacements checked on their pages and cropped to the same
+  aspects in the scratchpad: rainbow = Thomas Heins, CC BY 4.0 (Norway); wood = "16 wood samples", Anonimski, CC0;
+  hummingbird = NPS / Jacob W. Frank, public domain (Yellowstone). Waiting for the user's OK to swap + re-render
+  (then: credits.json per §9, UPLOAD.md credits, scene.py credit line, final_check).
+
 ## 7. Then (NEXT_VIDEO.md §4–5)
 480p draft → show the user (first 45 s especially) → HD → final_check.py → identity check/register → UPLOAD.md,
 v2 thumbnails, authenticity check → SERIES.md row 34 `built` → add magenta to the /reel queue.

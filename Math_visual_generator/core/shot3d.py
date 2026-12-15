@@ -104,12 +104,17 @@ def main():
     clips = []
     for i, s in enumerate(shots):
         t0, t1 = when(s["start"], narr), when(s["end"], narr)
+        if total < t1 <= total + 1 / fps:  # narration end vs the render's last whole frame
+            t1 = total
         if not 0 <= t0 < t1 <= total:
             sys.exit(f"shot3d: shot {i} ({s['comp']}) range {t0:.2f}-{t1:.2f}s is outside 0-{total:.2f}s")
         words = [{"w": x["text"], "t": round(x["start"] - t0, 3), "end": round(x["end"] - t0, 3), "section": p["id"]}
                  for p in narr["phrases"] for x in p["words"] if t0 - 1 <= x["start"] <= t1 + 1]
         props = dict(s.get("props", {}), dur=round(t1 - t0, 4), fps=fps, width=w, height=h, palette=palette, words=words,
                      sections={p["id"]: round(p["start"] - t0, 3) for p in narr["phrases"]})
+        if s["comp"] == "spec_shot":   # core/SPEC.md: props {"spec": "shots_<name>.json"} -> the spec + its look, inlined
+            from spec import load
+            props["spec"], props["look_preset"] = load(vd / props["spec"])
         src = b"".join(f.read_bytes() for f in sorted((THREE / "src").rglob("*.ts*")))
         key = hashlib.sha1(src + json.dumps([s["comp"], props], sort_keys=True).encode()).hexdigest()[:12]
         out = build / "shots3d" / f"{i:02d}_{s['comp']}_{key}.mp4"

@@ -12,10 +12,12 @@ const {selectComposition, renderStill} = require('@remotion/renderer');
 
 const inputProps = JSON.parse(fs.readFileSync(propsFile, 'utf8'));
 const serveUrl = await bundle({entryPoint: path.join(path.resolve(threeDir), 'src/index.ts'), publicDir: path.join(path.resolve(threeDir), 'public')});
-const composition = await selectComposition({serveUrl, id: comp, inputProps, timeoutInMilliseconds: 120000});
+// REMOTION_GL=angle for GPU ray tracers (the same as reel.json "remotion_flags": {"gl": "angle"}); unset = Remotion's default
+const chromiumOptions = process.env.REMOTION_GL ? {gl: process.env.REMOTION_GL} : {};
+const composition = await selectComposition({serveUrl, id: comp, inputProps, timeoutInMilliseconds: 120000, chromiumOptions});
 fs.mkdirSync(outDir, {recursive: true});
 for (const f of frames) {
   const output = path.join(outDir, `${f}.png`);
-  await renderStill({composition, serveUrl, output, frame: Number(f), inputProps, timeoutInMilliseconds: 120000, overwrite: true});
+  await renderStill({composition, serveUrl, output, frame: Number(f), inputProps, timeoutInMilliseconds: 120000, overwrite: true, chromiumOptions});
   console.log(output);
 }

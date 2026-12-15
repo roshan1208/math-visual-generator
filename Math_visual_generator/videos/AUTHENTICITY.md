@@ -19,7 +19,7 @@ video is never re-rendered just to dodge a repeat.
   - no run of 5+ identical 5-word phrases shared with an earlier script;
   - warnings for a phrase forming a catchphrase in the opening or closing, and for a track heard in the last 10
     videos.
-- `trailer.py`: three Short layouts (stack, poster, under), rotated by identity. Retired for new videos on 2026-12-14: each video's one Short is its reel, which varies by the reel rules in REELS.md.
+- `trailer.py`: three Short layouts (stack, poster, under), rotated by identity. Retired for new videos on 2026-12-14: each video's one Short is its reel, which varies by the reel rules in cards/REEL_CARD.md.
 - `UPLOAD.md` per video: a description in its own words, verified facts with sources and dates, a synthetic-voice
   note, a music credit, its own pinned question and replies.
 
@@ -38,19 +38,19 @@ video is never re-rendered just to dodge a repeat.
   • Maths: every number on screen is calculated and double-checked before it's animated.
   • Where AI helps: drafting the script and assisting with production, all reviewed by me. The narration is a synthetic voice.
   ```
-  **When the video uses real photos or footage** (VISUAL_STANDARD.md §9; decided 2026-12-14), add this bullet after
+  **When the video uses real photos or footage** (cards/VISUAL_CARD.md §9; decided 2026-12-14), add this bullet after
   "Visuals", naming the real sources: `• Real photos and footage: from NASA, NOAA and Pexels (for example), public
   domain or openly licensed, credited above. Never AI-made or AI-altered.` The credits themselves come from the
   video's `credits.json`.
   Reels (no narration) end with the short form: `Animation made by me, every number double-checked. No AI-generated
   images or video. AI assists with production; the idea, design and final check are mine.`
-- Scripts pass `core/ai_phrases.py` (no stock "AI slop" phrasing; see SCRIPT_GUIDE.md Language rules) and avoid
-  the retired openings and sign-offs listed under "The satisfying ending" in SCRIPT_GUIDE.md.
+- Scripts pass `core/ai_phrases.py` (no stock "AI slop" phrasing; see cards/SCRIPT_CARD.md Language rules) and avoid
+  the retired openings and sign-offs listed under "The satisfying ending" in cards/SCRIPT_CARD.md.
 - **Viewer-facing text is first person** ("made by me", "my own calculation"), never "we", "our" or "the channel".
 - **Pinned comments don't share a template** (audit 2026-12-13: 15 of 25 had been `Before …: what did you guess? 👇`
   and 6 more `Be honest: …`). Each one is about something only this topic has; rotate the form (challenge, the
   viewer's own life, which step convinced them, a *true* note about making it). Never invent a personal anecdote.
-- **Thumbnail words vary in shape, not just content.** The shared Segoe type is the brand (NEXT_VIDEO.md); the
+- **Thumbnail words vary in shape, not just content.** The shared Segoe type is the brand (cards/BUILD_CARD.md); the
   words aren't. 8 thumbnails open with "NOT …": a new one doesn't, unless no other hook works.
 - **One video, one upload.** A re-voiced or re-cut version of a video (fourth_dimension / fourth_dimension_michael)
   replaces the old one; never upload both.

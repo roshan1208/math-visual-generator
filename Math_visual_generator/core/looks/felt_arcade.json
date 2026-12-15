@@ -1,0 +1,105 @@
+{
+ "name": "felt_arcade",
+ "about": "Green felt table under one hard spotlight, gold accent, punchy caps; clacks and chip sounds.",
+ "identity": {
+  "palette": "felt",
+  "fonts": "Rockwell / Consolas",
+  "captions": "rockwell_caps",
+  "voice": "kokoro:am_michael",
+  "grade": 2
+ },
+ "palette": {
+  "bg": "#0A2219",
+  "main": "#F4EBDD",
+  "accent": "#E9C46A",
+  "dim": "#86A898"
+ },
+ "light": {
+  "kind": "spot",
+  "key": {
+   "color": "#fff1d6",
+   "intensity": 3.0,
+   "cone_deg": 38
+  },
+  "rim": {
+   "color": "#8FD3C1",
+   "intensity": 0.5
+  },
+  "env": "dark room",
+  "shadows": "hard, long"
+ },
+ "grade": {
+  "expo": 0.1,
+  "bloom": 0.25,
+  "grain": 4,
+  "vignette": 0.45
+ },
+ "text": {
+  "headline": {
+   "font": "Rockwell",
+   "weight": 700,
+   "size": 72,
+   "lineHeight": 1.08,
+   "letterSpacing": 2,
+   "color": "#F4EBDD",
+   "shadow": {
+    "dy": 3,
+    "blur": 18,
+    "a": 0.85,
+    "glow": 40,
+    "ga": 0.6
+   },
+   "rise": 14
+  },
+  "subline": {
+   "font": "Consolas",
+   "weight": 500,
+   "size": 42,
+   "lineHeight": 1.15,
+   "color": "#cfe0d6",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.7
+   }
+  },
+  "cta": {
+   "font": "Rockwell",
+   "weight": 700,
+   "size": 56,
+   "letterSpacing": 2,
+   "color": "#E9C46A",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.7
+   }
+  }
+ },
+ "arrow": {
+  "color": "#E9C46A",
+  "width": 5,
+  "head": 24
+ },
+ "note": {
+  "color": "#86A898",
+  "font": "mono"
+ },
+ "sound": {
+  "bpm": 112,
+  "key": "A minor",
+  "palette": [
+   "card clack",
+   "chip clink",
+   "felt thump",
+   "brush snare",
+   "upright bass pluck"
+  ],
+  "music_style": "lounge groove; hits are physical table sounds"
+ },
+ "used_by": []
+}

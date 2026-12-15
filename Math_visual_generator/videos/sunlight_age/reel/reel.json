@@ -1,0 +1,11 @@
+{
+ "name": "sunlight_age_reel",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 26.0,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {
+  "concurrency": "4"
+ }
+}

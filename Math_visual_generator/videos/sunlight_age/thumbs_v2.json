@@ -1,0 +1,73 @@
+[
+ {
+  "name": "A",
+  "concept": "the Sun cut open: a bright wedge with one glowing thread tangled inside it",
+  "comp": "thumb-sunlight-age",
+  "props": {
+   "view": "A",
+   "keyI": 0.5,
+   "env": 0.3,
+   "look": [
+    -0.55,
+    -0.05,
+    0
+   ]
+  },
+  "backdrop": [
+   "#0E3A2A",
+   "#04120C",
+   [
+    0.62,
+    0.5,
+    0.7
+   ]
+  ],
+  "stars": true,
+  "text": "NOT|*8 MINUTES*",
+  "box": [
+   0.03,
+   0.05,
+   0.4,
+   0.4
+  ],
+  "accent": "#E9C46A"
+ },
+ {
+  "name": "B",
+  "concept": "macro of one ball of tangled glowing thread, a bright photon at its tip, a short straight line beside it",
+  "comp": "thumb-sunlight-age",
+  "props": {
+   "view": "B",
+   "keyI": 0.5,
+   "env": 0.3,
+   "orbit": [
+    2.0,
+    20,
+    10,
+    30
+   ],
+   "look": [
+    0.25,
+    -0.1,
+    0
+   ]
+  },
+  "backdrop": [
+   "#7A2E08",
+   "#1A0A04",
+   [
+    0.6,
+    0.5,
+    0.6
+   ]
+  ],
+  "text": "STUCK|*INSIDE*",
+  "box": [
+   0.03,
+   0.05,
+   0.4,
+   0.4
+  ],
+  "accent": "#FFD23F"
+ }
+]

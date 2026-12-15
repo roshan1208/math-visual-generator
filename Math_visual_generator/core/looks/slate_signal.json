@@ -1,0 +1,109 @@
+{
+ "name": "slate_signal",
+ "about": "Cool slate studio, lime signal accent, clean technical type; clicks, blips and a tight electronic pulse.",
+ "identity": {
+  "palette": "slate_lime",
+  "fonts": "Century Gothic / Century Gothic",
+  "captions": "verdana_box_caps",
+  "voice": "kokoro:af_heart",
+  "grade": 0
+ },
+ "palette": {
+  "bg": "#101418",
+  "main": "#E6EAED",
+  "accent": "#C6F432",
+  "dim": "#7D8A94"
+ },
+ "light": {
+  "kind": "studio",
+  "key": {
+   "color": "#f2f6ff",
+   "intensity": 2.0,
+   "dir": [
+    0.5,
+    0.9,
+    0.3
+   ]
+  },
+  "rim": {
+   "color": "#6FD3FF",
+   "intensity": 1.0
+  },
+  "env": "softbox studio",
+  "shadows": "soft"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.2,
+  "grain": 2,
+  "vignette": 0.25
+ },
+ "text": {
+  "headline": {
+   "font": "Century Gothic",
+   "weight": 700,
+   "size": 70,
+   "lineHeight": 1.08,
+   "letterSpacing": 3,
+   "color": "#E6EAED",
+   "shadow": {
+    "dy": 3,
+    "blur": 18,
+    "a": 0.85,
+    "glow": 40,
+    "ga": 0.6
+   },
+   "rise": 14
+  },
+  "subline": {
+   "font": "Century Gothic",
+   "weight": 500,
+   "size": 44,
+   "lineHeight": 1.15,
+   "color": "#c4ccd2",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.7
+   }
+  },
+  "cta": {
+   "font": "Century Gothic",
+   "weight": 700,
+   "size": 55,
+   "letterSpacing": 2,
+   "color": "#C6F432",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.7
+   }
+  }
+ },
+ "arrow": {
+  "color": "#C6F432",
+  "width": 4,
+  "head": 22
+ },
+ "note": {
+  "color": "#7D8A94",
+  "font": "mono"
+ },
+ "sound": {
+  "bpm": 124,
+  "key": "E minor",
+  "palette": [
+   "blip",
+   "tick",
+   "data chirp",
+   "tight kick",
+   "filtered pad"
+  ],
+  "music_style": "minimal electronic pulse; drop = full kick + bass"
+ },
+ "used_by": []
+}

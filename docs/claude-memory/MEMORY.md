@@ -10,7 +10,7 @@
 - [long-form pipeline v2](longform-pipeline.md) — Remotion studio engine + shared media library; portable Node + --use-system-ca; Kokoro fp32
 - [math series variety](math-series-variety.md) — every video differs (look/voice/music/captions/structure); hand off builds to fresh chats to save cost
 - [math series storytelling](math-series-storytelling.md) — script is key: familiar problem → wonder pause → why; ~2.4 w/s; sparse music; long-form OK
-- [math series: content first](math-series-content-first.md) — script quality #1 (SCRIPT_GUIDE + gate, user approves scripts); only am_michael + af_heart; voice -2% + duck_db -21 (2026-12-11)
+- [math series: content first](math-series-content-first.md) — script quality #1 (SCRIPT_CARD + gate, user approves scripts); only am_michael + af_heart; voice -2% + duck_db -21 (2026-12-11)
 - [long-form 3D scenes](longform-3d-scenes.md) — studio 'three' scene type, lock_3d, threesheet stills, lf_shortcut vertical cut; QA director picks; EP3 MoonPath lessons
 - [math series: opening build-up](math-series-opening-buildup.md) — no sudden full-diagram open: hero close-up + '?', challenge line, HUD appears as narrated, opening audio designed
 - [personal repo backup](personal-repo-backup.md) — private GitHub backup of shorts-factory (code+docs), SETUP.md, how to update
@@ -18,3 +18,4 @@
 - [einstein_tile lessons](einstein-tile-lessons.md) — "felt complicated" → one idea per picture in proofs; camera culling = 6x faster Manim renders; text/glyph gotchas; reel v2: joint-based cluster borders, near-plane z-fight
 - [thumbnail overhaul](thumbnail-overhaul.md) — v2 A/B thumbnails + titles for all math videos: bright real 3D object, thumb3d tooling, batch progress
 - [real world + motion](math-series-real-world-and-motion.md) — magenta draft: no black void bg, no static holds, real photos/cases + on-screen credibility numbers
+- [black hole long-form](black-hole-longform.md) — planned 10-min black hole video; 'Interstellar wrong on purpose' angle; proof shot (gravity switches on) gates everything

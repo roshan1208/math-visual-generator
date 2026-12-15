@@ -32,6 +32,6 @@ On 2026-12-13 the user asked for a v2 thumbnail pair (A/B) and a best title for 
 - **Batch 5 (the 3 long-form solar videos, one scene in thumb_solar.tsx):** built 2026-12-13, titles kept, approved by the user on 2026-12-13.
 - **Live batch (paper_fold, time_dilation, planets_gap, monty_hall, bayes_test, infinite_hotel; scenes in thumb_live1/2.tsx):** built 2026-12-13. Each UPLOAD.md has a "LIVE: thumbnail test" box with Studio steps (keep the current thumbnail + add v2 A/B in Test & compare). Awaiting the user's OK.
 - **House style for v2:** white text with a dark stroke on every thumbnail (`light: false` in thumb_make). Glass must not use transmission, because the backdrop is painted in later; use a thin clear shell instead. gtr_earth.jpg has near-black oceans, so use the baked three/public/thumb_earth_day.jpg (useEarth). Keep texture-dependent meshes always mounted (`key` swap); a mesh mounted when its texture arrives can miss the frame capture.
-- **Still to do at the end:** NEXT_VIDEO.md thumbnail step, the shorts-thumbnails skill, and the authenticity skill's thumbnail check.
+- **Still to do at the end:** cards/BUILD_CARD.md thumbnail step, the shorts-thumbnails skill, and the authenticity skill's thumbnail check.
 
 Related: [[math-visual-pipeline]], [[math-series-variety]]

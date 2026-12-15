@@ -1,0 +1,50 @@
+{
+ "name": "sunlight_age",
+ "kind": "plan",
+ "look": "ember_forge",
+ "look_note": "ember_forge drives the 3D heroes' light and grade only (the Sun is molten orange anyway); the 2D Manim body follows identity.json (felt palette + stars).",
+ "colours": {
+  "AMBER": "the answer only: years counter, '10,000 YEARS', the payoff",
+  "ICE": "distance gained: the straight line, the tile square (its side = distance), the scoreboard's distance column",
+  "INK_warm": "the path flown: the tangled thread (INK at 55% with a warm glow), hop counter",
+  "LIME": "neutrinos (Act 2 only)",
+  "ROSE": "wrong / stamped: '8 MINUTES OLD' stamp, the 2 s 'clear road' timer once it fails"
+ },
+ "device": "the thread and the line: a growing tangle of glowing thread (the path the light has flown) and a taut ICE line from the start to the light (how far it has actually got); runs in the Sun cutaway and, small, in a corner inset during coin/tiles/root/ladder so the Sun never leaves the screen",
+ "hits": ["answer:ten", "root:root", "clock:Five", "detector:stop"],
+ "transitions": {"kind": "dip", "at": ["crowd:So", "coin:Here's", "sun:Now", "door:Now"]},
+ "notes_corner": ["crowd/hop/sun/clock: 'NOT TO SCALE: real hops are far too small to see'", "escape: 'TIME-LAPSE' on the boiling", "detector: 'ILLUSTRATION' on our tank replica"],
+ "plan": [
+  {"section": "hook", "template": "custom", "custom": "3D hero sun_hook", "params": {"real": "NASA SDO HMI visible-light Sun clip (PD) for 0-2.5 s, match-cut into the 3D Sun, same framing", "beam": "a thin light ray leaves the limb and travels to a small Earth; label '8 MINUTES OLD' (text template) slams in on 'eight', ROSE stamp 'ONLY THE LAST LEG' on 'last'", "flash": "<= 1 s at 'deep inside': the Sun slices open, the glowing tangle visible in the core (payoff image, unexplained)"}},
+  {"section": "bet", "template": "custom", "custom": "3D hero sun_cut (open)", "params": {"road": "a straight ICE road centre -> surface, pin '700,000 km' on 'seven'", "timer": "a 2 s ROSE timer runs and ticks done on 'two seconds'", "question": "the timer freezes on 'really'; music near-silent"}},
+  {"section": "answer", "template": "counter", "params": {"v0": 2, "v1": 10000, "fmt": "{:,.0f} YEARS", "color": "AMBER", "log": true, "t0": "answer:at", "t1": "answer:ten", "then": "range bar extends to 170,000 on 'hundred'", "picture": "a clay tablet with its first marks (Manim line art, small) on 'written'"}, "hit": "answer:ten"},
+  {"section": "loop", "template": "custom", "custom": "3D hero sun_cut", "params": {"core": "the core behind frosted glass, label 'AS IT WAS' (dim)", "loop": "on 'through your body': one LIME streak flashes straight out through the Sun and off-frame (unexplained until door)"}},
+  {"section": "crowd", "template": "2d", "params": {"picture": "top-down stadium exit, ~600 dots (merged), one AMBER-rimmed walker bumped per step, cued to Forward/Left/Back/Back again", "density": "lead brick vs a same-size Sun-core cube, '×13 denser' (counter)"}},
+  {"section": "hop", "template": "2d+device", "params": {"picture": "match-cut crowd -> Sun-core cutaway (2D slice, felt glow); the light dot hops; on 'packed... shorter' the gas dots crowd and hops shorten", "device": "thread + line introduced on 'tangled thread' / 'straight line', pins name them once"}},
+  {"section": "coin", "template": "2d", "params": {"picture": "a real coin flip (Pexels CC0 or own footage, 1-2 s) -> 1D row of paving stones, walker steps per flip", "crowd_of_walkers": "on 'around ten': 100 walkers at once, their end points pile into a histogram centred at 0 with spread ~10 (computed)", "inset": "corner Sun cutaway keeps the thread growing"}},
+  {"section": "tiles", "template": "2d", "params": {"picture": "the walker's distance d drawn as an ICE square of d×d tiles beside the row", "beats": "4 -> 16; out to 5: +9 tiles light up (L-shape); back to 3: -7 fade; '+9 / −7 → average +1' one line at a time; from 10: +21 / −19 quick", "why": "the square's side is literally the walker's distance bar, same ICE"}},
+  {"section": "root", "template": "2d", "params": {"picture": "tile counter climbs with flips to ~100, square side reads 10 = walker's distance", "name": "'distance = √steps' appears on 'square root' (picture before name)"}, "hit": "root:root"},
+  {"section": "ladder", "template": "2d", "params": {"picture": "scale ladder scoreboard: STEPS 100 / 10,000 / 1,000,000 vs DISTANCE 10 / 100 / 1,000; three rungs, each a zoom-out of the walk", "recap": "one picture: thread vs line, ~4 s"}},
+  {"section": "sun", "template": "custom", "custom": "3D hero sun_cut (re-open)", "params": {"overlay": "'1 cm hop' (generous) note; '70,000,000,000 cm' pin centre->surface; '× 70,000,000,000' then '≈ 5,000,000,000,000,000,000,000 hops' as a counter"}},
+  {"section": "clock", "template": "custom", "custom": "3D hero sun_cut (payoff)", "params": {"device": "the thread fills the core in 3D (precomputed walk, baked JSON, rescaled per time), the ICE line inches out", "counters": "YEARS (AMBER) racing; line length 509 km / 9,700 km / 44% / ~100% cued to One day / One year / A thousand / Five thousand", "payoff": "on 'Five thousand years' the line touches the surface: flash hit, music full, [1.0] hold, slow push-in", "lens": "BokehPass rack focus from the tangle to the surface at the payoff"}, "hit": "clock:Five"},
+  {"section": "real", "template": "2d", "params": {"picture": "range bar 10,000 -> 170,000 years (AMBER), the 5,000 rough sum marked short of it", "fog": "layers of the Sun as fog bands of different thickness on 'foggy'"}},
+  {"section": "escape", "template": "custom", "custom": "3D hero sun_cut (outer layer)", "params": {"boil": "convection cells boiling in the outer third (time-lapse note)", "free": "the light breaks the surface; cut to the straight beam to Earth (8 min) and a hand in sunlight (real photo, PD/CC0)"}},
+  {"section": "honest", "template": "2d", "params": {"picture": "one X-ray hop -> absorbed -> re-emitted as several redder hops, colour shifting violet-white -> warm yellow along the thread; 'X-RAYS IN / SUNLIGHT OUT'"}},
+  {"section": "door", "template": "custom", "custom": "3D hero sun_cut (neutrinos)", "params": {"neutrinos": "LIME streaks leave the core straight through the tangle; 2 s out, 8 min to Earth", "thumb": "close-up of a thumbnail (real photo CC0) with LIME streaks passing through, counter 'tens of billions / s'", "night": "Earth at night, Sun below, streaks up through the planet"}, "hit": null},
+  {"section": "detector", "template": "custom", "custom": "3D shot tank (our replica of a big underground water detector, labelled ILLUSTRATION) + the real Super-K neutrino image only if a usable licence is found, else our own counts map labelled ILLUSTRATION", "params": {"switch_off": "core goes dark on 'switched off': the LIME streaks stop on 'stop' while the surface keeps glowing", "years": "a 'still shining' counter runs on the surface"}, "hit": "detector:stop"},
+  {"section": "ending", "template": "custom", "custom": "3D hero sun_hook (finale = frame 0)", "params": {"face": "sunlight on a face/hand (real, same as escape)", "loop": "return to the exact opening framing: Sun, beam, '8 MINUTES OLD'; last frame = first frame"}}
+ ],
+ "shots3d": [
+  {"kind": "shot", "name": "sun_hook", "custom": "three/src/shots/sunlight_age_hook.tsx", "use": "hook + ending (seamless loop)", "look": "ember_forge", "physics": "SDO-matched limb darkening; granulation texture from a PD SDO HMI continuum frame"},
+  {"kind": "shot", "name": "sun_cut", "custom": "three/src/shots/sunlight_age_cut.tsx", "use": "bet, loop, sun, clock (payoff), escape, door", "look": "ember_forge", "physics": "random walk computed in numpy (3D, seeded), baked to three/src/shots/data/sunlight_walk.json; core/radiative/convective radii 0.25/0.7 R; checked in verify.py"},
+  {"kind": "shot", "name": "tank", "custom": "three/src/shots/sunlight_age_tank.tsx", "use": "detector", "look": "ember_forge", "physics": "50,000 t of water = a ~39 m × 41 m cylinder (verify), walls of photomultiplier bulbs"}
+ ],
+ "real": [
+  "NASA SDO HMI continuum (visible) Sun, time-lapse clip: hook, ending (PD, credit NASA/SDO)",
+  "coin flip close-up: coin (Pexels/Pixabay or the user's phone)",
+  "hand or face in sunlight: escape, ending (Pexels/Pixabay)",
+  "thumbnail close-up: door (Pexels/Pixabay or own)",
+  "Super-K neutrino image of the Sun: detector (licence to check; fallback our own labelled illustration)"
+ ],
+ "stills": ["hook 0.5 s (real -> 3D match)", "hook flash", "bet road + timer", "crowd", "hop: thread + line", "tiles +9 / −7", "ladder scoreboard", "clock payoff", "door neutrinos", "detector switch-off"]
+}

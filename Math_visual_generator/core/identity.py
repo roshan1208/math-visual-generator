@@ -92,7 +92,7 @@ GRADES = [
 ]
 VOICES = ["kokoro:am_michael", "kokoro:af_heart"]  # the user's choice: the channel's two narrators, alternating
 STORY = ["scale_ladder", "escalating_challenge", "mystery", "myth_buster", "guess_first", "thought_experiment", "race"]
-NARRATION = ["awe", "curious_friend", "deadpan", "storyteller", "coach"]  # see videos/SCRIPT_GUIDE.md
+NARRATION = ["awe", "curious_friend", "deadpan", "storyteller", "coach"]  # see videos/cards/SCRIPT_CARD.md
 TRAILERS = ["stack", "poster", "under"]  # vertical trailer layouts, see core/trailer.py
 AXES = ["palette", "texture", "fonts", "captions", "transition", "camera", "hits", "structure", "opening", "ending",
         "grade", "story", "narration", "voice", "music", "trailer"]
@@ -191,7 +191,7 @@ def assign(video: Path):
                       "steady": 'Steady solver ("structure": "steady"): hit words land on bar cuts.'}[ident["structure"]],
         "opening": OPENINGS[ident["opening"]], "ending": ENDINGS[ident["ending"]],
         "story": f"Story shape: {ident['story']}. Narration style: {ident['narration']}. Both are defined in "
-                 "videos/SCRIPT_GUIDE.md; apply them on top of the guide's spine, and pass its script gate.",
+                 "videos/cards/SCRIPT_CARD.md; apply them on top of the guide's spine, and pass its script gate.",
         "light_palette": "Light background: shadows read well, glow is weak, so use lit() sparingly and dark text."
         if light else "",
         "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files "

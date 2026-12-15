@@ -44,15 +44,28 @@ def _remotion(args):
         sys.exit("remotion failed")
 
 
+def _flags(cfg):
+    # reel.json "remotion_flags" overrides the defaults, e.g. a GPU ray tracer needs --gl=angle and --concurrency=1
+    f = {"concurrency": "8", "log": "error", **cfg.get("remotion_flags", {})}
+    return [f"--{k}={v}" for k, v in f.items()]
+
+
 def remotion(cfg, build, mode, rest):
     comp, dur, extra = cfg["comp"], cfg["dur"], cfg.get("props")
+    if cfg.get("spec"):
+        # spec-driven reel (core/SPEC.md): comp "spec-shot" draws shots.json + its look preset, no per-video code
+        sys.path.insert(0, str(ROOT / "core"))
+        from spec import load
+        spec, look = load(build.parent / cfg["spec"])
+        extra = {**(extra or {}), "spec": spec, "look_preset": look}
     if mode == "peek":
         # one bundle for all stills (core/reel/stills.mjs); `remotion still` would rebundle per still (~45 s each)
         out = build / "peek"
         out.mkdir(exist_ok=True)
         pf = _props(build, dur, 540, 960, FPS, extra)
         frames = [min(int(round(float(s) * FPS)), int(dur * FPS) - 1) for s in rest]
-        env = dict(os.environ, PATH=str(NODE) + os.pathsep + os.environ.get("PATH", ""), NODE_OPTIONS="--use-system-ca")
+        env = dict(os.environ, PATH=str(NODE) + os.pathsep + os.environ.get("PATH", ""), NODE_OPTIONS="--use-system-ca",
+                   REMOTION_GL=cfg.get("remotion_flags", {}).get("gl", ""))
         tmp = build / "peek_frames"
         if subprocess.run([str(NODE / "node.exe"), str(Path(__file__).with_name("stills.mjs")), str(THREE), comp, str(pf), str(tmp),
                            *map(str, frames)], cwd=THREE, env=env).returncode:
@@ -64,12 +77,12 @@ def remotion(cfg, build, mode, rest):
         fps = int(rest[0]) if rest else 4
         out = build / "overview.mp4"
         _remotion(["render", "src/index.ts", comp, str(out), f"--props={_props(build, dur, 540, 960, fps, extra)}", "--codec=h264",
-                   "--crf=16", "--concurrency=8", "--log=error"])
+                   "--crf=16", *_flags(cfg)])
         return out
     w, h = SIZES[mode]
     out = build / ("silent_480p.mp4" if mode == "draft" else "silent_hd.mp4")
     _remotion(["render", "src/index.ts", comp, str(out), f"--props={_props(build, dur, w, h, FPS, extra)}", "--codec=h264",
-               "--crf=12" if mode == "hd" else "--crf=18", "--concurrency=8", "--log=error"])
+               "--crf=12" if mode == "hd" else "--crf=18", *_flags(cfg)])
     return out
 
 

@@ -92,26 +92,44 @@ export const MagentaCd: React.FC<ShotProps> = (p) => {
   mat.uniforms.uRot.value.setFromMatrix4(new THREE.Matrix4().makeRotationFromQuaternion(q));
 
   // find where a wavelength shows on the disc (best mirror weight)
+  // The search follows ONE band smoothly: the band lit at tFollow (its disc angle a0, measured once with that moment's
+  // disc and eye), then a soft centroid (not an argmax) inside an angular window around it, so the ring never snaps
+  // to another band and the camera never jitters between grid cells.
+  const score = (pr: ReturnType<typeof probe>, nm: number, m: number) =>
+    m === 0 ? Math.max(...[1, 2, 3].map((mm) => Math.exp(-(((pr.lam(mm) - nm) / 12) ** 2)))) : Math.exp(-(((pr.lam(m) - nm) / 12) ** 2));
+  const tRef = tFollow;
+  const qRef = discQ(tiltAt(tRef, tTilt - 0.3), 0.4 + 0.02 * tRef);
+  const camRef = mixCam(c0, c1, smoother((tRef - tTilt) / 6)).pos;
+  let a0 = 0, bestRef = -1;
+  for (let i = 0; i < 180; i++) for (let j = 0; j < 30; j++) {
+    const a = (i / 180) * Math.PI * 2, r = 0.2 + 0.38 * (j / 29);
+    const pr = probe(r, a, qRef, camRef);
+    const sc = pr.w * score(pr, 560, 0);
+    if (sc > bestRef) { bestRef = sc; a0 = a; }
+  }
   const find = (nm: number, m: number, nm2?: number, m2?: number) => {
-    let best = {s: -1, P: new THREE.Vector3(), r: 0, a: 0};
-    for (let i = 0; i < 90; i++) for (let j = 0; j < 40; j++) {
-      const a = (i / 90) * Math.PI * 2, r = 0.2 + 0.38 * (j / 39);
+    const pts: [number, THREE.Vector3][] = [];
+    let mx = 0;
+    for (let i = 0; i < 60; i++) for (let j = 0; j < 40; j++) {
+      const a = a0 + (i / 59 - 0.5) * 1.3, r = 0.2 + 0.38 * (j / 39);
       const pr = probe(r, a, q, cam.pos);
-      let s = pr.w * Math.exp(-(((pr.lam(m) - nm) / 12) ** 2));
-      if (nm2 && m2) s *= Math.exp(-(((pr.lam(m2) - nm2) / 12) ** 2));
-      if (s > best.s) best = {s, P: pr.P, r, a};
+      let sc = pr.w * score(pr, nm, m);
+      if (nm2 && m2) sc *= score(pr, nm2, m2);
+      pts.push([sc, pr.P]); mx = Math.max(mx, sc);
     }
-    return best;
+    const P = new THREE.Vector3(); let wsum = 0;
+    for (const [sc, pp] of pts) if (sc > 0.35 * mx) { const wt = sc ** 4; P.addScaledVector(pp, wt); wsum += wt; }
+    return {P: wsum > 0 ? P.multiplyScalar(1 / wsum) : new THREE.Vector3()};
   };
   const follow = smoother((t - tRed + 0.3) / (tVio - tRed + 1.4));
   const nmNow = lerp(680, 415, follow);
-  const onBand = find(nmNow, 1);
+  const onBand = find(nmNow, 0);
   const ov = find(645, 2, 430, 3);
   const jump = smoother((t - tIf + 0.2) / 1.2);
   const mk = onBand.P.clone().lerp(ov.P, jump);
   const zoomK = smoother((t - tFollow + 0.4) / 1.4) * (1 - smoother((t - tIf + 0.1) / 1.4));
-  const arcMid = find(560, 1).P;
-  cam = {pos: cam.pos, look: cam.look.clone().lerp(arcMid.clone().lerp(mk, 0.5), zoomK), fov: lerp(cam.fov, 19, zoomK)};
+  const arcMid = find(560, 0).P;
+  cam = {pos: cam.pos, look: cam.look.clone().lerp(arcMid, zoomK), fov: lerp(cam.fov, 24, zoomK)};
   const ringO = smooth((t - tFollow) / 0.5) * (1 - smooth((t - wipe0) / 0.3));
   const hereNm = jump < 0.5 ? nmNow : -1;
   const here = hereNm > 0 ? wlRGB(hereNm) : [196, 70, 230];
@@ -123,14 +141,14 @@ export const MagentaCd: React.FC<ShotProps> = (p) => {
   return (
     <AbsoluteFill style={{background: P.BG}}>
       <ThreeCanvas width={W} height={H} gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping}}>
-        <SceneBgColor color={P.BG} />
+        <SceneBgColor color="#1c1840" />
         <Env />
         <RigN cam={cam} />
-        <ambientLight intensity={0.35} color="#8f88d8" />
+        <ambientLight intensity={0.6} color="#958ee0" />
         <pointLight position={LAMP} intensity={3} distance={6} color="#fff3e0" />
         {/* the desk */}
-        <mesh position={[0, -0.03, 0]} rotation={[-Math.PI / 2, 0, 0]}>
-          <planeGeometry args={[12, 12]} /><meshStandardMaterial color="#14122b" roughness={0.7} metalness={0.2} />
+        <mesh position={[0, -0.22, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+          <planeGeometry args={[12, 12]} /><meshStandardMaterial color="#3a3270" roughness={0.6} metalness={0.2} />
         </mesh>
         {/* the lamp: shade and bulb */}
         <group position={LAMP}>
@@ -156,7 +174,7 @@ export const MagentaCd: React.FC<ShotProps> = (p) => {
       </svg>}
       <Chip o={1} W={W} P={P} state="found" found={1} here={targetO > 0.5 ? here : undefined} verdict={t > tIsnt - 0.2 && jump < 0.5 ? 1 : 0} />
       <Fact text="≈ 625 tracks per millimetre" x={1920 - 80} y={960 - 120} anchor="r" o={smooth((t - tSplits + 0.2) / 0.5) * (1 - smooth((t - tFollow + 0.3) / 0.5))} W={W} P={P} />
-      <Tag at={mk} cam={cam} W={W} H={H} text="two bands overlap" o={smooth((t - tOverlap) / 0.4) * (1 - smooth((t - wipe0) / 0.3))} side="r" P={P} color="#e2a8ff" />
+      <Tag at={mk} cam={cam} W={W} H={H} text="two bands overlap" o={smooth((t - tOverlap) / 0.4) * (1 - smooth((t - wipe0) / 0.3)) * (1 - triO)} side="d" P={P} color="#e2a8ff" />
       <ConeTri o={triO} lit={[0.9, 0.1, 0.9]} dot={[0.9, 0.1, 0.9]} floor={smooth((t - tSame) / 0.5)} label="purple" W={W} P={P} x={1920 - 70 - 392} />
       <Note text="COLOURS COMPUTED FOR A 1.6 µm TRACK PITCH" o={smooth((t - tSplits) / 0.6) * (1 - smooth((t - wipe0) / 0.3))} P={P} W={W} />
       <Flash t={t} t0={tPurple} x={mp.x} y={mp.y} color="#c45cff" W={W} H={H} power={0.4} />

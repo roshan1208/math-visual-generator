@@ -1,0 +1,490 @@
+{
+ "name": "sunlight_age_reel",
+ "kind": "reel",
+ "look": "ember_forge",
+ "about": "Is sunlight 8 minutes old? Fast-forward the clock on the light's walk out of the Sun (REELS_PLANS #31).",
+ "dur": 26.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#07150F",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   1.5,
+   "plunge"
+  ],
+  [
+   2.0,
+   "open"
+  ],
+  [
+   3.0,
+   "road"
+  ],
+  [
+   5.0,
+   "nope"
+  ],
+  [
+   6.0,
+   "zoom"
+  ],
+  [
+   7.5,
+   "unspool"
+  ],
+  [
+   9.5,
+   "back"
+  ],
+  [
+   10.5,
+   "ff"
+  ],
+  [
+   11.0,
+   "day"
+  ],
+  [
+   13.0,
+   "year"
+  ],
+  [
+   15.0,
+   "kyear"
+  ],
+  [
+   17.0,
+   "out"
+  ],
+  [
+   18.5,
+   "home"
+  ],
+  [
+   22.0,
+   "cta"
+  ],
+  [
+   24.5,
+   "tail"
+  ]
+ ],
+ "payoff": "out",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "4"
+ },
+ "shots": [
+  {
+   "template": "hero:sunlight_reel",
+   "custom": "three/src/shots/sunlight_age_reel.tsx",
+   "note": "3D hero: SDO Sun + beam (frame 0), plunge into the cutaway, road/ghost, 100-hop why + rope, fast-forward clock, exit, the last 8 min, seamless tail",
+   "params": {}
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "IS SUNLIGHT\n8 MINUTES OLD?",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": -1,
+   "out": "open",
+   "fade": 0.2
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "IT STARTS IN THE CORE",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "open",
+   "out": "nope - 0.1"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "2 SECONDS? NO.",
+    "x": 40,
+    "y": 250,
+    "w": 860,
+    "style_over": {
+     "color": "#E0605A"
+    }
+   },
+   "in": "nope",
+   "out": "zoom - 0.1",
+   "fade": 0.12
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "EVERY HOP:\nA NEW DIRECTION",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "zoom",
+   "out": "unspool - 0.1"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "100 HOPS.\nONLY 10 AWAY.",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "unspool",
+   "out": "back + 0.6"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "RUN THE CLOCK",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "ff",
+   "out": "out - 0.1"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "not even halfway",
+    "x": 40,
+    "y": 1225,
+    "w": 860,
+    "align": "center"
+   },
+   "in": "kyear",
+   "out": "out - 0.1"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "FINALLY OUT.",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "out",
+   "out": "home - 0.1",
+   "fade": 0.12
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "THOUSANDS OF\nYEARS OLD.",
+    "x": 40,
+    "y": 250,
+    "w": 860,
+    "style_over": {
+     "color": "#E9C46A"
+    }
+   },
+   "in": "home",
+   "out": "tail"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "IS SUNLIGHT\n8 MINUTES OLD?",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "dur - 0.3",
+   "out": "dur + 1",
+   "fade": 0.28,
+   "note": "frame 0's bet fading back in for the seamless loop"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "Full video: the one way\nto see the core live",
+    "x": 40,
+    "y": 1385,
+    "w": 860,
+    "align": "center"
+   },
+   "in": "cta",
+   "out": "tail + 0.6"
+  }
+ ],
+ "sound": {
+  "tail": 4.0,
+  "cuts": {
+   "bet": [
+    [
+     "hit0()",
+     0.9
+    ],
+    [
+     "bell(hz(74), 2.4)",
+     0.35
+    ],
+    [
+     "hp(tick(1, 1.8), 4000)",
+     0.5
+    ]
+   ],
+   "open": [
+    [
+     "drop_hit()",
+     0.55
+    ]
+   ],
+   "nope": [
+    [
+     "tape_stop()",
+     0.7
+    ],
+    [
+     "glass(2, 3100, 2.0)",
+     0.45
+    ]
+   ],
+   "out": [
+    [
+     "drop_hit()",
+     1.0
+    ],
+    [
+     "glass(9, 2600, 2.6)",
+     0.6
+    ]
+   ],
+   "home": [
+    [
+     "glass(5, 1900, 2.2)",
+     0.8
+    ],
+    [
+     "hp(tick(2, 1.8), 4000)",
+     0.45
+    ]
+   ],
+   "cta": [
+    [
+     "lp(pluck(hz(36), 1.6, bright=0.4), 500)",
+     0.35
+    ],
+    [
+     "glass(4, 2600, 1.4)",
+     0.35
+    ]
+   ],
+   "tail": [
+    [
+     "glass(7, 1500, 1.6)",
+     0.25
+    ]
+   ],
+   "*": [
+    [
+     "glass(int(t * 10), 2200 + 150 * (int(t) % 4), 1.8)",
+     0.4,
+     "0.15 if int(t) % 2 else -0.15"
+    ]
+   ]
+  },
+  "bed": [
+   {
+    "add": "drone(0.0, out, 36, total=LONG)"
+   },
+   {
+    "sound": "whoosh(1.5, 11, rising=True)",
+    "at": "plunge - 0.05",
+    "gain": 0.45
+   },
+   {
+    "sound": "whoosh(1.0, 12, rising=True)",
+    "at": "zoom - 0.2",
+    "gain": 0.35
+   },
+   {
+    "sound": "whoosh(1.4, 13, rising=False)",
+    "at": "back",
+    "gain": 0.3
+   },
+   {
+    "sound": "whoosh(1.6, 14, rising=False)",
+    "at": "out + 0.5",
+    "gain": 0.35
+   },
+   {
+    "sound": "hp(tick(100 + i, 1.6), 6500)",
+    "every": [
+     "road",
+     "nope",
+     "BEAT / 8"
+    ],
+    "gain": 0.03,
+    "pan": "0.2 if i % 2 else -0.2"
+   },
+   {
+    "sound": "hp(tick(200 + i, 1.5), 5000)",
+    "every": [
+     "zoom + 0.3",
+     "unspool - 0.1",
+     "BEAT / 8"
+    ],
+    "gain": 0.06,
+    "pan": "0.3 if i % 2 else -0.3"
+   },
+   {
+    "each": [
+     60,
+     62,
+     64,
+     67,
+     69,
+     72,
+     74,
+     76
+    ],
+    "sound": "pluck(hz(n), 0.6, bright=0.7)",
+    "at": "unspool + 0.11 * j",
+    "gain": 0.16
+   },
+   {
+    "sound": "hp(tick(300 + i, 1.4), 6000)",
+    "every": [
+     "ff",
+     "kyear",
+     "BEAT / 2"
+    ],
+    "avoid_cuts": 0.03,
+    "gain": 0.05,
+    "pan": "0.3 if i % 2 else -0.3"
+   },
+   {
+    "sound": "hp(tick(400 + i, 1.6), 6500)",
+    "every": [
+     "kyear",
+     "out - 0.05",
+     "BEAT / 8"
+    ],
+    "avoid_cuts": 0.03,
+    "gain": "0.03 + 0.06 * (h - kyear) / (out - kyear)",
+    "pan": "0.25 if i % 2 else -0.25"
+   },
+   {
+    "sound": "kick(500 + i, 0.8)",
+    "every": [
+     "ff",
+     "out",
+     "BAR / 2"
+    ],
+    "gain": 0.22
+   },
+   {
+    "sound": "riser(out - ff, 21, 2.4)",
+    "at": "ff",
+    "gain": 0.9
+   },
+   {
+    "sound": "sub_drop(4.0)",
+    "at": "out",
+    "gain": 0.7
+   },
+   {
+    "sound": "pad([48, 55, 60, 63], 0.0, ff, LONG, cutoff=900, gain=0.035)",
+    "at": 0
+   },
+   {
+    "sound": "pad([44, 51, 56, 60, 63], ff, out, LONG, cutoff=1400, gain=0.05)",
+    "at": 0
+   },
+   {
+    "sound": "pad([48, 55, 60, 64, 67], out, home, LONG, cutoff=2400, gain=0.08)",
+    "at": 0
+   },
+   {
+    "sound": "pad([36, 48, 55, 60, 64, 67, 72], home, DUR + 0.15, LONG, cutoff=2200, gain=0.1)",
+    "at": 0
+   },
+   {
+    "each": [
+     60,
+     64,
+     67,
+     72
+    ],
+    "sound": "bell(hz(n), 3.0)",
+    "at": "out + 0.08 + 0.06 * j",
+    "gain": 0.13
+   },
+   {
+    "each": [
+     67,
+     72,
+     76,
+     79
+    ],
+    "sound": "bell(hz(n), 3.0)",
+    "at": "home + 0.05 * j",
+    "gain": 0.12
+   },
+   {
+    "every": [
+     "home + BAR",
+     "DUR",
+     "BEAT * 2"
+    ],
+    "sounds": [
+     [
+      "lp(pluck(hz(36), 0.9, bright=0.5), 500)",
+      0.3
+     ],
+     [
+      "kick(800 + i, 0.8)",
+      0.18
+     ]
+    ]
+   },
+   {
+    "sound": "bp(np.random.default_rng(31).normal(0, 1, int(SR * DUR)), 200, 1800)",
+    "at": 0,
+    "gain": 0.014
+   }
+  ],
+  "master": {
+   "b_reverb": [
+    2.6,
+    0.22
+   ],
+   "a_reverb": [
+    1.2,
+    0.1
+   ],
+   "a_drive": 3.0
+  }
+ }
+}

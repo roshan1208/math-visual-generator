@@ -1,5 +1,7 @@
 # Rebuild shorts-factory on a new Windows laptop
 
+**To continue unfinished work after setup, read [CONTINUE.md](CONTINUE.md).**
+
 This repo holds **code and docs only**. Videos, renders, models, music, node_modules and secrets are left out on
 purpose. Everything below either re-downloads, rebuilds, or must be copied by hand.
 
@@ -62,11 +64,11 @@ cd Math_visual_generator
 python core/identity.py check videos/coin_rotation      # needs videos/coin_rotation from the old laptop, or any built video
 python run.py --mode dry-run                            # (from the repo root) the original shorts pipeline, no keys
 ```
-Then follow `Math_visual_generator/videos/NEXT_VIDEO.md` and `PROMPTS.md` for the next video.
+Then follow `Math_visual_generator/videos/cards/BUILD_CARD.md` and `PROMPTS.md` for the next video.
 
 ## Where things are
 - `Math_visual_generator/`: the NUMBERSTRUCK math/physics series (Manim `core/`, 3D shots in `three/`, one folder
-  per video in `videos/` with script.json, scene.py, verify.py, UPLOAD.md). Start with `videos/NEXT_VIDEO.md`,
+  per video in `videos/` with script.json, scene.py, verify.py, UPLOAD.md). Start with `videos/cards/BUILD_CARD.md`,
   `SERIES.md`, `IDEAS_NEXT15.md`, `PROMPTS.md`, `AUTHENTICITY.md`.
 - `Longform_generator/`: long-form episodes (Remotion studio engine; read `HANDOVER.md`).
 - `Gita_generator/`, `Poetry_generator/`, `English_poetry_generator*/`, `Reel_generator*/`: the other channels.

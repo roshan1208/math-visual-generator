@@ -1,0 +1,95 @@
+[
+ {
+  "name": "A",
+  "concept": "the video's challenge: a prism fans white light into the rainbow on a card; a hot-pink highlighter lies in front - find this colour in there",
+  "comp": "thumb-magenta",
+  "props": {
+   "view": "A",
+   "key": [
+    -3,
+    6,
+    6
+   ],
+   "keyI": 2.6,
+   "env": 0.9,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      4
+     ]
+    ],
+    [
+     "#FF9AE0",
+     [
+      6,
+      2,
+      4
+     ],
+     0.6
+    ]
+   ]
+  },
+  "backdrop": [
+   "#3A9BF0",
+   "#1957B8",
+   [
+    0.62,
+    0.45,
+    0.6
+   ]
+  ],
+  "text": "FIND|*MAGENTA*",
+  "box": [
+   0.03,
+   0.05,
+   0.4,
+   0.36
+  ],
+  "accent": "#FF2BD6"
+ },
+ {
+  "name": "B",
+  "concept": "the rainbow bent into a neon ring; the gap where red meets violet glows magenta - the one colour no rainbow has",
+  "comp": "thumb-magenta",
+  "props": {
+   "view": "B",
+   "key": [
+    -3,
+    6,
+    6
+   ],
+   "keyI": 2.2,
+   "env": 1.0,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      9,
+      4
+     ]
+    ]
+   ]
+  },
+  "backdrop": [
+   "#22C3B2",
+   "#0A6168",
+   [
+    0.7,
+    0.4,
+    0.6
+   ]
+  ],
+  "text": "NO RAINBOW|HAS *THIS*",
+  "box": [
+   0.03,
+   0.06,
+   0.4,
+   0.5
+  ],
+  "accent": "#FF2BD6"
+ }
+]

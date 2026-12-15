@@ -1,0 +1,113 @@
+{
+ "name": "ember_forge",
+ "about": "Molten orange on charcoal, heat haze, grainy film; low brass-like drones and metallic hits.",
+ "identity": {
+  "palette": "ember",
+  "fonts": "Palatino Linotype / Bahnschrift",
+  "captions": "franklin",
+  "voice": "kokoro:am_michael",
+  "grade": 3
+ },
+ "palette": {
+  "bg": "#120C0A",
+  "main": "#F3E9E1",
+  "accent": "#FF8A3D",
+  "dim": "#9C8578"
+ },
+ "light": {
+  "kind": "studio",
+  "key": {
+   "color": "#ffb070",
+   "intensity": 2.6,
+   "dir": [
+    -0.6,
+    0.8,
+    0.4
+   ]
+  },
+  "rim": {
+   "color": "#ffd08a",
+   "intensity": 1.4
+  },
+  "env": "furnace glow",
+  "shadows": "soft, warm"
+ },
+ "grade": {
+  "expo": 0.2,
+  "bloom": 0.5,
+  "grain": 5,
+  "vignette": 0.4,
+  "haze": 0.2
+ },
+ "text": {
+  "headline": {
+   "font": "Bahnschrift",
+   "weight": 700,
+   "size": 74,
+   "lineHeight": 1.08,
+   "letterSpacing": 1,
+   "color": "#F3E9E1",
+   "shadow": {
+    "dy": 3,
+    "blur": 18,
+    "a": 0.85,
+    "glow": 40,
+    "ga": 0.6
+   },
+   "rise": 14
+  },
+  "subline": {
+   "font": "Palatino Linotype",
+   "weight": 500,
+   "italic": true,
+   "size": 46,
+   "lineHeight": 1.15,
+   "color": "#e6d3c3",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.7
+   }
+  },
+  "cta": {
+   "font": "Bahnschrift",
+   "weight": 700,
+   "size": 58,
+   "letterSpacing": 2,
+   "color": "#FF8A3D",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.7
+   }
+  }
+ },
+ "arrow": {
+  "color": "#FFD08A",
+  "width": 4,
+  "head": 22
+ },
+ "note": {
+  "color": "#9C8578",
+  "font": "Bahnschrift"
+ },
+ "sound": {
+  "bpm": 90,
+  "key": "C minor",
+  "palette": [
+   "anvil ping",
+   "low drone",
+   "sub boom",
+   "sparks crackle",
+   "riser"
+  ],
+  "music_style": "slow, heavy; one big metallic drop"
+ },
+ "used_by": [
+  "sunlight_age/reel"
+ ]
+}

@@ -12,7 +12,7 @@ import {ThreeCanvas} from '@remotion/three';
 import * as THREE from 'three';
 import {Cam, ShotProps, cue, useT} from '../lib';
 import {BAND, Beam, Chip, Env, Fact, LABEL, WallPool, ENTRY, EXIT, Fan, Flash, Note, Print, Prism, RingBand, Room, RoomDust, SERIF, SRC, SceneBgColor,
-  Spill, Spot, Tag, Wave, Wipe, WALL_Z, bandPt, camAt, fNm, lerp, mixCam, pal, projectN, RigN, shake, shakeCam, smooth, smoother, wlHex, wlRGB} from './magenta_common';
+  Spill, Spot, Tag, usePhotos, WIN, Wave, Wipe, WALL_Z, bandPt, camAt, fNm, lerp, mixCam, pal, projectN, RigN, shake, shakeCam, smooth, smoother, wlHex, wlRGB} from './magenta_common';
 
 const WAVES = [680, 615, 578, 530, 475, 425];
 const fOf = (nm: number) => (700 - nm) / 300;
@@ -27,6 +27,7 @@ const FLOWER_PRINT = new THREE.Vector3(1.35, 0.95, WALL_Z + 0.03);
 
 export const MagentaRoom: React.FC<ShotProps> = (p) => {
   const t = useT(p);
+  const ph_ = usePhotos(['mg_rainbow.jpg', 'mg_flower.jpg']);
   const P = pal(p.palette);
   const W = p.width, H = p.height, u = W / 1920, T = p.dur;
   const c = (w: string, k = 1, s?: string) => cue(p, w, k, s);
@@ -54,14 +55,16 @@ export const MagentaRoom: React.FC<ShotProps> = (p) => {
   let fScan = fKeys[0][1];
   for (let i = 1; i < fKeys.length; i++) fScan = lerp(fScan, fKeys[i][1], smoother((t - fKeys[i][0]) / 0.75));
   const pan = camAt(bandPt(Math.min(fScan, 1.25)), 4.6, 90, 3, 32);
-  const sortCam = camAt(SRC.clone().lerp(ENTRY, 0.86).add(new THREE.Vector3(-0.5, 0, 0)), 2.6, 76, 9, 30);
+  const sortCam = camAt(ENTRY.clone().lerp(WIN, 0.5).add(new THREE.Vector3(0, 0.1, 0)), 4.6, 102, 8, 34);
   const bendCam = camAt(new THREE.Vector3(0.9, 0.15, -1.2), 4.4, 96, 14, 32);
   const longCam = camAt(bandPt(0.22), 6.2, 84, 6, 32);
   const darkCam = camAt(bandPt(0.85, 0.1), 6.4, 92, 5, 30);
 
   // frame 0 already moving: a slow creep on the glass, then the arc out to the room (around the prism, never through it)
   const creep = mixOrb(ecuO, {...ecuO, d: 1.15, az: 40}, smooth(t / 1.4));
-  let cam: Cam = orb(mixOrb(creep, wideO, smoother((t - 0.9) / 2.6)));
+  const kOut = smoother((t - 0.9) / 2.6);
+  const out = mixOrb(creep, wideO, kOut);
+  let cam: Cam = orb({...out, el: out.el + 22 * Math.sin(Math.PI * kOut), d: out.d * (1 + 0.5 * Math.sin(Math.PI * kOut))});   // rise over the glass
   cam = mixCam(cam, bandIn, smoother((t - tEvery + 0.2) / 1.8));                                    // "every colour": onto the band
   cam = mixCam(cam, toBand, smoother((t - tFind + 0.3) / (tCall + 1.4 - tFind)));                // to the red end
   cam = mixCam(cam, pan, smoother((t - sw[0] + 0.8) / 0.8));                                      // travel along the band
@@ -70,7 +73,7 @@ export const MagentaRoom: React.FC<ShotProps> = (p) => {
   cam = mixCam(cam, bendCam, smoother((t - tBends + 0.6) / 1.8));
   cam = mixCam(cam, longCam, smoother((t - tLong + 0.4) / 2.4));                                  // out to the wall
   cam = mixCam(cam, skyCam, smoother((t - tSky + 0.5) / 1.8));                                     // the real rainbow
-  cam = mixCam(cam, darkCam, smoother((t - tFlower + 0.6) / (T - tFlower)));                      // into the dark past violet
+  cam = mixCam(cam, darkCam, smoother((t - tFlower + 0.7) / 1.9));                      // into the dark past violet
   const drift = new THREE.Vector3(0.05 * Math.sin(t * 0.37), 0.03 * Math.sin(t * 0.29 + 1), 0);
   cam = {pos: cam.pos.clone().add(drift), look: cam.look, fov: cam.fov};
   cam = shakeCam(cam, shake(t, tInvents, 0.03));
@@ -138,8 +141,8 @@ export const MagentaRoom: React.FC<ShotProps> = (p) => {
               grow={smooth((t - tBends + 0.4) / 1.6)} width={0.016} />
           </React.Fragment>;
         })}
-        <Print file="mg_rainbow.jpg" at={SKY_PRINT} h={1.25} aspect={1.5} o={skyO} rotZ={0.025} drop={smooth((t - tSky + 0.1) / 0.7)} />
-        <Print file="mg_flower.jpg" at={FLOWER_PRINT} h={1.1} aspect={1.328} o={flowerO} rotZ={-0.03} drop={smooth((t - tFlower + 0.3) / 0.7)} light={0.8} />
+        <Print tex={ph_?.["mg_rainbow.jpg"]} at={SKY_PRINT} h={1.25} aspect={1.5} o={skyO} rotZ={0.025} drop={smooth((t - tSky + 0.1) / 0.7)} />
+        <Print tex={ph_?.["mg_flower.jpg"]} at={FLOWER_PRINT} h={1.1} aspect={1.328} o={flowerO} rotZ={-0.03} drop={smooth((t - tFlower + 0.3) / 0.7)} light={0.8} />
         <WallPool at={SKY_PRINT} w={4.2} h={2.6} color="#ffe6c8" o={0.12 * skyO} />
         <WallPool at={FLOWER_PRINT} w={3.2} h={2.4} color="#ffd0f0" o={0.12 * flowerO} />
         <WallPool at={ph} w={1.3} h={0.9} color="#FF3FD2" o={0.55 * phantom} />
@@ -147,7 +150,7 @@ export const MagentaRoom: React.FC<ShotProps> = (p) => {
       </ThreeCanvas>
       <Flash t={t} t0={tInvents} x={php.x} y={php.y} color="#FF3FD2" W={W} H={H} />
       <Chip o={chipO} big={chipBig} W={W} P={P} here={showHere ? hereRGB : undefined} verdict={verdict} />
-      <Fact text="≈ 100 red waves fit across one hair" x={960} y={905} o={hairO} W={W} P={P} />
+      <Fact text="≈ 100 red waves fit across one hair" x={960} y={150} o={hairO} size={30} W={W} P={P} />
       <Tag at={SKY_PRINT.clone().add(new THREE.Vector3(1.05, -0.5, 0))} cam={cam} W={W} H={H} text="raindrops: the same sort" o={rainTag} side="r" P={P} color="#ffe2b0" />
       <Tag at={bandPt(0.03, -0.35)} cam={cam} W={W} H={H} text="long waves" o={tagLong} side="d" P={P} color={wlHex(660)} />
       <Tag at={bandPt(0.97, -0.35)} cam={cam} W={W} H={H} text="short waves" o={tagShort} side="d" P={P} color={wlHex(440)} />

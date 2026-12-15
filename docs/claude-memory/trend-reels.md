@@ -8,13 +8,13 @@ metadata:
   modified: 2026-12-13T12:31:23.755Z
 ---
 
-2026-12-12: first trend reel built, now at `Math_visual_generator/videos/screen_yellow/slice_einstein/` (user moved it: reels live in videos/<video>/<reel>/, see videos/REELS.md) (29 s, 1080×1920). It is a
+2026-12-12: first trend reel built, now at `Math_visual_generator/videos/screen_yellow/slice_einstein/` (user moved it: reels live in videos/<video>/<reel>/, see videos/cards/REEL_CARD.md) (29 s, 1080×1920). It is a
 "guess who" knife-slicing reel that reuses screen_yellow's glass slab. Rules the user set:
 - Use only the trend's timing, never its audio, look or assets.
 - Deliver two exports: (a) our quiet cut sounds only, so the trend sound attached in-app from 0:00 lines up;
   (b) a self-contained synthesized beat.
 - Show a storyboard first, then a 480p draft before HD.
-- Skip NEXT_VIDEO's script/identity/SERIES steps, but keep its quality bar.
+- Skip BUILD_CARD's script/identity/SERIES steps, but keep its quality bar.
 
 Lessons:
 - The user's onset estimate ("~71 cuts") was wrong. The sound had **254** knife hits (runs 1,1,2,2,…,64,64,
@@ -28,7 +28,7 @@ Lessons:
 
 **Reel kit (2026-12-12):** the slice_einstein scripts now live in `core/reel/` (beats, onsets, synth, render, mux,
 checks). Each reel folder holds a `reel.json` (name, engine remotion|manim, comp or scene, dur). slice_einstein runs on
-the kit, and its audio, cuts and onsets came out byte-identical. `videos/REELS.md` is the approved plan: one reel per
+the kit, and its audio, cuts and onsets came out byte-identical. `videos/REELS_PLANS.md` is the approved plan: one reel per
 video, ranked, with seamless loops by default and frame 0 used as the feed thumbnail. Manim confirmed tv/bt601 on the
 first Manim reel (monty_hall/reel, 2026-12-13). Engine `python` added 2026-12-12
 (chaos_pendulum/reel: the reel renders itself with a numpy light buffer and encodes TV-range BT.709; colour card round-trips 2/255).
@@ -43,7 +43,7 @@ topics outgrow pictures ("How we see" / "Inside your screen" were suggested).
   another), then lays out text in PIL inside Instagram's 3:4 grid crop. A knife along the depth axis crosses the
   title, so the horizontal-cut pose (knife across the slab's bottom) works best.
 
-**Every new video gets a reel (decided 2026-12-12).** NEXT_VIDEO.md §5 now ends with: plan the reel entry in videos/REELS.md (rules at its top, incl. the first-3-s hook), show it, then print the filled Step 2 prompt (PROMPTS.md "Reels") for a fresh chat. **Why:** the user wants reels made alongside each video to funnel viewers to it; building in the video's own chat would cost too much context. **How to apply:** never skip the reel entry when wrapping up a video; reels needn't be games if a stronger idea exists.
+**Every new video gets a reel (decided 2026-12-12).** cards/BUILD_CARD.md §5 now ends with: plan the reel entry in videos/REELS_PLANS.md (rules at its top, incl. the first-3-s hook), show it, then print the filled Step 2 prompt (PROMPTS.md "Reels") for a fresh chat. **Why:** the user wants reels made alongside each video to funnel viewers to it; building in the video's own chat would cost too much context. **How to apply:** never skip the reel entry when wrapping up a video; reels needn't be games if a stronger idea exists.
 
 **planets_gap reel (done 2026-12-13, `videos/planets_gap/reel/`, python engine, 20 s):** the user approved the peek sheet and the 480p draft as built, with no changes.
 Choices that worked: the plan's ~30 s was cut to 20 s (fit at 60%, then the caveat loop); a true-scale rack of the waiting planets at the left; frame 0 dims everything except the subject.
@@ -79,7 +79,7 @@ Lessons: put a safe-zone check in verify.py (it caught a label in the top 220 px
 - Gill Sans' "1" reads as "I": use Calibri Bold for digits. A frame-0 "glowing door" must not mark the car (it would
   answer the puzzle): the rattles gave every door the same light.
 
-**Reel goals, in order (user, 2026-12-13): easy to understand → stunning visuals → premium quality.** REELS.md now has a Clarity rule (subject named by 1.5 s, rules by 3 s, labels/readouts, ≤6-word payoff caption, stranger test at peek) and a Premium look rule (hero subject, real light/materials, eased motion + blur, one font, 3-colour palette + grade, designed sound, draft-still gate). **Why:** the user wants strangers to get it instantly and the reels to look premium, not template-made. **How to apply:** when planning or reviewing any reel, check clarity first, then look, then polish; an earlier goal wins any conflict.
+**Reel goals, in order (user, 2026-12-13): easy to understand → stunning visuals → premium quality.** cards/REEL_CARD.md now has a Clarity rule (subject named by 1.5 s, rules by 3 s, labels/readouts, ≤6-word payoff caption, stranger test at peek) and a Premium look rule (hero subject, real light/materials, eased motion + blur, one font, 3-colour palette + grade, designed sound, draft-still gate). **Why:** the user wants strangers to get it instantly and the reels to look premium, not template-made. **How to apply:** when planning or reviewing any reel, check clarity first, then look, then polish; an earlier goal wins any conflict.
 
 **time_dilation reel (built 2026-12-13, `videos/time_dilation/reel/`, python engine, 22 s):** the user approved the peek sheet and the draft as built ("go ahead").
 - I changed the plan's physics for clarity: at the planned γ≈16 the muon's own clock reads 3.2 µs at the ground, more than its "2.2 µs" life. A typical 99.95% c muon (γ≈32) reads 1.58 µs. Flag any such change at the peek stop.
@@ -89,7 +89,7 @@ Lessons: put a safe-zone check in verify.py (it caught a label in the top 220 px
 
 **/reel command (2026-12-13):** `.claude/skills/reel/SKILL.md` holds the reel queue and the full brief; `/reel next|status|<video>` in a fresh chat replaces copy-pasting prompts. Status comes from each `videos/<v>/reel/` folder (UPLOAD.md + *_reel.mp4 = done). **Why:** the user wants less manual effort. **How to apply:** point the user to `/reel` rather than writing out long prompts; new videos get appended to its queue at wrap-up.
 
-**Reels must not look alike (2026-12-13):** each reel inherits its long video's identity (videos/identities.json: palette, texture, fonts, grade) and varies 4 reel-only axes (setting, camera, sound palette, text animation), logged in REELS.md's Look register; the peek sheet includes a "feed row" of all finished reels' frame 0s. **Why:** the user asked that reels differ the way the videos do. **How to apply:** never default reels to "on black"; check the register before choosing a look.
+**Reels must not look alike (2026-12-13):** each reel inherits its long video's identity (videos/identities.json: palette, texture, fonts, grade) and varies 4 reel-only axes (setting, camera, sound palette, text animation), logged in REELS_PLANS.md's Look register; the peek sheet includes a "feed row" of all finished reels' frame 0s. **Why:** the user asked that reels differ the way the videos do. **How to apply:** never default reels to "on black"; check the register before choosing a look.
 
 **birthday reel (done 2026-12-13, `videos/birthday/reel/`, python engine, 20 s):** the user approved the peek sheet and the draft as built ("go ahead").
 - Honesty catch: a lottery drum draws *without* replacement, so it can't repeat. Fix: blank balls whose date slot-rolls and locks as each pops out.
@@ -104,7 +104,7 @@ Lessons: put a safe-zone check in verify.py (it caught a label in the top 220 px
 - An in-place loupe = a second ThreeCanvas from the same camera position, fov/zoom, markers scaled by k.
 - check_onsets fails if a riser ends exactly on a hit (it masks the onset): end risers ~60 ms early. Trendsync −24 LUFS under −6 dBTP needs a firmer soft-clip (write drive=3) for sparse, peaky hits.
 
-**infinite_hotel reel (built 2026-12-13, `videos/infinite_hotel/reel/`, Remotion 3D, 20 s):** the user approved the peek sheet and the draft as built ("go ahead"). It is the first light (paper palette) reel; the Look register in REELS.md is now backfilled for all finished reels.
+**infinite_hotel reel (built 2026-12-13, `videos/infinite_hotel/reel/`, Remotion 3D, 20 s):** the user approved the peek sheet and the draft as built ("go ahead"). It is the first light (paper palette) reel; the Look register in REELS_PLANS.md is now backfilled for all finished reels.
 - An endlessly repeating scene (a 330 m corridor) is cheap with analytic, periodic-in-z lighting in one shared GLSL `lightAt()` (nearest 3 lamps, doorway spill traced through the opening, corner AO, haze) plus merged static geometry and InstancedMesh figures.
 - Never put a screen-blend glow div over the 3D: figures crossing it get fuzzy halos. Keep glow in the scene (fog/haze).
 - check_onsets(roll=r) must not land any cut on sample 0: with a cut at DUR-0.5, roll 0.5 fails; use roll 0.25.
@@ -123,7 +123,7 @@ Lessons: put a safe-zone check in verify.py (it caught a label in the top 220 px
 - Remotion with ~110k instanced tiles: ~30 s/frame and tab timeouts until per-frame culling to the camera's ground footprint (compact InstancedMesh.count) made it ~15x faster. Cull big instanced scenes from the start.
 - Flip transitions that stand tiles upright look huge at low camera angles (not foreshortened like the floor): use sink-and-rise. Line shadows of a hovering tracing read as an extra grid: leave them out.
 
-**Reel v2: satisfaction first (2026-12-14).** User: reels feel "incomplete, I expected more". Data: planets_gap reel 17k+ Shorts views; screen_yellow video 1,300+. Review of 12 reels found: 8/12 end by asking a NEW question instead of rewarding; payoffs are captions not events (square_drill never shows the square being cut); static compositions with ticking numbers; audio peaks at 60% then fades to −25 dB (ending peters out); too many tiny labels; 7/12 share a 20 s/drop-at-12 s template. Fix written at the top of REELS.md ("Reel v2" + satisfaction checklist, overrides old rules) and in the /reel skill (satisfaction test at both stops, `fix <video>` mode, read only own REELS.md entry for cost). Videos: SCRIPT_GUIDE criterion 13 Satisfaction (visible proof as the payoff at 55–75%, endings land, no closing cliffhanger). **How to apply:** judge every reel/video by "how does a stranger feel in the last 2 s" before anything else.
+**Reel v2: satisfaction first (2026-12-14).** User: reels feel "incomplete, I expected more". Data: planets_gap reel 17k+ Shorts views; screen_yellow video 1,300+. Review of 12 reels found: 8/12 end by asking a NEW question instead of rewarding; payoffs are captions not events (square_drill never shows the square being cut); static compositions with ticking numbers; audio peaks at 60% then fades to −25 dB (ending peters out); too many tiny labels; 7/12 share a 20 s/drop-at-12 s template. Fix written at the top of cards/REEL_CARD.md ("Reel v2" + satisfaction checklist, overrides old rules) and in the /reel skill (satisfaction test at both stops, `fix <video>` mode, read only own REELS_PLANS.md entry for cost). Videos: SCRIPT_CARD criterion 13 Satisfaction (visible proof as the payoff at 55–75%, endings land, no closing cliffhanger). **How to apply:** judge every reel/video by "how does a stranger feel in the last 2 s" before anything else.
 - **`/reel fix gravity_tunnel` (v2, 2026-12-14), the first fix-mode rebuild:** a "tie" payoff becomes an event with **photo-finish strips**: one head-on 3D view per lane, each zoomed to a fixed fraction of its own lane, so balls sharing one phase move in lockstep toward one shared finish line (the tie is visible with no text). Strip cameras: set `up` = the lane's normal, then mirror by CSS `scaleY(-1)` where needed so the sky is up. Fix-mode gotchas: a camera push-in puts bright rims into the right 140 px (the safe check catches it); a HUD item flying across sliding panels collides, so dip it out and back in. Keep heavy low hits off the cut layer (audio_a), or a kick's late click beats the onset check.
 
-**Famous-claim formula (2026-12-14):** planets_gap reel (17k+ views) works because it tests a claim people already know, yes/no on frame 0 with the whole puzzle visible, the tall frame as the ruler, one piece per beat, a fail at ~30% then the payoff at ~60%, real NASA objects at true scale, the caveat only after the answer, and checkable numbers that start comment arguments. Written up in REELS.md; reels #26–30 (saturn_float, jump_space, water_ball, all_gold, orange_stack) use it. Swapped "Everest into the Mariana Trench" out: at sea level Everest is far too wide for the trench, so it only works as a height comparison.
+**Famous-claim formula (2026-12-14):** planets_gap reel (17k+ views) works because it tests a claim people already know, yes/no on frame 0 with the whole puzzle visible, the tall frame as the ruler, one piece per beat, a fail at ~30% then the payoff at ~60%, real NASA objects at true scale, the caveat only after the answer, and checkable numbers that start comment arguments. Written up in REELS_PLANS.md; reels #26–30 (saturn_float, jump_space, water_ball, all_gold, orange_stack) use it. Swapped "Everest into the Mariana Trench" out: at sea level Everest is far too wide for the trench, so it only works as a height comparison.

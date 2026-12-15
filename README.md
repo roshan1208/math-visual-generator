@@ -1,5 +1,7 @@
 # shorts-factory
 
+> **Lost the old laptop?** Read [CONTINUE.md](CONTINUE.md): set up, restore Claude's memory, find in-progress work.
+
 Turns a one-line idea into a finished 9:16 short (YouTube Shorts / Instagram
 Reels): AI-written script → human-like voiceover → word-synced captions →
 animated visuals + real photos → music & SFX → `final.mp4` + ready-to-paste

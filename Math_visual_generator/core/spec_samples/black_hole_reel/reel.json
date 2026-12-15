@@ -1,0 +1,17 @@
+{
+ "name": "black_hole_reel_spec",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 28.0,
+ "spec": "shots.json",
+ "props": {
+  "spp": 4,
+  "look": {
+   "expo": 0.3
+  }
+ },
+ "remotion_flags": {
+  "gl": "angle",
+  "concurrency": "1"
+ }
+}

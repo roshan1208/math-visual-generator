@@ -452,5 +452,41 @@
   "ending": 2,
   "story": "myth_buster",
   "narration": "awe"
+ },
+ "magenta": {
+  "palette": "indigo",
+  "texture": "lines",
+  "fonts": "Garamond / Gill Sans MT",
+  "captions": "gothic_wide",
+  "transition": "wipe",
+  "structure": "steady",
+  "grade": "{\"bloom\": 0.55, \"threshold\": 0.38, \"vignette\": 0.42, \"grain\": 4, \"eq\": \"curves=all='0/0.035 0.5/0.52 1/1'\"}",
+  "voice": "kokoro:am_michael",
+  "music": "Matt Harris - Strange Stuff.mp3",
+  "trailer": null,
+  "camera": "travelling",
+  "hits": "flash",
+  "opening": 3,
+  "ending": 2,
+  "story": "thought_experiment",
+  "narration": "coach"
+ },
+ "sunlight_age": {
+  "palette": "felt",
+  "texture": "stars",
+  "fonts": "Candara / Candara",
+  "captions": "calibri_box",
+  "transition": "dip",
+  "structure": "steady",
+  "grade": 4,
+  "voice": "kokoro:am_michael",
+  "music": "Aaron Kenny - Gaiety in the Golden Age.mp3",
+  "trailer": "under",
+  "camera": "locked",
+  "hits": "flash",
+  "opening": 5,
+  "ending": 0,
+  "story": "scale_ladder",
+  "narration": "storyteller"
  }
 }

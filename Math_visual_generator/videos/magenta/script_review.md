@@ -52,7 +52,7 @@ the ring closing right after it.
 | 5 | No leaps | 4 | Wavelength, cones and the three readings are each defined before use; the "middle cone sits between" line needs the 2D curves on screen to land. |
 | 6 | Tension | 4 | The bet is lost, then escalation: magenta is invented → so is red ("the one that got caught") → brown needs neighbours → birds invent colours we can't picture. |
 | 7 | Payoff | 5 | "So the brain gives it a colour of its own. Magenta." answers the hook exactly; the ring closing on "gap" proves it on screen. |
-| 8 | Ending | 5 | Echoes the opening words (one beam, one block of glass), changed: "never in the beam... behind your eyes the whole time". The loop returns to the first frame; the episode-3 pointer follows after the ending. |
+| 8 | Ending | 5 | Echoes the opening words (one beam, one block of glass), then closes the bet: "Except one. That one never came from the beam. It came from you." The ring closes, the running card stamps FOUND · MADE BY YOU, the camera pulls back and holds; the episode-3 pointer follows. |
 | 9 | Language | 5 | Short lines, one number (2020), no banned words; ai_phrases PASS with 0 warnings; ~2.5 w/s while speaking. |
 | 10 | Shape & style | 4 | Coach: "your job", "call it out", "take a guess", "test it yourself", "watch the patch". Thought experiment: you stand in the room and hold the light. |
 | 11 | Gripping | 4 | Open loop at 0:30 ("watch this band bend into a ring", paid at ~2:30); re-hooks: the guess (~0:55), the missing pair (~1:40), the payoff, the CD test, "what about red?", the live brown demo, the hummingbirds. Act 2 raises the stakes from one colour to all of them. |

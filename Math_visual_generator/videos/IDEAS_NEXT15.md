@@ -139,7 +139,7 @@ Notes:
   story and look.
 
 ## 3D shots (decided 2026-12-09; the prompts are in PROMPTS.md)
-`core/shot3d.py` splices GPU 3D shots (three.js, `three/`) into the Manim render (see NEXT_VIDEO "3D shots").
+`core/shot3d.py` splices GPU 3D shots (three.js, `three/`) into the Manim render (see BUILD_CARD "3D shots").
 The rule: 3D where depth *is* the explanation or the wow; 2D where a flat view explains it more clearly.
 **Upgrade (2026-12-13, the user: "use 3D where possible to make videos more visually appealing"):** every new video gets at least
 hero 3D shots (the hook, key reveals, the finale), even when its explanation stays 2D. A 3D shot may never make a step
@@ -165,7 +165,7 @@ flat readability).
 | einstein_tile | hero shots | The hook and finale: a vast floor of glazed ceramic hat tiles, low camera gliding to the horizon, never repeating; the mirror tiles in a second glaze. The tiling logic stays 2D, top-down |
 | turing_spots | core | The real simulation mapped onto 3D shapes: a stylised fish and a tapering tail (cone) growing their pattern live; on the cone, spots on the wide end turn to stripes on the narrow end (Murray's rule: depth *is* the explanation). Parameter sweeps stay 2D. Stylised, never a realistic animal |
 
-## Act 2: the depth section per video (for 5–8 min, see SCRIPT_GUIDE "Long and gripping")
+## Act 2: the depth section per video (for 5–8 min, see SCRIPT_CARD "Long and gripping")
 Starting points. The script writer may find a better one; it must raise the stakes, not recap. ✓ = checked by
 computation.
 
@@ -258,8 +258,8 @@ CIE colour matching); afterimages (cone adaptation and opponent-process theory: 
 
 ## Famous-claim checks (the planets_gap formula, added 2026-12-14, after its reel passed 17k views)
 Each video tests a claim people have already heard, with real objects at true scale, and grows out of a reel built on
-the planets_gap formula (REELS.md "The famous-claim formula"; the reel plans are REELS.md #26–29, and orange_stack's
-reel is #30). Build the video first, then `/reel <folder>`. **Visual bar: `VISUAL_STANDARD.md`** (look-dev stills
+the planets_gap formula (REELS_PLANS.md "The famous-claim formula"; the reel plans are REELS_PLANS.md #26–29, and orange_stack's
+reel is #30). Build the video first, then `/reel <folder>`. **Visual bar: `cards/VISUAL_CARD.md`** (look-dev stills
 approved before animating, real data, HDRI light, physics-computed motion, true motion blur, supersampled hero shots).
 3D across most of the runtime; Manim only for the explanations that read better flat.
 

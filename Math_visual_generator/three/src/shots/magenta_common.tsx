@@ -138,7 +138,7 @@ export const Spot: React.FC<{pos: THREE.Vector3; scale: number; color: string; o
 /** Back wall, floor and side walls; `lights` 0 = dark room, 1 = lights fully on (the brown demo).
  * v2: lifted black level, plaster walls (procedural grain + bump), a right wall with a curtained window where the beam
  * enters, a polished floor, the rainbow's light spilling onto the floor and plinth, and a caustic beside the prism. */
-export const WIN_X = 9.5;
+export const WIN_X = 6.5;
 const beamAtX = (x: number) => { const s = (SRC.x - x) / (SRC.x - ENTRY.x); return SRC.clone().lerp(ENTRY, s); };
 export const WIN = beamAtX(WIN_X);                          // where the beam comes through the curtain gap
 
@@ -150,7 +150,7 @@ export const plasterTex = () => {
   const g = c.getContext('2d')!; const img = g.createImageData(W, H);
   let seed = 7; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
   const grid = (n: number) => Array.from({length: (n + 1) * (n + 1)}, rnd);
-  const octs = [[4, 0.45], [12, 0.3], [40, 0.17], [128, 0.08]].map(([n, a]) => ({n, a, v: grid(n)}));
+  const octs = [[3, 0.12], [9, 0.22], [30, 0.36], [96, 0.3]].map(([n, a]) => ({n, a, v: grid(n)}));
   const val = (o: {n: number; v: number[]}, x: number, y: number) => {
     const fx = x * o.n, fy = y * o.n, i = Math.floor(fx) % o.n, j = Math.floor(fy) % o.n, u = fx - Math.floor(fx), w = fy - Math.floor(fy);
     const at = (a: number, b: number) => o.v[(b % o.n) * (o.n + 1) + (a % o.n)];
@@ -159,7 +159,7 @@ export const plasterTex = () => {
   };
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
     let v = 0; for (const o of octs) v += o.a * val(o, x / W, y / H);
-    const k = Math.round(255 * Math.min(1, Math.max(0, 0.62 + (v - 0.5) * 0.9)));
+    const k = Math.round(255 * Math.min(1, Math.max(0, 0.86 + (v - 0.5) * 0.42)));
     const i = (y * W + x) * 4; img.data[i] = img.data[i + 1] = img.data[i + 2] = k; img.data[i + 3] = 255;
   }
   g.putImageData(img, 0, 0);
@@ -269,7 +269,7 @@ export const Spill: React.FC<{o: number; caustic?: number}> = ({o, caustic = 1})
 );
 
 export const Room: React.FC<{P: Pal; lights?: number; window?: number}> = ({P, lights = 0, window = 1}) => {
-  const wall = new THREE.Color('#2e2756').lerp(new THREE.Color('#f1ede6'), lights);
+  const wall = new THREE.Color('#4a3f8e').lerp(new THREE.Color('#f1ede6'), lights);
   const floor = new THREE.Color('#1d1838').lerp(new THREE.Color('#a39a8c'), lights);
   return (
     <>
@@ -289,8 +289,8 @@ export const Room: React.FC<{P: Pal; lights?: number; window?: number}> = ({P, l
         <meshStandardMaterial color={floor} roughness={0.32} metalness={0.3} bumpMap={plasterTex()} bumpScale={0.15} />
       </mesh>
       {window > 0.01 && <Window o={window * (1 - lights)} />}
-      <WallPool at={new THREE.Vector3(-1.5, 0.9, 0)} w={17} h={8} color="#4a3f98" o={0.42 * (1 - lights)} />
-      <WallPool at={new THREE.Vector3(6.5, 1.2, 0)} w={8} h={7} color="#7a68c0" o={0.26 * (1 - lights)} />
+      <WallPool at={new THREE.Vector3(-1.5, 0.9, 0)} w={17} h={8} color="#5a4cb0" o={0.5 * (1 - lights)} />
+      <WallPool at={new THREE.Vector3(6.5, 1.2, 0)} w={8} h={7} color="#8a76d0" o={0.32 * (1 - lights)} />
       <WallPool at={new THREE.Vector3(-6.5, 2.6, 0)} w={9} h={6} color="#5a3f8a" o={0.22 * (1 - lights)} />
       {/* the plinth */}
       <mesh position={[P0.x, (TABLE_TOP + FLOOR_Y) / 2, P0.z]}>
@@ -307,26 +307,24 @@ export const Room: React.FC<{P: Pal; lights?: number; window?: number}> = ({P, l
 };
 
 // ------------------------------------------------------------------ real photos (prints in the room)
-const _tex: Record<string, THREE.Texture> = {};
-/** Load three/public/<file> once (delayRender until it is ready). */
-export const usePhoto = (file: string) => {
-  const [tex, setTex] = React.useState<THREE.Texture | null>(_tex[file] ?? null);
-  const [handle] = React.useState(() => (_tex[file] ? null : delayRender(`photo ${file}`)));
+/** Load three/public/<files> (call in the shot's outer component, outside the canvas; delayRender until ready). */
+export const usePhotos = (files: string[]) => {
+  const key = files.join('|');
+  const [tex, setTex] = React.useState<Record<string, THREE.Texture> | null>(null);
+  const [handle] = React.useState(() => delayRender(`photos ${key}`));
   React.useEffect(() => {
-    if (_tex[file]) return;
-    new THREE.TextureLoader().load(staticFile(file), (t) => {
-      t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; _tex[file] = t; setTex(t);
-    }, undefined, (e) => cancelRender(e));
-  }, [file]);
-  React.useEffect(() => { if (tex && handle !== null) continueRender(handle); }, [tex, handle]);
+    Promise.all(files.map((f) => new Promise<[string, THREE.Texture]>((ok, bad) => new THREE.TextureLoader().load(staticFile(f), (t) => {
+      t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; ok([f, t]); }, undefined, bad))))
+      .then((r) => setTex(Object.fromEntries(r))).catch((e) => cancelRender(e));
+  }, [key]);
+  React.useEffect(() => { if (tex) continueRender(handle); }, [tex, handle]);
   return tex;
 };
 
 /** A photo print pinned to the wall (or anywhere): white border, soft shadow, lit by a small picture light.
  * o fades it; drop 0..1 is a little arrival drop + settle; aspect = image w/h. */
-export const Print: React.FC<{file: string; at: THREE.Vector3; h: number; aspect: number; o: number; rotZ?: number; rotY?: number;
-  light?: number; drop?: number; order?: number}> = ({file, at, h, aspect, o, rotZ = 0, rotY = 0, light = 1, drop = 1, order = 15}) => {
-  const tex = usePhoto(file);
+export const Print: React.FC<{tex: THREE.Texture | undefined; at: THREE.Vector3; h: number; aspect: number; o: number; rotZ?: number; rotY?: number;
+  light?: number; drop?: number; order?: number}> = ({tex, at, h, aspect, o, rotZ = 0, rotY = 0, light = 1, drop = 1, order = 15}) => {
   if (o <= 0.003 || !tex) return null;
   const w = h * aspect, b = h * 0.045;
   const y = at.y + 0.25 * (1 - smoother(drop));

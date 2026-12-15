@@ -1,0 +1,16 @@
+{
+ "name": "black_hole_reel",
+ "engine": "remotion",
+ "comp": "black-hole-reel",
+ "dur": 28.0,
+ "props": {
+  "spp": 4,
+  "look": {
+   "expo": 0.3
+  }
+ },
+ "remotion_flags": {
+  "gl": "angle",
+  "concurrency": "1"
+ }
+}

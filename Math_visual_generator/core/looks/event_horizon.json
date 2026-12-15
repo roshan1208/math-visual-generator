@@ -1,0 +1,102 @@
+{
+ "name": "event_horizon",
+ "about": "Deep space, warm white type over a GPU-traced hero; drone + glass + heartbeat sub. Built from the black_hole reel.",
+ "identity": {
+  "palette": "midnight",
+  "fonts": "Inter / JetBrains Mono",
+  "captions": "segoe",
+  "voice": "kokoro:am_michael",
+  "grade": 3
+ },
+ "palette": {
+  "bg": "#000000",
+  "main": "#fbf4e6",
+  "accent": "#ffd9a0",
+  "dim": "#eadfca"
+ },
+ "light": {
+  "kind": "emissive",
+  "key": null,
+  "rim": null,
+  "note": "the hero is self-lit (accretion disk); stars + Milky Way backdrop"
+ },
+ "grade": {
+  "expo": 0.3,
+  "bloom": 0.4,
+  "grain": 2,
+  "vignette": 0.3
+ },
+ "text": {
+  "headline": {
+   "font": "sans",
+   "weight": 800,
+   "size": 74,
+   "lineHeight": 1.08,
+   "letterSpacing": 1,
+   "color": "#fbf4e6",
+   "shadow": {
+    "dy": 3,
+    "blur": 18,
+    "a": 0.85,
+    "glow": 40,
+    "ga": 0.6
+   },
+   "rise": 14
+  },
+  "subline": {
+   "font": "sans",
+   "weight": 500,
+   "italic": true,
+   "size": 46,
+   "lineHeight": 1.15,
+   "color": "#eadfca",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.7
+   }
+  },
+  "cta": {
+   "font": "sans",
+   "weight": 800,
+   "size": 58,
+   "letterSpacing": 2,
+   "color": "#ffd9a0",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.7
+   }
+  }
+ },
+ "arrow": {
+  "color": "#f3e6cc",
+  "width": 4,
+  "head": 22
+ },
+ "note": {
+  "color": "#b9ad97",
+  "font": "mono"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "D minor -> D major on the drop",
+  "palette": [
+   "drone",
+   "heartbeat kick",
+   "glass clicks",
+   "tape_stop",
+   "riser",
+   "drop_hit",
+   "bells"
+  ],
+  "music_style": "no drums until the drop; pads + drone; one beat of silence before the turn"
+ },
+ "used_by": [
+  "black_hole/reel"
+ ]
+}

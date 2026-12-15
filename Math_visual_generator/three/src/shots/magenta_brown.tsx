@@ -8,7 +8,7 @@ import {ThreeCanvas} from '@remotion/three';
 import * as THREE from 'three';
 import {Cam, ShotProps, cue, useT} from '../lib';
 import {mixCam} from './magenta_common';
-import {Chip, Env, Flash, LABEL, P0, Print, Prism, Room, RoomDust, Tag, SceneBgColor, Shaft, TABLE_TOP, WALL_Z, Wipe, camAt, pal, projectN, RigN, shake, shakeCam, smooth, smoother} from './magenta_common';
+import {Chip, Env, Flash, LABEL, P0, Print, usePhotos, Prism, Room, RoomDust, Tag, SceneBgColor, Shaft, TABLE_TOP, WALL_Z, Wipe, camAt, pal, projectN, RigN, shake, shakeCam, smooth, smoother} from './magenta_common';
 
 const PATCH_RGB = [158, 84, 24];
 const PATCH = new THREE.Vector3(-2.2, 0.75, WALL_Z + 0.01);
@@ -20,12 +20,13 @@ const BROWNS = [
 
 export const MagentaBrown: React.FC<ShotProps> = (p) => {
   const t = useT(p);
+  const ph_ = usePhotos(BROWNS.map((b) => b.file));
   const P = pal(p.palette);
   const W = p.width, H = p.height, u = W / 1920, T = p.dur;
   const c = (w: string, k = 1, s?: string) => cue(p, w, k, s);
   const tBrown = c('Brown', 1, 'brown'), tThere = c('There\'s', 1, 'brown'), tHere = c('Here\'s', 1, 'brown'), tWatch = c('Watch', 1, 'brown');
   const tRoom = c('room', 1, 'brown'), tSame = c('Same', 1, 'brown'), tNow = c('Now', 1, 'brown'), tNext = c('next', 1, 'brown');
-  const tTakes = c('takes', 1, 'brown'), tOr2 = c('orange', 2, 'brown'), tNeigh = c('neighbours', 1, 'brown');
+  const tTakes = c('takes', 1, 'brown'), tOr2 = c('orange', 2, 'brown');
   const wipe0 = T - 0.45;
 
   // lights: on -> off (no brown light) -> on (around it) -> dip and back (next to something brighter)
@@ -61,7 +62,7 @@ export const MagentaBrown: React.FC<ShotProps> = (p) => {
         <mesh position={PROJ}><boxGeometry args={[0.36, 0.22, 0.3]} /><meshStandardMaterial color="#26223f" metalness={0.6} roughness={0.35} /></mesh>
         <Shaft a={PROJ.clone().add(new THREE.Vector3(-0.18, 0.02, -0.05))} b={PATCH} r={0.18} color="#ffb070" s={0.06 * (1 - lights)} power={2} />
         <RoomDust t={t} c={cam.look.clone().lerp(cam.pos, 0.4)} size={8} o={1 - 0.6 * lights} />
-        {BROWNS.map((b, i) => <Print key={b.file} file={b.file} at={b.at} h={0.95} aspect={b.aspect} o={smooth((t - tOr2 - 0.25 * i) / 0.5)}
+        {BROWNS.map((b, i) => <Print key={b.file} tex={ph_?.[b.file]} at={b.at} h={0.95} aspect={b.aspect} o={smooth((t - tOr2 - 0.25 * i) / 0.5)}
           drop={smooth((t - tOr2 - 0.25 * i) / 0.6)} rotZ={[0.03, -0.02, 0.025][i]} light={lights} />)}
         <mesh position={PATCH} renderOrder={20}>
           <planeGeometry args={[1.25, 1.25]} />
@@ -69,10 +70,10 @@ export const MagentaBrown: React.FC<ShotProps> = (p) => {
         </mesh>
       </ThreeCanvas>
       <Flash t={t} t0={tBrown} x={pp.x} y={pp.y} color="#ffcf9a" W={W} H={H} power={0.6} />
-      {wordO > 0.01 && <div style={{position: 'absolute', left: pp.x, top: pp.y - 300 * u, transform: 'translate(-50%,-50%)', opacity: Math.min(1, wordO),
+      {wordO > 0.01 && <div style={{position: 'absolute', left: pp.x, top: pp.y - 190 * u, transform: 'translate(-50%,-50%)', opacity: Math.min(1, wordO),
         fontFamily: "Garamond, Georgia, serif", fontStyle: 'italic', fontSize: 84 * u, color: lights > 0.5 ? '#2a2218' : '#f6e9dc',
         textShadow: lights > 0.5 ? 'none' : '0 0 20px rgba(0,0,0,0.9)'}}>{word}</div>}
-      {readO > 0.01 && <div style={{position: 'absolute', left: pp.x + 330 * u, top: pp.y - 70 * u, opacity: readO, padding: `${16 * u}px ${22 * u}px`,
+      {readO > 0.01 && <div style={{position: 'absolute', left: pp.x - 170 * u, top: pp.y + 150 * u, opacity: readO, padding: `${16 * u}px ${22 * u}px`,
         borderRadius: 14 * u, background: 'rgba(12,10,30,0.8)', boxShadow: '0 8px 30px rgba(0,0,0,0.4)', fontFamily: LABEL, color: '#ECEBFF'}}>
         <div style={{display: 'flex', alignItems: 'center', gap: 14 * u}}>
           <div style={{width: 40 * u, height: 40 * u, borderRadius: 8 * u, background: hex}} />

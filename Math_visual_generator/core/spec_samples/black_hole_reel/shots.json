@@ -1,0 +1,622 @@
+{
+ "name": "black_hole_reel_spec",
+ "kind": "reel",
+ "look": "event_horizon",
+ "about": "SAMPLE: the black_hole reel (videos/black_hole/reel, hand-coded) rebuilt from templates. Only the hero is custom code.",
+ "dur": 28.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#000",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   2.0,
+   "nope"
+  ],
+  [
+   3.0,
+   "bend"
+  ],
+  [
+   5.5,
+   "back"
+  ],
+  [
+   7.0,
+   "under"
+  ],
+  [
+   8.0,
+   "right"
+  ],
+  [
+   11.0,
+   "leftout"
+  ],
+  [
+   12.0,
+   "dop"
+  ],
+  [
+   15.0,
+   "real"
+  ],
+  [
+   18.0,
+   "why"
+  ],
+  [
+   22.0,
+   "quote"
+  ],
+  [
+   25.5,
+   "cta"
+  ]
+ ],
+ "payoff": "real",
+ "ranges": {
+  "bend": [
+   3.0,
+   7.0
+  ],
+  "dop": [
+   12.0,
+   15.0
+  ]
+ },
+ "vars": {
+  "HX": 470,
+  "HY": 900
+ },
+ "hero_props": {
+  "spp": 4,
+  "look": {
+   "expo": 0.3
+  }
+ },
+ "remotion_flags": {
+  "gl": "angle",
+  "concurrency": "1"
+ },
+ "shots": [
+  {
+   "template": "hero:black_hole_disk",
+   "custom": "three/src/shots/black_hole_proof.tsx",
+   "note": "GPU tracer from the long video's proof shot; the adapter in kit/heroes.tsx maps camera + switches",
+   "params": {
+    "at": [
+     "HX",
+     "HY"
+    ],
+    "switches": {
+     "s": "bend",
+     "dop": "dop"
+    },
+    "camera": {
+     "az": {
+      "base": -6,
+      "terms": [
+       {
+        "lin": 0.75,
+        "until": 8
+       },
+       {
+        "step": [
+         11,
+         15
+        ],
+        "amp": 3
+       },
+       {
+        "step": [
+         15,
+         28
+        ],
+        "amp": 19
+       },
+       {
+        "jolt": 2,
+        "decay": 0.12,
+        "freq": 55,
+        "amp": 0.8
+       }
+      ]
+     },
+     "th": {
+      "base": 72,
+      "terms": [
+       {
+        "step": [
+         2.5,
+         7.5
+        ],
+        "amp": 8.5
+       },
+       {
+        "step": [
+         15,
+         28
+        ],
+        "amp": -3
+       },
+       {
+        "jolt": 2,
+        "decay": 0.12,
+        "freq": 55,
+        "amp": 0.5
+       }
+      ]
+     },
+     "r": {
+      "base": 84,
+      "terms": [
+       {
+        "step": [
+         8,
+         11
+        ],
+        "amp": -12
+       },
+       {
+        "step": [
+         15,
+         28
+        ],
+        "amp": -4
+       }
+      ]
+     },
+     "fovY": 42
+    }
+   }
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "IS THIS A BLACK HOLE?",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": -1,
+   "out": "nope",
+   "fade": 0.2
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "every textbook drawing",
+    "x": 40,
+    "y": 1390,
+    "w": 860,
+    "align": "center"
+   },
+   "in": 0.8,
+   "out": "nope"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "NOT EVEN CLOSE.",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "nope",
+   "out": "bend",
+   "fade": 0.12
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "GRAVITY BENDS LIGHT",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "bend",
+   "out": "back - 0.1"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "that's the BACK of the disk",
+    "x": 40,
+    "y": 280,
+    "w": 860,
+    "align": "center"
+   },
+   "in": "back",
+   "out": "right - 0.2"
+  },
+  {
+   "template": "arrow",
+   "params": {
+    "from": [
+     "HX + 60",
+     360
+    ],
+    "to": [
+     "HX + 0.35 * R",
+     "HY - 1.75 * R"
+    ]
+   },
+   "in": "back",
+   "out": "right - 0.2"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "…and its UNDERSIDE",
+    "x": 40,
+    "y": 1390,
+    "w": 860,
+    "align": "center"
+   },
+   "in": "under",
+   "out": "right + 0.8"
+  },
+  {
+   "template": "arrow",
+   "params": {
+    "from": [
+     "HX - 60",
+     1375
+    ],
+    "to": [
+     "HX - 0.55 * R",
+     "HY + 1.55 * R"
+    ]
+   },
+   "in": "under",
+   "out": "right + 0.8"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "INTERSTELLAR GOT THIS RIGHT",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "right",
+   "out": "leftout - 0.2"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "…BUT LEFT THIS OUT",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "leftout",
+   "out": "dop + 0.8"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "THE REAL ONE.",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "real",
+   "out": "why - 0.1",
+   "fade": 0.18
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "40× BRIGHTER",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "why",
+   "out": "quote - 0.1"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "coming\nat you",
+    "x": 40,
+    "y": "HY + 1.25 * R",
+    "w": 300,
+    "align": "left"
+   },
+   "in": "why + 0.3",
+   "out": "quote - 0.1"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "going\naway",
+    "x": 600,
+    "y": "HY + 1.25 * R",
+    "w": 300,
+    "align": "right"
+   },
+   "in": "why + 0.3",
+   "out": "quote - 0.1"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "gas at half the speed of light",
+    "x": 40,
+    "y": 1390,
+    "w": 860,
+    "align": "center"
+   },
+   "in": "why + 0.8",
+   "out": "quote - 0.1"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "Interstellar's team rendered this version too. Their verdict: \"exceedingly lopsided.\"",
+    "x": 40,
+    "y": 1300,
+    "w": 860,
+    "align": "center"
+   },
+   "in": "quote",
+   "out": "cta - 0.1"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "Want the full 10-minute build?",
+    "x": 40,
+    "y": 1330,
+    "w": 860,
+    "align": "center"
+   },
+   "in": "cta",
+   "out": "dur + 1"
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "cta",
+    "text": "Comment BUILD",
+    "x": 40,
+    "y": 1400,
+    "w": 860
+   },
+   "in": "cta + 0.35",
+   "out": "dur + 1"
+  }
+ ],
+ "sound": {
+  "tail": 4.0,
+  "cuts": {
+   "bet": [
+    [
+     "hit0()",
+     0.9
+    ],
+    [
+     "glass(1, 1900, 2.2)",
+     0.5
+    ]
+   ],
+   "nope": [
+    [
+     "tape_stop()",
+     0.7
+    ],
+    [
+     "glass(2, 3100, 2.0)",
+     0.45
+    ]
+   ],
+   "real": [
+    [
+     "drop_hit()",
+     1.0
+    ],
+    [
+     "glass(9, 2600, 2.6)",
+     0.6
+    ]
+   ],
+   "leftout": [
+    [
+     "glass(6, 1700, 2.4)",
+     0.6
+    ]
+   ],
+   "*": [
+    [
+     "glass(int(t * 10), 2200 + 150 * (int(t) % 4), 1.8)",
+     0.45,
+     "0.15 if int(t) % 2 else -0.15"
+    ]
+   ]
+  },
+  "bed": [
+   {
+    "add": "drone(0.0, real, 38, bend=(bend0, bend1, -1.0), total=LONG)"
+   },
+   {
+    "sound": "kick(300 + i, 0.7)",
+    "every": [
+     3.0,
+     "real",
+     "BAR"
+    ],
+    "offsets": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.25,
+      0.6
+     ]
+    ],
+    "skip": [
+     [
+      10.5,
+      11.0
+     ]
+    ],
+    "gain": "(0.18 if b < 8 else 0.26) * g"
+   },
+   {
+    "sound": "hp(tick(500 + i, 1.4), 6000)",
+    "every": [
+     8.0,
+     10.5,
+     "BEAT / 2"
+    ],
+    "avoid_cuts": 0.03,
+    "gain": 0.05,
+    "pan": "0.3 if i % 2 else -0.3"
+   },
+   {
+    "sound": "hp(tick(600 + i, 1.8), 6500)",
+    "every": [
+     "dop0",
+     "real",
+     "BEAT / 4"
+    ],
+    "avoid_cuts": 0.03,
+    "gain": "0.04 + 0.08 * (h - dop0) / (real - dop0)",
+    "pan": -0.25
+   },
+   {
+    "sound": "pad([50, 53, 57], 0.0, 8.0, LONG, cutoff=900, gain=0.03)",
+    "at": 0
+   },
+   {
+    "sound": "pad([50, 53, 57, 64], 8.0, 10.5, LONG, cutoff=1600, gain=0.05)",
+    "at": 0
+   },
+   {
+    "sound": "pad([46, 50, 53, 58], 11.0, real, LONG, cutoff=1300, gain=0.045)",
+    "at": 0
+   },
+   {
+    "sound": "pad([50, 54, 57, 62, 66], real, cta + 0.2, LONG, cutoff=2600, gain=0.08)",
+    "at": 0
+   },
+   {
+    "sound": "pad([38, 45, 50, 54, 57, 62], cta, DUR + 0.15, LONG, cutoff=2000, gain=0.11)",
+    "at": 0
+   },
+   {
+    "each": [
+     62,
+     66,
+     69,
+     74
+    ],
+    "sound": "bell(hz(n), 3.2)",
+    "at": "real + 0.09 + 0.06 * j",
+    "gain": 0.13
+   },
+   {
+    "each": [
+     57,
+     62,
+     66,
+     69
+    ],
+    "sound": "bell(hz(n), 2.8)",
+    "at": "cta + 0.04 * j",
+    "gain": 0.11
+   },
+   {
+    "every": [
+     "real + BAR",
+     "DUR",
+     "BEAT * 2"
+    ],
+    "sounds": [
+     [
+      "lp(pluck(hz(38), 0.9, bright=0.5), 500)",
+      0.3
+     ],
+     [
+      "kick(800 + i, 0.8)",
+      0.2
+     ]
+    ]
+   },
+   {
+    "sound": "lp(pluck(hz(26), 1.8, bright=0.4), 400)",
+    "at": "cta",
+    "gain": 0.4
+   },
+   {
+    "sound": "riser(bend1 - bend0 + 0.6, 11, 1.6)",
+    "at": "bend0 - 0.1",
+    "gain": 0.8
+   },
+   {
+    "sound": "whoosh(1.2, 21, rising=False)",
+    "at": "back - 0.3",
+    "gain": 0.3,
+    "pan": 0.2
+   },
+   {
+    "sound": "whoosh(1.2, 22, rising=False)",
+    "at": "under - 0.3",
+    "gain": 0.3,
+    "pan": -0.2
+   },
+   {
+    "sound": "whoosh(2.4, 23, rising=True)",
+    "at": "right - 0.2",
+    "gain": 0.35
+   },
+   {
+    "sound": "riser(real - dop0 + 0.0, 12, 2.4)",
+    "at": "dop0 - 0.06",
+    "gain": 1.0
+   },
+   {
+    "sound": "bp(np.random.default_rng(31).normal(0, 1, int(SR * DUR)), 300, 2400)",
+    "at": 0,
+    "gain": 0.012
+   }
+  ],
+  "master": {
+   "b_reverb": [
+    2.6,
+    0.22
+   ],
+   "a_reverb": [
+    1.2,
+    0.1
+   ],
+   "a_drive": 3.0
+  }
+ }
+}

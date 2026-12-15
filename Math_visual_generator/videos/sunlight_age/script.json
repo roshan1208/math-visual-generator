@@ -1,0 +1,365 @@
+{
+ "title": "The sunlight on your skin is thousands of years old",
+ "scene_class": "SunlightAge",
+ "output": "sunlight_age.mp4",
+ "structure": "steady",
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 0.6,
+   "lead": 0.0,
+   "text": "This light left the Sun eight minutes ago. [0.4] That's what everyone learns. [0.4] But eight minutes is only the last leg. [0.3] The trip began thousands of years ago, [0.2] deep inside the Sun."
+  },
+  {
+   "id": "bet",
+   "gap": 0.8,
+   "lead": 0.3,
+   "hit": "really",
+   "text": "The road from the centre to the surface is seven hundred thousand kilometres. [0.3] On a clear road, light covers it in two seconds. [0.4] So how long does it really take? [1.0] Light is the fastest thing there is. [0.3] Two seconds should be plenty."
+  },
+  {
+   "id": "answer",
+   "gap": 0.7,
+   "lead": 0.3,
+   "hit": "thousand",
+   "text": "It takes at least ten thousand years. [0.4] Some careful estimates say a hundred and seventy thousand. [0.6] The warmth on your face set off before anyone on Earth had written a single word."
+  },
+  {
+   "id": "loop",
+   "gap": 0.9,
+   "lead": 0.3,
+   "text": "And that means something strange. [0.3] We never see the heart of the Sun as it is today. [0.4] Only as it was. [0.6] Well, almost never. [0.3] There is one way to see it live, [0.2] and it goes straight through your body."
+  },
+  {
+   "id": "crowd",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "So what's slowing the light down? [0.4] The middle of the Sun is packed: [0.2] gas more than ten times denser than lead. [0.6] Picture leaving a stadium through a crowd so thick [0.2] that every single step, you bump into someone. [0.3] And every bump sends you off in a random direction. [0.4] Forward. [0.2] Left. [0.2] Back. [0.2] Back again."
+  },
+  {
+   "id": "hop",
+   "gap": 0.8,
+   "lead": 0.3,
+   "text": "That's light inside the Sun. [0.3] It flies a tiny hop, [0.2] hits a particle, [0.2] and shoots off any which way. [0.4] The more packed the gas, the shorter the hop. [0.3] Near the centre, a hop is often less than a millimetre. [0.5] Watch two things. [0.3] The tangled thread is the path the light has flown. [0.3] The straight line is how far it has actually got."
+  },
+  {
+   "id": "coin",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Here's the rule that turns two seconds into thousands of years. [0.4] You can test it with a coin. [0.3] Heads, one step forward. Tails, one step back. [0.4] Flip it a hundred times. [0.4] How far from the start do you end up? [1.2] Not a hundred steps. Not fifty. [0.4] Usually somewhere around ten. [0.4] Most of your steps cancel out. [0.3] One forward, one back, [0.2] and you've gone nowhere."
+  },
+  {
+   "id": "tiles",
+   "gap": 1.0,
+   "lead": 0.4,
+   "hit": "Draw",
+   "text": "But why ten? [0.4] There's a neat trick. [0.3] Say you're four steps from the start. [0.3] Draw a square four tiles wide, [0.2] so its width is your distance. [0.3] Sixteen tiles. [0.6] Now flip. [0.3] Step out to five, and the square grows to twenty-five. [0.3] Nine tiles gained. [0.4] Step back to three, and it shrinks to nine. [0.3] Seven tiles lost. [0.6] Both are equally likely. [0.3] Nine gained or seven lost: [0.3] on average, you gain one tile. [0.6] From ten steps out: [0.2] twenty-one gained or nineteen lost. [0.3] Again, one. [0.4] From any distance, it's always exactly one."
+  },
+  {
+   "id": "root",
+   "gap": 1.0,
+   "lead": 0.3,
+   "text": "So every flip adds one tile, on average. [0.4] After a hundred flips, the square holds about a hundred tiles. [0.4] A square of a hundred tiles is ten wide. [0.4] Ten steps from the start. [0.6] That's the rule. [0.3] Your distance is the square root of your steps."
+  },
+  {
+   "id": "ladder",
+   "gap": 1.0,
+   "lead": 0.3,
+   "text": "And that rule is brutal. [0.3] A hundred steps get you ten away. [0.3] Ten thousand steps: a hundred away. [0.3] A million steps: only a thousand. [0.6] Random hops mostly cancel, [0.2] and the distance grows like a square root."
+  },
+  {
+   "id": "sun",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "Now hand that rule to the Sun. [0.4] Back to our light, at the centre. [0.3] Let's be generous [0.2] and give it hops of a whole centimetre. [0.4] The surface is seventy billion centimetres away. [0.4] So the number of hops is seventy billion, [0.2] times seventy billion. [0.6] About five thousand billion billion hops."
+  },
+  {
+   "id": "clock",
+   "gap": 0.9,
+   "lead": 0.3,
+   "hit": "clock",
+   "text": "Light is fast. [0.3] It makes thirty billion of those hops every second. [0.3] But it has five thousand billion billion to make. [0.4] Run the clock. [0.6] One day: the line has barely moved. [0.4] One year: still deep inside. [0.4] A thousand years: not even halfway. [0.6] Five thousand years. [1.0] Even with generous hops, [0.2] about five thousand years to reach the top."
+  },
+  {
+   "id": "real",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "The real Sun is slower still. [0.4] Near the centre, hops are far shorter than a centimetre, [0.3] and shorter hops mean many more of them. [0.4] Computer models of the real Sun [0.2] land between about ten thousand and a hundred and seventy thousand years. [0.4] No one can give you one exact number. [0.3] It depends on how foggy the gas is at every depth, [0.2] and scientists are still pinning that down."
+  },
+  {
+   "id": "escape",
+   "gap": 1.0,
+   "lead": 0.3,
+   "text": "Near the top, the Sun boils like a pot of soup, [0.3] and the boiling lifts the heat the last stretch far faster. [0.6] At the surface, the gas finally thins out. [0.3] For the first time in thousands of years, nothing is in the way. [0.6] Straight line. [0.3] Eight minutes. [0.3] Your skin."
+  },
+  {
+   "id": "honest",
+   "gap": 1.2,
+   "lead": 0.3,
+   "text": "One honest detail. [0.3] On the way out, the light is swallowed and re-made countless times. [0.3] It goes in as X-rays and comes out as sunlight. [0.4] So the traveller changes, [0.2] but the trip is real: [0.2] it's the Sun's energy, walking out."
+  },
+  {
+   "id": "door",
+   "gap": 1.2,
+   "lead": 0.4,
+   "hit": "neutrinos",
+   "text": "Now, that way to see the core live. [0.4] The core makes something else as well: [0.3] neutrinos. [0.4] Ghostly particles that pass through almost anything. [0.3] A neutrino never gets stuck in the crowd. [0.3] It takes the clear road: [0.2] two seconds out, eight minutes to us. [0.5] Right now, tens of billions of them [0.2] are passing through your thumbnail every second. [0.4] At night, with the Sun under your feet, [0.2] they come up through the whole Earth."
+  },
+  {
+   "id": "detector",
+   "gap": 1.0,
+   "lead": 0.3,
+   "text": "In Japan, a tank holding fifty thousand tonnes of water [0.2] sits a kilometre underground. [0.3] It catches a tiny few of those neutrinos. [0.3] After hundreds of days of counting, [0.2] it made a picture of the Sun out of them alone. [0.6] So imagine the core switched off tonight. [0.6] The sunlight wouldn't flicker for thousands of years. [0.4] But the neutrinos would stop in eight minutes. [0.5] They're the only fresh news from the heart of the Sun."
+  },
+  {
+   "id": "ending",
+   "gap": 1.3,
+   "lead": 0.4,
+   "hit": "Step",
+   "tail": 3.0,
+   "text": "Step outside tomorrow and feel the Sun on your face. [0.4] That warmth set off on its walk before the pyramids were built. [0.6] Eight minutes to reach you. [0.3] Thousands of years to get out."
+  }
+ ],
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#0A2219",
+   "INK": "#F4EBDD",
+   "DIM": "#86A898",
+   "GRID": "#123528",
+   "AXIS": "#2E5A47",
+   "AMBER": "#E9C46A",
+   "ICE": "#8FD3C1",
+   "ROSE": "#D9534F",
+   "LIME": "#A7D676"
+  },
+  "math_font": "Candara",
+  "mono_font": "Candara",
+  "bg_texture": "stars",
+  "bg_inner": [
+   24,
+   78,
+   57
+  ],
+  "bg_outer": [
+   4,
+   20,
+   14
+  ],
+  "bg_center": [
+   0.51,
+   0.44
+  ],
+  "bg_spread": 0.75,
+  "dust": false,
+  "camera_drift": 0.0,
+  "bg_grid": [
+   8,
+   19,
+   15
+  ],
+  "transition": "dip"
+ },
+ "grade": {
+  "bloom": 0.15,
+  "threshold": 0.7,
+  "vignette": 0.25,
+  "grain": 8,
+  "eq": "eq=saturation=0.9"
+ },
+ "captions": {
+  "font": "Calibri",
+  "bold": -1,
+  "size": 50,
+  "box": true,
+  "pop": 108,
+  "rise": 18,
+  "outline_w": 6,
+  "highlight": "#E9C46A",
+  "color": "#F4EBDD",
+  "outline": "#0A2219",
+  "num_color": "#8FD3C1"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/calibrib.ttf",
+  "C:/Windows/Fonts/calibri.ttf"
+ ],
+ "music": "../../music/Aaron Kenny - Gaiety in the Golden Age.mp3",
+ "trailer": {
+  "layout": "under"
+ },
+ "rate": "-2%",
+ "caption_italic": [],
+ "caption_subs": {},
+ "mix": {
+  "duck_db": -21, "music_db": -2
+ },
+ "bpm": 98.5,
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 0.482,
+    "loop": [
+     2.919,
+     15.1
+    ],
+    "gain": 0.35
+   },
+   {
+    "src": 10.23,
+    "loop": [
+     10.23,
+     15.1
+    ],
+    "gain": 0.08,
+    "fade": 1.4
+   },
+   {
+    "src": 15.1,
+    "loop": [
+     15.1,
+     49.21
+    ],
+    "gain": 0.5,
+    "fade": 0.3
+   },
+   {
+    "src": 63.83,
+    "loop": [
+     63.83,
+     85.76
+    ],
+    "gain": 0.28,
+    "fade": 1.4
+   },
+   {
+    "src": 93.07,
+    "loop": [
+     93.07,
+     110.13
+    ],
+    "gain": 1.0
+   },
+   {
+    "src": 24.85,
+    "loop": [
+     24.85,
+     49.21
+    ],
+    "gain": 0.35,
+    "fade": 1.2
+   },
+   {
+    "end_at": 115.0,
+    "gain": 0.9
+   }
+  ]
+ },
+ "shots3d": [
+  {
+   "comp": "sunlight_age_hook",
+   "start": 0,
+   "end": "bet",
+   "fade": [
+    0,
+    0
+   ],
+   "props": {}
+  },
+  {
+   "comp": "sunlight_age_cut",
+   "start": "bet",
+   "end": "answer",
+   "fade": [
+    0,
+    0.5
+   ],
+   "props": {
+    "mode": "bet"
+   }
+  },
+  {
+   "comp": "sunlight_age_cut",
+   "start": "loop",
+   "end": "crowd",
+   "fade": [
+    0.5,
+    0.4
+   ],
+   "props": {
+    "mode": "loop"
+   }
+  },
+  {
+   "comp": "sunlight_age_cut",
+   "start": "sun",
+   "end": "real",
+   "fade": [
+    0.5,
+    0.5
+   ],
+   "props": {
+    "mode": "clock"
+   }
+  },
+  {
+   "comp": "sunlight_age_cut",
+   "start": "escape",
+   "end": "escape:Straight",
+   "fade": [
+    0.5,
+    0.5
+   ],
+   "props": {
+    "mode": "escape"
+   }
+  },
+  {
+   "comp": "sunlight_age_cut",
+   "start": "door",
+   "end": "door:Right",
+   "fade": [
+    0.5,
+    0.5
+   ],
+   "props": {
+    "mode": "door"
+   }
+  },
+  {
+   "comp": "sunlight_age_tank",
+   "start": "detector",
+   "end": "detector:So",
+   "fade": [
+    0.5,
+    0.5
+   ],
+   "props": {}
+  },
+  {
+   "comp": "sunlight_age_cut",
+   "start": "detector:So",
+   "end": "ending",
+   "fade": [
+    0.5,
+    0.5
+   ],
+   "props": {
+    "mode": "off"
+   }
+  },
+  {
+   "comp": "sunlight_age_hook",
+   "start": "ending",
+   "end": 387.41,
+   "fade": [
+    0.5,
+    0
+   ],
+   "props": {
+    "mode": "ending"
+   }
+  }
+ ]
+}

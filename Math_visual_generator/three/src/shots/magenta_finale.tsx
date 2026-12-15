@@ -19,11 +19,11 @@ export const MagentaFinale: React.FC<ShotProps> = (p) => {
   const c = (w: string, k = 1, s?: string) => cue(p, w, k, s);
   const tBeam = c('beam', 1, 'ending'), tBlock = c('block', 1, 'ending'), tEvery = c('Every', 1, 'ending');
   const tExcept = c('Except', 1, 'ending'), tNever = c('never', 1, 'ending'), tBeam2 = c('beam', 2, 'ending');
-  const tIt = c('It', 1, 'ending'), tYou = c('you', 1, 'ending');
+  const tThat = c('That', 1, 'ending'), tYou = c('you', 1, 'ending');
   const tEp = c('Episode', 1, 'next');
 
   const wide = camAt(new THREE.Vector3(-0.3, 0.1, -1.5), 8.3, 80, 12, 34);
-  const alongBeam = camAt(WIN.clone().lerp(ENTRY, 0.45), 3.4, 62, 10, 34);
+  const alongBeam = camAt(WIN.clone().lerp(ENTRY, 0.45), 3.4, 76, 10, 34);
   const glass = camAt(ENTRY.clone().add(new THREE.Vector3(-0.3, 0.05, -0.1)), 2.6, 70, 14, 30);
   const fanCam = camAt(new THREE.Vector3(-1.1, 0.2, -2.4), 7.6, 80, 10, 34);
   const dark = camAt(bandPt(1.25, 0.05), 5.2, 90, 4, 30);
@@ -35,9 +35,9 @@ export const MagentaFinale: React.FC<ShotProps> = (p) => {
   cam = mixCam(cam, alongBeam, smoother((t - tBeam + 0.5) / 1.6));
   cam = mixCam(cam, glass, smoother((t - tBlock + 0.4) / 1.3));
   cam = mixCam(cam, fanCam, smoother((t - tEvery + 0.2) / 1.6));
-  cam = mixCam(cam, dark, smoother((t - tExcept + 0.3) / 1.2));
-  cam = mixCam(cam, beamClose, smoother((t - tNever + 0.1) / 1.2));
-  cam = mixCam(cam, ringCam, smoother((t - tBeam2 + 0.1) / (tYou + 0.3 - tBeam2)));
+  cam = mixCam(cam, dark, smoother((t - tExcept + 0.3) / 1.0));
+  cam = mixCam(cam, beamClose, smoother((t - tThat + 0.25) / 1.0));
+  cam = mixCam(cam, ringCam, smoother((t - tBeam2 - 0.15) / (tYou + 0.3 - tBeam2 - 0.15)));
   cam = mixCam(cam, room, smoother((t - tYou - 0.5) / 2.6));          // the pull-back to the whole room, then the hold
   cam = {pos: cam.pos.clone().add(new THREE.Vector3(0.06 * Math.sin(t * 0.31), 0.035 * Math.sin(t * 0.23), 0.05 * Math.sin(t * 0.17))),
     look: cam.look, fov: cam.fov};
@@ -56,9 +56,9 @@ export const MagentaFinale: React.FC<ShotProps> = (p) => {
     <AbsoluteFill style={{background: P.BG}}>
       <ThreeCanvas width={W} height={H} gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping}}>
         <SceneBgColor color={P.BG} />
-        <Env lights={0.25 * lit} />
+        <Env lights={0.1 * lit} />
         <RigN cam={cam} />
-        <Room P={P} lights={0.12 * lit} />
+        <Room P={P} />
         <Prism P={P} />
         <Spill o={1 - 0.5 * bend} />
         <RoomDust t={t} c={cam.look.clone().lerp(cam.pos, 0.35)} size={8} />

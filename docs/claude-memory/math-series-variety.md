@@ -21,4 +21,4 @@ How to apply:
 a HANDOFF.md in the video folder and suggest continuing in a fresh chat rather than a long context. Rendering costs
 no tokens; long conversations do. See [[llm-cost]].
 
-Per-video loop: videos/NEXT_VIDEO.md is the one-chat-per-video playbook (pick next "idea" row in SERIES.md, design identity, verify, narrate, scene, render, finish, log the identity table). As of 2026-12-07: built time_dilation, paper_fold, card_shuffle; only 2 unused music tracks (Faith, Golden), so the user must add more.
+Per-video loop: videos/cards/BUILD_CARD.md is the one-chat-per-video playbook (pick next "idea" row in SERIES.md, design identity, verify, narrate, scene, render, finish, log the identity table). As of 2026-12-07: built time_dilation, paper_fold, card_shuffle; only 2 unused music tracks (Faith, Golden), so the user must add more.

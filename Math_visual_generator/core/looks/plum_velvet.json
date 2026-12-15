@@ -1,0 +1,110 @@
+{
+ "name": "plum_velvet",
+ "about": "Plum night with pink accent and lilac rim light; dreamy bells and swells, serif-italic sub-lines.",
+ "identity": {
+  "palette": "plum",
+  "fonts": "Book Antiqua / Lucida Sans Unicode",
+  "captions": "georgia_soft",
+  "voice": "kokoro:af_heart",
+  "grade": 2
+ },
+ "palette": {
+  "bg": "#160C1C",
+  "main": "#F2E8F5",
+  "accent": "#FF5FA8",
+  "dim": "#9A87A6"
+ },
+ "light": {
+  "kind": "studio",
+  "key": {
+   "color": "#ffe6f2",
+   "intensity": 1.8,
+   "dir": [
+    0.3,
+    1.0,
+    0.5
+   ]
+  },
+  "rim": {
+   "color": "#B49BFF",
+   "intensity": 1.6
+  },
+  "env": "night sky gradient",
+  "shadows": "soft"
+ },
+ "grade": {
+  "expo": 0.15,
+  "bloom": 0.45,
+  "grain": 3,
+  "vignette": 0.35
+ },
+ "text": {
+  "headline": {
+   "font": "Lucida Sans Unicode",
+   "weight": 700,
+   "size": 70,
+   "lineHeight": 1.08,
+   "letterSpacing": 1,
+   "color": "#F2E8F5",
+   "shadow": {
+    "dy": 3,
+    "blur": 18,
+    "a": 0.85,
+    "glow": 40,
+    "ga": 0.6
+   },
+   "rise": 14
+  },
+  "subline": {
+   "font": "Book Antiqua",
+   "weight": 500,
+   "italic": true,
+   "size": 46,
+   "lineHeight": 1.15,
+   "color": "#e2d2ea",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.7
+   }
+  },
+  "cta": {
+   "font": "Lucida Sans Unicode",
+   "weight": 700,
+   "size": 55,
+   "letterSpacing": 2,
+   "color": "#FF5FA8",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.7
+   }
+  }
+ },
+ "arrow": {
+  "color": "#F2E8F5",
+  "width": 4,
+  "head": 22
+ },
+ "note": {
+  "color": "#9A87A6",
+  "font": "mono"
+ },
+ "sound": {
+  "bpm": 96,
+  "key": "Eb major",
+  "palette": [
+   "music box",
+   "bell",
+   "reverse swell",
+   "soft sub",
+   "air"
+  ],
+  "music_style": "dreamy; swells instead of hits until the payoff"
+ },
+ "used_by": []
+}

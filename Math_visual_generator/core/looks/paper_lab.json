@@ -1,0 +1,110 @@
+{
+ "name": "paper_lab",
+ "about": "Daylight lab notebook: warm paper ground, ink-blue + burnt-orange accent, soft top light and contact shadows.",
+ "identity": {
+  "palette": "paper",
+  "fonts": "Constantia / Corbel",
+  "captions": "calibri_box",
+  "voice": "kokoro:af_heart",
+  "grade": 1
+ },
+ "palette": {
+  "bg": "#EDE6D8",
+  "main": "#1E1B16",
+  "accent": "#C2410C",
+  "dim": "#7A7163"
+ },
+ "light": {
+  "kind": "studio",
+  "key": {
+   "color": "#fff3e0",
+   "intensity": 2.2,
+   "dir": [
+    0.4,
+    1.0,
+    0.6
+   ]
+  },
+  "rim": {
+   "color": "#cfe4ff",
+   "intensity": 0.6
+  },
+  "env": "soft overcast",
+  "shadows": "contact, soft"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.1,
+  "grain": 3,
+  "vignette": 0.15,
+  "paper_texture": true
+ },
+ "text": {
+  "headline": {
+   "font": "Constantia",
+   "weight": 700,
+   "size": 70,
+   "lineHeight": 1.08,
+   "letterSpacing": 0.5,
+   "color": "#1E1B16",
+   "shadow": {
+    "dy": 2,
+    "blur": 10,
+    "a": 0.12,
+    "glow": 24,
+    "ga": 0.08
+   },
+   "rise": 10
+  },
+  "subline": {
+   "font": "Corbel",
+   "weight": 500,
+   "size": 44,
+   "lineHeight": 1.15,
+   "color": "#3b352c",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.7
+   }
+  },
+  "cta": {
+   "font": "Constantia",
+   "weight": 700,
+   "size": 55,
+   "letterSpacing": 2,
+   "color": "#C2410C",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.7
+   }
+  }
+ },
+ "arrow": {
+  "color": "#C2410C",
+  "width": 5,
+  "head": 24
+ },
+ "note": {
+  "color": "#7A7163",
+  "font": "Corbel"
+ },
+ "sound": {
+  "bpm": 100,
+  "key": "F major",
+  "palette": [
+   "marimba pluck",
+   "pencil tick",
+   "paper swish",
+   "soft kick",
+   "bells"
+  ],
+  "music_style": "light, plucked; resolves on a bright major chord"
+ },
+ "used_by": []
+}

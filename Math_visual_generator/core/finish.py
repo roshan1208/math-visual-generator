@@ -281,6 +281,7 @@ def main():
     music = edit_music(cfg)
     voice, _ = sf.read(BUILD / "narration.wav", dtype="float32")
     voice, music = balance(polish_voice(voice), music, script.get("mix", {}).get("duck_db", -15.0))
+    music = music * 10 ** (script.get("mix", {}).get("music_db", 0.0) / 20)  # whole-bed trim, speech and gaps alike
     if cfg.get("music_levels"):  # music only where the story wants it: ramp between per-part levels
         t = np.arange(len(music)) / SR
         g = np.full(len(music), cfg["music_levels"][0][1], np.float32)
@@ -307,7 +308,7 @@ def main():
         # Single-pass loudnorm can overshoot its TP target (fourier_draw peaked at +0.6 dBFS, lagrange_points
         # at +0.1), so a plain limiter after it holds the peak under -1.5 dBFS before the AAC encode.
         "[md][v][s]amix=inputs=3:normalize=0,alimiter=limit=0.95,loudnorm=I=-14:TP=-1.5:LRA=11,"
-        "alimiter=limit=0.84:level=0[a];"
+        "alimiter=limit=0.68:level=0[a];"  # samples ≤ −3.3 dBFS: true (inter-sample) peaks after AAC run ~2–3 dB higher (sunlight_age: −2.0 sample, 0.0 true)
         # Grade: bloom from highlights only, gentle vignette, fine moving grain.
         "[0:v]format=gbrp,split[base][hi];"  # blend in RGB: YUV screen-blend shifts hue
         f"[hi]curves=all='0/0 {gr['threshold']}/0 1/1',scale={w // 4}:{h // 4},gblur=sigma=7,scale={w}:{h}[glow];"

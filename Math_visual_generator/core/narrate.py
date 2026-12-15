@@ -118,11 +118,7 @@ _KOKORO, _WHISPER = [], []
 
 
 def kokoro_clip(text: str, voice: str, speed: float) -> tuple[np.ndarray, list[dict]]:
-    """Local Kokoro TTS; word times from faster-whisper, mapped back onto the script's own words."""
-    import difflib
-    import os
-    import tempfile
-
+    """Local Kokoro TTS; word times from align()."""
     if not _KOKORO:
         from kokoro_onnx import Kokoro
 
@@ -131,6 +127,23 @@ def kokoro_clip(text: str, voice: str, speed: float) -> tuple[np.ndarray, list[d
         _KOKORO.append(Kokoro(str(model), str(d / "voices-v1.0.bin")))
     samples, sr = _KOKORO[0].create(text, voice=voice, speed=speed, lang="en-us")
     audio = np.interp(np.arange(0, len(samples), sr / SR), np.arange(len(samples)), samples).astype(np.float32)
+    words = align(audio, text)
+    if collapsed(words):  # the prompt can make whisper repeat the line past the speech; align without it
+        words = align(audio, text, prompt=False)
+    return audio, words
+
+
+def collapsed(words: list[dict]) -> bool:
+    """Word times squeezed together (sunlight_age detector: 11 words in 0.2 s of a 3 s clip)."""
+    return len(words) > 3 and sum(w["end"] - w["start"] < 0.02 for w in words) > len(words) // 3
+
+
+def align(audio: np.ndarray, text: str, prompt: bool = True) -> list[dict]:
+    """Word times from faster-whisper, mapped back onto the script's own words."""
+    import difflib
+    import os
+    import tempfile
+
     if not _WHISPER:
         os.environ.setdefault("HF_HUB_OFFLINE", "1")  # the model is cached; never reach for the network
         from faster_whisper import WhisperModel
@@ -146,7 +159,7 @@ def kokoro_clip(text: str, voice: str, speed: float) -> tuple[np.ndarray, list[d
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as fh:
         tmp = Path(fh.name)
     sf.write(tmp, audio, SR)
-    segs, _ = _WHISPER[0].transcribe(str(tmp), word_timestamps=True, language="en", initial_prompt=text)
+    segs, _ = _WHISPER[0].transcribe(str(tmp), word_timestamps=True, language="en", initial_prompt=text if prompt else None)
     heard = [w for seg in segs for w in seg.words]
     tmp.unlink(missing_ok=True)
     script = [t for t in (re.sub(r"[^\w'’-]", "", tok) for tok in text.split()) if t]
@@ -167,7 +180,7 @@ def kokoro_clip(text: str, voice: str, speed: float) -> tuple[np.ndarray, list[d
             last = hi - 1 if hi is not None else len(script) - 1
             n_gap, pos = last - first + 1, i - first
             times[i] = (t0 + (t1 - t0) * pos / n_gap, t0 + (t1 - t0) * (pos + 1) / n_gap)
-    return audio, [{"text": w, "start": round(a, 3), "end": round(b, 3)} for w, (a, b) in zip(script, times)]
+    return [{"text": w, "start": round(a, 3), "end": round(b, 3)} for w, (a, b) in zip(script, times)]
 
 
 def chunk_clip(text: str, emph: bool, cfg: dict, build: Path, tag: str) -> tuple[np.ndarray, list[dict]]:
@@ -182,7 +195,11 @@ def chunk_clip(text: str, emph: bool, cfg: dict, build: Path, tag: str) -> tuple
             audio, words = kokoro_clip(text, voice.split(":", 1)[1], speed * (0.88 if emph else 1.0))
             sf.write(wav, audio, SR)
             meta.write_text(json.dumps(words), encoding="utf-8")
-        return sf.read(wav, dtype="float32")[0], json.loads(meta.read_text(encoding="utf-8"))
+        audio, words = sf.read(wav, dtype="float32")[0], json.loads(meta.read_text(encoding="utf-8"))
+        if collapsed(words):  # a cache from before the collapse check: re-time it, keep the audio
+            words = align(audio, text, prompt=False)
+            meta.write_text(json.dumps(words), encoding="utf-8")
+        return audio, words
     mp3 = build / f"vo_{tag}_{key}.mp3"
     if not meta.exists():
         extra = {"pitch": "-3Hz", "volume": "+8%"} if emph else {}
@@ -540,7 +557,7 @@ def engagement_check(narr: dict, cfg: dict):
     long_gaps = [(g, a) for g, a in gaps if g > REHOOK_S]
     for g, a in long_gaps:
         print(f"WARNING: {g:.0f}s without a re-hook from {a:.0f}s: add a question to the viewer, a turn ('But...'), "
-              f"or a hit moment (SCRIPT_GUIDE: engagement)", flush=True)
+              f"or a hit moment (SCRIPT_CARD: engagement)", flush=True)
     if gaps and not long_gaps:
         print(f"engagement ok: longest stretch without a question or hit is {gaps[0][0]:.0f}s (limit {REHOOK_S}s)")
 
@@ -556,7 +573,7 @@ def main():
     cfg = json.loads((video / "script.json").read_text(encoding="utf-8"))
     review = video / "script_review.md"
     if not review.exists() or "approved" not in review.read_text(encoding="utf-8").lower():
-        print("WARNING: no user-approved script_review.md (SCRIPT_GUIDE.md gate). The script comes first: score it, "
+        print("WARNING: no user-approved script_review.md (cards/SCRIPT_CARD.md gate). The script comes first: score it, "
               "show the user, and add a line 'Approved by user: <date>' before building scenes.", flush=True)
     if cfg.get("voice") not in ("kokoro:am_michael", "kokoro:af_heart"):
         print(f"WARNING: voice {cfg.get('voice')!r} is not one of the channel's two narrators "

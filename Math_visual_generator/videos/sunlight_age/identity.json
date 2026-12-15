@@ -1,0 +1,101 @@
+{
+ "identity": {
+  "palette": "felt",
+  "texture": "stars",
+  "fonts": "Candara / Candara",
+  "captions": "calibri_box",
+  "transition": "dip",
+  "camera": "locked",
+  "hits": "flash",
+  "structure": "steady",
+  "opening": 5,
+  "ending": 0,
+  "grade": 4,
+  "story": "scale_ladder",
+  "narration": "storyteller",
+  "voice": "kokoro:am_michael",
+  "music": "Aaron Kenny - Gaiety in the Golden Age.mp3",
+  "trailer": "under"
+ },
+ "brief": {
+  "camera": "Composed, mostly still frames like an editorial illustration: drift 0, a move only at act changes, cuts instead of glides. Let the objects do the moving.",
+  "hits": "hit(sparks=False, ring=False): a bloom of light and a shake; no geometry.",
+  "transitions": "Default transition: dip (2-4 per video).",
+  "structure": "steady (BUILD_CARD music rule): faint intro, silence on the wonder beat, full on payoff, low under the hardest step, full on the reveal.",
+  "opening": "The common wrong answer shown first and stamped wrong, then the real one (swapped from 2, least used: '8 minutes old' is the belief to break; the photon is still already moving at frame 0).",
+  "ending": "Seamless loop: the last frame is the first frame.",
+  "story": "Story shape: scale_ladder. Narration: storyteller (swapped from deadpan: with steady structure, deadpan+ring made it TOO CLOSE to screen_yellow/chaos_pendulum/gravity_tunnel; storyteller and flash are the least-used fitting options, and one photon's journey is a story).",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats."
+ },
+ "script_patch": {
+  "voice": "kokoro:am_michael",
+  "style": {
+   "palette": {
+    "BG": "#0A2219",
+    "INK": "#F4EBDD",
+    "DIM": "#86A898",
+    "GRID": "#123528",
+    "AXIS": "#2E5A47",
+    "AMBER": "#E9C46A",
+    "ICE": "#8FD3C1",
+    "ROSE": "#D9534F",
+    "LIME": "#A7D676"
+   },
+   "math_font": "Candara",
+   "mono_font": "Candara",
+   "bg_texture": "stars",
+   "bg_inner": [
+    24,
+    78,
+    57
+   ],
+   "bg_outer": [
+    4,
+    20,
+    14
+   ],
+   "bg_center": [
+    0.51,
+    0.44
+   ],
+   "bg_spread": 0.75,
+   "dust": false,
+   "camera_drift": 0.0,
+   "bg_grid": [
+    8,
+    19,
+    15
+   ],
+   "transition": "dip"
+  },
+  "grade": {
+   "bloom": 0.15,
+   "threshold": 0.7,
+   "vignette": 0.25,
+   "grain": 8,
+   "eq": "eq=saturation=0.9"
+  },
+  "captions": {
+   "font": "Calibri",
+   "bold": -1,
+   "size": 50,
+   "box": true,
+   "pop": 108,
+   "rise": 18,
+   "outline_w": 6,
+   "highlight": "#E9C46A",
+   "color": "#F4EBDD",
+   "outline": "#0A2219",
+   "num_color": "#8FD3C1"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/calibrib.ttf",
+   "C:/Windows/Fonts/calibri.ttf"
+  ],
+  "music": "../../music/Aaron Kenny - Gaiety in the Golden Age.mp3",
+  "trailer": {
+   "layout": "under"
+  }
+ }
+}

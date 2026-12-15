@@ -10,10 +10,10 @@ disable-model-invocation: true
 Goal: a viewer, a commenter or a YouTube reviewer looking at any video, its description or the channel as a whole
 should see **one person's work, assisted by AI**. They should never see a template channel or "fully AI generated".
 Quality first: never make a video worse to make it look "less AI". The rules live in `videos/AUTHENTICITY.md`,
-`videos/SCRIPT_GUIDE.md` and `channel/CHANNEL.md`; read them first.
+`videos/cards/SCRIPT_CARD.md` and `channel/CHANNEL.md`; read them first.
 
 Argument: `all` (every folder in `Math_visual_generator/videos/` that has a final video and UPLOAD.md), or one video
-folder name. NEXT_VIDEO.md's wrap-up runs the single-video form for every new video.
+folder name. cards/BUILD_CARD.md's wrap-up runs the single-video form for every new video.
 
 ## Hard limits
 - **Text fixes are fine to apply** (UPLOAD.md titles, description, pinned comment, ready replies, youtube.json
@@ -58,7 +58,7 @@ video, compare it against all the others.
 - Sources are real, specific and dated; the people behind each idea are credited by name.
 - "Altered or synthetic content" is set as AUTHENTICITY.md says.
 - The music credit is present and correct.
-- Real photos and footage (VISUAL_STANDARD.md §9): every file is in `credits.json` with source URL and licence
+- Real photos and footage (cards/VISUAL_CARD.md §9): every file is in `credits.json` with source URL and licence
   (PD, CC0, Pexels/Pixabay or CC BY only; no BY-SA/NC/ND, nothing AI-generated), is credited in the description, and
   the block carries the "Real photos and footage" bullet.
 - Nothing in viewer-facing text says "AI-generated video", "auto-generated", or a tool or model name.
@@ -86,4 +86,4 @@ For each video, make one contact sheet of ~12 frames (the hook, each section sta
 4. **Channel-level:** top 3 things that would most raise "made by a person" signals, ranked.
 
 If a check found a gap in the pipeline itself (a rule future videos would also miss), add the rule to
-AUTHENTICITY.md, SCRIPT_GUIDE.md or NEXT_VIDEO.md and say so.
+AUTHENTICITY.md, cards/SCRIPT_CARD.md or cards/BUILD_CARD.md and say so.

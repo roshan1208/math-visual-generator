@@ -1,0 +1,25 @@
+{
+ "footage": [
+  {"file": "real/sdo_latest_1024_HMIIC.mp4", "use": "hook 0-2.5 s, ending (time-lapse of the visible Sun; crop the burnt-in timestamp)",
+   "source": "https://sdo.gsfc.nasa.gov/assets/img/latest/mpeg/latest_1024_HMIIC.mp4",
+   "author": "NASA/SDO and the HMI science team", "licence": "Not copyrighted (US government, SDO data rules); attribution requested",
+   "credit": "Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.",
+   "rules": "https://sdo.gsfc.nasa.gov/data/rules.php", "date_checked": "2026-12-15", "note": "HMI colorized intensitygram, 48 h ending 2026-12-15, 20 fps"},
+  {"file": "real/sdo_latest_4096_HMIIC.jpg", "use": "3D Sun texture + limb-darkening reference (sun_hook, sun_cut)",
+   "source": "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_4096_HMIIC.jpg",
+   "author": "NASA/SDO and the HMI science team", "licence": "Not copyrighted (US government, SDO data rules); attribution requested",
+   "credit": "Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.",
+   "rules": "https://sdo.gsfc.nasa.gov/data/rules.php", "date_checked": "2026-12-15", "note": "frame 2026-12-15 05:45 UT"},
+  {"file": "real/sdo_latest_4096_HMIIF.jpg", "use": "flattened granulation detail (texture high-pass)",
+   "source": "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_4096_HMIIF.jpg",
+   "author": "NASA/SDO and the HMI science team", "licence": "Not copyrighted (US government, SDO data rules); attribution requested",
+   "credit": "Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.",
+   "rules": "https://sdo.gsfc.nasa.gov/data/rules.php", "date_checked": "2026-12-15"}
+ ],
+ "todo": [
+  "coin flip close-up (Pexels/Pixabay CC0 or the user's phone): coin",
+  "hand or face in sunlight (Pexels/Pixabay): escape, ending",
+  "thumbnail close-up (Pexels/Pixabay or own): door",
+  "Super-K neutrino image: licence unknown (likely ICRR copyright) -> our own counts map labelled ILLUSTRATION"
+ ]
+}

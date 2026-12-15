@@ -3,7 +3,7 @@ render, so it misses everything inside 3D shots and everything finish.py does to
 
   python core/final_check.py videos/<name>/<name>.mp4      # prints FAIL/WARN lines, exit 1 on any FAIL
 
-FAIL: wrong format, loudness off -14 LUFS by > 1, sample peak above 0 dBFS (clipped), dead air (true silence,
+FAIL: wrong format, loudness off -14 LUFS by > 1, true peak above 0 dBTP (clipped), dead air (true silence,
 music included) of >= 1.5 s in the first 45 s.
 WARN: a peak above -1 dBFS, dead air >= 2.5 s later, a frozen picture >= 4 s, more than 20% of 3 s windows with almost no visible change,
 more than 2 s of near-black frames. Decide each one: fix it, or say in the wrap-up why it is intended.
@@ -37,9 +37,9 @@ def main(path):
     if abs(lufs + 14) > 1:
         fails.append(f"loudness {lufs} LUFS (want -14)")
     if peak > 0.0:
-        fails.append(f"sample peak {peak} dBFS: clipped; re-run finish.py (it now limits after loudnorm)")
+        fails.append(f"true peak {peak} dBTP: clipped; re-run finish.py (it now limits after loudnorm)")
     elif peak > -1.0:
-        warns.append(f"sample peak {peak} dBFS (target <= -1; finish.py now limits to about -1.5)")
+        warns.append(f"true peak {peak} dBTP (target <= -1; finish.py now limits to about -1.5)")
     for s, e in zip(re.findall(r"silence_start: ([\d.]+)", a), re.findall(r"silence_end: ([\d.]+)", a)):
         s, d = float(s), float(e) - float(s)
         if s < 45:

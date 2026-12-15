@@ -1,0 +1,91 @@
+{
+ "name": "kit_preview",
+ "kind": "shot",
+ "look": "slate_signal",
+ "about": "Preview still of the text templates (core/SHOT_LIBRARY.md). python core/spec.py core/spec_samples/kit_preview timeline; render.py ... peek 1",
+ "dur": 2.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#101418",
+ "events": [
+  [
+   0.0,
+   "a"
+  ]
+ ],
+ "payoff": "a",
+ "shots": [
+  {
+   "template": "hero:none",
+   "params": {
+    "background": "radial-gradient(ellipse at 50% 45%, #22303b 0%, #101418 70%)"
+   }
+  },
+  {
+   "template": "note",
+   "params": {
+    "lines": [
+     "NOT TO SCALE",
+     "template: note"
+    ]
+   }
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "HEADLINE (style: headline)",
+    "x": 40,
+    "y": 300,
+    "w": 860
+   }
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "sub-line, look-styled",
+    "x": 40,
+    "y": 470,
+    "w": 860
+   }
+  },
+  {
+   "template": "pin",
+   "params": {
+    "screen": [
+     300,
+     900
+    ],
+    "text": "PIN LABEL",
+    "sub": "template: pin"
+   }
+  },
+  {
+   "template": "arrow",
+   "params": {
+    "from": [
+     700,
+     700
+    ],
+    "to": [
+     560,
+     1000
+    ]
+   }
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "cta",
+    "text": "CTA (style: cta)",
+    "x": 40,
+    "y": 1300,
+    "w": 860
+   }
+  }
+ ]
+}
