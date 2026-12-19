@@ -1,0 +1,5 @@
+[
+ {"file": "three/public/sf_jupiter.jpg, sf_saturn.jpg, sf_venus.jpg, sf_mars.jpg, sf_mercury.jpg, sf_uranus.jpg, sf_neptune.jpg, sf_clouds.jpg, sf_ring.png (from assets/src/)", "source": "https://www.solarsystemscope.com/textures/", "author": "Solar System Scope, based on NASA mission imagery", "licence": "CC BY 4.0", "checked": "2026-12-19"},
+ {"file": "three/public/sf_earth.jpg (from gtr_earth.jpg)", "source": "NASA Earth Observatory, Blue Marble Next Generation", "author": "NASA Earth Observatory (Reto Stöckli)", "licence": "public domain", "checked": "2026-12-19 (reused from gravity_tunnel)"},
+ {"file": "(numbers)", "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/ ; https://nssdc.gsfc.nasa.gov/planetary/factsheet/satringfact.html", "author": "NASA GSFC Planetary Fact Sheets", "licence": "facts", "checked": "2026-12-19"}
+]

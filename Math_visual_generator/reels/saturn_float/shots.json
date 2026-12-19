@@ -1,0 +1,481 @@
+{
+ "name": "saturn_float_reel",
+ "kind": "reel",
+ "look": "sunlit_sea",
+ "about": "Sink or float? All 8 planets at true size dropped into one imaginary sunlit ocean, seen by an over-under camera at the waterline. Motion from bake.py (NASA densities, buoyancy + drag + wave damping, one g and Cd for all): the rocky four plunge, Jupiter and Neptune sink, Uranus lags its twin (fake-out), Saturn dives, turns and breaks back out, floating ~69% under. REELS_PLANS #26.",
+ "dur": 21.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#04324F",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "earth"
+  ],
+  [
+   1.5,
+   "names"
+  ],
+  [
+   2.0,
+   "venus"
+  ],
+  [
+   3.0,
+   "mars"
+  ],
+  [
+   3.5,
+   "mercury"
+  ],
+  [
+   4.0,
+   "pull"
+  ],
+  [
+   6.0,
+   "jupiter"
+  ],
+  [
+   7.5,
+   "neptune"
+  ],
+  [
+   8.0,
+   "uranus"
+  ],
+  [
+   8.5,
+   "fake"
+  ],
+  [
+   10.0,
+   "breath"
+  ],
+  [
+   12.0,
+   "saturn"
+  ],
+  [
+   14.5,
+   "payoff"
+  ],
+  [
+   16.0,
+   "why"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2"
+ },
+ "shots": [
+  {
+   "template": "hero:saturn_float",
+   "custom": "three/src/shots/saturn_float_reel.tsx",
+   "note": "3D hero: over-under camera at the waterline; true-scale planets lowered, released and dropped on the beats (baked physics); splash crowns, jets, bubble trails, caustics, light shafts; planet chips; Saturn breaks back out and floats",
+   "params": {}
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "x": 40,
+    "y": 255,
+    "w": 860,
+    "text": "SINK OR FLOAT?"
+   },
+   "in": -1,
+   "out": "payoff - 0.1",
+   "fade": 0.2
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "x": 90,
+    "y": 362,
+    "w": 760,
+    "text": "8 planets. Only 1 floats."
+   },
+   "in": "names",
+   "out": "pull",
+   "fade": 0.25
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "x": 90,
+    "y": 362,
+    "w": 760,
+    "text": "water = 1.00 g/cm³"
+   },
+   "in": "pull + 0.1",
+   "out": "payoff - 0.1",
+   "fade": 0.25
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "x": 40,
+    "y": 255,
+    "w": 860,
+    "style_over": {
+     "color": "#FFC94A"
+    },
+    "text": "ONLY SATURN\nFLOATS"
+   },
+   "in": "payoff + 0.15",
+   "out": "dur + 1",
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "x": 90,
+    "y": 470,
+    "w": 760,
+    "text": "lighter than water"
+   },
+   "in": "why",
+   "out": "dur + 1",
+   "fade": 0.3
+  }
+ ],
+ "sound": {
+  "tail": 0.6,
+  "cuts": {
+   "bet": [
+    [
+     "hit0()",
+     0.45
+    ],
+    [
+     "steelpan(hz(67), 2.0)",
+     0.3,
+     0.0
+    ],
+    [
+     "air(2.0, 1)",
+     0.12
+    ]
+   ],
+   "earth": [
+    [
+     "plunge(1.0, 1)",
+     0.85
+    ],
+    [
+     "steelpan(hz(74), 1.6)",
+     0.34,
+     -0.2
+    ],
+    [
+     "bubbles(1.4, 16, 2)",
+     0.3
+    ]
+   ],
+   "names": [
+    [
+     "tick(3, 1.2)",
+     0.3
+    ],
+    [
+     "drip(4, 1700)",
+     0.3,
+     0.3
+    ]
+   ],
+   "venus": [
+    [
+     "plunge(1.0, 3)",
+     0.85,
+     -0.2
+    ],
+    [
+     "steelpan(hz(72), 1.6)",
+     0.34,
+     -0.3
+    ],
+    [
+     "bubbles(1.3, 16, 13)",
+     0.28
+    ]
+   ],
+   "mars": [
+    [
+     "plunge(0.6, 4)",
+     0.75,
+     0.2
+    ],
+    [
+     "steelpan(hz(70), 1.4)",
+     0.32,
+     0.3
+    ]
+   ],
+   "mercury": [
+    [
+     "plunge(0.4, 5)",
+     0.7,
+     -0.2
+    ],
+    [
+     "steelpan(hz(69), 1.4)",
+     0.3,
+     -0.3
+    ],
+    [
+     "bubbles(1.2, 14, 14, 300)",
+     0.25
+    ]
+   ],
+   "pull": [
+    [
+     "whoosh(1.8, 6, False)",
+     0.4
+    ],
+    [
+     "tick(7, 0.8)",
+     0.25
+    ]
+   ],
+   "jupiter": [
+    [
+     "plunge(3.0, 7)",
+     0.8,
+     -0.25
+    ],
+    [
+     "sub_drop(1.6)",
+     0.4
+    ],
+    [
+     "steelpan(hz(55), 2.4)",
+     0.42,
+     -0.3
+    ],
+    [
+     "bubbles(2.6, 14, 8, 140)",
+     0.4,
+     -0.3
+    ]
+   ],
+   "neptune": [
+    [
+     "plunge(2.2, 9)",
+     0.85,
+     0.35
+    ],
+    [
+     "steelpan(hz(65), 1.8)",
+     0.34,
+     0.4
+    ],
+    [
+     "bubbles(2.0, 14, 15, 170)",
+     0.3,
+     0.4
+    ]
+   ],
+   "uranus": [
+    [
+     "plunge(2.2, 10)",
+     0.8,
+     -0.35
+    ],
+    [
+     "steelpan(hz(63), 2.0)",
+     0.34,
+     -0.4
+    ]
+   ],
+   "fake": [
+    [
+     "steelpan(hz(70), 2.6)",
+     0.26,
+     -0.3
+    ],
+    [
+     "drip(16, 1500)",
+     0.3,
+     -0.3
+    ],
+    [
+     "tick(22, 1.2)",
+     0.4,
+     -0.3
+    ]
+   ],
+   "breath": [
+    [
+     "held_breath(0.78, 17)",
+     0.7
+    ],
+    [
+     "riser(2.0, 18, 0.6)",
+     0.6
+    ]
+   ],
+   "saturn": [
+    [
+     "plunge(3.2, 11)",
+     0.8
+    ],
+    [
+     "sub_drop(2.2)",
+     0.5
+    ],
+    [
+     "bubbles(2.4, 12, 12, 120)",
+     0.5
+    ],
+    [
+     "kick(19, 1.0)",
+     0.5
+    ]
+   ],
+   "payoff": [
+    [
+     "bloop(hz(55))",
+     1.0
+    ],
+    [
+     "drop_hit()",
+     0.85
+    ],
+    [
+     "plunge(2.0, 20)",
+     0.55
+    ],
+    [
+     "steelpan(hz(67), 4.0)",
+     0.4,
+     -0.25
+    ],
+    [
+     "steelpan(hz(71), 4.0)",
+     0.34,
+     0.25
+    ],
+    [
+     "steelpan(hz(74), 4.0)",
+     0.34,
+     -0.1
+    ],
+    [
+     "steelpan(hz(79), 4.0)",
+     0.3,
+     0.15
+    ],
+    [
+     "steelpan(hz(83), 4.0)",
+     0.22,
+     0.0
+    ]
+   ],
+   "why": [
+    [
+     "steelpan(hz(79), 2.4)",
+     0.22,
+     0.2
+    ],
+    [
+     "drip(21, 2200)",
+     0.25,
+     0.3
+    ]
+   ]
+  },
+  "bed": [
+   {
+    "sound": "pad([43, 50, 55, 58], 0, breath, LONG, 800, 0.03)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "pad([43, 55, 59, 62, 67], payoff, LONG, LONG, 1500, 0.075)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "drip(30 + i, 1100 + 350 * (i % 4))",
+    "every": [
+     "earth",
+     "breath - 0.5",
+     "0.5"
+    ],
+    "gain": 0.14,
+    "pan": "0.6 * np.sin(i * 2.1)",
+    "avoid_cuts": 0.12
+   },
+   {
+    "sounds": [
+     [
+      "steelpan(hz(67), 2.4)",
+      0.4,
+      -0.2
+     ],
+     [
+      "steelpan(hz(71), 2.4)",
+      0.3,
+      0.2
+     ],
+     [
+      "steelpan(hz(74), 2.4)",
+      0.32,
+      0.1
+     ],
+     [
+      "steelpan(hz(79), 2.4)",
+      0.28,
+      0.0
+     ]
+    ],
+    "at": "19.5"
+   },
+   {
+    "sounds": [
+     [
+      "steelpan(hz(62), 1.8)",
+      0.22,
+      0.25
+     ],
+     [
+      "steelpan(hz(67), 1.8)",
+      0.2,
+      -0.25
+     ]
+    ],
+    "at": "17.5"
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.4,
+    0.14
+   ],
+   "b_reverb": [
+    2.2,
+    0.22
+   ],
+   "a_drive": 1.1,
+   "b_drive": 1.15
+  }
+ }
+}

@@ -9,7 +9,10 @@ disable-model-invocation: true
 
 Argument: `next` (default when empty), `status`, a video folder name under `Math_visual_generator/videos/`, or `fix <video>` (upgrade a finished reel to the v2 satisfaction checklist; see below).
 
-## Queue (cards/REEL_CARD.md order; later new videos are appended when their wrap-up plans a reel)
+## Queue
+**Board (2026-12-18): `Math_visual_generator/reels/REEL_STATUS.md` is the source of truth for posted / ready to post / building / todo.** `next` takes the first `todo` row of its "To build" table (same order as "Build order" at the top of `videos/REELS_PLANS.md`). Set the row to `building` when you start and `ready to post` when you finish (never `posted`: only the user posts). The older list below applies only after that table is done; skip entries REELS_PLANS says wait (viral ≤ 7). Every build applies cards/REEL_CARD.md "Reel v3" proven rules (a question/guess bet, a familiar subject, viral ≥ 8) and logs its hypotheses in REEL_LEDGER.md.
+
+Older order (cards/REEL_CARD.md; later new videos are appended when their wrap-up plans a reel):
 1 chaos_pendulum · 2 square_drill · 3 sunflower · 4 planets_gap · 5 paper_fold · 6 monty_hall · 7 wagon_wheel ·
 8 fourier_draw · 9 fourth_dimension · 10 coin_rotation · 11 infinite_jar · 12 why_three · 13 birthday ·
 14 infinite_hotel · 15 point_nine · 16 bayes_test · 17 card_shuffle ·
@@ -26,7 +29,7 @@ Status of a video, from its `reel/` folder:
 - **todo**: no `reel/` folder.
 
 ## Steps
-1. `status`: print the queue as a short table (done / in progress / todo) and stop.
+1. `status`: print `reels/REEL_STATUS.md` as a short summary (posted count, the ready-to-post list, the next 3 todo) and stop.
 2. `next`: pick the first **todo** video in the queue. A named video: use it, and if it is in progress, read what is already in `reel/` and continue from there instead of starting over.
 3. Say in one line which video you're building, whether it's 3D or Manim, and the suggested effort (3D: high, Manim: medium). If it's 3D and the session effort is lower, tell the user to consider `/effort high`, then carry on.
 4. Create `reel/` at once (so parallel `/reel next` chats skip it), then follow the brief below.
@@ -51,7 +54,8 @@ Make the reel for `Math_visual_generator/videos/<video>/` into its `reel/` subfo
    - After the 480p draft with sound: repeat the satisfaction test, and say where the payoff lands (s and % of the reel), how long it is held, and whether the sound ends on a hit or a fade.
 
    Then render HD and run verify.py.
+5b. **Short-only topic** (no long video yet: no `videos/<name>/script.json`, or SERIES.md says "Short/reel only", or the REELS_PLANS entry says "planned … before its video"): create `Math_visual_generator/reels/<name>/` (NOT `videos/`) holding the reel files directly (reel.json, shots.json, verify.py, UPLOAD.md, `<name>_reel.mp4`; pass that folder to core/ tools such as `core/preflight.py reels/<name>`), plus its own `reel/verify.py` checking every number on screen and in the caption (sources in its UPLOAD.md). No REELS_PLANS entry: plan it from its SERIES.md row in the same format and **stop for the user's OK** before building. There's no full video, so drop the "→ full video" line; set the Related video in UPLOAD.md to the closest published video and say which. Its look still goes in the Look register.
 6. **`fix <video>` mode** (a finished reel): read its reel folder, timeline and REELS_PLANS.md entry, then grade it against the v2 satisfaction checklist (bet in second one, visible progress, payoff as an event, one-picture why, held landing, few big words, quiet full-video line). Propose the smallest set of changes that makes it pass (e.g. show the cut happening, enlarge the payoff, replace the closing question with the held answer, end on a hit) and **stop for the user's OK**. Then re-render into the same folder, keeping the old files as `*_v1.*` until the user approves the new draft. Re-run verify.py and update UPLOAD.md (and say if the reel was already posted: then it goes up as a new Short only if the change is big).
-7. **Finish:** if the build changed the plan, add a short "Built" note under its REELS_PLANS.md entry. End with "Next: `/reel next` → <next todo video>".
+7. **Finish:** set its row in `reels/REEL_STATUS.md` to `ready to post` (folder path filled in). if the build changed the plan, add a short "Built" note under its REELS_PLANS.md entry. End with "Next: `/reel next` → <next todo video>".
 
 Quality first, no compromises; keep the chat lean.

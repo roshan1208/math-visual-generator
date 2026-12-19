@@ -14,9 +14,11 @@
 - [long-form 3D scenes](longform-3d-scenes.md) — studio 'three' scene type, lock_3d, threesheet stills, lf_shortcut vertical cut; QA director picks; EP3 MoonPath lessons
 - [math series: opening build-up](math-series-opening-buildup.md) — no sudden full-diagram open: hero close-up + '?', challenge line, HUD appears as narrated, opening audio designed
 - [personal repo backup](personal-repo-backup.md) — private GitHub backup of shorts-factory (code+docs), SETUP.md, how to update
-- [trend reels](trend-reels.md) — slice_einstein, chaos_pendulum, planets_gap, solar_motion, infinite_hotel, einstein_tile reel lessons (whole-floor honesty, cull instanced scenes); core/reel/ kit (python engine); hook every 2–3 s; safe-zone check in verify
+- [trend reels](trend-reels.md) — slice_einstein, chaos_pendulum, planets_gap, solar_motion, infinite_hotel, einstein_tile, orange_stack reel lessons (whole-floor honesty, cull instanced scenes); core/reel/ kit (python engine); hook every 2–3 s; safe-zone check in verify
 - [einstein_tile lessons](einstein-tile-lessons.md) — "felt complicated" → one idea per picture in proofs; camera culling = 6x faster Manim renders; text/glyph gotchas; reel v2: joint-based cluster borders, near-plane z-fight
 - [thumbnail overhaul](thumbnail-overhaul.md) — v2 A/B thumbnails + titles for all math videos: bright real 3D object, thumb3d tooling, batch progress
 - [real world + motion](math-series-real-world-and-motion.md) — magenta draft: no black void bg, no static holds, real photos/cases + on-screen credibility numbers
 - [black hole long-form](black-hole-longform.md) — planned 10-min black hole video; 'Interstellar wrong on purpose' angle; proof shot (gravity switches on) gates everything
 - [channel retention rules](channel-retention-rules.md) — 2026-12-15 YouTube data: opening gate, exact-script SRT, US-time scheduling; everyday-track Build queue in SERIES.md
+- [shorts week data](shorts-week-data.md) — 2026-12-18 Shorts views: planets_gap 16.5k (21 s bet) vs 1.4k (57 s statement); baseline ~1.5k; viral scores validated
+- [reels posted snapshot](reels-posted-snapshot.md) — 2026-12-18 snapshot + winning title form; live board is now reels/REEL_STATUS.md (standalone reels in reels/<name>/)

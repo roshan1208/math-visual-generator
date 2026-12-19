@@ -1,0 +1,11 @@
+{
+ "name": "coin_rotation_reel",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 18.5,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {
+  "concurrency": "4"
+ }
+}

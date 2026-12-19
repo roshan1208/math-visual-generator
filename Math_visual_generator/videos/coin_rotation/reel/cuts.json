@@ -1,0 +1,24 @@
+{
+ "source": "own 120 BPM grid (no trend sound)",
+ "bpm": 120.0,
+ "kinds": [
+  "bet",
+  "rules",
+  "go",
+  "half",
+  "two",
+  "why",
+  "cta",
+  "home"
+ ],
+ "cuts": [
+  0.0,
+  0.5,
+  2.0,
+  6.5,
+  11.0,
+  14.0,
+  16.5,
+  17.5
+ ]
+}

@@ -506,5 +506,23 @@
   "ending": 3,
   "story": "myth_buster",
   "narration": "deadpan"
+ },
+ "tv_4k": {
+  "palette": "navy_cyan",
+  "texture": "plain",
+  "fonts": "Bodoni MT / Segoe UI Variable Display",
+  "captions": "gothic_wide",
+  "transition": "iris",
+  "structure": "steady",
+  "grade": 0,
+  "voice": "kokoro:af_heart",
+  "music": "Vibe Tracks - Alternate.mp3",
+  "trailer": "poster",
+  "camera": "breathing",
+  "hits": "light",
+  "opening": 5,
+  "ending": 2,
+  "story": "mystery",
+  "narration": "storyteller"
  }
 }

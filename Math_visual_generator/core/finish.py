@@ -241,7 +241,7 @@ def build_sfx(events: list[dict], end: float) -> np.ndarray:
             "tick": lambda: tick(ev.get("note", "G5"), ev.get("soft", False)),
             "click": click, "pop": pop, "whoosh": whoosh,
             "slice": lambda: glass_slice(ev.get("note", "G5"), ev.get("dur", 0.85)),
-            "riser": lambda: riser(max(0.3, ev.get("dur", 2.0))),
+            "riser": lambda: riser(max(0.3, ev.get("dur", 2.0))) * ev.get("gain", 1.0),   # gain: optional per-event trim
             "impact": lambda: impact(ev.get("big", False)),
             "chime": lambda: chime(ev.get("note", "D6")),
             "flick": lambda: flick(int(ev["t"] * 100) % 97), "riffle": lambda: riffle(ev.get("dur", 0.8)), "thud": thud,

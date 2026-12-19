@@ -1,0 +1,392 @@
+{
+ "name": "orange_stack_reel",
+ "kind": "reel",
+ "look": "solar_cutaway",
+ "about": "Do 1.3 million Earths fit in the Sun? Pour real Earths in (752,024), stack them like oranges (938,111), melt them (1,302,097). REELS_PLANS #30.",
+ "dur": 22.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#05060B",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   1.5,
+   "reveal"
+  ],
+  [
+   2.0,
+   "land"
+  ],
+  [
+   2.5,
+   "pour"
+  ],
+  [
+   6.5,
+   "full"
+  ],
+  [
+   7.5,
+   "gaps"
+  ],
+  [
+   9.5,
+   "stack"
+  ],
+  [
+   11.0,
+   "short"
+  ],
+  [
+   12.5,
+   "melt"
+  ],
+  [
+   13.5,
+   "refill"
+  ],
+  [
+   16.5,
+   "brim"
+  ],
+  [
+   19.5,
+   "coda"
+  ]
+ ],
+ "payoff": "brim",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "4"
+ },
+ "shots": [
+  {
+   "template": "hero:orange_stack",
+   "custom": "three/src/shots/orange_stack_reel.tsx",
+   "note": "3D hero: halved Sun, first Earth + loupe, real pour (752,024), gaps macro, stacking wave (938,111), melt + molten refill to the brim (1,302,097), counter vs the claim",
+   "params": {}
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "DO 1.3 MILLION\nEARTHS FIT?",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": -1,
+   "out": "full - 0.1",
+   "fade": 0.2
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "ALREADY FULL?",
+    "x": 40,
+    "y": 250,
+    "w": 860,
+    "style_over": {
+     "color": "#FF7A66"
+    }
+   },
+   "in": "full",
+   "out": "gaps - 0.1",
+   "fade": 0.35
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "LOOK AT\nTHE GAPS",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "gaps",
+   "out": "stack - 0.1",
+   "fade": 0.35
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "STACK THEM\nLIKE ORANGES",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "stack",
+   "out": "short - 0.1",
+   "fade": 0.35
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "STILL 28%\nEMPTY",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "short",
+   "out": "melt - 0.1",
+   "fade": 0.35
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "MELT THEM",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "melt",
+   "out": "brim - 0.1",
+   "fade": 0.35
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "ONLY IF YOU\nMELT THEM.",
+    "x": 40,
+    "y": 250,
+    "w": 860,
+    "style_over": {
+     "color": "#7CD8FF"
+    }
+   },
+   "in": "brim",
+   "out": "dur + 1",
+   "fade": 0.35
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "solid Earths: 938,111 at most",
+    "x": 90,
+    "y": 1418,
+    "w": 760,
+    "align": "center"
+   },
+   "in": "coda",
+   "out": "dur + 1"
+  }
+ ],
+ "sound": {
+  "tail": 0.6,
+  "cuts": {
+   "bet": [
+    [
+     "hit0()",
+     0.75
+    ],
+    [
+     "bell(hz(74), 2.6)",
+     0.22
+    ],
+    [
+     "marble(1, 1.1, 1.0)",
+     0.45
+    ]
+   ],
+   "reveal": [
+    [
+     "whoosh(0.5, 1, False)",
+     0.35
+    ],
+    [
+     "hp(tick(2, 1.5), 3000)",
+     0.45
+    ]
+   ],
+   "land": [
+    [
+     "marble(5, 0.8, 1.0)",
+     0.95
+    ],
+    [
+     "kick(4, 0.5)",
+     0.35
+    ]
+   ],
+   "full": [
+    [
+     "kick(9, 1.0)",
+     0.75
+    ],
+    [
+     "tape_stop()",
+     0.45
+    ]
+   ],
+   "gaps": [
+    [
+     "whoosh(1.1, 3, True)",
+     0.55
+    ],
+    [
+     "glass(6, 3200)",
+     0.3
+    ]
+   ],
+   "stack": [
+    [
+     "kick(11, 0.7)",
+     0.45
+    ]
+   ],
+   "short": [
+    [
+     "glass(8, 2200)",
+     0.45
+    ]
+   ],
+   "melt": [
+    [
+     "glug(3, 160)",
+     0.6
+    ],
+    [
+     "whoosh(0.9, 7, False)",
+     0.35
+    ],
+    [
+     "glass(22, 3000)",
+     0.4
+    ]
+   ],
+   "refill": [
+    [
+     "glug(4, 200)",
+     0.5
+    ],
+    [
+     "glass(23, 2000)",
+     0.35
+    ]
+   ],
+   "brim": [
+    [
+     "drop_hit()",
+     0.95
+    ],
+    [
+     "bell(hz(74), 3.0)",
+     0.3
+    ],
+    [
+     "bell(hz(81), 3.0)",
+     0.18
+    ]
+   ],
+   "coda": [
+    [
+     "pluck(hz(62), 0.8)",
+     0.22
+    ],
+    [
+     "hp(tick(5, 1.3), 3000)",
+     0.3
+    ]
+   ],
+   "*": [],
+   "pour": [
+    [
+     "marble(21, 1.0, 1.0)",
+     0.7
+    ]
+   ]
+  },
+  "bed": [
+   {
+    "add": "drone(0, brim, 38, None, LONG)"
+   },
+   {
+    "sound": "pad([50, 53, 57, 62], 0, brim, LONG, 900, 0.03)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "whoosh(2.0, 2, False)",
+    "at": 0,
+    "gain": 0.45
+   },
+   {
+    "add": "patter(pour, full, LONG, lambda u: 14 + 240 * (6 * u * (1 - u)) ** 1.2, 3, 1.0)"
+   },
+   {
+    "add": "patter(full, full + 0.7, LONG, lambda u: 30 * (1 - u), 4, 0.8, 0.9)"
+   },
+   {
+    "sound": "rumble(1.9, 5)",
+    "at": "stack",
+    "gain": 0.7
+   },
+   {
+    "sound": "zipper(1.45, 96, 0.7, 1.6, 6)",
+    "at": "stack + 0.08",
+    "gain": 0.55
+   },
+   {
+    "sound": "kick(12, 0.8)",
+    "at": "stack + 1.6",
+    "gain": 0.4
+   },
+   {
+    "sound": "sizzle(1.2, 7)",
+    "at": "melt",
+    "gain": 0.55
+   },
+   {
+    "sound": "molten(brim - refill + 0.2, 8)",
+    "at": "refill",
+    "gain": 0.75
+   },
+   {
+    "sound": "riser(3.0, 9, 1.3)",
+    "at": "brim - 3.0"
+   },
+   {
+    "sound": "organ([38, 50, 57, 62, 66, 69], DUR - brim + 0.6, 0.06)",
+    "at": "brim",
+    "gain": 1.25
+   },
+   {
+    "sound": "pad([62, 69, 74, 81], 0, 2.0, 2.0, 2600, 0.022)",
+    "at": "gaps",
+    "gain": 1.0
+   },
+   {
+    "sound": "glass(13, 2600)",
+    "at": "gaps + 1.0",
+    "gain": 0.22
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.2,
+    0.12
+   ],
+   "b_reverb": [
+    2.0,
+    0.2
+   ],
+   "a_drive": 1.2,
+   "b_drive": 1.25
+  }
+ }
+}

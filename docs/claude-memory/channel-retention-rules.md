@@ -1,8 +1,11 @@
 ---
 name: channel-retention-rules
-description: YouTube data from 2026-12-15 (0:30 drop-off, screen_yellow dislikes, US/TV audience) and the opening gate + upload rules adopted from it
+description: "YouTube data from 2026-12-15 (0:30 drop-off, screen_yellow dislikes, US/TV audience) and the opening gate + upload rules adopted from it"
 metadata:
+  node_type: memory
   type: project
+  originSessionId: 2aef1ed1-a5f4-46bb-8753-17162f62ff39
+  modified: 2026-12-19T17:58:51.358Z
 ---
 
 On 2026-12-15 the user shared a week of YouTube data. Only about 60–65% of viewers were still watching at 0:30, and
@@ -41,6 +44,34 @@ everyday maths and physics that help people. SERIES.md now opens with a "Build q
 11. battery_lie
 12. wifi_room
 13. turing_spots
+
+**2026-12-19 (an external checklist, judged against our data):**
+- Adopted:
+  - no greeting/logo/"in this video" (keep the opening sound bed);
+  - the contradiction is felt by 0:15;
+  - minimum 4:00, otherwise reel only;
+  - end screen with one video + subscribe;
+  - 48-hour checks in BUILD_CARD;
+  - one-time Studio setup in channel/CHANNEL.md (trailer, featured video, playlists).
+- Rejected:
+  - Shorts cut from the long video (cuts got 86–1,417 views vs the reel's 16.5k);
+  - statement claims and claim titles for Shorts;
+  - two Shorts per video;
+  - a spoken "link below" at the end (and Shorts links aren't clickable);
+  - fixed IST posting times;
+  - "New proof every day".
+- Also on 2026-12-19, videos/cards/ and videos/fourth_dimension/ were found deleted (cause unknown). The cards were
+  restored from git (15 Dec) and Reel v3 re-applied. fourth_dimension was left for the user to decide.
+
+**Superseded 2026-12-17:** the queue was re-ranked to a top 20 (goal: educate). The screen_yellow sequels and the
+phone series lead. stop_distance is merged into crash_floors. New rows: pizza_size, wait_paradox, coriolis_drain,
+percent_trap. Max 1 more probability video (6 are built). The later pool is in IDEAS_NEXT15.md. SERIES.md is the
+live list; don't restate it here.
+
+On 2026-12-17 the "Your phone is lying to you" series (the screen_yellow formula: a claim about the viewer's own
+device, plus a test they run right now) was inserted as queue #10–14: tv_4k, qr_damage, missing_bass, phone_ir,
+polarized_screen. That moved microwave_spots, battery_lie, wifi_room and turing_spots to #15–18. SERIES.md is the
+live source.
 
 falling_slinky and brachistochrone are Short/reel only. coastline and orange_stack are parked. The second layer for
 each idea is in IDEAS_NEXT15.md under "Everyday track".

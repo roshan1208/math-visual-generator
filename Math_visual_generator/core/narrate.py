@@ -367,6 +367,10 @@ def solve_steady(cfg: dict, clips: dict) -> dict:
     t += length(secs[0]["id"])
     since_hit: list[str] = []
     cuts = [t0]
+    if "hit" in secs[0]:  # cold open: the voice can't move, so the bar grid moves to put a downbeat on the hook's hit word
+        w = at[secs[0]["id"]] + word_at(clips[secs[0]["id"]][1], secs[0]["hit"])["start"]
+        t0 = w - math.floor(w / bar + 1e-6) * bar
+        cuts = [t0, w]
     for s in secs[1:]:
         at[s["id"]] = t + s["gap"]
         since_hit.append(s["id"])

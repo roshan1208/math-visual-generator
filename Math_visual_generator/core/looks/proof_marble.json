@@ -1,0 +1,113 @@
+{
+ "name": "proof_marble",
+ "about": "Proof-finish gold coins on bright Carrara marble in soft daylight: deep felt-green ink, rose enamel as the one accent (the marker and the answer); Palatino headlines that roll in letter by letter like a coin settling; coin chimes, a rolling purr on stone, a bell per upright face, an open chord of ringing coins.",
+ "identity": {
+  "palette": "marble",
+  "fonts": "Palatino Linotype / Bahnschrift",
+  "captions": "franklin",
+  "voice": "none (reel)",
+  "grade": 1
+ },
+ "palette": {
+  "bg": "#EFEDE6",
+  "main": "#0F2A20",
+  "accent": "#D23F4A",
+  "dim": "#6E8478"
+ },
+ "light": {
+  "kind": "daylight",
+  "key": {
+   "color": "#FFF6E8",
+   "intensity": 3.0,
+   "dir": [
+    -0.45,
+    1.0,
+    -0.55
+   ]
+  },
+  "rim": {
+   "color": "#DDEBFF",
+   "intensity": 0.5
+  },
+  "env": "room (soft studio)",
+  "shadows": "soft PCF + contact"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.06,
+  "grain": 0,
+  "vignette": 0.12
+ },
+ "text": {
+  "headline": {
+   "font": "'Palatino Linotype', Palatino, 'Book Antiqua', serif",
+   "weight": 700,
+   "size": 100,
+   "lineHeight": 1.04,
+   "letterSpacing": 0.5,
+   "color": "#0F2A20",
+   "shadow": {
+    "dy": 2,
+    "blur": 16,
+    "a": 0.18,
+    "glow": 34,
+    "ga": 0.9
+   },
+   "roll": 160
+  },
+  "subline": {
+   "font": "Bahnschrift, 'Segoe UI', sans-serif",
+   "weight": 500,
+   "size": 52,
+   "lineHeight": 1.12,
+   "color": "#21463A",
+   "shadow": {
+    "dy": 1,
+    "blur": 10,
+    "a": 0.12,
+    "glow": 26,
+    "ga": 0.95
+   },
+   "roll": 120
+  },
+  "cta": {
+   "font": "Bahnschrift, 'Segoe UI', sans-serif",
+   "weight": 600,
+   "size": 46,
+   "letterSpacing": 1.5,
+   "color": "#B8323D",
+   "shadow": {
+    "dy": 1,
+    "blur": 10,
+    "a": 0.12,
+    "glow": 26,
+    "ga": 0.95
+   },
+   "rise": 10
+  }
+ },
+ "arrow": {
+  "color": "#D23F4A",
+  "width": 5,
+  "head": 24
+ },
+ "note": {
+  "color": "#6E8478",
+  "font": "Bahnschrift"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "E major",
+  "palette": [
+   "struck-coin chimes",
+   "rolling purr on stone",
+   "bell per upright face",
+   "soft kalimba bass",
+   "open E chord of ringing coins"
+  ],
+  "music_style": "sparse metallic chimes over a purring roll; lands on a ringing open major chord"
+ },
+ "used_by": [
+  "coin_rotation/reel"
+ ]
+}

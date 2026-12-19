@@ -18,7 +18,7 @@ CORE = Path(__file__).resolve().parent
 LOOKS = CORE / "looks"
 ROOT = CORE.parent
 TEMPLATES = {"text", "arrow", "note", "pin"}          # three/src/kit/SpecShot.tsx
-HEROES = {"black_hole_disk", "sunlight_reel", "magenta_reel", "none"}                   # three/src/kit/heroes.tsx
+HEROES = {"black_hole_disk", "sunlight_reel", "magenta_reel", "bayes_positive", "monty_doors", "tv4k_reel", "orange_stack", "coin_rotation", "water_ball", "saturn_float", "none"}                   # three/src/kit/heroes.tsx
 SAFE = {"top": 220, "bottom": 1500, "right": 940}      # 1080x1920: top 220, bottom 420, right 140 px stay clear
 
 
@@ -104,7 +104,7 @@ def check(d: Path) -> bool:
         worst = max((sum(1 for a, b, *_ in texts if a + 0.25 <= t < b - 0.25) for t in [k / 20 for k in range(int(dur * 20))]), default=0)
         say("PASS" if worst <= 3 else "FAIL", f"at most {worst} text items at once (card: <= 3)")
         first = [x for x in texts if x[0] <= 0 < x[1]]
-        words = len(re.findall(r"\w+", first[0][3])) if first else 0
+        words = len(re.findall(r"\d+(?:[.,]\d+)*|\w+", first[0][3])) if first else 0   # "1.3" and "1,300,000" are one word
         say("PASS" if first and words <= 5 else "FAIL", f"frame-0 bet on screen ({words} words, card: <= 5)" if first else "no text at frame 0")
     if reel and "sound" not in spec and not (d / "audio.py").exists():
         say("FAIL", 'no "sound" score and no custom audio.py')

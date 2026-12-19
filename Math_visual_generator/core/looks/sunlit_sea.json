@@ -1,0 +1,115 @@
+{
+ "name": "sunlit_sea",
+ "about": "A split-level (over-under) view of one endless sunlit ocean: bright physical sky above the waterline, clear blue depths with light shafts and caustics below; true-scale planets hang, drop and sink. Arial Rounded headlines that drop in and bob on their line like a float; steel-pan notes, deep plunges with bubble trains, a held breath and a bright bloop.",
+ "identity": {
+  "palette": "sea",
+  "fonts": "Arial Rounded MT Bold / Candara italic",
+  "captions": "rounded",
+  "voice": "none (reel)",
+  "grade": 2
+ },
+ "palette": {
+  "bg": "#04324F",
+  "main": "#FFFFFF",
+  "accent": "#FFC94A",
+  "dim": "#BFE3F2"
+ },
+ "light": {
+  "kind": "daylight",
+  "key": {
+   "color": "#fff4e0",
+   "intensity": 3.0,
+   "dir": [
+    -0.55,
+    0.62,
+    0.56
+   ]
+  },
+  "rim": {
+   "color": "#9fd6ff",
+   "intensity": 0.5
+  },
+  "env": "physical sky (Preetham, sun 38 deg up) above; under water, light from the surface only (shafts, caustics, depth falloff)",
+  "shadows": "self-shadowing terminators; Saturn's rings and globe shadow each other"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.2,
+  "grain": 3,
+  "vignette": 0.25
+ },
+ "text": {
+  "headline": {
+   "font": "'Arial Rounded MT Bold', 'Segoe UI', sans-serif",
+   "weight": 700,
+   "size": 96,
+   "lineHeight": 1.04,
+   "letterSpacing": 1,
+   "color": "#FFFFFF",
+   "shadow": {
+    "dy": 4,
+    "blur": 16,
+    "a": 0.55,
+    "glow": 40,
+    "ga": 0.35
+   },
+   "bob": 30
+  },
+  "subline": {
+   "font": "Candara, 'Segoe UI', sans-serif",
+   "weight": 700,
+   "italic": true,
+   "size": 50,
+   "lineHeight": 1.15,
+   "color": "#FFFFFF",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.6,
+    "glow": 26,
+    "ga": 0.4
+   },
+   "bob": 34
+  },
+  "cta": {
+   "font": "'Arial Rounded MT Bold', 'Segoe UI', sans-serif",
+   "weight": 700,
+   "size": 50,
+   "letterSpacing": 2,
+   "color": "#FFC94A",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.7,
+    "glow": 30,
+    "ga": 0.5
+   },
+   "rise": 10
+  }
+ },
+ "arrow": {
+  "color": "#FFFFFF",
+  "width": 4,
+  "head": 22
+ },
+ "note": {
+  "color": "#BFE3F2",
+  "font": "Candara, sans-serif"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "G minor -> G major",
+  "palette": [
+   "deep plunge: a body thud + a splash burst, pitched by the planet's size",
+   "bubble trains (glugs) as each planet sinks",
+   "steel-pan notes, one per planet, falling",
+   "a held breath (inhale riser, everything drops out) before Saturn",
+   "a bright rising bloop when Saturn breaks back out",
+   "steel pan + warm pad chord in G major"
+  ],
+  "music_style": "sparse and sunny; the plunges carry the rhythm, one bright resolving chord when Saturn floats"
+ },
+ "used_by": [
+  "reels/saturn_float"
+ ]
+}

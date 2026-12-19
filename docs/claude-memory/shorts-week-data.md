@@ -1,0 +1,83 @@
+---
+name: shorts-week-data
+description: "Shorts view counts 11–15 Dec 2026 (as of 2026-12-18) and what they showed — bet-title A/B on planets_gap, baseline ~1.4–2k, viral scores validated"
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: 2aef1ed1-a5f4-46bb-8753-17162f62ff39
+  modified: 2026-12-18T07:40:07.268Z
+---
+
+Shorts views as of 2026-12-18 (from the user's Studio screenshot):
+- planets_gap reel, 21 s, "…Will they fit?": 16,479
+- paper_fold, 29 s, "Guess which fold reaches the Moon (most people are way off)": 3,843 (posted 15 Dec, the fastest per day)
+- black hole proof Short, 29 s, "Every black hole drawing is wrong": 2,066, 4 comments
+- time_dilation 1,886 · solar_motion (51 s) 1,521 · slice_einstein 1,438 · infinite_hotel 1,455
+- planets_gap trailer, 57 s, statement title "Every Planet Fits…": 1,417
+
+Takeaways:
+- About 1.4–2k is the feed's test-batch baseline. Only two Shorts broke out.
+- On the same topic, the purpose-built reel (21 s, a bet title, its own visuals) got 11.6× the 57 s trailer cut from
+  the long video (statement title). This is NOT a title-only A/B: visuals, length and structure all differ. It does
+  back the "no trailers" decision.
+- The winners have familiar objects, a guess the viewer commits to, an escalation they can see and a near-miss.
+- The viral scores predicted it: planets_gap 9 → top, paper_fold 8 → 2nd, time_dilation 6 → baseline.
+- Comments are near zero, except on "X is wrong" claims.
+
+planets_gap reel insights (2026-12-18):
+- Stayed to watch 74.8%, swiped 25.2%: our benchmark to beat.
+- Traffic: Shorts feed 77%, YouTube search 18%.
+- 59.4 watch hours, so about 13 s per counted view.
+- Retention starts about 160% (loops) and falls to about 130% by 0:18, then about 50% leave in the last 2 s.
+- Growth plateaued 2–3 days after posting; 335 views in the last 48 h.
+- +17 subscribers (0.1%), 104 likes (0.6%), 0 comments.
+
+paper_fold reel (29 s) insights (2026-12-18):
+- Stayed 69.0%, swiped 31.0%.
+- Still growing: 1,004 views in the last 48 h.
+- Traffic: feed 94%, search 3%.
+- About 13.8 s per view.
+- Retention leaks steadily through the middle (about 150% down to about 95% by 0:24).
+- +2 subscribers, 35 likes.
+Takeaway: about 6 points less "stayed" than planets_gap means about 4× fewer views, so the swipe rate is the gate.
+Target 75%+, 22 s or less, and a striking frame 0 (planets_gap opens on big colourful planets; paper_fold on a grey
+room and a white sheet).
+
+Baseline reels (2026-12-18):
+- infinite_hotel (21 s): stayed 52.5%, 1.4k views, about 9 s per view, 0 subscribers.
+- time_dilation (23 s): stayed 56.8%, 1.8k views, about 9 s per view.
+- Both were cut off after the first test batch (flat from day 1). Both frame 0s are dark, with small text and an
+  abstract or unfamiliar subject.
+
+The ladder is clear: stayed 75% → 16.5k, 69% → 3.8k, 57% → 1.8k, 52% → 1.4k. Below about 65% the feed stops after
+the test batch, so frame 0 decides everything.
+
+Added 2026-12-18:
+- black_hole Short (29 s): stayed 56.6%, 2.0k views, best like rate (1.5%), +3 subscribers.
+- solar_motion (51 s): stayed 48.9%, 1.5k views, 28% from search.
+- So 6 of 6 fit the pattern: question/guess + bright familiar hero gave 69–75%; statement + dark frame gave 49–57%.
+- A stunning visual (the black hole) alone didn't stop the swipe.
+- slice_einstein (30 s, question on a darkish frame): stayed 67.2% but only 1.4k views and few rewatches (retention
+  starts about 115%). So the question bet is the strongest swipe factor, and the push also needs rewatches (the loop)
+  plus a satisfying payoff.
+
+**Revised 2026-12-18 (the user asked: change only what's clearly seen).** REEL_CARD v3 now applies only the proven
+rules:
+- a question/guess bet on frame 0, never a statement;
+- a familiar subject, viral ≥ 8;
+- log every reel in the ledger.
+These are hypotheses, logged but not enforced: bright frame 0, length, hold/loop timing, rewatch target, packaging
+extras, cadence. The v2 length (15–35 s) and the 2–3 s hold were restored. The hook check is report-only.
+The earlier "decided" lines below are superseded where they conflict.
+
+Decided 2026-12-18:
+- Reel v3 is written into cards/REEL_CARD.md: the gate, a bright frame 0, 18–22 s, a ladder of wow beats, and a loop
+  within about 1 s.
+- REELS_PLANS has a v3 build order (famous-claim #26–30 first). `/reel next` follows it.
+- Results are logged in videos/REEL_LEDGER.md 72 h after each upload.
+- Don't wait for more data. Review the rules after 5–6 v3 reels (about 2 weeks).
+- core/reel_hook_check.py (with the hook_feed.png feed mock) is to be built by a fresh Sonnet chat.
+
+**Why:** this evidence drives the Reel v3 plan (2026-12-18).
+**How to apply:** build "will it fit" / "guess which" bets first. Still missing: viewed-vs-swiped and traffic source.
+Related: [[trend-reels]], [[channel-retention-rules]].

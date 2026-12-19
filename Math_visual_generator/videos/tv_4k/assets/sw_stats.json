@@ -1,0 +1,23 @@
+{
+ "eye_px": [
+  2391,
+  1345
+ ],
+ "kept_share": 0.3877,
+ "crop": [
+  2120,
+  1010,
+  2520,
+  1235
+ ],
+ "raw_4k_vs_rebuilt": {
+  "mean_abs_0_255": 6.051,
+  "p99_abs": 31.0,
+  "psnr_db": 28.7
+ },
+ "eye_4k_vs_eye_rebuilt": {
+  "mean_abs_0_255": 1.579,
+  "p99_abs": 8.0,
+  "psnr_db": 40.6
+ }
+}

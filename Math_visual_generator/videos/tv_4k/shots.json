@@ -1,0 +1,184 @@
+{
+ "name": "tv_4k",
+ "kind": "plan",
+ "look": "slate_signal",
+ "look_note": "slate_signal drives the 3D hero's light and grade only (a dim living room lit mostly by the TV); the 2D Manim body follows identity.json (navy_cyan, plain, Bodoni/Franklin, gothic_wide captions).",
+ "colours": {
+  "AMBER": "(#4FD1FF cyan, the accent) what your eye can resolve: the eye's net, its holes, the 4K line + 4K zone, the payoff numbers ('3 MILLION', 'SAME')",
+  "ICE": "the screen's pixels: pixel grid, '8,000,000', '150 / DEGREE', '300 across the thumb'",
+  "ROSE": "wrong / thrown away: the box sticker '4x THE DETAIL' stamp, 'CASE CLOSED' stamp, the 6-in-10 pixels that drop out",
+  "LIME": "colour detail (Act 2 only): yellow-violet stripes, the one-colour-per-4 blocks",
+  "INK/DIM": "the room, labels, the thumb"
+ },
+ "device": "the eye's net: a glowing AMBER net cast from the viewer's eye toward the screen, each hole = 1/94 degree (drawn far larger, corner note). Holes are angles, so they land bigger the farther they travel: near the screen one hole per pixel, at the sofa one hole swallows ~2.6 pixels and blends them. Walking forward shrinks where they land until hole = pixel at the glowing 4K line on the floor; the floor heatmap (a small AMBER 4K zone by the TV, the sofa far outside) is the thumbnail and the ending pull-out. Never used before (checked SERIES.md).",
+ "world": "one photoreal 3D living room at night: 55-inch TV on a low unit, rug, lamp, 3-seat sofa 9 ft (2.74 m) back, wooden floor. The TV plays one real CC0 4K photo/clip (a sunlit coastline or city at dusk: fine detail everywhere), the same frame used by the 2D switch-off.",
+ "real": "TV content: one CC0 4K still or short clip (Pexels/Unsplash, credits.json). Act 2 'not_quite': a photo of a lab display on a rail is NOT available free -> draw it (ILLUSTRATION note), no fake lab photo.",
+ "hits": [
+  "hook:wrong",
+  "not_quite:Not",
+  "switch_off:nothing",
+  "walk:Cross"
+ ],
+ "music_hits_note": "script.json 'hit' keys are the steady solver's music cuts (wrong, actually, Clue, Not, nothing, blurrier, Back); scene hits (bloom + shake, identity 'light': soft flash + ring, hit(sparks=False)) are only the four above.",
+ "transitions": {
+  "kind": "iris (identity re-pick 2026-12-17): closes on a screen point, the eye's pupil as the motif; 4 uses, never on a hit word",
+  "at": [
+   "case:Here's (iris closes on the TV as the 3D camera rises; opens on the 2D room plan)",
+   "thumb:Clue (iris closes on the magnifier lens; opens on the eye in the thumb diagram)",
+   "recap:Here's (iris closes on the sofa POV; opens on the 2D thumb-ruler)",
+   "colour:And (iris closes on one pixel of the grid; opens on the 2x2 colour blocks)"
+  ]
+ },
+ "notes_corner": [
+  "net/walk/ending: 'NOT TO SCALE: real holes are 1/94 of a degree'",
+  "switch_off: 'SIMULATED: AN AVERAGE EYE AT 94 PER DEGREE'",
+  "not_quite: 'ILLUSTRATION'",
+  "hook/case: '55-INCH TV, 9 FT AWAY' (dim, small)"
+ ],
+ "camera": "breathing (identity re-pick): drift 1.0, gentle creeps toward what is named, wide when the layout grows; 3D dollies slow and eased; punch only on the four hits.",
+ "plan": [
+  {
+   "section": "hook",
+   "template": "custom",
+   "custom": "3D hero tv4k_room (three/src/shots/tv4k_room.tsx)",
+   "params": {
+    "open": "0:00 room already moving: slow dolly from behind the sofa toward the glowing TV (thumbnail framing: big TV, sofa in foreground)",
+    "flash": "<= 1 s inside 0:03-0:08: the floor lights up with the AMBER 4K zone heatmap, sofa far outside it, then gone (payoff image, unexplained)",
+    "wrong": "on 'box promised': a TV-box sticker '4x THE DETAIL' (text template, ICE) slides in; on 'wrong' a ROSE stamp 'NOT FROM THE COUCH' slams (hit, music enters)",
+    "promise": "on 'never makes it': a round magnifier at the sofa eye-line shows the TV's pixel squares smearing into soft blobs (the what, by 0:12)"
+   }
+  },
+  {
+   "section": "case",
+   "template": "custom",
+   "custom": "tv4k_room (top-down move) -> 2D plan",
+   "params": {
+    "move": "camera rises straight up into a top-down room plan (match cut to 2D on the move)",
+    "plan2d": "2D plan: TV bar, sofa, a tape-measure line unspools '9 FT' on 'nine feet'; ICE counter 0 -> 8,000,000 PIXELS on 'eight million'",
+    "question": "on 'actually see': counter freezes, an AMBER '?' over the sofa; music silent for the 1.3 s pause",
+    "sit": "on 'where would you have to sit': a dashed AMBER line sweeps the floor from TV to sofa and stops, unresolved",
+    "tape": "on 'tape measure': a small tape-measure icon drops into the corner (stays as a reminder until try_it)"
+   }
+  },
+  {
+   "section": "magnifier",
+   "template": "custom",
+   "custom": "tv4k_room (walk-up + magnifier)",
+   "params": {
+    "walk": "on 'Walk right up': POV dolly to 30 cm from the screen; the ICE pixel grid resolves on 'there they are'",
+    "size": "pin '0.3 mm' on one pixel on 'third of a millimetre'",
+    "back": "on 'Step back': dolly back to the sofa, the grid fades into the smooth photo",
+    "lesson": "on 'How big they look': two identical pixels drawn small/large in a split inset (2D card)"
+   }
+  },
+  {
+   "section": "thumb",
+   "template": "2d",
+   "params": {
+    "picture": "side view: an eye, an outstretched arm, a thumb; two DIM rays from the eye graze the thumb's edges; counter '2 DEGREES' on 'two degrees'",
+    "angle": "on 'doesn't measure size': a near small coin and a far big plate fill the same wedge (same angle, different sizes)",
+    "question": "on 'split in two': two dots inside the wedge slide together until they merge; hold"
+   }
+  },
+  {
+   "section": "net",
+   "template": "custom",
+   "custom": "tv4k_room (the eye's net, side-on cutaway)",
+   "params": {
+    "cast": "on 'Picture a net': the AMBER net fans out from the eye in a cone toward the TV (holes drawn huge: corner note)",
+    "merge": "on 'Two dots inside one hole': two ICE dots inside one hole fuse into one",
+    "near": "on 'Near the screen': a second eye close to the TV, its holes land one per pixel",
+    "far": "on 'grow as they travel': back at the sofa, the cone's far end lands holes 1.6 pixels wide; on 'swallow several pixels' a hole on the screen fills with ~2.6 pixels that blend into one colour"
+   }
+  },
+  {
+   "section": "old_rule",
+   "template": "2d",
+   "params": {
+    "chart": "a Snellen-style chart (drawn letters, our own) on 'eye chart'",
+    "thumb_ruler": "the thumb returns as the ruler: on 'hundred and twenty holes' 120 AMBER ticks fill its width (counter)",
+    "compare": "on 'coarser than even Full HD': beside the thumb, Full HD pixels (ICE, 151 across) are finer than the 120 holes",
+    "stamp": "on 'Case closed': ROSE stamp 'CASE CLOSED'; on 'just a Full HD TV?' a '?' wobbles the stamp"
+   }
+  },
+  {
+   "section": "not_quite",
+   "template": "2d",
+   "params": {
+    "crack": "on 'Not': the CASE CLOSED stamp cracks and falls (hit)",
+    "lab": "2D drawing: a screen sliding on a rail toward/away from a viewer (ILLUSTRATION note), on 'tested real eyes'",
+    "tighten": "on 'ninety-four': the thumb's net tightens 120 -> 188 holes (counter '94 PER DEGREE')",
+    "half": "on 'half again': a 60 bar and a 94 bar side by side",
+    "past": "on 'see past Full HD': the Full HD pixels are now coarser than the holes (each pixel gets 1+ holes); on '4K back' an ICE 4K grid slides in, '?'"
+   }
+  },
+  {
+   "section": "recap",
+   "template": "2d",
+   "params": {
+    "picture": "one picture (3-5 s each beat): sofa POV over the thumb; AMBER '~190 HOLES' above, ICE '~300 PIXELS' below, both across the same thumb; nothing else on screen"
+   }
+  },
+  {
+   "section": "switch_off",
+   "template": "custom",
+   "custom": "2D proof panel (scene.py) using the real CC0 frame",
+   "params": {
+    "hole": "on 'one and a half pixels wide': one AMBER hole over a 4K pixel patch, 1.6 x 1.6 pixels",
+    "swallow": "on 'two or three pixels': the pixels inside blend to their average",
+    "rebuild": "on 'four pixels in every ten': in a magnified inset, 6 of every 10 pixels drop out in ROSE and the frame re-forms from 2391 x 1345 pixels (real resample)",
+    "proof": "two couch views side by side, both blurred at the eye's limit (94 ppd at 9 ft): left = full 4K, right = rebuilt; on 'nothing changes' they slide together and overlap exactly, AMBER 'SAME' (hit, music full); held 1.2 s",
+    "note": "corner 'SIMULATED: AN AVERAGE EYE AT 94 PER DEGREE'"
+   }
+  },
+  {
+   "section": "walk",
+   "template": "custom",
+   "custom": "tv4k_room (walk + floor line + heatmap)",
+   "params": {
+    "walk": "on 'walk toward': POV dolly from the sofa toward the TV; a hole outline on the screen shrinks as the camera moves (same angle, shorter trip)",
+    "line": "on 'five and a half feet': AMBER line glows across the floor at 1.71 m, pin '5.5 FT'; on 'Cross' the camera crosses it and the screen's pixel detail sharpens in the magnifier (hit)",
+    "zone": "on 'small patch of floor': crane up; the floor heatmap: the AMBER 4K zone is a small patch by the TV; the sofa sits in DIM, 1 m outside it"
+   }
+  },
+  {
+   "section": "colour",
+   "template": "2d",
+   "params": {
+    "stripes": "on 'yellow against violet': LIME-framed yellow/violet stripes blur sooner than black/white stripes as they recede; counter '53 PER DEGREE'",
+    "blocks": "on 'one colour per block of four': a 4K patch splits into a sharp brightness layer (greys, every pixel) and a colour layer with one LIME-outlined colour per 2x2 block; they recombine into the photo",
+    "hd": "on 'Full HD': label the colour layer '1920 x 1080'"
+   }
+  },
+  {
+   "section": "matters",
+   "template": "custom",
+   "custom": "tv4k_room (size swap) + 2D contrast",
+   "params": {
+    "size": "on 'bigger screen': the TV grows 55 -> 75 inch on the same wall; the AMBER 4K line slides back to 7.6 ft (pin '7.5 FT')",
+    "contrast": "on 'Deep blacks': the TV shows a night sky, true-black space with bright stars, from the sofa POV; it stays crisp as the camera pulls back"
+   }
+  },
+  {
+   "section": "try_it",
+   "template": "2d",
+   "params": {
+    "tape": "the corner tape measure returns: tape eye -> screen ('9 FT'), then across the screen ('WIDTH')",
+    "divide": "on 'Divide': distance / width = a dial; the dial's AMBER band starts at 1.5 ('4K PAST YOUR EYE'); on 'over two' our needle lands at 2.25"
+   }
+  },
+  {
+   "section": "ending",
+   "template": "custom",
+   "custom": "tv4k_room (pull-out, ending 1)",
+   "params": {
+    "pullout": "on 'Back to the living room': slow pull-out and crane to the opening framing seen differently: the net cast from the sofa, the AMBER 4K zone glowing by the TV",
+    "numbers": "ICE '8 MILLION SENT' on the TV; AMBER '3 MILLION SEEN' at the sofa",
+    "title_line": "on 'can't see 4K': nothing new appears; hold 2.4 s, music resolves",
+    "pointer": "after the hold: a small screen_yellow end-screen card slot while 'never shown you yellow' plays"
+   }
+  }
+ ],
+ "heroes_3d": "one hero component tv4k_room.tsx with switches (dolly path, net cone, hole outline, floor line, heatmap, TV size, TV content texture); shots: hook, case (rise), magnifier, net, walk, matters (size), ending. Stills first in chat B: hook frame, net far-end, switch_off SAME, walk zone crane, ending pull-out.",
+ "thumbnail_seed": "bright photoreal TV glowing in a dark room, the AMBER 4K zone patch on the floor right by it, sofa far back in shadow; text <= 3 words, e.g. 'TOO FAR' / 'INVISIBLE PIXELS'"
+}

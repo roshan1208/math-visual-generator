@@ -1,0 +1,115 @@
+{
+ "name": "showroom_gloss",
+ "about": "Bright modern TV studio: pale glossy floor with reflections, indigo lacquer doors, gold only for the prize; condensed caps that swing down on a hinge; slams, fanfare brass.",
+ "identity": {
+  "palette": "showroom",
+  "fonts": "Bodoni MT / Franklin Gothic Medium",
+  "captions": "franklin",
+  "voice": "kokoro:am_michael",
+  "grade": 1
+ },
+ "palette": {
+  "bg": "#E9ECF3",
+  "main": "#22205E",
+  "accent": "#F2B21B",
+  "dim": "#7C7FA3"
+ },
+ "light": {
+  "kind": "studio",
+  "key": {
+   "color": "#fff6ea",
+   "intensity": 2.4,
+   "dir": [
+    0.35,
+    0.9,
+    0.55
+   ]
+  },
+  "rim": {
+   "color": "#cfdcff",
+   "intensity": 0.8
+  },
+  "env": "bright softbox studio + moving spot beams",
+  "shadows": "soft"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.25,
+  "grain": 2,
+  "vignette": 0.18
+ },
+ "text": {
+  "headline": {
+   "font": "'Franklin Gothic Medium', 'Franklin Gothic', 'Arial Narrow', sans-serif",
+   "weight": 500,
+   "size": 84,
+   "lineHeight": 1.04,
+   "letterSpacing": 2,
+   "color": "#22205E",
+   "shadow": {
+    "dy": 3,
+    "blur": 10,
+    "a": 0.16,
+    "glow": 30,
+    "ga": 0.0
+   },
+   "swing": 80
+  },
+  "subline": {
+   "font": "'Franklin Gothic Medium', 'Franklin Gothic', 'Arial Narrow', sans-serif",
+   "weight": 500,
+   "size": 48,
+   "lineHeight": 1.15,
+   "letterSpacing": 1,
+   "color": "#3a3970",
+   "shadow": {
+    "dy": 2,
+    "blur": 8,
+    "a": 0.12,
+    "glow": 0,
+    "ga": 0
+   },
+   "swing": 70
+  },
+  "cta": {
+   "font": "'Franklin Gothic Medium', 'Franklin Gothic', 'Arial Narrow', sans-serif",
+   "weight": 500,
+   "size": 46,
+   "letterSpacing": 1,
+   "color": "#5a5c86",
+   "shadow": {
+    "dy": 2,
+    "blur": 8,
+    "a": 0.12,
+    "glow": 0,
+    "ga": 0
+   },
+   "swing": 60
+  }
+ },
+ "arrow": {
+  "color": "#F2B21B",
+  "width": 5,
+  "head": 24
+ },
+ "note": {
+  "color": "#7C7FA3",
+  "font": "'Franklin Gothic Medium', sans-serif"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "Bb major",
+  "palette": [
+   "heavy door slam (pitched)",
+   "crowd ooh",
+   "snare drum roll",
+   "held-breath riser",
+   "brass fanfare chord",
+   "confetti shimmer"
+  ],
+  "music_style": "game-show tension: slams rise in pitch, a roll, then a bright brass Bb major chord"
+ },
+ "used_by": [
+  "monty_hall/reel_100doors"
+ ]
+}

@@ -9,6 +9,13 @@ import {ev, Num, Vars} from './expr';
 import {BH, BHCanvas} from '../shots/black_hole_proof';
 import {SunlightReel} from '../shots/sunlight_age_reel';
 import {MagentaReel} from '../shots/magenta_reel';
+import {BayesPositiveReel} from '../shots/bayes_positive_reel';
+import {MontyDoorsReel} from '../shots/monty_doors_reel';
+import {Tv4kReel} from '../shots/tv4k_reel';
+import {OrangeStackReel} from '../shots/orange_stack_reel';
+import {CoinRotationReel} from '../shots/coin_rotation_reel';
+import {WaterBallReel} from '../shots/water_ball_reel';
+import {SaturnFloatReel} from '../shots/saturn_float_reel';
 
 export type HeroParams = {camera?: Record<string, Curve>; switches?: Record<string, string | [Num, Num]>; at?: [Num, Num]; [k: string]: unknown};
 export type HeroCtx = {p: ShotProps; t: number; k: number; vars: Vars; hp: HeroParams; W: number; H: number};
@@ -46,4 +53,26 @@ const SunlightReelHero: Hero = {Comp: (c) => <SunlightReel {...c} />};
 // ---- magenta_reel: the magenta reel (custom: shots/magenta_reel.tsx); beats from the events ----
 const MagentaReelHero: Hero = {Comp: (c) => <MagentaReel {...c} />};
 
-export const HEROES: Record<string, Hero> = {black_hole_disk: BlackHoleDisk, sunlight_reel: SunlightReelHero, magenta_reel: MagentaReelHero, none: None};
+// ---- bayes_positive: the bayes_test v2 reel "You tested positive" (custom: shots/bayes_positive_reel.tsx) ----
+const BayesPositiveHero: Hero = {Comp: (c) => <BayesPositiveReel {...c} />};
+
+// ---- monty_doors: the monty_hall v2 reel "Would you switch?" with 100 doors (custom: shots/monty_doors_reel.tsx) ----
+const MontyDoorsHero: Hero = {Comp: (c) => <MontyDoorsReel {...c} />};
+
+// ---- tv4k_reel: the tv_4k reel "See 4K from 9 ft?" (custom: shots/tv4k_reel.tsx); beats from the events ----
+const Tv4kReelHero: Hero = {Comp: (c) => <Tv4kReel {...c} />};
+
+// ---- orange_stack: "Do 1.3 million Earths fit in the Sun?" (custom: shots/orange_stack_reel.tsx); beats from the events ----
+const OrangeStackHero: Hero = {Comp: (c) => <OrangeStackReel {...c} />};
+
+// ---- coin_rotation: "1 spin or 2?" a coin rolled once around its twin (custom: shots/coin_rotation_reel.tsx); beats from the events ----
+const CoinRotationHero: Hero = {Comp: (c) => <CoinRotationReel {...c} />};
+
+// ---- water_ball: "All Earth's water: bigger than the Moon?" (custom: shots/water_ball_reel.tsx); beats from the events ----
+const WaterBallHero: Hero = {Comp: (c) => <WaterBallReel {...c} />};
+
+// ---- saturn_float: "Sink or float?" every planet dropped into one ocean (custom: shots/saturn_float_reel.tsx); beats from the events ----
+const SaturnFloatHero: Hero = {Comp: (c) => <SaturnFloatReel {...c} />};
+
+export const HEROES: Record<string, Hero> = {saturn_float: SaturnFloatHero, water_ball: WaterBallHero, coin_rotation: CoinRotationHero, orange_stack: OrangeStackHero, black_hole_disk: BlackHoleDisk, sunlight_reel: SunlightReelHero, magenta_reel: MagentaReelHero,
+  bayes_positive: BayesPositiveHero, monty_doors: MontyDoorsHero, tv4k_reel: Tv4kReelHero, none: None};

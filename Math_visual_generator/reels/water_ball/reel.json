@@ -1,0 +1,11 @@
+{
+ "name": "water_ball_reel",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 24.0,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {
+  "concurrency": "4"
+ }
+}

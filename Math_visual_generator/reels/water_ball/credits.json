@@ -1,0 +1,6 @@
+[
+ {"file": "assets/src/etopo2022_60s_surface.tif -> three/public/wb_elev.bin", "source": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif", "author": "NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model (60 arc-second version)", "licence": "US Government work, public domain", "checked": "2026-12-19"},
+ {"file": "three/public/gtr_earth.jpg", "source": "NASA Earth Observatory, Blue Marble Next Generation", "author": "NASA Earth Observatory (Reto Stöckli)", "licence": "public domain", "checked": "2026-12-19 (reused from gravity_tunnel)"},
+ {"file": "three/public/pf_moon.jpg", "source": "NASA SVS CGI Moon Kit, LRO LROC colour map", "author": "NASA/GSFC/Arizona State University", "licence": "public domain", "checked": "2026-12-19 (reused from paper_fold)"},
+ {"file": "(numbers)", "source": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth", "author": "USGS Water Science School; Shiklomanov (1993)", "licence": "facts", "checked": "2026-12-19"}
+]

@@ -11,6 +11,32 @@ export type Shadow = {dy: number; blur: number; a: number; glow: number; ga: num
 export type TextStyle = {
   font?: string; weight?: number; italic?: boolean; size: number; lineHeight?: number; letterSpacing?: number;
   color: string; shadow?: Shadow; rise?: number;     // rise: px the line slides up while fading in (0 = none)
+  swing?: number;                                     // swing: deg the line swings down on a top hinge, like a door (overshoots)
+  focus?: number;                                     // focus: px of blur the line pulls into focus from (a lens finding it), with a slight settle
+  fill?: string;                                      // fill: the glyphs fill with this colour's light from the bottom up, like a level rising
+                                                      //   (drains on the way out); the outline shows first, faint
+  roll?: number;                                      // roll: deg each letter turns through as it rolls in from the left and settles upright,
+                                                      //   one after another (like a coin rolling to a stop)
+  ripple?: number;                                    // ripple: px a damped wave lifts the letters by as it travels left to right and settles
+                                                      //   (like a water surface going still); each letter clears from a faint blur
+  bob?: number;                                       // bob: px each word drops in from above by, dips below its line and bobs back up
+};                                                    //   to rest, one word after another (like a float landing on water)
+const backOut = (x: number) => { const c = 1.9, y = x - 1; return 1 + (c + 1) * y * y * y + c * y * y; };
+const swingCss = (o: number, deg: number) => ({transform: `perspective(900px) rotateX(${(-deg * (1 - backOut(o))).toFixed(2)}deg)`, transformOrigin: '50% 0%'});
+
+const focusCss = (o: number, px: number, k: number) => {
+  const u = 1 - Math.min(1, Math.max(0, o)), e = u * u;
+  return {filter: e > 0.002 ? `blur(${(px * e * k).toFixed(2)}px)` : undefined, transform: `scale(${(1 + 0.08 * e).toFixed(4)})`};
+};
+
+/** fill: a bright meniscus line climbs the glyphs; below it the style colour, above it a faint ghost. */
+const fillCss = (o: number, c: string, top: string, s: Shadow | undefined, k: number) => {
+  const e = Math.min(1, Math.max(0, o)), f = e * e * (3 - 2 * e), lv = (100 * f).toFixed(1);
+  // backgroundImage, not the `background` shorthand: React re-sets a changed shorthand per frame, which resets background-clip
+  return {backgroundImage: `linear-gradient(to top, ${c} 0%, ${c} ${lv}%, ${top} ${lv}%, rgba(255,255,255,0.16) calc(${lv}% + 2px))`,
+    WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent', WebkitTextFillColor: 'transparent', textShadow: 'none',
+    filter: s ? `drop-shadow(0 ${s.dy * k}px ${s.blur * 0.6 * k}px rgba(0,0,0,${s.a}))` : undefined,
+    opacity: Math.min(1, 3 * e)} as React.CSSProperties;
 };
 
 const FONTS: Record<string, string> = {sans: SANS, mono: MONO};
@@ -23,15 +49,65 @@ const shadowCss = (s: Shadow, k: number) =>
 /** Lines split on "\n" (the hand-written <br />). */
 const lines = (text: string) => text.split('\n').flatMap((l, i) => (i ? [<br key={i} />, l] : [l]));
 
+/** roll: letters roll in from the left in a wave, each turning through `deg` and settling upright with a small overshoot. */
+const rollLines = (text: string, o: number, deg: number) => {
+  const chars = [...text.replace(/\n/g, '')].length, st = 0.5 / Math.max(1, chars);
+  let n = 0;
+  return text.split('\n').flatMap((l, li) => {
+    const row = [...l].map((ch, ci) => {
+      const i = n++, p = Math.min(1, Math.max(0, (o - i * st) / 0.5)), e = backOut(p);
+      return <span key={`${li}-${ci}`} style={{display: 'inline-block', whiteSpace: 'pre', opacity: Math.min(1, 2.2 * p),
+        transform: `translateX(${(-(1 - e) * 0.9).toFixed(3)}em) rotate(${(-(1 - e) * deg).toFixed(2)}deg)`, transformOrigin: '50% 62%'}}>{ch}</span>;
+    });
+    return li ? [<br key={`br${li}`} />, ...row] : row;
+  });
+};
+
+/** ripple: a wave crest runs through the letters left to right; each bobs up, overshoots down and settles flat. */
+const rippleLines = (text: string, o: number, amp: number, k: number) => {
+  const chars = [...text.replace(/\n/g, '')].length, st = 0.45 / Math.max(1, chars);
+  let n = 0;
+  return text.split('\n').flatMap((l, li) => {
+    const row = [...l].map((ch, ci) => {
+      const i = n++, p = Math.min(1, Math.max(0, (o - i * st) / 0.55));
+      const y = amp * k * Math.exp(-4.2 * p) * Math.cos(p * Math.PI * 2.6) * (p > 0 ? 1 : 0) + (p <= 0 ? amp * k : 0);
+      const b = (1 - p) * (1 - p) * 6 * k;
+      return <span key={`${li}-${ci}`} style={{display: 'inline-block', whiteSpace: 'pre', opacity: Math.min(1, 2.5 * p),
+        transform: `translateY(${y.toFixed(2)}px)`, filter: b > 0.05 ? `blur(${b.toFixed(2)}px)` : undefined}}>{ch}</span>;
+    });
+    return li ? [<br key={`br${li}`} />, ...row] : row;
+  });
+};
+
+/** bob: words drop in one after another from `amp` px above, sink past their line and bob back to rest (damped). */
+const bobLines = (text: string, o: number, amp: number, k: number) => {
+  const words = text.replace(/\n/g, ' ').split(' ').filter(Boolean).length, st = 0.35 / Math.max(1, words);
+  let n = 0;
+  return text.split('\n').flatMap((l, li) => {
+    const row = l.split(' ').flatMap((wd, wi) => {
+      const i = n++, p = Math.min(1, Math.max(0, (o - i * st) / 0.65));
+      // fall (first 22%), then a damped heave about the line
+      const y = p < 0.22 ? -amp * (1 - (p / 0.22) ** 2) : amp * 0.42 * Math.exp(-5.5 * (p - 0.22)) * Math.sin((p - 0.22) * Math.PI * 3.4);
+      const sp = <span key={`${li}-${wi}`} style={{display: 'inline-block', whiteSpace: 'pre', opacity: Math.min(1, 4 * p),
+        transform: `translateY(${(y * k).toFixed(2)}px)`}}>{wd}</span>;
+      return wi ? [' ', sp] : [sp];
+    });
+    return li ? [<br key={`br${li}`} />, ...row] : row;
+  });
+};
+
 /** A text block: headline, sub-line, CTA... (template "text"). */
 export const TextBlock: React.FC<{o: number; k: number; x: number; y: number; w: number; align?: 'left' | 'center' | 'right'; style: TextStyle; text: string}> =
   ({o, k, x, y, w, align = 'center', style: s, text}) => (
   <div style={{position: 'absolute', left: x * k, width: w * k, top: y * k, textAlign: align, opacity: o,
-    ...(s.rise ? {transform: `translateY(${(1 - o) * s.rise * k}px)`} : {}),
+    ...(s.rise ? {transform: `translateY(${(1 - o) * s.rise * k}px)`} : {}), ...(s.swing ? swingCss(o, s.swing) : {}),
+    ...(s.focus ? focusCss(o, s.focus, k) : {}),
     fontFamily: fontOf(s.font), fontWeight: s.weight ?? 500, ...(s.italic ? {fontStyle: 'italic'} : {}), fontSize: s.size * k,
     ...(s.lineHeight !== undefined ? {lineHeight: s.lineHeight} : {}),
     ...(s.letterSpacing !== undefined ? {letterSpacing: s.letterSpacing * k} : {}),
-    color: s.color, ...(s.shadow ? {textShadow: shadowCss(s.shadow, k)} : {})}}>{lines(text)}</div>
+    color: s.color, ...(s.shadow ? {textShadow: shadowCss(s.shadow, k)} : {}), ...(s.fill ? fillCss(o, s.color, s.fill, s.shadow, k) : {}),
+    ...(s.roll || s.ripple || s.bob ? {opacity: 1} : {})}}>
+    {s.roll ? rollLines(text, o, s.roll) : s.ripple ? rippleLines(text, o, s.ripple, k) : s.bob ? bobLines(text, o, s.bob, k) : lines(text)}</div>
 );
 
 /** A callout arrow from one design-space point to another (template "arrow"). */

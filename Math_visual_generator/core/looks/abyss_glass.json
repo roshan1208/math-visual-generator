@@ -1,0 +1,115 @@
+{
+ "name": "abyss_glass",
+ "about": "A true-scale Earth in deep space, oceans glittering, then drained to its real ridged seafloor; one glassy ball of water as the hero; ice-white Trebuchet type that ripples in like a surface settling; a draining roar, a deep gulp, droplet plinks and clean glass-harmonica tones.",
+ "identity": {
+  "palette": "abyss",
+  "fonts": "Trebuchet MS / Trebuchet MS",
+  "captions": "trebuchet",
+  "voice": "none (reel)",
+  "grade": 2
+ },
+ "palette": {
+  "bg": "#02060D",
+  "main": "#EEF7FF",
+  "accent": "#4FE3F0",
+  "dim": "#8EA3B5"
+ },
+ "light": {
+  "kind": "space",
+  "key": {
+   "color": "#fff3e2",
+   "intensity": 3.2,
+   "dir": [
+    -0.75,
+    0.35,
+    0.55
+   ]
+  },
+  "rim": {
+   "color": "#7fc4ff",
+   "intensity": 0.4
+  },
+  "env": "none: one hard sun, black space, faint Earthshine bounce",
+  "shadows": "the Moon and the ball cast none at this scale; terminator only"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.25,
+  "grain": 3,
+  "vignette": 0.35
+ },
+ "text": {
+  "headline": {
+   "font": "'Trebuchet MS', 'Segoe UI', sans-serif",
+   "weight": 700,
+   "size": 92,
+   "lineHeight": 1.04,
+   "letterSpacing": 1,
+   "color": "#EEF7FF",
+   "shadow": {
+    "dy": 3,
+    "blur": 18,
+    "a": 0.9,
+    "glow": 36,
+    "ga": 0.55
+   },
+   "ripple": 26
+  },
+  "subline": {
+   "font": "'Trebuchet MS', 'Segoe UI', sans-serif",
+   "weight": 400,
+   "italic": true,
+   "size": 46,
+   "lineHeight": 1.15,
+   "color": "#CFE3F2",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.7
+   },
+   "rise": 0,
+   "ripple": 14
+  },
+  "cta": {
+   "font": "'Trebuchet MS', 'Segoe UI', sans-serif",
+   "weight": 700,
+   "size": 50,
+   "letterSpacing": 2,
+   "color": "#4FE3F0",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.7
+   },
+   "rise": 10
+  }
+ },
+ "arrow": {
+  "color": "#CFE3F2",
+  "width": 4,
+  "head": 22
+ },
+ "note": {
+  "color": "#8EA3B5",
+  "font": "'Trebuchet MS', sans-serif"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "E minor -> E major",
+  "palette": [
+   "draining roar (filtered rush that falls with the sea)",
+   "deep gulp as the ball forms",
+   "droplet plinks per beat",
+   "clean glass-harmonica tones, one per ball",
+   "low choir-like pad resolving on the Moon"
+  ],
+  "music_style": "sparse; water carries the rhythm, one big resolving chord when the Moon arrives"
+ },
+ "used_by": [
+  "reels/water_ball"
+ ]
+}

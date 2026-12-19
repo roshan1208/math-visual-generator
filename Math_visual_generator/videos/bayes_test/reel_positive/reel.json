@@ -1,0 +1,11 @@
+{
+ "name": "bayes_positive_reel",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 22.0,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {
+  "concurrency": "4"
+ }
+}

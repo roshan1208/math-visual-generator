@@ -1,0 +1,10 @@
+{
+ "footage": [
+  {"file": "real/pexels_30861099_original.jpg", "use": "the TV's picture in every 3D shot (tv4k_room) and the switch_off proof frame (real/tv_frame_4k.png, 16:9 crop resized to 3840x2160)",
+   "source": "https://www.pexels.com/photo/colorful-cliffside-village-of-riomaggiore-at-dusk-30861099/",
+   "author": "Duc Tinh Ngo (Pexels)", "licence": "Pexels License (free to use and modify, no attribution required; credited anyway)",
+   "licence_url": "https://www.pexels.com/license/", "credit": "Photo: Duc Tinh Ngo / Pexels",
+   "date_checked": "2026-12-17", "note": "6016x4016 original; Riomaggiore, Italy at dusk; no logos; one distant unidentifiable figure"}
+ ],
+ "illustration": ["not_quite lab rig: drawn (no free photo of the Cambridge display rail)"]
+}

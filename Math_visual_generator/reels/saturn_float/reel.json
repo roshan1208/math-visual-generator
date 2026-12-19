@@ -1,0 +1,12 @@
+{
+ "name": "saturn_float_reel",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 21.0,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2"
+ }
+}

@@ -297,3 +297,17 @@ radius); Bennu (Lauretta et al. 2019; Scheeres et al. 2019); Newton, *A Treatise
 the cannon). USGS Water Science School "How much water is there on Earth?" (Shiklomanov's data); NOAA ETOPO 2022;
 mean ocean depth (Charette and Smith, 2010). World Gold Council above-ground stocks; USGS historical gold statistics;
 GW170817 (Abbott et al. 2017) and kilonova papers (e.g. Kasen et al. 2017); Pyykkö on relativistic effects in gold.
+
+## Pool, checked 2026-12-17 (after the Build queue's top 20 in SERIES.md; facts checked, give each a table row before its build)
+| slug | Hook (first sentence) | Second layer (by 2:30) | Ending | Facts / hedges |
+|---|---|---|---|---|
+| `shuffle_random` | Spotify made shuffle less random, because random felt broken | Clustering illusion: hot streaks, "cancer clusters" | Two playlists; the one that feels random isn't | Spotify engineering blog (2014). Only after wait_paradox, since the series already has 6+ probability videos |
+| `spf_math` | SPF 50 isn't twice as strong as SPF 25 | People apply about 1/4–1/2 of the tested 2 mg/cm² | A bar 93 → 97 → 98%; apply enough beats buy higher | UVB blocked ≈ 1 − 1/SPF. Cite Skin Cancer Foundation; no health advice of our own |
+| `wing_lift` | The wing explanation from school is wrong | Bernoulli and Newton are both right; upside-down flight | A flat board lifts; an inverted plane flies | NASA Glenn "equal transit time" fallacy page |
+| `mirror_flip` | Mirrors don't flip left and right | Why your selfie looks wrong to you | Front and back flip, left and right don't | Widely covered: win on 3D |
+| `moon_illusion` | The Moon isn't bigger on the horizon; it's slightly smaller | Photo proof, then the brain puzzle (no settled answer; say so) | Two photos overlaid | About 1.5% smaller (one Earth radius farther) |
+| `rainbow_circle` | Every rainbow is a full circle | 42°; your rainbow isn't the one beside you | The full ring seen from a plane | Secondary bow at ~51° with colours reversed; Alexander's dark band |
+| `toast_drop` | Toast really does land butter-side down | Table height is set by human height | A taller table lands it butter-side up | R. Matthews, Eur. J. Phys. 1995; Ig Nobel 1996 |
+| `wobbly_table` | Any wobbly table can be fixed by turning it | Intermediate value theorem | A quarter turn and it stops | Baritompa, Löwen, Polster, Ross (2005): continuous floor, not too steep |
+| `piano_tuning` | Every piano is out of tune on purpose | 2^(1/12); the comma that can't close | Pure vs piano chord: hear the beats | Equal-tempered fifth 700 cents vs pure 701.955 |
+| `light_speed_view` | Star Wars hyperspace is wrong | Terrell rotation, first shown in a lab in 2025 (TU Wien, Communications Physics) | The cube looks rotated, not squashed | Reuses the black hole engine; build after black_hole |

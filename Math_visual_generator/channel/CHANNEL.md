@@ -53,6 +53,14 @@ fourth dimension, geometry, space facts, STEM
   real people or events). Check YouTube's current policy when uploading. The synthetic voice is stated in every
   description's "HOW THIS VIDEO WAS MADE" block.
 
+## One-time setup in Studio (2026-12-19, for the user)
+- [ ] **Channel trailer for non-subscribers** (Customization → Layout): about 45 s, the three best hooks back to back
+  (planets_gap, paper_fold, screen_yellow), ending on an honest promise such as "New maths and physics proofs every
+  week" (not "every day" unless we post daily). It can be cut from the reels: it's a trailer, not a Short.
+- [ ] **Featured video for returning subscribers:** the latest long video (update it with each upload).
+- [ ] **Playlists live and ordered**, every long video in exactly one: the four below, plus a playlist per series as it
+  starts (How pictures really work · Your phone is lying to you · Why traffic is weird · Space, but wrong).
+
 ## Playlists (create these to start)
 1. **Impossible Numbers**: paper_fold, card_shuffle, planets_gap
 2. **Probability Traps**: monty_hall, birthday, card_shuffle

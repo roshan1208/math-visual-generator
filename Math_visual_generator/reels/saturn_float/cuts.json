@@ -1,0 +1,38 @@
+{
+ "source": "own 120 BPM grid (no trend sound)",
+ "bpm": 120.0,
+ "kinds": [
+  "bet",
+  "earth",
+  "names",
+  "venus",
+  "mars",
+  "mercury",
+  "pull",
+  "jupiter",
+  "neptune",
+  "uranus",
+  "fake",
+  "breath",
+  "saturn",
+  "payoff",
+  "why"
+ ],
+ "cuts": [
+  0.0,
+  0.5,
+  1.5,
+  2.0,
+  3.0,
+  3.5,
+  4.0,
+  6.0,
+  7.5,
+  8.0,
+  8.5,
+  10.0,
+  12.0,
+  14.5,
+  16.0
+ ]
+}

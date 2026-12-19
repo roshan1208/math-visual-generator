@@ -1,0 +1,113 @@
+{
+ "name": "night_screen",
+ "about": "A living room at night lit by its own TV: navy dark, cool screen light, cyan signal accent; Segoe semibold type that pulls into focus; TV hum, tape-measure ratchets, a sub drop.",
+ "identity": {
+  "palette": "navy_cyan",
+  "fonts": "Bodoni MT / Segoe UI Variable Display",
+  "captions": "gothic_wide",
+  "voice": "kokoro:af_heart",
+  "grade": 0
+ },
+ "palette": {
+  "bg": "#0B1220",
+  "main": "#E8ECF4",
+  "accent": "#4FD1FF",
+  "dim": "#7F8BA3"
+ },
+ "light": {
+  "kind": "practical",
+  "key": {
+   "color": "#d8cbe6",
+   "intensity": 26,
+   "dir": [
+    0,
+    0.2,
+    1
+   ]
+  },
+  "rim": {
+   "color": "#ffb46e",
+   "intensity": 7
+  },
+  "env": "procedural room (TV panel + lamp)",
+  "shadows": "soft"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.35,
+  "grain": 3,
+  "vignette": 0.35
+ },
+ "text": {
+  "headline": {
+   "font": "'Segoe UI Variable Display', 'Segoe UI', Arial, sans-serif",
+   "weight": 600,
+   "size": 90,
+   "lineHeight": 1.05,
+   "letterSpacing": 2,
+   "color": "#E8ECF4",
+   "shadow": {
+    "dy": 3,
+    "blur": 16,
+    "a": 0.9,
+    "glow": 40,
+    "ga": 0.7
+   },
+   "focus": 14
+  },
+  "subline": {
+   "font": "'Segoe UI Variable Display', 'Segoe UI', Arial, sans-serif",
+   "weight": 600,
+   "size": 50,
+   "lineHeight": 1.15,
+   "letterSpacing": 1,
+   "color": "#C9D3E6",
+   "shadow": {
+    "dy": 3,
+    "blur": 16,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.75
+   },
+   "focus": 10
+  },
+  "cta": {
+   "font": "'Segoe UI Variable Display', 'Segoe UI', Arial, sans-serif",
+   "weight": 600,
+   "size": 46,
+   "letterSpacing": 1,
+   "color": "#9FB7FF",
+   "shadow": {
+    "dy": 3,
+    "blur": 16,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.75
+   },
+   "focus": 8
+  }
+ },
+ "arrow": {
+  "color": "#4FD1FF",
+  "width": 4,
+  "head": 22
+ },
+ "note": {
+  "color": "#7F8BA3",
+  "font": "'Segoe UI Variable Display', 'Segoe UI', Arial, sans-serif"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "D minor -> D major",
+  "palette": [
+   "TV-on fizz",
+   "mains hum",
+   "CRT thunk",
+   "tape ratchet",
+   "sub drop",
+   "bright synth chord"
+  ],
+  "music_style": "sparse night pad; ratchet steps rising; drop = sub + wide chord"
+ },
+ "used_by": []
+}

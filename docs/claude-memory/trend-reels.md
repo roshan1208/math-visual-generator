@@ -127,3 +127,25 @@ Lessons: put a safe-zone check in verify.py (it caught a label in the top 220 px
 - **`/reel fix gravity_tunnel` (v2, 2026-12-14), the first fix-mode rebuild:** a "tie" payoff becomes an event with **photo-finish strips**: one head-on 3D view per lane, each zoomed to a fixed fraction of its own lane, so balls sharing one phase move in lockstep toward one shared finish line (the tie is visible with no text). Strip cameras: set `up` = the lane's normal, then mirror by CSS `scaleY(-1)` where needed so the sky is up. Fix-mode gotchas: a camera push-in puts bright rims into the right 140 px (the safe check catches it); a HUD item flying across sliding panels collides, so dip it out and back in. Keep heavy low hits off the cut layer (audio_a), or a kick's late click beats the onset check.
 
 **Famous-claim formula (2026-12-14):** planets_gap reel (17k+ views) works because it tests a claim people already know, yes/no on frame 0 with the whole puzzle visible, the tall frame as the ruler, one piece per beat, a fail at ~30% then the payoff at ~60%, real NASA objects at true scale, the caveat only after the answer, and checkable numbers that start comment arguments. Written up in REELS_PLANS.md; reels #26–30 (saturn_float, jump_space, water_ball, all_gold, orange_stack) use it. Swapped "Everest into the Mariana Trench" out: at sea level Everest is far too wide for the trench, so it only works as a height comparison.
+
+**Low-view reels re-planned as new Shorts (2026-12-16):** the user flagged bayes_test and monty_hall reels for low views; other Shorts get 1,500+. Shared causes:
+- an unfair or unreasonable bet;
+- abstract dots or flat doors, with no real object and no "you";
+- too much text to read on mute;
+- proof of *that* without a visible *why*;
+- a saturated puzzle;
+- ending on a new question.
+
+Plans in REELS_PLANS.md:
+- #33 bayes "You tested positive", into `reel_positive/`;
+- #34 monty_hall "100 doors", into `reel_100doors/`.
+
+Old reels stay posted; each new one goes up as a new Short.
+
+**orange_stack reel lessons (2026-12-19, standalone `reels/orange_stack/`, Remotion 3D, real sphere packing):**
+- React gotcha: animating the CSS `background` shorthand per frame silently resets `background-clip: text` (stills mount fresh and look fine, video frames update and show solid bars). Animate `backgroundImage` instead (fixed in kit text.tsx "fill"). Always check a draft frame, not only peeks, for per-frame CSS animations.
+- Lattice counts: an index meshgrid over (i, j) is a parallelogram, not a box; it silently missed rim slivers (932,473 vs the true 938,111). verify.py now recounts from a full index cube. Show crescents/gaps in stills as data bugs first.
+- Drop-and-roll deposition in a sphere makes a crater-shaped surface (~31° up the walls); cull pile Earths by "covered by a later Earth", not by a flat level. Near-contacts need a tolerance (2e-3) or balls cycle forever.
+- Blue Marble: use three/public/thumb_earth_day.jpg (BMNG, blue oceans); gtr_earth.jpg has near-black oceans. NeutralToneMapping keeps Earth-blue/Sun-orange saturated where AgX washed them out.
+- Dynamic near/far per camera distance (near = d - 1.35 R) is required for 2-unit spheres seen from ~1000 units.
+- Kit hook check measures motion 0–0.5 s: a big smooth Sun with a gentle push scored 0.08/255; an ease-out orbit fastest at frame 0 + faster plasma fixes it.

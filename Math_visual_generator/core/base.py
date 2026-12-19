@@ -170,13 +170,14 @@ def mono(s: str, size: float = 40, color=INK) -> Text:
 _GLYPHS: dict = {}
 
 
-def glyphs(s: str, size: float = 40, color=INK, font: str = MONO) -> VMobject:
+def glyphs(s: str, size: float = 40, color=INK, font: str = MONO, weight: str | None = None) -> VMobject:
     """Text for per-frame redraws (always_redraw): the outlines are cached as
     one point array, so each call is a cheap VMobject, not a Text deepcopy
     (~90 ms each). One mobject, so no per-letter indexing."""
-    key = (s, size, font)
+    key = (s, size, font) if weight is None else (s, size, font, weight)
     if key not in _GLYPHS:
-        pts = [m.points for m in Text(s, font=font, font_size=size).family_members_with_points()]
+        kw = {} if weight is None else {"weight": weight}
+        pts = [m.points for m in Text(s, font=font, font_size=size, **kw).family_members_with_points()]
         _GLYPHS[key] = np.concatenate(pts) if pts else np.zeros((0, 3))
     m = VMobject(fill_color=color, fill_opacity=1, stroke_width=0)
     m.set_points(_GLYPHS[key].copy())

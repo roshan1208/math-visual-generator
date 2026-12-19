@@ -1,0 +1,38 @@
+{
+ "source": "own 120 BPM grid (no trend sound)",
+ "bpm": 120.0,
+ "kinds": [
+  "bet",
+  "shimmer",
+  "rules",
+  "cascade",
+  "fast",
+  "pairs",
+  "sweep",
+  "two",
+  "flow",
+  "roll",
+  "open",
+  "bridge",
+  "goat3",
+  "flow3",
+  "cta"
+ ],
+ "cuts": [
+  0.0,
+  0.5,
+  1.0,
+  3.0,
+  5.0,
+  7.0,
+  8.5,
+  10.0,
+  12.0,
+  13.0,
+  14.5,
+  17.5,
+  18.5,
+  19.0,
+  20.5
+ ]
+}

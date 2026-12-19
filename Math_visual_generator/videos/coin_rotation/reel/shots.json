@@ -1,0 +1,157 @@
+{
+ "name": "coin_rotation_reel",
+ "kind": "reel",
+ "look": "proof_marble",
+ "about": "1 spin or 2? A proof gold coin rolls once around its twin; its face turns upright twice (spin = 2x the angle travelled: the centre rides a circle of radius 2R). REELS_PLANS #10, adapted to v2 (payoff at 59%, held; no closing question).",
+ "dur": 18.5,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#EEECE5",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "rules"
+  ],
+  [
+   2.0,
+   "go"
+  ],
+  [
+   6.5,
+   "half"
+  ],
+  [
+   11.0,
+   "two"
+  ],
+  [
+   14.0,
+   "why"
+  ],
+  [
+   16.5,
+   "cta"
+  ],
+  [
+   17.5,
+   "home"
+  ]
+ ],
+ "payoff": "two",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "4"
+ },
+ "shots": [
+  {
+   "template": "hero:coin_rotation",
+   "custom": "three/src/shots/coin_rotation_reel.tsx",
+   "note": "3D hero: two proof gold coins on marble; B rolls once around A (spin = 2*phi); counter on A; rose stamp '2'; dashed centre circle (radius 2R) for the why; camera low 3/4 -> overhead -> home",
+   "params": {}
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "1 spin or 2?",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": -1,
+   "out": "two - 0.15",
+   "fade": 0.35
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "Roll it once around its twin.",
+    "x": 40,
+    "y": 392,
+    "w": 860
+   },
+   "in": "rules",
+   "out": "go + 1.5",
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "Halfway... already 1.",
+    "x": 40,
+    "y": 392,
+    "w": 860
+   },
+   "in": "half + 0.15",
+   "out": "two - 0.15",
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "2 spins, not 1.",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "two + 0.1",
+   "out": "why + 0.1",
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "The centre's loop is twice as long.",
+    "x": 40,
+    "y": 280,
+    "w": 900,
+    "style_over": {
+     "size": 54
+    }
+   },
+   "in": "why + 0.3",
+   "out": "cta",
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "cta",
+    "text": "Full story → full video",
+    "x": 40,
+    "y": 1400,
+    "w": 860
+   },
+   "in": "cta",
+   "out": "home + 0.3",
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "1 spin or 2?",
+    "x": 40,
+    "y": 250,
+    "w": 860
+   },
+   "in": "dur - 0.75",
+   "out": "dur + 1",
+   "fade": 0.4
+  }
+ ]
+}

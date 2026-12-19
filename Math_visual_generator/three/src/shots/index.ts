@@ -68,6 +68,8 @@ import {MagentaCd} from './magenta_cd';
 import {MagentaBrown} from './magenta_brown';
 import {MagentaFinale} from './magenta_finale';
 import {SunlightAgeHook} from './sunlight_age_hook';
+import {Tv4kRoom} from './tv4k_room';
+import {ThumbTv4k} from './thumb_tv4k';
 import {SunlightAgeCut} from './sunlight_age_cut';
 import {SunlightAgeTank} from './sunlight_age_tank';
 import {FoucaultGlobe} from './foucault_globe';
@@ -86,6 +88,8 @@ export const SHOTS = {
   magenta_brown: MagentaBrown,
   magenta_finale: MagentaFinale,
   sunlight_age_hook: SunlightAgeHook,
+  tv4k_room: Tv4kRoom,
+  thumb_tv4k: ThumbTv4k,
   sunlight_age_cut: SunlightAgeCut,
   sunlight_age_tank: SunlightAgeTank,
   foucault_globe: FoucaultGlobe,

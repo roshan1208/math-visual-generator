@@ -1,0 +1,100 @@
+{
+ "identity": {
+  "palette": "navy_cyan",
+  "texture": "plain",
+  "fonts": "Bodoni MT / Segoe UI Variable Display",
+  "captions": "gothic_wide",
+  "transition": "iris",
+  "camera": "breathing",
+  "hits": "light",
+  "structure": "classic_cold_open",
+  "opening": 5,
+  "ending": 2,
+  "grade": 0,
+  "story": "mystery",
+  "narration": "storyteller",
+  "voice": "kokoro:af_heart",
+  "music": "Vibe Tracks - Alternate.mp3",
+  "trailer": "poster"
+ },
+ "brief": {
+  "camera": "Slow handheld life: drift 1.0, gentle creeps toward what is named, wide when the layout grows.",
+  "hits": "hit(sparks=False): a soft flash and ring only; calm and premium.",
+  "transitions": "Default transition: iris (2-4 per video).",
+  "structure": "Classic solver with song.cold_open: the voice alone until the anchor word.",
+  "opening": "The common wrong answer shown first and stamped wrong, then the real one.",
+  "ending": "Callback: the opening object returns, transformed by what we learned.",
+  "story": "Story shape: mystery. Narration style: storyteller. Both are defined in videos/cards/SCRIPT_CARD.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "changed": "2026-12-17 chat B: texture/transition/camera/hits/ending/grade re-picked (visual only, script unchanged) because the steady structure made it TOO CLOSE to fourth_dimension (9 shared axes)."
+ },
+ "script_patch": {
+  "voice": "kokoro:af_heart",
+  "style": {
+   "palette": {
+    "BG": "#0B1220",
+    "INK": "#E8ECF4",
+    "DIM": "#7F8BA3",
+    "GRID": "#16213A",
+    "AXIS": "#2A3A5C",
+    "AMBER": "#4FD1FF",
+    "ICE": "#9FB7FF",
+    "ROSE": "#FF6B8B",
+    "LIME": "#B5F06A"
+   },
+   "math_font": "Bodoni MT",
+   "mono_font": "Segoe UI Variable Display",
+   "bg_texture": "plain",
+   "bg_inner": [
+    20,
+    32,
+    58
+   ],
+   "bg_outer": [
+    5,
+    8,
+    16
+   ],
+   "bg_center": [
+    0.55,
+    0.46
+   ],
+   "bg_spread": 0.88,
+   "dust": true,
+   "camera_drift": 1.0,
+   "bg_grid": [
+    11,
+    15,
+    26
+   ],
+   "transition": "iris"
+  },
+  "grade": {
+   "bloom": 0.55,
+   "threshold": 0.38,
+   "vignette": 0.5,
+   "grain": 4,
+   "eq": ""
+  },
+  "captions": {
+   "font": "Century Gothic",
+   "bold": -1,
+   "size": 50,
+   "upper": true,
+   "spacing": 2.5,
+   "pop": 110,
+   "highlight": "#4FD1FF",
+   "color": "#E8ECF4",
+   "outline": "#0B1220"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/GOTHICB.TTF",
+   "C:/Windows/Fonts/GOTHIC.TTF"
+  ],
+  "music": "../../music/Vibe Tracks - Alternate.mp3",
+  "trailer": {
+   "layout": "poster"
+  }
+ }
+}

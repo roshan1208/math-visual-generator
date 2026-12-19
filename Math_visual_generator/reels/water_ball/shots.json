@@ -1,0 +1,451 @@
+{
+ "name": "water_ball_reel",
+ "kind": "reel",
+ "look": "abyss_glass",
+ "about": "All of Earth's water in one ball: bigger than the Moon? The sea level falls on a true-scale Earth (ETOPO 2022): -100 m, -1 km, -3 km, empty; the ball grows 406 -> 857 -> 1,212 -> 1,367 km, then 1,385 km with ice, groundwater, lakes and air. The Moon (3,475 km) slides in beside it; then everything rewinds into frame 0 (seamless loop). REELS_PLANS #28.",
+ "dur": 24.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#02060D",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "lift"
+  ],
+  [
+   1.5,
+   "drain1"
+  ],
+  [
+   3.5,
+   "drain2"
+  ],
+  [
+   5.5,
+   "drain3"
+  ],
+  [
+   7.5,
+   "empty"
+  ],
+  [
+   9.5,
+   "close"
+  ],
+  [
+   10.5,
+   "rest"
+  ],
+  [
+   12.0,
+   "slide"
+  ],
+  [
+   14.5,
+   "moon"
+  ],
+  [
+   17.0,
+   "film"
+  ],
+  [
+   19.0,
+   "fresh"
+  ],
+  [
+   20.5,
+   "lakes"
+  ],
+  [
+   21.5,
+   "coda"
+  ],
+  [
+   22.5,
+   "loop"
+  ]
+ ],
+ "payoff": "moon",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "4"
+ },
+ "shots": [
+  {
+   "template": "hero:water_ball",
+   "custom": "three/src/shots/water_ball_reel.tsx",
+   "note": "3D hero: true-scale Earth, ETOPO 2022 sea level falling on the beats (-100 m, -1 km, -3 km, empty), streams into one water ball sized by the drained volume, the true-scale Moon slides in beside it, then the fresh-water ball and the lakes-and-rivers bead",
+   "params": {}
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "x": 40,
+    "y": 240,
+    "w": 860,
+    "text": "BIGGER THAN\nTHE MOON?"
+   },
+   "in": -1,
+   "out": "moon - 0.1",
+   "fade": 0.2
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "all of Earth's water, in one ball",
+    "x": 90,
+    "y": 440,
+    "w": 760,
+    "align": "center"
+   },
+   "in": -1,
+   "out": "drain2",
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "+ ice, groundwater, lakes, air",
+    "x": 90,
+    "y": 440,
+    "w": 760,
+    "align": "center"
+   },
+   "in": "rest",
+   "out": "slide - 0.1",
+   "fade": 0.25
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "x": 40,
+    "y": 240,
+    "w": 860,
+    "style_over": {
+     "color": "#4FE3F0"
+    },
+    "text": "THAT'S ALL OF\nEARTH'S WATER."
+   },
+   "in": "moon",
+   "out": "fresh - 0.2",
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "the ocean is a film: 3.7 km deep\non a 12,742 km planet",
+    "x": 60,
+    "y": 440,
+    "w": 820,
+    "align": "center"
+   },
+   "in": "film",
+   "out": "fresh - 0.2",
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "headline",
+    "text": "BIGGER THAN\nTHE MOON?",
+    "x": 40,
+    "y": 240,
+    "w": 860
+   },
+   "in": "dur - 0.75",
+   "out": "dur + 1",
+   "fade": 0.6
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "text": "all of Earth's water, in one ball",
+    "x": 90,
+    "y": 440,
+    "w": 760,
+    "align": "center"
+   },
+   "in": "dur - 0.75",
+   "out": "dur + 1",
+   "fade": 0.6
+  }
+ ],
+ "sound": {
+  "tail": 0.6,
+  "cuts": {
+   "bet": [
+    [
+     "hit0()",
+     0.6
+    ],
+    [
+     "drip(1, 1300)",
+     0.5
+    ],
+    [
+     "glass_tone(hz(64), 3.0)",
+     0.16
+    ]
+   ],
+   "lift": [
+    [
+     "drip(2, 1700)",
+     0.45,
+     -0.3
+    ],
+    [
+     "drip(3, 2100)",
+     0.35,
+     0.3
+    ],
+    [
+     "whoosh(0.9, 4, True)",
+     0.25
+    ]
+   ],
+   "drain1": [
+    [
+     "drain_roar(1.9, 11, 2400, 900)",
+     0.55
+    ],
+    [
+     "kick(5, 0.6)",
+     0.45
+    ],
+    [
+     "glass_tone(hz(59), 1.6)",
+     0.12
+    ]
+   ],
+   "drain2": [
+    [
+     "drain_roar(2.0, 12, 1800, 600)",
+     0.65
+    ],
+    [
+     "kick(6, 0.8)",
+     0.55
+    ],
+    [
+     "glass_tone(hz(57), 1.6)",
+     0.12
+    ]
+   ],
+   "drain3": [
+    [
+     "drain_roar(2.0, 13, 1300, 420)",
+     0.72
+    ],
+    [
+     "kick(7, 0.95)",
+     0.62
+    ],
+    [
+     "glass_tone(hz(55), 1.6)",
+     0.12
+    ]
+   ],
+   "empty": [
+    [
+     "drain_roar(2.2, 14, 900, 220)",
+     0.85
+    ],
+    [
+     "rumble(2.0, 15)",
+     0.4
+    ],
+    [
+     "kick(26, 0.9)",
+     0.6
+    ]
+   ],
+   "rest": [
+    [
+     "drip(18, 1500)",
+     0.4,
+     -0.4
+    ],
+    [
+     "drip(19, 1900)",
+     0.35,
+     0.4
+    ],
+    [
+     "glass_tone(hz(64), 1.2)",
+     0.14
+    ],
+    [
+     "tick(28, 1.2)",
+     0.35
+    ]
+   ],
+   "slide": [
+    [
+     "whoosh(1.9, 20, True)",
+     0.4
+    ],
+    [
+     "tick(24, 1.4)",
+     0.5
+    ]
+   ],
+   "moon": [
+    [
+     "drop_hit()",
+     0.85
+    ],
+    [
+     "glass_tone(hz(52), 4.5, 0.02)",
+     0.35
+    ],
+    [
+     "glass_tone(hz(59), 4.5, 0.02)",
+     0.28
+    ],
+    [
+     "glass_tone(hz(64), 4.5, 0.02)",
+     0.28
+    ],
+    [
+     "glass_tone(hz(68), 4.5, 0.02)",
+     0.24
+    ],
+    [
+     "glass_tone(hz(71), 4.5, 0.02)",
+     0.2
+    ]
+   ],
+   "film": [
+    [
+     "drip(21, 1200)",
+     0.3
+    ],
+    [
+     "tick(27, 1.0)",
+     0.3
+    ]
+   ],
+   "fresh": [
+    [
+     "glass_tone(hz(76), 2.6)",
+     0.42
+    ],
+    [
+     "drip(22, 2200)",
+     0.35
+    ]
+   ],
+   "lakes": [
+    [
+     "glass_tone(hz(83), 2.6)",
+     0.42
+    ],
+    [
+     "drip(23, 3000)",
+     0.4
+    ]
+   ],
+   "coda": [
+    [
+     "glass_tone(hz(64), 3.6, 0.3)",
+     0.22
+    ],
+    [
+     "glass_tone(hz(68), 3.6, 0.3)",
+     0.17
+    ],
+    [
+     "glass_tone(hz(71), 3.6, 0.3)",
+     0.17
+    ],
+    [
+     "drip(25, 2600)",
+     0.4
+    ]
+   ],
+   "close": [
+    [
+     "gulp(16, 80, 0.8)",
+     1.0
+    ],
+    [
+     "sub_drop(2.0)",
+     0.55
+    ],
+    [
+     "kick(17, 1.0)",
+     0.5
+    ]
+   ],
+   "loop": [
+    [
+     "drain_roar(1.5, 40, 300, 2600)",
+     0.95
+    ],
+    [
+     "riser(1.5, 41, 1.0)",
+     1.1
+    ],
+    [
+     "tick(42, 1.2)",
+     0.4
+    ]
+   ]
+  },
+  "bed": [
+   {
+    "sound": "pad([40, 47, 52, 55], 0, moon, LONG, 700, 0.03)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "riser(2.0, 9, 1.2)",
+    "at": "moon - 2.0"
+   },
+   {
+    "sound": "pad([40, 52, 56, 59, 64], moon, LONG, LONG, 1400, 0.03)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "drip(30 + i, 1100 + 300 * (i % 4))",
+    "every": [
+     "drain1",
+     "close",
+     "0.5"
+    ],
+    "gain": 0.16,
+    "pan": "0.6 * np.sin(i * 2.1)",
+    "avoid_cuts": 0.12
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.4,
+    0.14
+   ],
+   "b_reverb": [
+    2.4,
+    0.24
+   ],
+   "a_drive": 1.15,
+   "b_drive": 1.2
+  }
+ }
+}

@@ -134,6 +134,9 @@ def reel(d: Path, video: Path | None, out: Path):
         code, txt = run_tool([str(d / "verify.py")], cwd=d)
         fails = [l for l in txt.splitlines() if l.startswith("FAIL")]
         add("PASS" if code == 0 and not fails else "FAIL", "verify.py", f"{len(fails)} fail(s)" + "".join(f"\n        {f}" for f in fails[:8]))
+    from reel_hook_check import hook_check
+    for lv, ck, msg in hook_check(video):
+        add(lv, "hook", f"{ck}: {msg}")
     ev = json.loads((d / "cuts.json").read_text()) if (d / "cuts.json").exists() else None
     times = [min(t + 0.3, cfg["dur"] - 0.1) for t in ev["cuts"]] if ev else [cfg["dur"] * k / 12 for k in range(12)]
     sheet(video, [0.0] + times, out / "contact.png", w=270, cols=7, labels=["frame0"] + (ev.get("kinds", [""] * len(times)) if ev else [""] * len(times)))

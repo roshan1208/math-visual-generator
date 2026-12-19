@@ -18,7 +18,7 @@ const DUR = TL.dur, CYC = TL.cycle, PH = TL.ph;
 const ORDER = TL.order, REL = TL.rel as number[], CAS = TL.cas as number[];
 type Round = {n: number; suit: string; name: string; mant: string; exp: number; approx: boolean};
 const ROUNDS = TL.rounds as Round[];
-const FELT_BG = '#06150F', CREAM = '#F4EBDD', SAGE = '#86A898', GOLD = '#E9C46A', RED = '#D9534F', BACK_RED = '#7A1F2B';
+const FELT_BG = '#0C2A1E', CREAM = '#F4EBDD', SAGE = '#86A898', GOLD = '#E9C46A', RED = '#D9534F', BACK_RED = '#7A1F2B';
 const SERIF = 'CS Palatino', SANSF = 'CS Bahnschrift';
 const DEG = Math.PI / 180;
 
@@ -223,7 +223,8 @@ const camAt = (t: number): Cam => {
   const w = (2 * Math.PI * t) / DUR;
   const az = (60 + 8 * (1 - Math.cos(w)) + 2.5 * Math.sin(2 * w)) * DEG;
   const el = (23 + 3 * Math.sin(w + 0.6) - 2 * Math.sin(0.6)) * DEG;
-  const dist = 9.8 * (1 - 0.07 * bump(t, 10.5, 17.5) + 0.012 * Math.sin(2 * w));
+  // frame-0 hook: starts 25% closer and pushes out over 0.5 s; the same pull-in at the very end closes the loop
+  const dist = 8.2 * (1 - 0.07 * bump(t, 10.5, 17.5) + 0.012 * Math.sin(2 * w) - 0.25 * (1 - S(t, 0, 0.5)) - 0.25 * S(t, DUR - 0.5, DUR));
   const look = new THREE.Vector3(0, 0.07, 0);
   return {pos: new THREE.Vector3(Math.cos(el) * Math.cos(az), Math.sin(el), Math.cos(el) * Math.sin(az)).multiplyScalar(dist).add(look), look, fov: 21.2};
 };
@@ -257,7 +258,7 @@ const Table: React.FC<{t: number}> = ({t}) => {
   }, [back, face]);
   const feltMat = useMemo(() => new THREE.MeshPhysicalMaterial({map: felt, color: '#FFFFFF', roughness: 1, sheen: 0.7, sheenRoughness: 0.5, sheenColor: new THREE.Color('#4E9C74')}), [felt]);
   const spot = useMemo(() => {
-    const l = new THREE.SpotLight('#FFE2BC', 70, 0, 0.5, 0.9, 2);
+    const l = new THREE.SpotLight('#FFE2BC', 115, 0, 0.5, 0.9, 2);
     l.castShadow = true; l.shadow.mapSize.set(4096, 4096); l.shadow.bias = -0.00008; l.shadow.normalBias = 0.0015; l.shadow.radius = 3;
     l.shadow.camera.near = 2; l.shadow.camera.far = 9;
     return l;
@@ -270,7 +271,7 @@ const Table: React.FC<{t: number}> = ({t}) => {
     <group rotation={[0, DECK_YAW, 0]}>
       <primitive object={spot} /><primitive object={spot.target} />
       <directionalLight position={[2.6, 1.6, -3.4]} intensity={1.1} color={'#FFD7A8'} />
-      <hemisphereLight args={['#F2E2CC', '#0A2219', 0.12]} />
+      <hemisphereLight args={['#F2E2CC', '#0A2219', 0.4]} />
       <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow material={feltMat}><planeGeometry args={[30, 30]} /></mesh>
       {geos.map((g, i) => <mesh key={i} geometry={g} material={mats[i]} castShadow receiveShadow />)}
     </group>
@@ -386,7 +387,7 @@ export const CardShuffleReel: React.FC<ShotProps> = (p) => {
         <Table t={t} />
       </ThreeCanvas>
       {/* lamp falloff: the far felt and the text bands sink into shadow */}
-      <AbsoluteFill style={{background: 'radial-gradient(ellipse 95% 46% at 44% 47%, rgba(4,14,10,0) 35%, rgba(4,14,10,0.55) 72%, rgba(3,10,7,0.9) 100%)'}} />
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse 95% 46% at 44% 47%, rgba(4,14,10,0) 45%, rgba(4,14,10,0.3) 75%, rgba(3,10,7,0.62) 100%)'}} />
       <AbsoluteFill style={{opacity: scrim * 0.86, background: 'radial-gradient(ellipse 62% 24% at 44% 46%, rgba(5,16,12,0.92) 0%, rgba(5,16,12,0.8) 60%, rgba(5,16,12,0) 100%)'}} />
 
       {/* frame 0's three lines (always on, except the question during the payoff) */}

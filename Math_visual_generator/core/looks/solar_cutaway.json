@@ -1,0 +1,114 @@
+{
+ "name": "solar_cutaway",
+ "about": "The Sun halved like a fruit on deep space: white-gold plasma, Earth-blue as the one accent (the answer), Gill Sans type that fills with light from the bottom up; glass-marble clacks, a rumble, a molten pour and a deep brass-organ chord.",
+ "identity": {
+  "palette": "solar",
+  "fonts": "Gill Sans MT / Gill Sans MT italic",
+  "captions": "gill",
+  "voice": "none (reel)",
+  "grade": 2
+ },
+ "palette": {
+  "bg": "#05060B",
+  "main": "#FFF4E6",
+  "accent": "#7CD8FF",
+  "dim": "#A8998B"
+ },
+ "light": {
+  "kind": "emissive",
+  "key": {
+   "color": "#ffd9a8",
+   "intensity": 2.2,
+   "dir": [
+    -0.35,
+    0.55,
+    0.75
+   ]
+  },
+  "rim": {
+   "color": "#ff9a4a",
+   "intensity": 1.2
+  },
+  "env": "the Sun's own interior glow",
+  "shadows": "none (self-lit)"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.45,
+  "grain": 4,
+  "vignette": 0.4
+ },
+ "text": {
+  "headline": {
+   "font": "'Gill Sans MT', 'Gill Sans', Calibri, sans-serif",
+   "weight": 700,
+   "size": 80,
+   "lineHeight": 1.04,
+   "letterSpacing": 1.5,
+   "color": "#FFF4E6",
+   "shadow": {
+    "dy": 3,
+    "blur": 18,
+    "a": 0.9,
+    "glow": 40,
+    "ga": 0.6
+   },
+   "fill": "#FFFFFF"
+  },
+  "subline": {
+   "font": "'Gill Sans MT', 'Gill Sans', Calibri, sans-serif",
+   "weight": 400,
+   "italic": true,
+   "size": 46,
+   "lineHeight": 1.15,
+   "color": "#EADBCB",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.7
+   },
+   "rise": 10
+  },
+  "cta": {
+   "font": "'Gill Sans MT', 'Gill Sans', Calibri, sans-serif",
+   "weight": 700,
+   "size": 50,
+   "letterSpacing": 2,
+   "color": "#7CD8FF",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.7
+   },
+   "rise": 10
+  }
+ },
+ "arrow": {
+  "color": "#FFE2B8",
+  "width": 4,
+  "head": 22
+ },
+ "note": {
+  "color": "#A8998B",
+  "font": "'Gill Sans MT', sans-serif"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "D minor -> D major",
+  "palette": [
+   "glass-marble clacks",
+   "pour patter",
+   "low rumble",
+   "molten glug",
+   "brass-organ chord"
+  ],
+  "music_style": "sparse; clacks carry the rhythm, one big resolving chord at the brim"
+ },
+ "used_by": [
+  "reels/orange_stack"
+ ]
+}

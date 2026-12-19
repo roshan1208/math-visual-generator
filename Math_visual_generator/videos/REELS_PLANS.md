@@ -2,6 +2,13 @@
 
 Rules live in `cards/REEL_CARD.md`. Built reels (entry + build notes) moved to `videos/<name>/NOTES.md`; the index line says where. Original whole file: `videos/archive/REELS.md`.
 
+## Build order (2026-12-18, the user's pick: beautiful look + question hook + ladder of wow moments + satisfying ending; scale journeys first)
+The live board with posted / ready / todo is `reels/REEL_STATUS.md`. Before building, check frame 0 against REEL_CARD "Reel v3" proven rules (a question/guess bet, a familiar subject) and adapt the entry; say what changed.
+1. #30 orange_stack · 2. #28 water_ball · 3. #26 saturn_float · 4. #35 domino_chain · 5. #29 all_gold · 6. #27 jump_space · 7. #44 earth_marble (after the black_hole proof is approved) · 8. #38 tallest_mountain · 9. #39 earth_smooth · 10. #3 sunflower · 11. #37 iss_falling · 12. #8 fourier_draw · 13. #36 penny_drop (add an escalation ladder: 1 floor → 10 floors → the top) · 14. #40 rolling_race · 15. #10 coin_rotation
+- After these: #41 ice_glass, #42 thunder_count, #43 honeycomb, #7 wagon_wheel, #9 fourth_dimension, #11 infinite_jar, #12 why_three. Those scored 6–7 (#15, #18, #20–#22) wait.
+- Reels with no built long video go in `reels/<name>/`, not `videos/`.
+- **Bet lines changed to questions (REEL_CARD v3, 2026-12-19):** earth_marble "Squeeze Earth into a marble?" · sunflower "Can you stop the dial at the perfect angle?" · fourier_draw "Can one line draw this?" · coin_rotation "How many turns?". Use these on frame 0 and in the title, whatever the entry below says.
+
 ## Plans and index (ranked, reviewed 2026-12-12)
 
 - #1 chaos_pendulum: built, see `videos/chaos_pendulum/NOTES.md`
@@ -80,6 +87,7 @@ Rules live in `cards/REEL_CARD.md`. Built reels (entry + build notes) moved to `
 - **Beats:** the face is upright on beats 1 and 2 of each 4-beat cycle, which makes "2" audible as two clicks if you listen.
 - **Open question:** "Then why was the 1982 SAT answer wrong?"
 - **Why 8:** a simple, verifiable, argued-about answer with a 0-second learning curve.
+- **Built (2026-12-19, videos/coin_rotation/reel, 18.5 s):** 3D, not Manim (Remotion spec-shot, hero `coin_rotation`, new look `proof_marble`). Adapted to v2: the bet "1 spin or 2?" on frame 0 (rule by 0.5 s), a live SPINS counter from the start of the roll (the halfway "1" at 6.5 s is the hook), the stamp "2" + "2 spins, not 1." at 11.0 s (59%), held 3 s; then the one-picture why (the centre's dashed loop 2× vs the twin's rim 1×). The SAT question is dropped from the screen (it's in the caption). Seamless loop: the camera settles back to frame 0, a reversed coin ring swells into frame 0's clink.
 
 
 ### 11. infinite_jar: "How many at midnight?" · Manim · S · **viral 8**
@@ -208,6 +216,7 @@ Rules live in `cards/REEL_CARD.md`. Built reels (entry + build notes) moved to `
 - **Honest (description + ready replies):** densities from the NASA Planetary Fact Sheet. Saturn is a fluid: in reality its dense core would sink and its gas would mix with the water; "float" means its average density is below water's. The ocean is imaginary.
 - **Comment bait:** "Guess the one that floats before 0:14."
 - **Full-video line (quiet, after the hold):** "Why ice floats → full video".
+- **Built (2026-12-19, reels/saturn_float):** standalone, so no full-video line. Over-under camera at the waterline (new). Rocky four first at close range, then one pull-back to the giants (order Earth, Venus, Mars, Mercury, Jupiter, Neptune, Uranus, Saturn). The fake-out became Neptune and Uranus dropped half a beat apart, with Uranus lagging. Payoff = Saturn breaking back out at 14.5 s (69%) after diving fully under; one drag model with wave damping for all (bake.py). The rings bonus was dropped: the rings simply float with Saturn. Densities shown per planet + "water = 1.00".
 
 
 ### 27. jump_space: "Can you jump into space?" · 3D · M · **viral 9** (famous-claim formula; planned 2026-12-14, before its video)
@@ -230,6 +239,7 @@ Rules live in `cards/REEL_CARD.md`. Built reels (entry + build notes) moved to `
 - **Look:** Blue Marble Earth, real seafloor shaded at low sun so ridges and trenches read at true scale (no vertical stretch), water with real refraction. Sound: a long draining roar, a deep gulp as the ball forms, a clean tone for each smaller ball.
 - **Honest:** volumes from USGS (Shiklomanov's estimates); true scale throughout; the ball's position is illustrative.
 - **Full-video line:** "The ocean is thinner than you think → full video".
+- **Built 2026-12-19** (reels/water_ball, standalone: no long video yet, so no full-video line). Changes from the plan: the Moon is on screen from frame 0 at the ball's depth (true scale), so the build is a race toward it; the payoff at 14.5 s (60%) instead of ~0:15; a 1.5 s rewind (water back into the seas, the Moon home) makes the loop seamless; the ball is shown at USGS's 1,385 km (computed 1,383 from 1.386 billion km³; ETOPO 2022's ocean volume matches USGS to 0.04%); the one-picture why became a held line under the answer ("the ocean is a film: 3.7 km deep on a 12,742 km planet"); the fresh-water ball and the bead close the reel. New kit pieces: look abyss_glass, text style `ripple`, sfx drain_roar / gulp / drip / glass_tone.
 
 
 ### 29. all_gold: "Will it fill this stadium?" · 3D · M · **viral 8** (famous-claim formula; planned 2026-12-14, before its video)
@@ -252,6 +262,7 @@ Rules live in `cards/REEL_CARD.md`. Built reels (entry + build notes) moved to `
 - **Physics (computed):** the counts come from actually packing spheres inside a sphere 109.2 Earth-radii wide (the random pour by a real packing algorithm, the stack as the best lattice), not from 0.64 × and 0.74 × the volume; verify.py reports the true counts.
 - **Look:** fiery cutaway, molten metal and glowing gaps (AgX), instanced Earths. Sound: marble clacks, a rumble, a molten pour, a deep chord at the brim.
 - **Full-video line:** "Why stacking took 400 years to prove → full video".
+- **Built (2026-12-19, standalone → `reels/orange_stack/`, 22 s):** real counts from `pack.py` (drop-and-roll deposition + FCC lattice): poured **752,024** (57.8%), stacked **938,111** (72.0%; the wall costs Kepler's 74%), melted **1,302,097**. Changes: "shake" → "STACK THEM LIKE ORANGES" (shaking only reaches ~64%, never a lattice); melt = level drops to 72% (the gaps vanish), then molten Earth refills to the brim; frame 0 adds a loupe on one Earth (at true scale an Earth is a 7-px dot); payoff at 16.5 s (75%), held 5.5 s; no full-video line (no long video yet; Related = sunlight_age). The poured pile is crater-shaped (it climbs the walls at ~31°), shown as computed.
 
 
 ### 31. sunlight_age: "Is sunlight 8 minutes old?" · 3D · M · **viral 8** (famous-claim formula; planned 2026-12-15 from the finished video)
@@ -285,6 +296,135 @@ Rules live in `cards/REEL_CARD.md`. Built reels (entry + build notes) moved to `
 - **Built (2026-12-15):** spec-first (`reel/shots.json`, hero `three/src/shots/magenta_reel.tsx`, look plum_velvet over the indigo identity), 20.5 s, payoff 14.5 s (71%), held 3 s. Changes from the plan: the bet reads pink ≠ ? (empty chip until the picker lands); a "≠" sign between the chips jolts each step and pops to "="; the way out says "RED + VIOLET = PINK", and "NOW BEND THE RAINBOW" announces the bend; the band is 2.2× thicker than the long video's; the gap's magenta is the reel's own soft arc (`GapArc`), feathered into both rainbow ends (the long video's `RingBand` gap showed hard radial seams at this ribbon width); lamp bodies dropped (the beams enter from off-frame).
 
 
+### 33. bayes_test v2: "You tested positive" · 3D · M · **viral 9** (planned 2026-12-16; a NEW Short, folder `bayes_test/reel_positive/`; the v1 reel stays as it is)
+- **Why v1 got few views (it stays posted):** the bet was unfair ("which dot is sick?" can't be reasoned, so the reveal felt like a trick); abstract dots and windows, no real object and no "you"; three numbers to read in 18 s on mute; the answer came with no visible why (1% of 999 ≈ 10).
+- **Mechanic:** you-in-the-crowd (new): you lock in your odds, then a pull-back from *your* test to the whole town shows where you really stand.
+- **Frame 0 (and cover):** a photoreal lateral-flow test on a clean bright counter (daylight, not a dark void); the T line is still darkening in, beside a small "99% ACCURATE" label. Line: "YOU TESTED POSITIVE" (3 words). Sound: a heartbeat thump on frame 0. A real object the viewer has held: the opening rule.
+- **First 3 s, the bet:** by 1 s three chips slide in under "ARE YOU SICK?": **99% · 50% · 9%**. A small ring settles on 99% (most people's gut), so the viewer feels the choice. Kitchen-timer ticks: the wait for a result everyone knows.
+- **Build (≥ 3 visible states, every step countable):**
+  1. 3–7 s: the camera pulls up out of the test, through the window, high over a sunlit town square of **1,000 people** (instanced figures, real shadows). One person glows red: "1 IN 1,000 HAS IT".
+  2. 7–12 s: a scan sweeps the square. The sick one turns amber (caught), then **10 healthy people** flash amber one by one on beats; a counter runs POSITIVE 1 → 11. Small line: "1% of 999 ≈ 10 false alarms" (the why, visible).
+  3. 12–15 s: tension: the camera drops into the 11 amber people; one has a white ring: "YOU". Is it you?
+- **Payoff (~15.5 s, ~60–65%):** 10 of the 11 drain to calm green in a fast cascade ("FALSE ALARM"); 1 stays red. A huge **9%** slams in on the drop, built from 1 red figure over 11; the 99% chip from the bet cracks. Held 2.5–3 s on a resolving chord. Caption ≤ 5 words: "ONLY 1 IN 11".
+- **Helpful landing (small, after the hold, not a new question):** "Test twice → 91%. Full video." It tells viewers what to do in real life and is the reason to watch the long video.
+- **Clarity:** ≤ 3 text items on screen at once, each ≤ 5 words; numbers enter one at a time; red = sick, amber = tested positive, green = cleared, white ring = you. Nothing reads "Bayes" or "base rate" on screen.
+- **Sound (new palette, not v1's hospital monitor):** kitchen-timer ticks, a heartbeat under the bet, crowd murmur on the pull-back, one soft pop per false alarm rising in pitch, a held breath before the drop, a warm major chord on 9%.
+- **Honest (description + ready replies):** expected counts (real false alarms vary, about 4–16); "99% accurate" = catches 99% of the sick and clears 99% of the healthy; a real result also depends on symptoms and why you were tested; the second test assumes an independent test. Casscells et al. (1978, NEJM): a similar question, 49 of 60 at Harvard got it wrong.
+- **Comment bait:** "What did you guess: 99, 50 or 9?" (people will argue for 99%: reply with the 1,000-person count).
+- **Loop:** answer → bet cut: the held 9% hard-cuts back to frame 0's test and "YOU TESTED POSITIVE".
+- **Look:** 3D, a new setting for the channel (bright daylight town square + bathroom counter). Differs from every reel on setting and sound, and from the last 3 on camera (one continuous crane pull-back). Look register row at build.
+- **Titles:** 1. "You tested positive. The test is 99% accurate. Are you sick? 🩺" 2. "Most doctors get this wrong 🩺" 3. "99% accurate test, positive result. Real odds?"
+- **Effort:** M (3D). Opus 5.5, `/effort high`. Stills (frame 0, the square, the payoff) for the user's OK before animating.
+- **Built (2026-12-16):** `bayes_test/reel_positive/` (spec `shots.json`, hero `three/src/shots/bayes_positive_reel.tsx`, 22 s). Changes from this plan:
+  - The 11 land as a two-row group photo (6 + 5), not one row: 11 in a row is too wide to read in a 9:16 frame.
+  - YOU is one of the 10 false alarms and turns green.
+  - The scan runs up the frame, so the sick one is caught first, mid-frame.
+  - Payoff = the green cascade at 15.5 s (70%); "9%" slams in at 16.0 s as the 99% chip cracks; "ONLY 1 IN 11" at 16.75 s; the landing line at 19.0 s.
+  - The counter sun is a spot inside the room; outside, the sun sits behind our building.
+  - New opt-in voices in `core/reel/sfx.py`: `heartbeat`, `timer_tick`, `murmur`.
+  - Lessons: three's `alphaMap` reads the green channel (draw alpha maps white on black); `RoundedBoxGeometry` rendered back-lit at mm scale (use an extruded rounded rectangle); for a crane through a wall, blend look *directions*, not look points.
+
+### 34. monty_hall v2: "Would you switch?" (100 doors) · 3D · M · **viral 9** (planned 2026-12-16; a NEW Short, folder `monty_hall/reel_100doors/`; the v1 reel stays as it is)
+- **Why v1 got few views (it stays posted):** the 3-door puzzle is everywhere on Shorts, so many scroll past ("I know this one"); the rules had to be read and "pause to choose" asks too much; 1,000 contestants pouring into jars proves *that* switching wins but never shows *why*; it ended on a new question ("why does a goat door change anything?"), so no satisfaction; flat Manim doors.
+- **Mechanic:** hundred-door cascade (new): you hold 1 door of 100; the host flings open 98 goat doors, and what's left makes the answer obvious.
+- **Frame 0 (and cover):** a bright game-show wall of **100 doors** (10 × 10), studio lights sweeping, one door already ringed and marked **YOU**. Line: "WOULD YOU SWITCH?" (3 words: a yes/no bet in the first second). Sound: a door-slam hit on frame 0.
+- **First 3 s:** 0.5 s a gold shimmer runs behind the doors (one hides a car); by 1.5 s two small lines: "1 CAR · 99 GOATS" and "The host knows where it is." No reading load after that.
+- **Build (≥ 3 visible states):**
+  1. 3–10 s: the host opens **98 goat doors** in a rising cascade (rows, then pairs, then singles, on 8ths then 16ths), goats popping into view; a counter runs 98 → 1 doors left besides yours.
+  2. 10–12 s: only two doors stay shut: yours and **#74** at the far corner. "STAY OR SWITCH?" Everyone now feels "switch!" That feeling is the hook paying off.
+  3. 12–14 s, the one-picture why: a glow streams from all 98 opened doors into #74. Your door keeps its thin 1% glow; #74 swells to 99%. Labels: "YOURS 1%" · "THIS ONE 99%".
+- **Payoff (~14.5 s, ~60–65%):** #74 swings open: the car, with the biggest hit and the brightest frame, held 2.5–3 s on a fanfare chord. Caption ≤ 5 words: "SWITCH WINS 99 IN 100".
+- **Bridge to the famous version (small, 3 s, not a new question):** the wall collapses to **3 doors**, same move: one goat opens, the glow flows to the other closed door. "3 doors: switch wins 2 in 3." The puzzle viewers know now *makes sense*, which is the satisfaction v1 missed.
+- **Full-video line (quiet, after the hold):** "Why even PhDs got it wrong → full video".
+- **Clarity:** ≤ 3 text items at once, each ≤ 5 words; gold = car, white ring = you, glow = chance. No "probability", "conditional" or fractions beyond 1%, 99%, 2 in 3.
+- **Sound (new palette, not v1's stinger and wooden rattles):** a heavy door-slam per opened door, pitched up through the cascade; a crowd "ooh" at two doors left; a drum roll and a held breath; a bright fanfare chord on the car; one soft slam for the 3-door bridge.
+- **Honest (description + ready replies):** the rules that make it work: the host knows where the car is, always opens goat doors and never yours (if he opened doors at random and happened to show goats, it would be 50/50: the number-one objection, answered up front). verify.py: a seeded simulation, 100 doors → about 99% for switching, 3 doors → about 2/3.
+- **Comment bait:** "Be honest: would you have switched with 3 doors?"
+- **Loop:** answer → bet cut: the held car cuts back to frame 0's wall and "WOULD YOU SWITCH?".
+- **Look:** 3D, a bright modern studio (v1 was an indigo Manim stage): glossy numbered doors, moving spotlights, real reflections on the floor, cute low-poly goats. Camera: one crane move, from the wide wall pushing in to the last two doors. Differs from every reel on setting and sound, and from the last 3 on camera. Look register row at build.
+- **Titles:** 1. "100 doors, 1 car. Would you switch? 🚪" 2. "The puzzle that fooled PhDs, made obvious" 3. "Stay or switch? This makes it obvious"
+- **Effort:** M (3D). Opus 5.5, `/effort high`. Stills (frame 0, two doors left, the payoff) for the user's OK before animating.
+- **Built (2026-12-16, `monty_hall/reel_100doors/`, 23 s):** spec reel (`shots.json`, hero `three/src/shots/monty_doors_reel.tsx`), new look `showroom_gloss`, new kit text animation `swing` (kit/text.tsx) and game-show voices in `core/reel/sfx.py` (door_slam, crowd_ooh, applause, brass). Changes from the plan: #74 sits in row 8, col 4 (row numbering can't put 74 in a corner); the counter reads DOORS LEFT 100 -> 2 (what is on screen); rules at 1.0 s; the car is a gold "designer toy" coupe (rounded, to match the low-poly goats); the bridge is a flash cut to a 3-door set ("NOW WITH 3 DOORS" -> "SWITCH WINS 2 IN 3"); payoff 14.5 s = 63%, held 3.0 s; the last beat lands on a Bb major bell + brass chord, then a hard cut to frame 0. Lessons: every event needs a crisp cut-layer transient or the onset check measures noise (caption-only beats go in as `"in": "open + 0.5"`, not as events); a full-bleed 3D set fails the generic safe-zone scan (scenery), so verify.py reports it as INFO and the text layout is gated by spec.py instead.
+
+### 35–44. Standalone reels (planned 2026-12-17, facts checked; each loops back to frame 0; no long video needed)
+Build order = the numbering. Each one: stills (frame 0, the moment of progress, the payoff) for the user's OK before animating; REEL_CARD rules apply. Facts must be re-checked in the build's verify step and sourced in the description.
+
+#### 35. domino_chain: "Can this 5 mm domino topple a skyscraper?" · 3D · M · **viral 9**
+- **Mechanic:** a 1.5× chain. Each domino is 1.5× the last, and a height counter climbs as the camera pulls back.
+- **Frame 0:** a 5 mm domino on a fingertip, a giant shadow behind it.
+- **Payoff:** domino 29 (~5 mm × 1.5²⁸ ≈ 430 m) falls against a skyscraper at the Empire State Building's height (~381 m roof). Hold.
+- **Facts:** Whitehead, Am. J. Phys. 51, 182 (1983), ratio 1.5; the theoretical max ratio is about 2 (van Leeuwen, arXiv 1301.0615). Count from 5 mm, Smithsonian. Don't show the real building being destroyed: a generic skyscraper at that height.
+- **Loop:** the last impact's dust cuts to the tiny domino on the fingertip.
+
+#### 36. penny_drop: "A penny from the Empire State Building: deadly?" · 3D · M · **viral 9**
+- **Mechanic:** catch or dodge. A hand waits at street level, with a speed readout beside the falling coin.
+- **Frame 0:** a penny balanced on the observation-deck rail, the street far below.
+- **Progress:** speed climbs fast for ~15 m, then stalls (terminal velocity), while the tumbling coin flutters.
+- **Payoff:** it lands in the palm: "about 25 mph. It stings."
+- **Facts:** Bloomfield (UVA): terminal velocity after ~15 m, ~25 mph. A simulation (Siemens) gave up to ~38 mph, so say "about 25–40 mph, depending on the tumble". No other objects named as deadly unless sourced.
+- **Loop:** cut back to the coin on the rail.
+
+#### 37. iss_falling: "Is there gravity on the ISS?" · 3D · M · **viral 9**
+- **Mechanic:** a side-by-side drop. The same apple is dropped on the ground and in the ISS, and a gravity gauge reads at the ISS's height.
+- **Payoff:** the gauge stops at ~89% ("about 90%"). Pull out: the ISS is falling around the Earth, missing it at ~7.7 km/s.
+- **Facts:** g ∝ 1/r²: (6371 / 6791)² ≈ 0.88 at ~420 km. The orbit speed is from NASA.
+- **Loop:** the orbit closes back to the apple floating at frame 0.
+
+#### 38. tallest_mountain: "Everest, Mauna Kea or Chimborazo?" · 3D · M · **viral 9**
+- **Mechanic:** change the ruler. Three rulers (sea level, base-to-peak, distance from Earth's centre), and each one crowns a different winner.
+- **Facts:** Everest 8,849 m above sea level. Mauna Kea ~10,200 m from its base on the ocean floor (4,207 m above sea level). Chimborazo's summit is the farthest point from Earth's centre, ~2 km farther than Everest's (equatorial bulge). Cite USGS/NOAA.
+- **Comment bait:** "Which ruler is the fair one?"
+- **Loop:** the three peaks side by side, as in frame 0.
+
+#### 39. earth_smooth: "Is Earth smoother than a pool ball?" · 3D · M · **viral 9**
+- **Mechanic:** the inspector's gauge. Earth shrinks to 2.25 in and a go/no-go gauge tests bumps, then roundness.
+- **Payoff:** bumps PASS (Everest/Mariana ≈ 0.07–0.09% of the diameter < the 0.22% tolerance). Roundness FAILS (the pole-to-equator difference ≈ 0.34%). "Smoother: yes. Rounder: no."
+- **Facts:** WPA ball 2.25 in ± 0.005 in. Improbable Research (2012); Dr. Dave Alciatore. Say the WPA doesn't state a separate roundness tolerance (assumption).
+
+#### 40. rolling_race: "Ring, disc, ball or hollow ball: which wins?" · 3D (physics sim) · M · **viral 8**
+- **Mechanic:** rank the four. The viewer predicts the finishing order before the gate drops.
+- **Payoff:** solid ball (a = 5/7 g sinθ) > disc (2/3) > hollow ball (3/5) > ring (1/2). Then a heavy and a light ball of the same shape tie.
+- **Facts:** a = g sinθ / (1 + I/mr²). Rolling without slipping.
+
+#### 41. ice_glass: "Ice melts: does the glass overflow?" · 3D · S · **viral 8**
+- **Mechanic:** brim watch. A glass filled to the brim with a big ice cube and a waterline marker, time-lapsed.
+- **Payoff:** the level doesn't move (floating ice displaces its own weight). Second beat: ice on land (a glacier block on a rock) melting raises the sea.
+- **Facts:** Archimedes. Hedge: melting sea ice raises sea level very slightly because it's fresh water in salt water (cite NASA/NSIDC).
+
+#### 42. thunder_count: "Flash! How far away is the storm?" · 3D · S · **viral 8**
+- **Mechanic:** drop the pin. The viewer drops a distance pin on a map while a ring of sound expands from the strike.
+- **Payoff:** the boom reaches you after 10 s: "2 miles". Rule: about 5 seconds per mile (3 s per km).
+- **Facts:** sound at ~343 m/s (20 °C) gives 4.7 s per mile. NWS "5 seconds = 1 mile" rule. Safety line: "If you can hear thunder, you're close enough to be struck" (NWS).
+
+#### 43. honeycomb: "Which shape uses the least wax?" · Manim · S · **viral 8**
+- **Mechanic:** the cheapest tiling. Circles, triangles, squares and hexagons fill the same tray, and a wax meter counts the wall length.
+- **Payoff:** circles leave gaps; of the gap-free shapes, the hexagon uses the least wall. Hales proved it is the best of all possible shapes (1999).
+- **Facts:** wall per unit area for regular tilings: triangle > square > hexagon. Hales, "The Honeycomb Conjecture" (1999/2001).
+
+#### 44. earth_marble: "Squeeze Earth until it becomes a black hole" · 3D · M · **viral 9** (after the black_hole proof shot is approved; reuses its engine)
+- **Mechanic:** squeeze slider. Earth shrinks with a size counter; at 8.9 mm radius (~1.8 cm across) it turns black and bends the room behind it.
+- **Payoff:** the Moon keeps orbiting exactly as before (same mass, same pull at its distance).
+- **Facts:** r_s = 2GM/c² = 8.87 mm for Earth's mass. Teaser for the black_hole long video.
+
+Later (checked, lower priority): `pizza_fold` (Gauss's Theorema Egregium), `fridge_open` (open fridge warms the kitchen), `langton_ant` (highway after ~10,000 steps, period 104), `paper_a4` (1 : √2 keeps its shape), `kakeya_needle` (Besicovitch 1928; 3D proof announced 2025, Wang & Zahl).
+
+### 45. tv_4k: "See 4K from 9 ft?" · 3D · M · **viral 8** (famous-claim formula; planned 2026-12-18 from the finished video)
+- **Mechanic:** tape-measure walk (new): a tape measure lies on the floor from the sofa to the TV; the camera walks it toward the screen one foot per beat while a lens on the screen shows the eye's net holes shrinking, until one hole fits one pixel.
+- **Frame 0:** sofa POV over the cushion top, a 55" TV glowing in the dark living room with the real Riomaggiore frame (`tv4k_frame.jpg`), the tape on the floor reading "9 FT". Line: "SEE 4K FROM 9 FT?" (4 words, the bet: yes/no). Readable at feed size: the bright screen in a dark room plus one line. No other reel's frame 0 has a screen in a room.
+- **First 3 s:** 0–0.5 s a TV-on flash (scan-line bloom) on the hit; by 0.5 s a round lens drops onto the screen and shows the real pixels (`tv4k_px.png`), the surprise. 1.5–3 s the lens tag counts up to "8 MILLION PIXELS" (subject + stakes in plain words).
+- **Build (≥ 3 states, on the bar):** (1) ~4 s: "DELETE 6 IN 10" — the frame is swapped for the real rebuild at the eye's limit (`sw_rawrebuilt.png`): the lens shows the pixels coarsen, the sofa view doesn't change at all: "SAME FROM HERE" (the fail for the "4K = 4× detail" claim, ~25%). (2) ~8 s, one-picture why: a fan of sight lines from the eye to the screen, the lens shows the net's hole outlines over the pixels: "1 HOLE = 2–3 PIXELS". (3) ~10–16 s, the walk: 9 → 8 → 7 → 6 ft, one ratchet click per foot, the holes shrink in the lens each step (the counter is the tape).
+- **Payoff (~16.5 s, ~72%):** at 5.5 ft the holes snap to one pixel each and the floor line flares; the camera lifts straight up to top-down: the glowing 4K zone (the long video's `Zone` heatmap) is a small patch in front of the TV, the sofa far outside it, with the biggest hit and the brightest frame. Held 2.5 s: "4K ZONE ENDS HERE" with small tags "5.5 FT" on the line and "9 FT" on the sofa. The feeling should be "oh, that's why" / "no way, my couch". Ends on a hit with a resolving chord.
+- **Clarity:** one subject (the screen), one device (the lens with the net), one counter (the tape). ≤ 3 text items; no "ppd", "arcminute" or "resolution limit" on screen. The holes are drawn as the long video's net (same language as `Net`).
+- **Maths (verify.py, from the long video's checks):** 55" width 1.218 m, 4K pitch 0.317 mm; at 9 ft (2.74 m) 4K arrives at ~151 ppd vs the eye's 94 → ~2.5 pixels per hole, eye keeps ~40% ("6 in 10" deleted); the rebuild is a real 2391×1345 resample (PSNR vs raw 28.7 dB up close, 40.6 dB eye-limited at 9 ft); 4K line at ~1.70 m = 5.6 ft ("5.5 FT"); each tape step's hole size computed, not eyeballed.
+- **Honest (description + ready replies):** 94 per degree is the 2025 Cambridge study's average for black/white (Ashraf, Chapiro & Mantiuk, Nature Communications); sharp eyes can do better, colour is far worse (53). Centre-of-screen, on-axis (the strictest pixel). Depends on screen size: a 75" moves the line to ~7.5 ft. Test patterns are the hardest case, so the claim is conservative for real video. The reel says nothing about HDR/contrast (in the full video).
+- **Comment bait:** "How far is your couch from your TV? Feet or metres, reply below." (plus ready replies with the line for 43/55/65/75").
+- **Loop:** answer → bet cut: the held top-down zone hard-cuts back to frame 0's sofa POV and "SEE 4K FROM 9 FT?". A crane back down to the sofa would dilute the landing.
+- **Look:** 3D, reusing `tv4k_common` (Room, Zone, Net, Lens, usePx) and the real frame; new: the tape measure (yellow case, bright blade with ft marks), the POV walk, the switch-off inside the lens. Night living room lit by its own screen; palette from the identity (navy BG, INK, AMBER = cyan #4FD1FF for the zone and the answer only).
+- **Sound (the idea as sound):** TV-on fizz + low hum on frame 0; a CRT thunk on the switch-off and a held, unchanged tone (nothing changed); a tape ratchet click per foot rising a step each foot; when one hole meets one pixel, a sub drop + a bright synth chord that resolves; quiet room tone under the full-video line.
+- **Full-video line (quiet, after the hold):** "Measure your own couch → full video".
+- **Viral score 8:** relatable to anyone who owns or is buying a TV, yes/no bet in second one, a real proof (deleting pixels changes nothing), and the comment bait invites people to share their own distance. Risk: viewing-distance charts are familiar to tech fans; the switch-off and the floor zone are the fresh parts.
+- **Built (2026-12-18):** spec-first (`reel/shots.json`, hero `three/src/shots/tv4k_reel.tsx`, new look night_screen over the navy_cyan identity), 20.5 s, payoff 15.5 s (76%), held 2.5 s, ends on a hit. Changes from the plan: a high three-quarter camera trailing the viewer instead of the sofa POV (the tape read foreshortened from the sofa); the tape is stretched in the air from the eye to the TV's bezel; the delete is literal (61% of the lens pixels switch off in a sweep, then the real 2391x1345 rebuild fills in) because the plain swap was invisible; the line reads 5.6 FT (1.708 m); the payoff caption is "TOO FAR FOR 4K." with tags "4K ZONE · 5.6 FT" and "SOFA · 9 FT"; a soft fade over the bottom 420 px. New opt-in kit parts: text `focus` animation (kit/text.tsx), `Room` `ceil` prop (tv4k_common), sfx `tv_on`, `crt_thunk`, `ratchet`, `hum`.
+
 ### Dropped (score under 6)
 - **lagrange_points (5):** the honest mechanic is a 3-body sim in the rotating frame. A marble-on-a-sheet game would be wrong, because L4 and L5 are potential *hills* kept stable by the Coriolis force. Honest version: weak hook.
 - **antipodes (5):** "two opposite places with the same temperature" needs a weather field and an argument. No first-second image grabs.
@@ -312,6 +452,13 @@ Rules live in `cards/REEL_CARD.md`. Built reels (entry + build notes) moved to `
 | black_hole (backfilled 2026-12-15) | event_horizon / plain (reel: GPU-traced disk on black, warm white-gold gas) | sky or space (a black hole) | orbit (slow arc on the bent disk, one push-in, small jolts) | glass pings, low drone, soft kicks, bell chord on the reveal | fade-up |
 | sunlight_age | felt / stars (reel: ember_forge light over deep felt-green space; real SDO Sun; ICE only for the photon and its distance, AMBER for the answer) | inside a star (the real Sun, then cut open to the core) | plunge-through (push into the Sun, zoom into the core, pull back out along the beam; the tail returns to frame 0) | solar furnace: plasma drone, a fizz of bounce ticks, rising plucks, a 6.5 s riser, sun-flare boom + sub drop, C minor turning C major | fade-up + a slamming clock |
 | magenta | indigo / lines (reel: plum_velvet look over the indigo identity; the long video's dark room, a thickened rainbow on the wall; MAG #FF3FD2 only for the target and the answer) | real place (a dark room, one wall) | follow (an eyedropper ring walks the band; the camera trails it into the dark), then a pull-back to the ring and a slow push | music box: one tine per colour rising, reverse swells, a dull thud for "not there", an open octave (red + violet, the middle missing) that completes into Eb major at the payoff | fade-up + chip swap ("≠" jolts each step, pops to "=") |
+| bayes_test v2 (reel_positive) | midnight / lines (reel: paper_lab daylight look: warm oak counter, sunlit stone square, architect-model figures; RED = sick, AMBER = tested positive, GREEN = cleared, white ring = you) | real place (a bathroom counter, then a sunlit town square) | crane (one continuous pull-back: macro on the test, out of the window, up over the square; then a drop to the group photo, slow push) | kitchen-timer ticks, heartbeat, crowd murmur, rising plucked pops, held-breath riser, F minor turning F major on the drop | fade-up + slam (the 9% slams in as the bet's 99% chip cracks) |
+| monty_hall v2 (reel_100doors) | indigo / mottled (reel: new showroom_gloss look: bright lavender TV studio, glossy floor mirroring the wall, indigo lacquer doors with cream Bodoni numbers; GOLD only for the car and the chance glow, white ring = you) | real place (a bright TV studio: a 10 x 10 wall of door booths with low-poly goats) | push-in (one straight-on long-lens push: wide wall -> the two shut doors -> into #74's booth), then a flash cut to the 3-door set and a slow push | heavy door slams pitched up through the cascade, crowd ooh, snare roll + held breath, brass fanfare chord in Bb major, confetti shimmer | swing-in (lines swing down on a top hinge like a door, with an overshoot) |
+| tv_4k | navy_cyan / plain (reel: new night_screen look over the identity: a living room at night lit by its own 55" TV playing the real Pexels frame; yellow tape measure as the one real-object colour; CYAN only for the eye's holes, the 4K line/zone and the answer) | real place (a living room at night) | walk-along (high three-quarter behind the viewer, gliding forward with them along the tape one foot per step, panning to keep them framed), ends on a lift to a high crane over the floor | TV-on fizz + mains hum, CRT thunk for the delete, tape-measure ratchets rising a step per foot, glassy click at the line, sub drop + D minor turning D major, rolled bright chord | focus-pull (each line pulls from blur into focus, like a lens finding it) |
+| orange_stack | solar / plain (reel: new solar_cutaway look: the Sun halved like a fruit on deep space, SDO photosphere outside, boiling plasma bowl inside; Blue Marble Earths at true scale; Earth-BLUE only for the answer and the molten fill, RED for the fake-out) | inside a star (a halved Sun used as a container; standalone reel) | pull-out macro (wide on the halved Sun with a loupe on one Earth, a log-zoom push into the pile's face to Earth-size close-up, the stacking wave seen big, then pull back out) | glass-marble clacks (a patter that thickens with the pour), a rumble + click cascade for the stack, a molten glug and pour, a deep brass-organ chord in D major at the brim | fill (each line fills with light from the bottom up, like the level; drains on the way out) |
+| coin_rotation | felt / mottled (reel: new proof_marble look: bright Carrara marble in daylight, proof-finish gold coins with dark mirror fields and frosted relief; felt-green ink; ROSE only for the marker arrow, the count, the trail and the centre's loop) | tabletop (a marble counter) | crane-to-overhead + follow (low 3/4 rises to straight down, then the frame tracks the rolling pair without ever rotating; pulls out for the why; settles back to frame 0 for the loop) | struck-coin chimes, a rolling purr panned with the coin, a plucked run that climbs once per spin, a bell on each upright face, a chord of ringing coins in E major on the stamp, 1x/2x as an octave | roll (letters roll in from the left, each settling upright like a coin) |
+| water_ball | abyss / plain (reel: new abyss_glass look: a true-scale Blue Marble Earth in black space, oceans glittering, then drained to the real ETOPO 2022 seafloor in sand-to-basalt tones; one glassy water ball; AQUA #4FE3F0 only for the ball, its size and the answer; standalone reel) | sky or space (a true-scale Earth and Moon) | turning-globe hold, then a log push-across to the ball as the Moon slides in beside it, then a drift down to the small balls | water: draining roars that sink in pitch with each drop, droplet plinks on the beat, a huge deep gulp + sub drop as the ball closes, glass-harmonica tones (one per ball), an E-major glass chord when the Moon lands | ripple (a damped wave runs through the letters left to right and settles like a water surface) |
+| saturn_float | sea / plain (reel: new sunlit_sea look: a bright blue daylight sky over one endless ocean, clear blue depths with light shafts and caustics; true-size planets from NASA-based maps; GOLD #FFC94A only for Saturn's chip, its density and the answer; standalone reel) | real place, imagined (the open sea, split at the waterline) | over-under (a split-level camera fixed at the waterline, half sky half sea; close on the rocky four, one log pull-back to the giants, a slow push-in on the floating Saturn) | steel-pan notes per planet, deep plunges + splash bursts sized by planet, bubble glugs, a held breath, a bright rising bloop, G major steel-pan chord | bob (words drop in, dip below their line and bob back up like a float) |
 
 ## Loop summary
 | Loop type | Reels |
@@ -326,7 +473,7 @@ Rules live in `cards/REEL_CARD.md`. Built reels (entry + build notes) moved to `
 stop-the-knife (done) · wait-for-the-split · x-ray reveal · tune-the-dial · Tetris fit · ride-the-stack · pick-then-tally ·
 perception poll · single-line draw · shell game · count-along · predict-the-number · settings toggle · lottery drum ·
 domino wave · infinite zoom · find-the-real-one · higher-or-lower · A/B/C quiz · bet-on-a-lane · leaderboard race ·
-rhythm game · bar-chart race · doomed countdown · redline the speedometer · snap the stencil · fast-forward the clock · eyedropper hunt.
+rhythm game · bar-chart race · doomed countdown · redline the speedometer · snap the stencil · fast-forward the clock · eyedropper hunt · you-in-the-crowd · hundred-door cascade · 1.5× chain · catch or dodge · side-by-side drop · change the ruler · inspector's gauge · rank the four · brim watch · drop the pin · cheapest tiling · squeeze slider · tape-measure walk · drain-the-sea race (a growing ball beside a fixed rival).
 
 ## Shared kit: `core/reel/` (extract after approval)
 | From slice_einstein | Becomes | Generalised to |

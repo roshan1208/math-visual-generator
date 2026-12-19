@@ -1,0 +1,560 @@
+1
+00:00:00,500 --> 00:00:02,530
+Your eyes can't see 4K from your
+
+2
+00:00:02,380 --> 00:00:02,810
+couch.
+
+3
+00:00:03,344 --> 00:00:05,414
+The box promised four times the detail
+
+4
+00:00:05,264 --> 00:00:06,414
+of Full HD.
+
+5
+00:00:06,911 --> 00:00:08,841
+From the couch, that promise is wrong.
+
+6
+00:00:09,491 --> 00:00:11,561
+More than half of that detail never
+
+7
+00:00:11,411 --> 00:00:12,301
+makes it to you.
+
+8
+00:00:14,772 --> 00:00:15,522
+Here's the case.
+
+9
+00:00:15,992 --> 00:00:18,322
+A fifty-five inch TV, and a sofa
+
+10
+00:00:18,172 --> 00:00:19,442
+about nine feet away.
+
+11
+00:00:19,846 --> 00:00:21,476
+A very normal living room.
+
+12
+00:00:21,938 --> 00:00:23,788
+The screen has eight million pixels.
+
+13
+00:00:24,426 --> 00:00:26,136
+So how many can you actually see
+
+14
+00:00:25,986 --> 00:00:26,836
+from that sofa?
+
+15
+00:00:28,206 --> 00:00:29,556
+And where would you have to sit
+
+16
+00:00:29,406 --> 00:00:30,296
+to see them all?
+
+17
+00:00:30,733 --> 00:00:31,803
+Grab a tape measure.
+
+18
+00:00:32,073 --> 00:00:33,923
+Your own couch gets the same test.
+
+19
+00:00:36,596 --> 00:00:37,206
+Clue one.
+
+20
+00:00:37,356 --> 00:00:38,926
+Walk right up to the screen, and
+
+21
+00:00:38,776 --> 00:00:39,566
+there they are.
+
+22
+00:00:39,912 --> 00:00:42,122
+Tiny squares, each about a third of
+
+23
+00:00:41,972 --> 00:00:42,902
+a millimetre wide.
+
+24
+00:00:43,450 --> 00:00:45,360
+Step back to the sofa, and they
+
+25
+00:00:45,210 --> 00:00:46,900
+melt into one smooth picture.
+
+26
+00:00:47,418 --> 00:00:48,668
+The pixels didn't change.
+
+27
+00:00:49,201 --> 00:00:50,631
+How big they look to you did.
+
+28
+00:00:51,628 --> 00:00:52,378
+Clue two.
+
+29
+00:00:52,508 --> 00:00:53,998
+Hold your thumb out at arm's length.
+
+30
+00:00:54,396 --> 00:00:56,266
+It covers about two degrees of your
+
+31
+00:00:56,116 --> 00:00:56,486
+view.
+
+32
+00:00:56,960 --> 00:00:58,470
+Your eye doesn't measure size.
+
+33
+00:00:58,760 --> 00:00:59,710
+It measures angle.
+
+34
+00:01:00,115 --> 00:01:01,785
+So the real question is this.
+
+35
+00:01:02,216 --> 00:01:03,846
+How small an angle can your eye
+
+36
+00:01:03,696 --> 00:01:04,806
+still split in two?
+
+37
+00:01:05,901 --> 00:01:07,691
+Picture a net, cast out from your
+
+38
+00:01:07,541 --> 00:01:07,911
+eye.
+
+39
+00:01:08,308 --> 00:01:10,418
+Each hole is the smallest angle you
+
+40
+00:01:10,268 --> 00:01:10,838
+can see.
+
+41
+00:01:11,315 --> 00:01:13,605
+Two dots inside one hole melt into
+
+42
+00:01:13,455 --> 00:01:14,065
+one dot.
+
+43
+00:01:14,834 --> 00:01:16,744
+Near the screen, the holes are tiny.
+
+44
+00:01:17,154 --> 00:01:18,604
+Every pixel gets its own.
+
+45
+00:01:19,027 --> 00:01:20,857
+But the holes grow as they travel.
+
+46
+00:01:21,211 --> 00:01:23,341
+By the sofa, one hole can swallow
+
+47
+00:01:23,191 --> 00:01:24,141
+several pixels.
+
+48
+00:01:25,138 --> 00:01:26,528
+So how fine is the net?
+
+49
+00:01:27,053 --> 00:01:28,783
+The eye chart gives one answer.
+
+50
+00:01:29,215 --> 00:01:32,705
+Normal twenty-twenty vision
+splits about one sixtieth
+
+51
+00:01:32,555 --> 00:01:33,265
+of a degree.
+
+52
+00:01:33,783 --> 00:01:35,813
+That's a hundred and twenty holes across
+
+53
+00:01:35,663 --> 00:01:36,353
+your thumb.
+
+54
+00:01:36,781 --> 00:01:39,151
+From nine feet, that's coarser than even
+
+55
+00:01:39,001 --> 00:01:40,291
+Full HD's pixels.
+
+56
+00:01:41,072 --> 00:01:41,922
+Case closed.
+
+57
+00:01:42,152 --> 00:01:44,122
+Your 4K TV is just a Full
+
+58
+00:01:43,972 --> 00:01:44,982
+HD TV?
+
+59
+00:01:45,971 --> 00:01:46,641
+Not quite.
+
+60
+00:01:47,469 --> 00:01:50,939
+In 2025, a team at Cambridge tested
+
+61
+00:01:50,789 --> 00:01:52,719
+real eyes on a real screen.
+
+62
+00:01:53,243 --> 00:01:54,933
+The eye chart had sold us short.
+
+63
+00:01:55,405 --> 00:01:58,095
+On average, their eyes
+split about ninety-four
+
+64
+00:01:57,945 --> 00:01:58,595
+per degree.
+
+65
+00:01:59,122 --> 00:02:01,332
+Nearly two hundred
+holes across your thumb.
+
+66
+00:02:01,742 --> 00:02:03,712
+From nine feet, that's enough to see
+
+67
+00:02:03,562 --> 00:02:04,612
+past Full HD.
+
+68
+00:02:05,237 --> 00:02:06,847
+So is 4K back in the game?
+
+69
+00:02:08,854 --> 00:02:09,844
+Here's where we stand.
+
+70
+00:02:10,364 --> 00:02:12,114
+Sit on the sofa and hold up
+
+71
+00:02:11,964 --> 00:02:12,634
+your thumb.
+
+72
+00:02:13,060 --> 00:02:14,970
+The net puts nearly two hundred holes
+
+73
+00:02:14,820 --> 00:02:15,670
+across it.
+
+74
+00:02:16,028 --> 00:02:17,218
+And the 4K screen?
+
+75
+00:02:17,801 --> 00:02:19,911
+Your thumb hides about three hundred of
+
+76
+00:02:19,761 --> 00:02:20,631
+its pixels across.
+
+77
+00:02:22,422 --> 00:02:23,652
+The net can't keep up.
+
+78
+00:02:24,170 --> 00:02:25,700
+Each hole is about a pixel and
+
+79
+00:02:25,550 --> 00:02:27,460
+a half wide, and just as tall.
+
+80
+00:02:27,969 --> 00:02:29,999
+So every hole swallows two or three
+
+81
+00:02:29,849 --> 00:02:31,919
+pixels, and blends them into one.
+
+82
+00:02:32,588 --> 00:02:32,998
+Watch.
+
+83
+00:02:33,328 --> 00:02:35,238
+We rebuild this frame with only four
+
+84
+00:02:35,088 --> 00:02:36,378
+pixels in every ten.
+
+85
+00:02:37,491 --> 00:02:39,321
+From the sofa, nothing changes.
+
+86
+00:02:40,769 --> 00:02:43,039
+That's the detail you paid for, blended
+
+87
+00:02:42,889 --> 00:02:44,219
+away by your own eye.
+
+88
+00:02:45,486 --> 00:02:46,816
+Now walk toward the screen.
+
+89
+00:02:47,414 --> 00:02:49,524
+The holes are the same angles, but
+
+90
+00:02:49,374 --> 00:02:50,444
+the trip gets shorter.
+
+91
+00:02:50,840 --> 00:02:52,730
+So each hole lands smaller on the
+
+92
+00:02:52,580 --> 00:02:52,990
+screen.
+
+93
+00:02:53,753 --> 00:02:55,203
+At about five and a half feet,
+
+94
+00:02:55,393 --> 00:02:56,863
+one hole fits one pixel.
+
+95
+00:02:57,406 --> 00:02:59,956
+Cross that line, and 4K finally shows.
+
+96
+00:03:00,623 --> 00:03:03,093
+On this TV, the 4K zone is
+
+97
+00:03:03,063 --> 00:03:04,293
+this small patch of floor.
+
+98
+00:03:04,694 --> 00:03:06,404
+Your sofa is nowhere near it.
+
+99
+00:03:07,771 --> 00:03:09,581
+And your eye is blurrier still for
+
+100
+00:03:09,431 --> 00:03:10,181
+fine colour.
+
+101
+00:03:10,686 --> 00:03:13,356
+For yellow against violet, the same study
+
+102
+00:03:13,206 --> 00:03:15,096
+found about fifty-three per degree.
+
+103
+00:03:15,590 --> 00:03:16,440
+Barely half.
+
+104
+00:03:16,867 --> 00:03:18,737
+Video makers already use this.
+
+105
+00:03:19,161 --> 00:03:21,991
+Almost all 4K video keeps every pixel's
+
+106
+00:03:21,841 --> 00:03:24,311
+brightness, but one colour per block of
+
+107
+00:03:24,161 --> 00:03:24,591
+four.
+
+108
+00:03:25,167 --> 00:03:26,877
+So the colour in your 4K stream
+
+109
+00:03:26,727 --> 00:03:27,857
+is Full HD.
+
+110
+00:03:28,435 --> 00:03:30,305
+And on the sofa, you never noticed.
+
+111
+00:03:31,455 --> 00:03:33,205
+So what does make a TV look
+
+112
+00:03:33,055 --> 00:03:34,185
+better from the sofa?
+
+113
+00:03:34,722 --> 00:03:35,212
+Size.
+
+114
+00:03:35,522 --> 00:03:37,252
+A bigger screen at the same spot
+
+115
+00:03:37,102 --> 00:03:39,752
+moves the 4K line back toward you.
+
+116
+00:03:40,077 --> 00:03:42,447
+On a seventy-five inch, it's about seven
+
+117
+00:03:42,297 --> 00:03:43,087
+and a half feet.
+
+118
+00:03:43,558 --> 00:03:44,308
+And contrast.
+
+119
+00:03:44,798 --> 00:03:46,948
+Deep blacks and bright
+highlights don't blur
+
+120
+00:03:46,798 --> 00:03:47,468
+with distance.
+
+121
+00:03:48,003 --> 00:03:49,833
+A night sky looks better from every
+
+122
+00:03:49,683 --> 00:03:50,153
+seat.
+
+123
+00:03:51,287 --> 00:03:52,297
+Now your own couch.
+
+124
+00:03:52,803 --> 00:03:54,393
+Measure from your eyes to the screen.
+
+125
+00:03:54,866 --> 00:03:56,336
+Then measure the screen's width.
+
+126
+00:03:56,887 --> 00:03:58,517
+Divide the first by the second.
+
+127
+00:03:58,947 --> 00:04:00,497
+That one number sets the angle.
+
+128
+00:04:00,996 --> 00:04:03,306
+Above one and a half, 4K's extra
+
+129
+00:04:03,156 --> 00:04:04,566
+detail is past your eye.
+
+130
+00:04:05,025 --> 00:04:06,875
+The sofa in our case scores over
+
+131
+00:04:06,725 --> 00:04:07,155
+two.
+
+132
+00:04:08,471 --> 00:04:09,621
+Back to the living room.
+
+133
+00:04:10,140 --> 00:04:12,390
+The screen still sends
+eight million pixels.
+
+134
+00:04:13,006 --> 00:04:14,856
+Your eye keeps the detail of about
+
+135
+00:04:14,706 --> 00:04:15,476
+three million.
+
+136
+00:04:16,406 --> 00:04:18,276
+From your couch, your eyes can't see
+
+137
+00:04:18,126 --> 00:04:18,656
+4K.
+
+138
+00:04:21,176 --> 00:04:22,986
+Your screen keeps another secret.
+
+139
+00:04:23,296 --> 00:04:24,706
+It has never shown you yellow.

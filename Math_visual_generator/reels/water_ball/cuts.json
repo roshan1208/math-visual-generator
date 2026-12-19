@@ -1,0 +1,38 @@
+{
+ "source": "own 120 BPM grid (no trend sound)",
+ "bpm": 120.0,
+ "kinds": [
+  "bet",
+  "lift",
+  "drain1",
+  "drain2",
+  "drain3",
+  "empty",
+  "close",
+  "rest",
+  "slide",
+  "moon",
+  "film",
+  "fresh",
+  "lakes",
+  "coda",
+  "loop"
+ ],
+ "cuts": [
+  0.0,
+  0.5,
+  1.5,
+  3.5,
+  5.5,
+  7.5,
+  9.5,
+  10.5,
+  12.0,
+  14.5,
+  17.0,
+  19.0,
+  20.5,
+  21.5,
+  22.5
+ ]
+}

@@ -1,6 +1,18 @@
-# REEL_CARD: reel rules (v2, satisfaction first)
+# REEL_CARD: reel rules (v2 satisfaction first, plus v3 proven opening rules)
 
 Plans and Look register: `videos/REELS_PLANS.md` (Grep your entry); built history: `videos/<name>/NOTES.md`. Goals in order: (1) a stranger on mute understands; (2) stops the scroll; (3) premium, never template-made. Earlier goal wins.
+
+## Reel v3 (channel data 2026-12-18): only what the data clearly shows
+Data from 7 posted reels, in `videos/REEL_LEDGER.md`. "Stayed to watch" decides the push: the two reels with 69–75% got 3.8k–16.5k views; every reel at 49–57% stopped at the ~1.5k test batch.
+**Proven, apply now:**
+1. **The bet is a question or guess on frame 0 and in the title, never a statement.** All 3 question/guess openings kept 67–75%; all 4 statement openings 49–57%.
+2. **A familiar subject with no word to learn first** (planets, paper, a face; not a muon or an abstract hotel). Plan only ideas with viral score ≥ 8: the scores predicted every result.
+3. **New footage, never a cut of the long video:** the purpose-built planets_gap reel got 16.5k; cuts of long videos got 1,417, 1,148 and 86. One reel per video.
+4. **Measure every reel:** log stayed %, views, rewatch (retention at 0:00) and search share in REEL_LEDGER.md 72 h after upload. Success = ≥ 70% stayed (Studio "Viewed vs swiped away").
+**Hypotheses, NOT rules yet** (v2 rules below stand until the review point): a bright frame 0 (slice_einstein got 67% on a darkish frame); shorter length; payoff hold and loop timing; rewatches driving the push (planets_gap ~165% vs slice_einstein ~115% at 0:00); emoji, series name, searchable words, cadence. Note them per reel in the ledger.
+- **Preflight:** `core/reel_hook_check.py` measures and **reports** (no FAIL until a measure is proven): frame-0 motion, the audio hit, brightness/contrast, bet text size, the answer before 60%, last frame vs frame 0, length. It also writes `<reel>/hook_feed.png` (frame 0 at 360×640 beside planets_gap's and the last 3 reels'), which the build chat looks at and shows the user with the stills.
+- **Upload:** Related video = the long video (standalone: the closest published video): mandatory. Links in Shorts comments and descriptions aren't clickable, so the pinned comment is text only ("What did you guess?" + what the full video adds). End on the quiet "full video" line, never a spoken call-to-action over the loop.
+- **Review point:** after 5–6 new reels are logged (about 2 weeks), promote a hypothesis to a rule only if the ledger clearly supports it.
 
 ## Build flow (spec-first, 2026-12-15)
 1. Look: `python core/looks.py pick` (an unused preset, or a new one). 2. Write `<video>/reel/shots.json` (`core/SPEC.md`): events on the beat grid, templates from `core/SHOT_LIBRARY.md`, only the hero `"custom"`; `python core/spec.py <reel> check` clean. 3. **Stills first:** `spec.py timeline`, `core/reel/render.py <reel> peek` at frame 0, the payoff and 3 beats; the user approves the stills before any draft. 4. `spec.py audio`, draft, `mux.py`. 5. **Preflight gate:** `python core/preflight.py <reel>` must end PREFLIGHT PASS (or each WARN justified) before the user sees the draft. 6. HD, preflight again, `looks.py claim`. A Sonnet chat can run 3–6 when no new custom code is needed (`cards/MODEL_GUIDE.md`).

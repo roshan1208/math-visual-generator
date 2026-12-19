@@ -1,0 +1,12 @@
+[
+ {"name": "A", "concept": "wide room shot: a huge 4K TV, the sofa far across the floor, a small glowing patch where 4K would actually show",
+  "comp": "thumb-tv4k", "props": {"view": "A", "scale": 1.15, "tvBright": 1.25, "lamp": 1.0, "keyI": 0.5, "env": 0.3, "rimI": 0.3, "col": "#9FB7FF",
+   "palette": {"ICE": "#9FB7FF"}},
+  "backdrop": ["#1B2340", "#070A14", [0.4, 0.2, 0.6]],
+  "text": "YOUR TV IS|*LYING*", "box": [0.03, 0.05, 0.42, 0.42], "scrim": false, "crop": [0.47, 0.5, 1.0], "accent": "#9FB7FF"},
+ {"name": "B", "concept": "couch view of the screen with a round magnifier on the real pixels, revealed up close",
+  "comp": "thumb-tv4k", "props": {"view": "B", "scale": 1.0, "tvBright": 1.1, "lamp": 0.6, "keyI": 0.4, "env": 0.25, "rimI": 0.25,
+   "lx": 0.56, "ly": 0.42, "lr": 0.34, "n": 24, "hole": 1, "holes": 1.0, "merge": 0},
+  "backdrop": ["#101826", "#05080F", [0.55, 0.42, 0.55]],
+  "text": "SEE THE|*PIXELS?*", "box": [0.03, 0.05, 0.4, 0.42], "scrim": false, "crop": [0.52, 0.48, 1.0], "accent": "#4FD1FF"}
+]
