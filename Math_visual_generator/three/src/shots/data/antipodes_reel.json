@@ -1,0 +1,104 @@
+{
+ "source": "Natural Earth 1:50m admin-0 countries + land (public domain), rasterized 4096x2048",
+ "land_share_of_surface": 0.28888976752869844,
+ "land_on_land_share_of_land": 0.13273940560916245,
+ "land_on_land_share_of_surface": 0.03834705602832855,
+ "us48_to_ocean_share": 0.999897380103944,
+ "china_to_land_share": 0.26702205856211114,
+ "china_to_argentina_share": 0.21627787705282858,
+ "argentina_to_china_share": 0.7265516611739327,
+ "cities": {
+  "kansas": {
+   "lat": 39.8283,
+   "lon": -98.5795,
+   "anti": [
+    -39.8283,
+    81.4205
+   ],
+   "anti_land": false,
+   "anti_argentina": false
+  },
+  "beijing": {
+   "lat": 39.9042,
+   "lon": 116.4074,
+   "anti": [
+    -39.9042,
+    -63.592600000000004
+   ],
+   "anti_land": true,
+   "anti_argentina": true
+  },
+  "shanghai": {
+   "lat": 31.2304,
+   "lon": 121.4737,
+   "anti": [
+    -31.2304,
+    -58.52629999999999
+   ],
+   "anti_land": true,
+   "anti_argentina": true
+  },
+  "madrid": {
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "anti": [
+    -40.4168,
+    176.2962
+   ],
+   "anti_land": true,
+   "anti_argentina": false
+  },
+  "nyc": {
+   "lat": 40.7128,
+   "lon": -74.006,
+   "anti": [
+    -40.7128,
+    105.99400000000003
+   ],
+   "anti_land": false,
+   "anti_argentina": false
+  },
+  "la": {
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "anti": [
+    -34.0522,
+    61.75630000000001
+   ],
+   "anti_land": false,
+   "anti_argentina": false
+  },
+  "london": {
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "anti": [
+    -51.5074,
+    179.87220000000002
+   ],
+   "anti_land": false,
+   "anti_argentina": false
+  },
+  "delhi": {
+   "lat": 28.6139,
+   "lon": 77.209,
+   "anti": [
+    -28.6139,
+    -102.791
+   ],
+   "anti_land": false,
+   "anti_argentina": false
+  },
+  "mumbai": {
+   "lat": 19.076,
+   "lon": 72.8777,
+   "anti": [
+    -19.076,
+    -107.1223
+   ],
+   "anti_land": false,
+   "anti_argentina": false
+  }
+ },
+ "exit_to_beijing_km": 9549.840023493274,
+ "diameter_km": 12742.0
+}

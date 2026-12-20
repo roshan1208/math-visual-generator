@@ -1,0 +1,117 @@
+{
+ "name": "plum_study",
+ "about": "A desk globe in a dim plum study at dusk: walnut desk, warm lamp key, lilac window rim, magenta needle accent; Segoe semibold caps revealed by a glowing needle; globe whirrs, glass taps, deep earth rumble, splash, a crunch-through and harp-like plucks over F major bells.",
+ "identity": {
+  "palette": "plum",
+  "fonts": "Georgia / Segoe UI Semibold",
+  "captions": "franklin",
+  "voice": "kokoro:am_michael",
+  "grade": 0
+ },
+ "palette": {
+  "bg": "#160C1C",
+  "main": "#F2E8F5",
+  "accent": "#FF5FA8",
+  "dim": "#9A87A6"
+ },
+ "light": {
+  "kind": "practical",
+  "key": {
+   "color": "#ffd9b0",
+   "intensity": 2.4,
+   "dir": [
+    -0.55,
+    0.6,
+    0.6
+   ]
+  },
+  "rim": {
+   "color": "#B49BFF",
+   "intensity": 1.4
+  },
+  "env": "procedural study (lamp + dusk window)",
+  "shadows": "soft contact"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.4,
+  "grain": 3,
+  "vignette": 0.4
+ },
+ "text": {
+  "headline": {
+   "font": "'Segoe UI Semibold', 'Segoe UI', Arial, sans-serif",
+   "weight": 600,
+   "size": 90,
+   "lineHeight": 1.05,
+   "letterSpacing": 2,
+   "color": "#F2E8F5",
+   "shadow": {
+    "dy": 3,
+    "blur": 16,
+    "a": 0.9,
+    "glow": 40,
+    "ga": 0.7
+   },
+   "pierce": "#FF5FA8"
+  },
+  "subline": {
+   "font": "'Segoe UI Semibold', 'Segoe UI', Arial, sans-serif",
+   "weight": 600,
+   "size": 50,
+   "lineHeight": 1.15,
+   "letterSpacing": 1,
+   "color": "#E3D3EA",
+   "shadow": {
+    "dy": 3,
+    "blur": 16,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.75
+   },
+   "pierce": "#FF5FA8"
+  },
+  "cta": {
+   "font": "'Segoe UI Semibold', 'Segoe UI', Arial, sans-serif",
+   "weight": 600,
+   "size": 46,
+   "letterSpacing": 1,
+   "color": "#C9B6D6",
+   "shadow": {
+    "dy": 3,
+    "blur": 16,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.75
+   },
+   "pierce": "#FF5FA8"
+  }
+ },
+ "arrow": {
+  "color": "#FF5FA8",
+  "width": 4,
+  "head": 22
+ },
+ "note": {
+  "color": "#9A87A6",
+  "font": "'Segoe UI Semibold', 'Segoe UI', Arial, sans-serif"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "F minor -> F major",
+  "palette": [
+   "glass tap on lacquer",
+   "deep earth rumble rising with depth",
+   "core boom",
+   "hissing splash + a falling pluck",
+   "globe-bearing zipper whirr on the flick",
+   "crunch-through + sub drop",
+   "harp-like plucked arpeggio",
+   "F major bells"
+  ],
+  "music_style": "low earth pad; rumble carries the dig; drop = crunch + sub + bright F major bells and plucks"
+ },
+ "used_by": [
+  "videos/antipodes/reel"
+ ]
+}

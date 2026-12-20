@@ -1,0 +1,512 @@
+{
+ "name": "iss_falling_reel",
+ "kind": "reel",
+ "look": "orbit_window",
+ "about": "Is there gravity on the ISS? Split frame 0: NASA's real photo of an apple floating at the Cupola window over the same apple dropped on a lawn (it thuds on the 0.5 s beat). Then an imagined 420 km tower at Cape Canaveral on true-scale Earth: an elevator car climbs it while the signature-frame counter reads gravity at its height, 100.0% -> 88.0%. The ISS passes just behind the tower top: same height, almost 90% gravity. Pull out: it is falling and missing Earth (straight line vs the circle). Push back in to the real photo. Numbers from bake.py. REELS_PLANS #37.",
+ "dur": 22.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#000000",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "thud"
+  ],
+  [
+   1.0,
+   "chips"
+  ],
+  [
+   3.0,
+   "tower"
+  ],
+  [
+   3.5,
+   "go"
+  ],
+  [
+   12.5,
+   "top"
+  ],
+  [
+   13.0,
+   "payoff"
+  ],
+  [
+   15.5,
+   "why"
+  ],
+  [
+   19.0,
+   "back"
+  ],
+  [
+   20.5,
+   "photo"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2"
+ },
+ "shots": [
+  {
+   "template": "hero:iss_falling",
+   "custom": "three/src/shots/iss_falling_reel.tsx",
+   "note": "3D hero: split frame (NASA photo / lawn drop), true-scale Earth with MODIS + raymarched air, 420 km tower + elevator car, the ISS on its real orbit (time-lapsed), pull-out to the falling-and-missing picture, push-in, real photo end",
+   "params": {}
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "x": 50,
+    "y": 430,
+    "w": 870,
+    "text": "It's falling… and missing Earth."
+   },
+   "in": "why + 1.2",
+   "out": "dur + 1",
+   "fade": 0.35
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "x": 50,
+    "y": 506,
+    "w": 870,
+    "style_over": {
+     "color": "#FFB13B"
+    },
+    "text": "So is the apple."
+   },
+   "in": "photo + 0.1",
+   "out": "dur + 1",
+   "fade": 0.35
+  }
+ ],
+ "sound": {
+  "tail": 0.6,
+  "cuts": {
+   "bet": [
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "fan_hum(3.2, 1)",
+     0.22,
+     0.0
+    ],
+    [
+     "air(3.0, 2)",
+     0.06,
+     -0.3
+    ]
+   ],
+   "thud": [
+    [
+     "apple_thud(3)",
+     1.0,
+     -0.05
+    ],
+    [
+     "kick(5, 0.45)",
+     0.35
+    ]
+   ],
+   "chips": [
+    [
+     "glass(6, 2600)",
+     0.3,
+     -0.25
+    ],
+    [
+     "glass(7, 3100)",
+     0.28,
+     0.0
+    ],
+    [
+     "glass(8, 3500)",
+     0.3,
+     0.25
+    ],
+    [
+     "tick(27, 1.2)",
+     0.3
+    ]
+   ],
+   "tower": [
+    [
+     "quindar(True)",
+     0.32,
+     0.0
+    ],
+    [
+     "kick(9, 0.7)",
+     0.35
+    ],
+    [
+     "tick(26, 1.4)",
+     0.35
+    ]
+   ],
+   "go": [
+    [
+     "lift_whine(9.4, 90.0, 380.0, np.minimum(1.0, (lambda u: u * u * u * (u * (6 * u - 15) + 10))(np.minimum(1.0, np.linspace(0, 9.4 / 9.0, int(SR * 9.4))))))",
+     0.9,
+     0.0
+    ],
+    [
+     "kick(10, 0.5)",
+     0.3
+    ],
+    [
+     "tick(14, 1.4)",
+     0.4,
+     0.0
+    ]
+   ],
+   "top": [
+    [
+     "kick(12, 0.8)",
+     0.45
+    ],
+    [
+     "tick(13, 0.8)",
+     0.3
+    ]
+   ],
+   "payoff": [
+    [
+     "drop_hit()",
+     0.75
+    ],
+    [
+     "sub_drop(2.4)",
+     0.35
+    ]
+   ],
+   "why": [
+    [
+     "whoosh(1.8, 21, False)",
+     0.45
+    ],
+    [
+     "glass(23, 2900)",
+     0.35,
+     0.2
+    ]
+   ],
+   "back": [
+    [
+     "glass(24, 3300)",
+     0.32,
+     -0.2
+    ],
+    [
+     "tick(25, 1.2)",
+     0.3
+    ]
+   ],
+   "photo": [
+    [
+     "bell(hz(69), 3.0)",
+     0.32,
+     -0.2
+    ],
+    [
+     "bell(hz(73), 3.0)",
+     0.26,
+     0.2
+    ],
+    [
+     "bell(hz(76), 3.0)",
+     0.26,
+     -0.05
+    ],
+    [
+     "bell(hz(81), 3.0)",
+     0.24,
+     0.1
+    ],
+    [
+     "kick(40, 0.6)",
+     0.35
+    ],
+    [
+     "air(1.0, 41)",
+     0.15
+    ]
+   ]
+  },
+  "bed": [
+   {
+    "sound": "whoosh(0.7, 9, True)",
+    "at": "tower - 0.4",
+    "gain": 0.75
+   },
+   {
+    "sound": "pad([45, 52, 57, 60, 64], 0.0, payoff, LONG, 900, 0.035)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "pad([45, 52, 57, 61, 64, 69], payoff, LONG, LONG, 1400, 0.05)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "pluck(hz([57, 60, 64, 69, 72, 69, 64, 60][i % 8] + (12 if i >= 40 else 0)), 0.35, 0.5 + 1.5 * i / 72)",
+    "every": [
+     "go",
+     "top",
+     "0.125"
+    ],
+    "gain": "0.10 + 0.12 * i / 72",
+    "pan": "0.35 * np.sin(i * 0.9)"
+   },
+   {
+    "sound": "kick(30 + i, 0.45)",
+    "every": [
+     "go + 0.5",
+     "top",
+     "0.5"
+    ],
+    "gain": 0.18,
+    "avoid_cuts": 0.1
+   },
+   {
+    "id": "ticks_whole",
+    "sound": "tick(50 + j, 1.3)",
+    "each": [
+     5.4612,
+     6.11,
+     6.6133,
+     7.055,
+     7.4671,
+     7.8679,
+     8.2713,
+     8.69,
+     9.1433,
+     9.6625,
+     10.33,
+     11.8496
+    ],
+    "at": "n",
+    "gain": 0.34,
+    "pan": 0.1
+   },
+   {
+    "id": "ticks_tenth",
+    "sound": "tick(200 + j, 0.7)",
+    "each": [
+     4.1775,
+     4.4958,
+     4.6954,
+     4.8504,
+     4.9804,
+     5.095,
+     5.1975,
+     5.2917,
+     5.3792,
+     5.5383,
+     5.6121,
+     5.6821,
+     5.7496,
+     5.8146,
+     5.8771,
+     5.9379,
+     5.9967,
+     6.0542,
+     6.165,
+     6.2183,
+     6.2708,
+     6.3221,
+     6.3725,
+     6.4221,
+     6.4708,
+     6.5192,
+     6.5663,
+     6.6596,
+     6.705,
+     6.7504,
+     6.795,
+     6.8392,
+     6.8829,
+     6.9267,
+     6.9696,
+     7.0125,
+     7.0971,
+     7.1387,
+     7.1808,
+     7.2221,
+     7.2633,
+     7.3046,
+     7.3454,
+     7.3863,
+     7.4267,
+     7.5075,
+     7.5479,
+     7.5879,
+     7.6279,
+     7.6679,
+     7.7079,
+     7.7479,
+     7.7879,
+     7.8279,
+     7.9079,
+     7.9479,
+     7.9879,
+     8.0283,
+     8.0683,
+     8.1088,
+     8.1492,
+     8.1896,
+     8.2304,
+     8.3121,
+     8.3529,
+     8.3946,
+     8.4358,
+     8.4775,
+     8.5196,
+     8.5617,
+     8.6042,
+     8.6471,
+     8.7333,
+     8.7771,
+     8.8212,
+     8.8658,
+     8.9108,
+     8.9563,
+     9.0021,
+     9.0488,
+     9.0954,
+     9.1913,
+     9.2404,
+     9.29,
+     9.3404,
+     9.3912,
+     9.4433,
+     9.4967,
+     9.5508,
+     9.6058,
+     9.7204,
+     9.7796,
+     9.8404,
+     9.9029,
+     9.9679,
+     10.0346,
+     10.1037,
+     10.1758,
+     10.2508,
+     10.4129,
+     10.5012,
+     10.5954,
+     10.6971,
+     10.8087,
+     10.9329,
+     11.0754,
+     11.2462,
+     11.4696
+    ],
+    "at": "n",
+    "gain": 0.07,
+    "pan": 0.1
+   },
+   {
+    "sound": "doppler(2.0, 15)",
+    "at": "payoff - 1.0",
+    "gain": 0.75
+   },
+   {
+    "sound": "logo_chime()",
+    "at": "payoff + 0.15",
+    "gain": 0.9
+   },
+   {
+    "sound": "pluck(hz(76), 0.9, 1.2)",
+    "at": "why + 1.0",
+    "gain": 0.3,
+    "pan": 0.3
+   },
+   {
+    "sounds": [
+     [
+      "pluck(hz(76), 0.6, 1.0)",
+      0.26,
+      0.35
+     ],
+     [
+      "pluck(hz(72), 0.6, 1.0)",
+      0.0,
+      0.0
+     ]
+    ],
+    "at": "why + 1.9"
+   },
+   {
+    "sound": "pluck(hz(72), 0.6, 1.0)",
+    "at": "why + 2.15",
+    "gain": 0.26,
+    "pan": 0.38
+   },
+   {
+    "sound": "pluck(hz(69), 1.2, 1.0)",
+    "at": "why + 2.4",
+    "gain": 0.3,
+    "pan": 0.4
+   },
+   {
+    "sound": "pad([57, 64, 69], why, back + 0.2, LONG, 2200, 0.02)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "riser(1.5, 22)",
+    "at": "back",
+    "gain": 0.9
+   },
+   {
+    "sound": "whoosh(0.9, 30, True)",
+    "at": "photo - 0.6",
+    "gain": 0.5
+   },
+   {
+    "sound": "quindar(False)",
+    "at": "photo + 0.35",
+    "gain": 0.3
+   },
+   {
+    "sound": "fan_hum(1.6, 4)",
+    "at": "photo + 0.05",
+    "gain": 0.18
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.4,
+    0.12
+   ],
+   "b_reverb": [
+    2.4,
+    0.2
+   ],
+   "a_drive": 1.1,
+   "b_drive": 1.15
+  }
+ }
+}

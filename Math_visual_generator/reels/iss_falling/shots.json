@@ -1,0 +1,493 @@
+{
+ "name": "iss_falling_reel",
+ "kind": "reel",
+ "look": "orbit_window",
+ "about": "Is there gravity on the ISS? (v2) Frame 0: NASA's real photo of an apple floating at the Cupola window, chips 0/50/90%. True-scale Earth: the ISS 420 km up, the counter falls 100 -> 88%: yes, almost 90%. Then why does it float? Newton's cannon with an apple from an imagined 420 km tower: 3, 6, 7.4 km/s crash farther and farther (two-body physics from bake.py); at 7.7 km/s it falls all the way around Earth and comes back (payoff). The ISS rides the same circle; back to the real photo. REELS_PLANS #37.",
+ "dur": 22.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#000000",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   1.0,
+   "chips"
+  ],
+  [
+   2.0,
+   "scale"
+  ],
+  [
+   3.5,
+   "answer1"
+  ],
+  [
+   4.5,
+   "q2"
+  ],
+  [
+   5.0,
+   "throw1"
+  ],
+  [
+   6.5,
+   "crash1"
+  ],
+  [
+   7.0,
+   "throw2"
+  ],
+  [
+   9.0,
+   "crash2"
+  ],
+  [
+   9.5,
+   "throw3"
+  ],
+  [
+   12.0,
+   "crash3"
+  ],
+  [
+   12.5,
+   "throw4"
+  ],
+  [
+   15.5,
+   "payoff"
+  ],
+  [
+   17.5,
+   "why"
+  ],
+  [
+   19.5,
+   "photo"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2"
+ },
+ "shots": [
+  {
+   "template": "hero:iss_falling",
+   "custom": "three/src/shots/iss_falling_reel.tsx",
+   "note": "3D hero v2: real photo, true-scale Earth (MODIS + Blue Marble + Black Marble night, raymarched air, grazing sun), the ISS 420 km up with a ruler, Newton's cannon with an apple (3 crashes, then an orbit), the ISS on the same circle, real photo end",
+   "params": {}
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "x": 50,
+    "y": 520,
+    "w": 870,
+    "text": "Throw it sideways. Harder…"
+   },
+   "in": "q2 + 0.4",
+   "out": "throw2 + 0.6",
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "x": 50,
+    "y": 430,
+    "w": 870,
+    "text": "The ISS is doing exactly this."
+   },
+   "in": "why + 0.3",
+   "out": "dur - 0.65",
+   "fade": 0.35
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "x": 50,
+    "y": 506,
+    "w": 870,
+    "style_over": {
+     "color": "#FFB13B"
+    },
+    "text": "Falling together = floating."
+   },
+   "in": "photo + 0.1",
+   "out": "dur - 0.65",
+   "fade": 0.35
+  }
+ ],
+ "sound": {
+  "tail": 0.6,
+  "cuts": {
+   "bet": [
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "fan_hum(2.2, 1)",
+     0.22
+    ],
+    [
+     "air(2.0, 2)",
+     0.06,
+     -0.3
+    ]
+   ],
+   "chips": [
+    [
+     "glass(6, 2600)",
+     0.3,
+     -0.25
+    ],
+    [
+     "glass(7, 3100)",
+     0.28,
+     0.0
+    ],
+    [
+     "glass(8, 3500)",
+     0.3,
+     0.25
+    ],
+    [
+     "tick(27, 1.2)",
+     0.3
+    ]
+   ],
+   "scale": [
+    [
+     "whoosh(0.6, 9, False)",
+     0.6
+    ],
+    [
+     "quindar(True)",
+     0.3
+    ],
+    [
+     "kick(9, 0.7)",
+     0.35
+    ],
+    [
+     "tick(26, 1.4)",
+     0.3
+    ]
+   ],
+   "answer1": [
+    [
+     "bell(hz(81), 2.0)",
+     0.35,
+     -0.1
+    ],
+    [
+     "bell(hz(88), 2.0)",
+     0.25,
+     0.15
+    ],
+    [
+     "tick(28, 1.4)",
+     0.3
+    ]
+   ],
+   "q2": [
+    [
+     "whoosh(0.8, 29, True)",
+     0.5
+    ],
+    [
+     "glass(30, 2900)",
+     0.3
+    ]
+   ],
+   "throw1": [
+    [
+     "whoosh(0.5, 40, True)",
+     0.55,
+     -0.1
+    ],
+    [
+     "tick(41, 1.4)",
+     0.35
+    ],
+    [
+     "pluck(hz(69), 0.4, 1.4)",
+     0.22,
+     0.0
+    ]
+   ],
+   "crash1": [
+    [
+     "kick(44, 1.2)",
+     0.7200000000000001
+    ],
+    [
+     "rumble(1.6, 45)",
+     0.5599999999999999
+    ],
+    [
+     "hp(np.random.default_rng(46).normal(0, 1, int(SR * 0.8)), 3500) * env(int(SR * 0.8), 0.001, 0.25)",
+     0.27999999999999997
+    ],
+    [
+     "glass(47, 2600)",
+     0.2
+    ]
+   ],
+   "throw2": [
+    [
+     "whoosh(0.5, 50, True)",
+     0.55,
+     -0.1
+    ],
+    [
+     "tick(51, 1.4)",
+     0.35
+    ],
+    [
+     "pluck(hz(69), 0.4, 1.4)",
+     0.22,
+     0.0
+    ]
+   ],
+   "crash2": [
+    [
+     "kick(54, 1.2)",
+     0.855
+    ],
+    [
+     "rumble(1.6, 55)",
+     0.6649999999999999
+    ],
+    [
+     "hp(np.random.default_rng(56).normal(0, 1, int(SR * 0.8)), 3500) * env(int(SR * 0.8), 0.001, 0.25)",
+     0.33249999999999996
+    ],
+    [
+     "glass(57, 2600)",
+     0.2
+    ]
+   ],
+   "throw3": [
+    [
+     "whoosh(0.5, 60, True)",
+     0.55,
+     -0.1
+    ],
+    [
+     "tick(61, 1.4)",
+     0.35
+    ],
+    [
+     "pluck(hz(69), 0.4, 1.4)",
+     0.22,
+     0.0
+    ]
+   ],
+   "crash3": [
+    [
+     "kick(64, 1.2)",
+     0.9900000000000001
+    ],
+    [
+     "rumble(1.6, 65)",
+     0.77
+    ],
+    [
+     "hp(np.random.default_rng(66).normal(0, 1, int(SR * 0.8)), 3500) * env(int(SR * 0.8), 0.001, 0.25)",
+     0.385
+    ],
+    [
+     "glass(67, 2600)",
+     0.2
+    ]
+   ],
+   "throw4": [
+    [
+     "whoosh(0.5, 70, True)",
+     0.55,
+     -0.1
+    ],
+    [
+     "tick(71, 1.4)",
+     0.35
+    ],
+    [
+     "pluck(hz(69), 0.4, 1.4)",
+     0.22,
+     0.0
+    ]
+   ],
+   "payoff": [
+    [
+     "drop_hit()",
+     0.8
+    ],
+    [
+     "sub_drop(2.4)",
+     0.35
+    ],
+    [
+     "tick(75, 1.4)",
+     0.3
+    ]
+   ],
+   "why": [
+    [
+     "whoosh(1.4, 76, True)",
+     0.4
+    ],
+    [
+     "glass(77, 3300)",
+     0.3
+    ]
+   ],
+   "photo": [
+    [
+     "bell(hz(69), 3.0)",
+     0.32,
+     -0.2
+    ],
+    [
+     "bell(hz(73), 3.0)",
+     0.26,
+     0.2
+    ],
+    [
+     "bell(hz(76), 3.0)",
+     0.26,
+     -0.05
+    ],
+    [
+     "bell(hz(81), 3.0)",
+     0.24,
+     0.1
+    ],
+    [
+     "kick(40, 0.6)",
+     0.35
+    ],
+    [
+     "air(1.0, 41)",
+     0.15
+    ]
+   ]
+  },
+  "bed": [
+   {
+    "sound": "pad([45, 52, 57, 60, 64], 0.0, payoff, LONG, 900, 0.035)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "pad([45, 52, 57, 61, 64, 69], payoff, LONG, LONG, 1400, 0.05)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "id": "ticks_gravity",
+    "sound": "tick(50 + j, 1.3)",
+    "each": [
+     2.15,
+     2.25,
+     2.35,
+     2.45,
+     2.55,
+     2.65,
+     2.75,
+     2.85,
+     2.95,
+     3.05,
+     3.15,
+     3.25,
+     3.35
+    ],
+    "at": "n",
+    "gain": 0.3,
+    "pan": 0.1
+   },
+   {
+    "sound": "pluck(hz([57, 60, 64, 69, 72, 69, 64, 60][i % 8] + (12 if i >= 48 else 0)), 0.32, 0.6 + 1.4 * i / 84)",
+    "every": [
+     "throw1",
+     "payoff",
+     "0.125"
+    ],
+    "gain": "0.08 + 0.12 * i / 84",
+    "pan": "0.35 * np.sin(i * 0.9)",
+    "avoid_cuts": 0.05
+   },
+   {
+    "sound": "kick(30 + i, 0.45)",
+    "every": [
+     "throw1 + 0.5",
+     "payoff",
+     "0.5"
+    ],
+    "gain": 0.16,
+    "avoid_cuts": 0.15
+   },
+   {
+    "sound": "riser(3.0, 71, 1.0)",
+    "at": "throw4",
+    "gain": 0.8
+   },
+   {
+    "sound": "doppler(1.6, 72)",
+    "at": "throw4 + 0.9",
+    "gain": 0.45
+   },
+   {
+    "sound": "logo_chime()",
+    "at": "payoff + 0.1",
+    "gain": 0.9
+   },
+   {
+    "sound": "pad([57, 64, 69], why, photo + 0.2, LONG, 2200, 0.02)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "whoosh(0.9, 80, True)",
+    "at": "photo - 0.6",
+    "gain": 0.5
+   },
+   {
+    "sound": "quindar(False)",
+    "at": "photo + 0.35",
+    "gain": 0.3
+   },
+   {
+    "sound": "fan_hum(2.4, 4)",
+    "at": "photo + 0.05",
+    "gain": 0.18
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.4,
+    0.12
+   ],
+   "b_reverb": [
+    2.4,
+    0.2
+   ],
+   "a_drive": 1.1,
+   "b_drive": 1.15
+  }
+ }
+}

@@ -1,6 +1,47 @@
 # REEL_CARD: reel rules (v2 satisfaction first, plus v3 proven opening rules)
 
-Plans and Look register: `videos/REELS_PLANS.md` (Grep your entry); built history: `videos/<name>/NOTES.md`. Goals in order: (1) a stranger on mute understands; (2) stops the scroll; (3) premium, never template-made. Earlier goal wins.
+Plans and Look register: `videos/REELS_PLANS.md` (Grep your entry); built history: `videos/<name>/NOTES.md`. Goals in order: (1) a stranger on mute understands; (2) stops the scroll; (3) premium, never template-made (the signature frame is branding; the content is never a template). Earlier goal wins.
+
+## Signature frame (2026-12-20, every new reel)
+Why: 99.6% of our viewers are new and 0% return. The niche's breakout Shorts, and our best reel (planets_gap), share one frame, and the top channels reuse one template so viewers recognise them.
+
+**Fixed in every reel (the brand):**
+1. **Question header**, top of the safe band (y ≈ 230–420 px).
+   - 3–6 words (it is the frame-0 line), ≤ 2 lines, the reel's bet as a question.
+   - One brand font and weight: white with a soft shadow.
+   - It stays on screen from frame 0 until the payoff. At the payoff it **turns into the answer in the same place**; that swap is the reward.
+2. **Live counter** under the header: a short label plus a number in the brand accent (the logo orange).
+   - Tabular digits, so the number doesn't jitter. It ticks on the beat, with a click.
+   - Every value shown is checked in verify.py.
+   - Leave it out only when the reel has nothing to count, and log why.
+3. **Choice chips (optional):** 2–3 options under the counter, for "which one first/last?" reels.
+   - They show in the first 2 s, so the viewer commits.
+   - The winning chip lights up at the payoff.
+4. **Sound logo:** the same short sting on frame 0 and the same resolving chime on the payoff. The music bed under them still changes per reel.
+5. **Brand mark:** the small N logo beside the header, low contrast. The answer is held 2–3 s in the same end layout.
+
+**Changes in every reel:**
+- the subject and simulation
+- the setting and background palette (from the identity)
+- the camera
+- the music bed
+- the question and the numbers
+
+**One implementation for every engine:**
+- `three/src/kit/frame.tsx` is driven by `<reel>/frame.json`: the question, counter keyframes, chips and answer.
+- It renders as an alpha overlay, composited over Manim, Three.js or Remotion footage.
+- The first reel built after this date builds it. Look-dev stills of the frame (frame 0, mid-count, payoff) go to the user for approval once; every later reel reuses it unchanged.
+- **Built 2026-12-20 (iss_falling, approved):**
+  - `three/src/kit/frame.tsx`, drawn by SpecShot from `<reel>/frame.json` (core/spec.py inlines it).
+  - frame.json may give `header` steps `[t, text]` (bet → answer → second bet …), counter keys `[t, value, label?, unit?, decimals?]` and a list of chip sets.
+  - `*word*` = gold. The `signature-frame` comp renders the overlay alone (transparent) for Manim and python reels.
+  - Sound logo: `logo_sting()` on frame 0 and `logo_chime()` at the payoff (core/reel/sfx.py), the same in every reel.
+
+**Authentic, not mass-produced** (YouTube's "inauthentic content" monetisation rule, July 2025):
+- Each reel is a **different phenomenon** with its own simulation, script, numbers and verify.py.
+- Never post two reels in the same 30 days that share a mechanic and change only a parameter (for example a second "how many folds" reel).
+- Animated and rendered reels need no AI label. Tick "altered or synthetic content" only if a photoreal render could be mistaken for real footage of a real event; also put "SIMULATION" in a corner note.
+- The UPLOAD.md "HOW THIS VIDEO WAS MADE" line stays.
 
 ## Reel v3 (channel data 2026-12-18): only what the data clearly shows
 Data from 7 posted reels, in `videos/REEL_LEDGER.md`. "Stayed to watch" decides the push: the two reels with 69–75% got 3.8k–16.5k views; every reel at 49–57% stopped at the ~1.5k test batch.
@@ -20,7 +61,8 @@ Data from 7 posted reels, in `videos/REEL_LEDGER.md`. "Stayed to watch" decides 
 ## Reel v2
 Never end on a *new* question (give the full reward). Payoff = an event, not a caption. Never fade to −20…−30 dB at the end. Length 15–35 s set by the story.
 
-## Famous-claim formula (planets_gap, 17k+ views)
+## Famous-claim formula (2 for 2: planets_gap 17k+; orange_stack ~5k in its first 6 h, 2026-12-20)
+When choosing the next reel, prefer a famous claim with a checkable number over other bet types.
 Test a famous claim: yes/no on frame 0, whole puzzle visible, the tall frame as ruler; one piece per beat; fail once (~30%), offer a way out, pay off at ~60%; true-scale real objects; caveat *after* the answer; exact checkable numbers, ready replies.
 
 ## Satisfaction checklist (overrides conflicts)
@@ -31,7 +73,9 @@ Bet in second one (yes/no, pick or guess committed before 2 s, ≤ 5 big words).
 - **Gate:** at the 480p draft, raise any frame that looks ordinary as a still before HD (full AA, high samples); kit format checks pass.
 - **Frame 0** moves, no title card, no narration, works on mute; at most one main line of 3–5 words in the safe band; readable at 200 px tall, never the answer. By 0.5 s something surprising; by 1.5 s name the subject in plain words and the stakes; sound hit on frame 0. Games/puzzles: rules on screen by 3 s in ≤ 2 short lines.
 - **Payoff at ~60–80%**, held 2–3 s. Loops are a bonus: seamless only if it doesn't dilute the ending; else hard cut answer → bet. Overlays leave before the seam. Kit loop check: last ≈ frame 0 (mean diff < 2/255) and motion continuity.
-- **Variety:** look comes from the video's identity. Reel-only axes: setting, camera, sound palette, text animation. Differ from every finished reel on ≥ 2 of the 4, and from the last 3 on camera *and* sound; log a Look-register row. Variety never costs quality. Feed-row check: frame 0 beside every finished reel's at feed size; no siblings.
+- **Variety (inside the signature frame):** the look comes from the video's identity. Reel-only axes: setting, camera, music bed. The text, counter and sound logo are the fixed frame, so they are not variety axes.
+  - Differ from every finished reel on ≥ 2 of the 3 axes, and from the last 3 reels on both camera and music bed.
+  - Log a Look-register row. Variety never costs quality. Feed-row check: frame 0 beside every finished reel's at feed size. The shared frame is intended; the subject and scene must not look like a sibling's.
 - **Format:** 1080×1920, 60 fps, 15–35 s. **Safe zones:** nothing in the top 220 px, bottom 420 px, right 140 px.
 - **Beat:** cuts on a beat grid, default 120 BPM (0.5 s beat, 2 s bar); with a trend sound, measure onsets, never estimate. One export per reel: `*_reel.mp4` (our mix, −14 LUFS); `*_trendsync.mp4` (SFX at −24 LUFS) only if the user names a trend; never download or ship anyone else's audio.
 - **Honest:** each reel has its own `verify.py` for maths plus kit checks; caveats in description and pinned comment. **New footage only**: never a cut of the long video (models may be reused). Set the Short's **Related video** to the long video; Instagram link via bio/story; text says "full video", never "link".

@@ -1,0 +1,33 @@
+{
+ "name": "orbit_window",
+ "about": "Real NASA ISS photography (an apple floating at the Cupola window) cut against a sunlit lawn, then true-scale Earth from orbit: MODIS cloud streets over Florida and the Bahamas, a raymarched blue limb, black space; one slender white tower and an ice-blue elevator car; the ISS a bright point on an ice-blue orbit. Segoe UI semibold sublines that decode like telemetry; mission-control Quindar beeps, cabin fan hum, an elevator whine rising with height, counter clicks, a doppler whoosh and an A-major landing.",
+ "identity": {
+  "palette": "orbit (standalone reel)",
+  "fonts": "Segoe UI Black / Segoe UI Semibold (the signature frame)",
+  "captions": "none (reel)",
+  "voice": "none (reel)",
+  "grade": 0
+ },
+ "palette": {
+  "bg": "#000000",
+  "main": "#FFFFFF",
+  "accent": "#7FE3FF",
+  "dim": "#B9C6D6"
+ },
+ "light": {
+  "kind": "space + daylight",
+  "key": {"color": "#fff6ea", "intensity": 3.2, "dir": [0.55, 0.62, 0.56]},
+  "rim": {"color": "#9fd6ff", "intensity": 0.4},
+  "env": "space: one hard sun, the planet's own blue air (single-scattering raymarch); lawn: backlit golden morning",
+  "shadows": "contact (lawn)"
+ },
+ "grade": {"expo": 0.0, "bloom": 0.3, "grain": 2, "vignette": 0.25},
+ "text": {
+  "headline": {"font": "'Segoe UI Black', 'Segoe UI', sans-serif", "weight": 900, "size": 82, "lineHeight": 1.04, "color": "#FFFFFF",
+   "shadow": {"dy": 3, "blur": 14, "a": 0.85, "glow": 34, "ga": 0.5}},
+  "subline": {"font": "'Segoe UI Semibold', 'Segoe UI', sans-serif", "weight": 600, "size": 52, "lineHeight": 1.15, "letterSpacing": 1, "color": "#FFFFFF",
+   "shadow": {"dy": 2, "blur": 12, "a": 0.85, "glow": 28, "ga": 0.5}, "decode": true}
+ },
+ "note": {"color": "#B9C6D6", "font": "'Segoe UI Semibold', 'Segoe UI', sans-serif"},
+ "sound": {"bpm": 120, "key": "A minor -> A major"}
+}

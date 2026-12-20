@@ -1,0 +1,12 @@
+{
+ "name": "iss_falling_reel",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 22.0,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2"
+ }
+}

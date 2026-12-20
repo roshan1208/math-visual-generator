@@ -39,9 +39,9 @@ def main():
     recent = dict(list(reg.items())[-3:])
     if a[0] == "list":
         for k, v in looks.items():
-            print(f"{k:14s} {v['identity']['palette']:10s} {v['identity']['fonts']:34s} used by: {', '.join(v['used_by']) or '-'}")
+            print(f"{k:14s} {v['identity']['palette']:10s} {v['identity']['fonts']:34s} used by: {', '.join(v.get('used_by', [])) or '-'}")
     elif a[0] == "pick":
-        free = [(k, clashes(v, recent)) for k, v in looks.items() if not v["used_by"]]
+        free = [(k, clashes(v, recent)) for k, v in looks.items() if not v.get("used_by")]
         for k, c in free:
             print(f"{'OK   ' if not c else 'CLASH'} {k:14s} {looks[k]['about']}" + (f"  [{'; '.join(c)}]" if c else ""))
         if not any(not c for _, c in free):
@@ -50,10 +50,10 @@ def main():
         p = LOOKS / f"{a[1]}.json"
         v = json.loads(p.read_text(encoding="utf-8"))
         if v["used_by"] and a[2] not in v["used_by"]:
-            sys.exit(f"{a[1]} is already used by {v['used_by']}: pick another or make a new preset")
+            sys.exit(f"{a[1]} is already used by {v.get('used_by', [])}: pick another or make a new preset")
         v["used_by"] = sorted(set(v["used_by"]) | {a[2]})
         p.write_text(json.dumps(v, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-        print(f"{a[1]} -> {v['used_by']}")
+        print(f"{a[1]} -> {v.get('used_by', [])}")
     elif a[0] == "sheet":
         from PIL import Image, ImageDraw, ImageFont
         W, H = 1200, 150

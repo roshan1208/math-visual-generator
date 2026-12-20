@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 2aef1ed1-a5f4-46bb-8753-17162f62ff39
-  modified: 2026-12-19T17:58:51.358Z
+  modified: 2026-12-20T08:13:01.348Z
 ---
 
 On 2026-12-15 the user shared a week of YouTube data. Only about 60–65% of viewers were still watching at 0:30, and
@@ -62,6 +62,20 @@ everyday maths and physics that help people. SERIES.md now opens with a "Build q
   - "New proof every day".
 - Also on 2026-12-19, videos/cards/ and videos/fourth_dimension/ were found deleted (cause unknown). The cards were
   restored from git (15 Dec) and Reel v3 re-applied. fourth_dimension was left for the user to decide.
+
+**Long-form data, 2026-12-20 (since published):**
+
+| Video | Length | Views | Impressions | CTR | At 0:30 | Avg viewed | Likes | Traffic |
+|---|---|---|---|---|---|---|---|---|
+| screen_yellow | 5:42 | 1.6k | 13.4k | 3.7% | 64% | 31% | 83% | browse 75% |
+| monty v2 | 4:01 | 211 | 1.3k | 2.9% | 73% | 58% | 100% | |
+| bayes v2 | 5:07 | 115 | 1.2k | 3.5% | 74% | 60% | 83% | |
+| planets long | 1:53 | 345 | | 5.2% | 55% | 50% | | suggested 81% (from the reel) |
+| card_shuffle | 3:10 | 17 | 109 | 7.3% | | | | sample tiny |
+
+screen_yellow's curve leaks steadily with no plateau; monty and bayes go flat after 0:30.
+
+Conclusion: the story engine holds viewers (58–60% avg viewed on 4–5 min is strong). The bottleneck is reach (topic and CTR), plus broad-topic videos paying off their promise late. That confirms the 0:40 promise rule. No card change was needed. Goal: a screen_yellow-style topic with a monty/bayes-style structure.
 
 **Superseded 2026-12-17:** the queue was re-ranked to a top 20 (goal: educate). The screen_yellow sequels and the
 phone series lead. stop_distance is merged into crash_floors. New rows: pizza_size, wait_paradox, coriolis_drain,

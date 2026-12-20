@@ -1,0 +1,157 @@
+{
+ "name": "moving_sofa",
+ "kind": "plan",
+ "look": "paper_lab",
+ "look_note": "paper_lab drives the 3D hero's light and grade only: a daylit pale hallway, warm side light through a doorway, soft contact shadows. The 2D Manim body follows identity.json (slate_lime, paper texture, Century Gothic, inkfree_hand captions). slate_signal was taken by tv_4k (never claimed in the registry); orbit_window by reels/iss_falling (in progress).",
+ "colours": {
+  "LIME": "(#C6F432, the accent) a sofa that fits / the answer: the bitten sofa, area counters when a shape gets round, 2.219, the carved region",
+  "ROSE": "collision / fails: jam contacts, the block hitting the corner, the tipping X, the 2.37 ceiling",
+  "ICE": "the corner and its path: the inner-corner dot, its traced half circle, the ghost hallways in the carving",
+  "INK/DIM": "walls, labels, the 1 m dimension marks"
+ },
+ "device": "THE CARVING (new; checked SERIES.md + earlier scenes): the sofa is held still and the L-hallway moves around it. Every pose leaves a faint ICE ghost outline; wherever a wall sweeps, the floor is shaded away; what's left untouched glows LIME as the sofa. Its first appearance is small (bite: only the corner's ICE dot traces the half circle through the block); the full version is the payoff (carve + gerver).",
+ "world": "One wide top-down canvas, the travelling camera's 'hallway of attempts': a row of identical 1 m L-corners drawn on paper-textured slate, left to right: square, long box, half circle, split + bite, trade-off; then the carving station (one big corner, centred); then the proof station (an area ruler with the 2.37 ceiling). The camera arrives at each station, long eased lateral pans between them. 3D only for the hero (hook, champion, ending).",
+ "geometry": "videos/moving_sofa/sofa_geom.py (write first in chat B, shapely): (1) Hammersley sofa, exact: two quarter discs r=1 + a 1 x 4/pi block minus a half disc r=2/pi; its motion (slide, rotate about the moving point that keeps the inner corner on the bite arc, slide). (2) Gerver, numeric: maximise the area of the intersection of hallway poses at N=60 angles over the translations (Kallus-Romik style); expect ~2.2195 (assert it lands just above 2.21953 and converges as N grows: a finite pose set over-estimates slightly), keep the optimal poses: they ARE the carve animation's ghost hallways. Export polygons + poses to build/sofa_geom.json for both the Manim scene and the 3D hero (extruded plan, accurate in plan view).",
+ "real": "No real footage needed; everything is drawn or rendered. The hook hero is photoreal 3D (no 'SIMULATION' note needed: it doesn't depict a real event).",
+ "hits": [
+  "champion:twice",
+  "bite:bite",
+  "gerver:nine",
+  "baek:best"
+ ],
+ "music_hits_note": "script.json 'hit' keys (reason, twice, hits, bite, nine, best, Back) are the steady solver's music cuts; scene hits (flash + ring + sparks + punch, identity 'sparks') are only the four above. Calm sections hit(sparks=False, punch=False) at most.",
+ "transitions": {
+  "kind": "shutter (identity): 3 uses, never on a hit word",
+  "at": [
+   "rules:A (3D hallway -> top-down 2D canvas; the 3D camera rises to straight down first so the cut is a match)",
+   "longbox:Let's (from the frozen champion to the first station of the hallway of attempts)",
+   "biggest:Here (from the trade-off station to the carving station)"
+  ]
+ },
+ "notes_corner": [
+  "hook/champion/ending 3D: 'HALLWAY 1 M WIDE' (dim, small)",
+  "carve/gerver: 'SHOWN WITH 60 POSITIONS; THE REAL PATH IS SMOOTH'",
+  "phone: 'PHONE ~7.5 x 16 CM'"
+ ],
+ "camera": "travelling (identity): the hallway of attempts is one wide canvas; each section is a place the camera arrives at (long eased lateral pans); gentle creep toward what is named; punch only on the four hits.",
+ "plan": [
+  {
+   "section": "hook",
+   "template": "custom",
+   "custom": "3D hero sofa_hall (three/src/shots/sofa_hall.tsx, adapter in kit/heroes.tsx, 'kind': 'shot' spec)",
+   "params": {
+    "open": "0:00 extreme close-up (opening 3): the curved upholstered edge of the bite fills the frame, camera already pulling back and up; by ~0:04 the whole sofa (Hammersley/Gerver plan, extruded, cushions, piping, short legs) sits at the corner of a pale daylit hallway; thumbnail framing at ~0:03",
+    "flash": "<= 1 s at ~0:08 ('it gets smaller'): a quick glimpse of the sofa mid-swing at the corner, unexplained",
+    "end": "rises toward straight-down as 'reason' lands (the music cut) to match-cut into the 2D canvas"
+   }
+  },
+  {
+   "section": "rules",
+   "template": "shot + card",
+   "params": {
+    "canvas": "top-down L-corner, both legs 1 m (DIM dimension mark draws on 'one metre wide')",
+    "beats": "'slide' a plain lime sofa outline slides; 'spin' it rotates a little; 'tip it up' a ghost sofa tilts on end (faux-3D squash) and a ROSE X stamps on it; 'How much floor' an empty area counter '0.00 m²' appears top-centre (the running scoreboard all video)"
+   }
+  },
+  {
+   "section": "champion",
+   "template": "custom 3D + counter",
+   "params": {
+    "square": "2D: a 1 m square slides in, stops in the corner square, slides out up the second leg; counter -> 1.00 (lime)",
+    "swing": "'watch this one' cut to sofa_hall top-three-quarter view: the bitten sofa slides in, swings round, slides out (the Gerver motion, eased); 2D counter overlay climbs to 2.2 on 'two point two'; hit on 'twice' + a tile '> 2 x' next to a small square ghost"
+   }
+  },
+  {
+   "section": "wonder",
+   "template": "shot",
+   "params": {
+    "beats": "the 3D sofa frozen at mid-turn, the bite's edge glowing LIME; during [1.3] only a slow push on the bite (no text); 'Cutting only loses floor' a ROSE '-' over the bite; 'longer sofa should jam' a ghost long box overlaid, ROSE"
+   }
+  },
+  {
+   "section": "longbox",
+   "template": "shot (station 1)",
+   "params": {
+    "beats": "a 1 x 1.05 box slides to the corner, tries to rotate: its corners hit both walls (ROSE contact flashes); tries to continue: too long for the next leg (ROSE bracket 1.05 > 1); dims to a ghost; 'JAMMED' small ROSE stamp"
+   }
+  },
+  {
+   "section": "halfcircle",
+   "template": "shot (station 2) + counter",
+   "params": {
+    "beats": "a half disc, flat edge on the inner wall, 2 m x 1 m marks; slides in; at the corner the ICE inner-corner dot becomes a hinge pin, the disc pivots 90 degrees around it (eased, door-like), slides on; counter -> 1.57; 'two books' a small inset sketch: two books as walls, a paper half circle (illustration, 2 s)"
+   }
+  },
+  {
+   "section": "split",
+   "template": "shot (station 3) + recap tiles",
+   "params": {
+    "recap": "two small tiles at top: 'square 1.00', 'half circle 1.57' (3 s)",
+    "beats": "the half disc splits down the middle (a lime cut line), the two quarters slide apart; a block fills the gap ('A longer sofa' the counter rises in DIM, unconfirmed); it swings: the block's lower edge hits the ICE corner dot, ROSE flash + small shake (hit word 'hits' is a music cut only, no scene hit)"
+   }
+  },
+  {
+   "section": "bite",
+   "template": "custom (carving device, small first form)",
+   "params": {
+    "beats": "rewind the swing in sofa coordinates: the sofa stays still, only the ICE corner dot moves, leaving a trail: a half circle r = 2/pi through the block ('and nowhere else': the trail stays put on replay); 'Scoop out' the trail region fills and lifts away; hit on 'bite' (the bite edge flares LIME); during [1.0] the sofa now swings cleanly past the corner; counter -> 2.21 (LIME, confirmed)"
+   }
+  },
+  {
+   "section": "tradeoff",
+   "template": "shot (station 4) + counter",
+   "params": {
+    "beats": "a gap slider: the halves pull further apart, block widens, bite grows (its radius = half the gap); the counter rises, peaks at 2.21 at gap 1.27, then falls; on 'Not quite' the slider overshoots and the counter visibly drops (ROSE); it settles back at the peak (LIME tick 'best gap')"
+   }
+  },
+  {
+   "section": "biggest",
+   "template": "transition + shot (carving station)",
+   "params": {
+    "beats": "the question line over the 2.21 sofa during [1.2]; shutter on 'Here'; the big carving station: the 2.21 sofa centred and pinned (a small 'HELD STILL' tag); the L-hallway starts moving around it (frame-of-reference flip, eased)"
+   }
+  },
+  {
+   "section": "carve",
+   "template": "custom (carving device, full form)",
+   "params": {
+    "beats": "a full floor square is shaded INK-dim; each hallway pose leaves an ICE ghost outline and shades away what its walls cover; 'stack up every position' poses accelerate (60 poses from sofa_geom.json, eased); during [0.8] the stack completes; 'can't be sofa, or it would hit' a ROSE flash on one wall sweeping through a test dot; 'What's left' the untouched region glows LIME and lifts slightly (shadow under it)"
+   }
+  },
+  {
+   "section": "gerver",
+   "template": "custom (carving device, Gerver poses) + counter",
+   "params": {
+    "beats": "'the path' the Hammersley path as an ICE polyline of the corner's route; 'a smarter one' a second, wigglier route draws beside it; 'Carve with that path' the carve replays faster with the Gerver poses; the new shape glows; '18 pieces' its boundary splits into 18 alternating DIM/INK arcs that tick in; hit on 'nine' as the counter lands 2.219 (biggest visual moment, the payoff); [0.8] held"
+   }
+  },
+  {
+   "section": "phone",
+   "template": "shot",
+   "params": {
+    "beats": "the two sofas overlaid; the sliver where Gerver's is bigger flashes LIME; a phone outline (7.5 x 16 cm, true scale against the 1 m hallway) slides next to it; 'the bite is still there' the bite edge traces in ICE"
+   }
+  },
+  {
+   "section": "proof",
+   "template": "shot (proof station)",
+   "params": {
+    "beats": "camera travels to a vertical area ruler: LIME tick 2.219 (Gerver), ROSE ceiling at 2.37 ('no sofa beats'); 'endless shapes' a fast flicker of random candidate shapes rising toward the ceiling and failing; '1966' small date tag; 'In between, nobody knew' the gap between 2.219 and 2.37 shades with a '?'"
+   }
+  },
+  {
+   "section": "baek",
+   "template": "shot",
+   "params": {
+    "beats": "'2024' tag; a page stack counter 0 -> 119; hit on 'best' the ROSE ceiling drops onto 2.219 and locks (the '?' gap closes); 'formal checks' a small DIM tag 'PROOF UNDER FORMAL REVIEW'"
+   }
+  },
+  {
+   "section": "ending",
+   "template": "custom 3D + title card",
+   "params": {
+    "beats": "'Back to the hallway' cut back to sofa_hall, the opening framing seen from above; ICE ghost hallways fade in around the sofa and their inner corners trace exactly the bite; 'needs a bite' freeze on the sofa (ending 3) with a one-line title card that fades to the background; [2.4] hold; pointer line over a still; end screen: infinite_hotel + subscribe only"
+   }
+  }
+ ]
+}

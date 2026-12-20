@@ -1,0 +1,58 @@
+[
+ {
+  "file": "(reference only, not in the reel since v2.1) real/iss038e029068.jpg -> three/public/if_photo.jpg",
+  "source": "https://images.nasa.gov/details/iss038e029068",
+  "author": "NASA (Expedition 38 crew), ISS038-E-029068, 12 Jan 2014: 'Fruit Floating at Cupola Window'",
+  "licence": "public domain (NASA media; no endorsement implied, no NASA logo used)",
+  "checked": "2026-12-20"
+ },
+ {
+  "file": "assets/src/modis_{Terra,Aqua}_20230321.jpg -> three/public/if_modis.jpg",
+  "source": "https://wvs.earthdata.nasa.gov (NASA Worldview snapshot: MODIS Terra/Aqua Corrected Reflectance True Color, 2023-03-21, 12-38 N, 94-60 W)",
+  "author": "NASA EOSDIS / LANCE / GIBS, Worldview",
+  "licence": "public domain (NASA data)",
+  "checked": "2026-12-20"
+ },
+ {
+  "file": "three/public/gtr_earth.jpg",
+  "source": "NASA Earth Observatory, Blue Marble Next Generation",
+  "author": "NASA Earth Observatory (Reto Stöckli)",
+  "licence": "public domain",
+  "checked": "2026-12-20 (reused from gravity_tunnel)"
+ },
+ {
+  "file": "three/public/sf_clouds.jpg",
+  "source": "https://www.solarsystemscope.com/textures/",
+  "author": "Solar System Scope (based on NASA imagery)",
+  "licence": "CC BY 4.0",
+  "checked": "2026-12-20 (reused from saturn_float)"
+ },
+ {
+  "file": "assets/src/blackmarble_8k.jpg -> three/public/if_night.jpg",
+  "source": "https://wvs.earthdata.nasa.gov (NASA Worldview snapshot: VIIRS Black Marble, 2016)",
+  "author": "NASA Earth Observatory / NASA GSFC (Black Marble)",
+  "licence": "public domain (NASA data)",
+  "checked": "2026-12-20"
+ },
+ {
+  "file": "assets/src/iss_B.glb -> three/public/if_iss.glb",
+  "source": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/International%20Space%20Station%20(ISS)%20(B)",
+  "author": "NASA 3D Resources",
+  "licence": "NASA media guidelines (free use, no endorsement implied)",
+  "checked": "2026-12-20"
+ },
+ {
+  "file": "assets/src/apple/ -> three/public/if_apple/",
+  "source": "https://polyhaven.com/a/food_apple_01",
+  "author": "Oliver Harries (Poly Haven)",
+  "licence": "CC0",
+  "checked": "2026-12-20"
+ },
+ {
+  "file": "(numbers)",
+  "source": "NASA Earth Fact Sheet (nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html): mean radius 6,371 km, GM 3.986e14 m^3/s^2; NASA ISS facts (nasa.gov/international-space-station): ~250 miles (~400-420 km) up, ~17,500 mph, an orbit every ~90 minutes",
+  "author": "NASA",
+  "licence": "facts",
+  "checked": "2026-12-20"
+ }
+]

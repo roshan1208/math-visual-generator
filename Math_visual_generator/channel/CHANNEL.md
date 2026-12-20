@@ -61,6 +61,16 @@ fourth dimension, geometry, space facts, STEM
 - [ ] **Playlists live and ordered**, every long video in exactly one: the four below, plus a playlist per series as it
   starts (How pictures really work · Your phone is lying to you · Why traffic is weird · Space, but wrong).
 
+## Monthly trend check (2026-12-20, for the user; about 15 min, first week of each month)
+Screenshot these and paste them into a planning chat. Claude turns them into queue picks that meet the standard.
+1. Studio → Analytics → **Research** → "Outliers in my niche": once with the filter on **Shorts**, once on **Videos** (long-form).
+   - Look for topics that appear several times at 10× or more, and for small channels (under 50k subscribers) with breakouts.
+2. Research → **search** 3–4 queue topics: note "content gap" flags and the searches people actually type.
+3. Analytics → **Audience**: the returning-viewer share (target: above 0%), "Videos growing your audience", "Other channels your audience watches".
+4. Rule: about 1 timely video for every 3–4 evergreen ones; take the topic, never the video.
+
+Timed: the total solar eclipse of 2 August 2027 (Spain, North Africa, Egypt; about 6 min at Luxor). Publish its video 2–4 weeks before.
+
 ## Playlists (create these to start)
 1. **Impossible Numbers**: paper_fold, card_shuffle, planets_gap
 2. **Probability Traps**: monty_hall, birthday, card_shuffle

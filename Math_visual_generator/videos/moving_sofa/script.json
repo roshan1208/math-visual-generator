@@ -1,0 +1,295 @@
+{
+ "title": "The biggest sofa that turns a corner has a bite in it",
+ "scene_class": "MovingSofa",
+ "output": "moving_sofa.mp4",
+ "rate": "-4%",
+ "caption_italic": [],
+ "caption_subs": {},
+ "structure": "steady",
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 0.5,
+   "lead": 0.0,
+   "hit": "reason",
+   "text": "The biggest sofa that can turn a corner has a bite taken out of it. [0.4] That sounds backwards. Cut a piece out of a sofa, and it gets smaller. [0.4] Here, the bite is the reason it's so big."
+  },
+  {
+   "id": "rules",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "A hallway one metre wide, with one sharp turn. [0.3] You may slide the sofa and spin it, but never tip it up. [0.3] How much floor can it cover and still get round?"
+  },
+  {
+   "id": "champion",
+   "gap": 0.8,
+   "lead": 0.3,
+   "hit": "twice",
+   "text": "A one metre square gets round: one square metre. [0.4] Now watch this one, bite and all. [0.4] It slides in, swings round, and slides out. [0.3] About two point two square metres. More than twice the square."
+  },
+  {
+   "id": "wonder",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "So how can a bite help? [1.3] Cutting only loses floor. And a longer sofa should jam at the corner, not get past it."
+  },
+  {
+   "id": "longbox",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "Let's build it ourselves. First try: make the square a little longer. [0.4] It reaches the corner, and jams. No room to turn, and too long to go on."
+  },
+  {
+   "id": "halfcircle",
+   "gap": 0.9,
+   "lead": 0.4,
+   "text": "Second try: a half circle as tall as the hallway: two metres long, one metre high. At the turn, it pivots around the inside corner, like a door on a hinge. [0.4] About one point five seven square metres. Try it with two books and a paper half circle."
+  },
+  {
+   "id": "split",
+   "gap": 1.0,
+   "lead": 0.4,
+   "hit": "hits",
+   "text": "Square, one. Half circle, one point five seven. [0.4] Now cut the half circle in two, and pull the halves apart. [0.3] Fill the gap with a block. A longer sofa, more floor. [0.4] But swing it round, and the block hits the inside corner."
+  },
+  {
+   "id": "bite",
+   "gap": 1.2,
+   "lead": 0.4,
+   "hit": "bite",
+   "text": "So watch where the corner goes. As the sofa turns, the corner traces a small half circle through the block, and nowhere else. [0.4] Scoop out that path. [0.6] That's the bite. [1.0] The sofa now clears the corner, and keeps half the block."
+  },
+  {
+   "id": "tradeoff",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Pull the halves even further apart, for more block? [1.0] Not quite. Pull too far, and the bite eats more than the block adds. [0.4] The best gap gives about two point two one."
+  },
+  {
+   "id": "biggest",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Is that the biggest sofa possible? [1.2] To answer that, you need a way to see every sofa at once. [0.3] Here it is. Hold the sofa still, and let the hallway move around it instead."
+  },
+  {
+   "id": "carve",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Every place the hallway passes, the sofa has to fit inside it. [0.4] So stack up every position. [0.8] Any spot a wall passes through can't be sofa, or it would hit. [0.4] What's left, never touched, is the biggest sofa that path allows."
+  },
+  {
+   "id": "gerver",
+   "gap": 1.2,
+   "lead": 0.4,
+   "hit": "nine",
+   "text": "So the real question is the path. In 1992, Joseph Gerver found a smarter one, where the walls cut away a little less: slide a little, turn a little, slide again. [0.5] Carve with that path, and out comes a shape made of eighteen pieces. [0.8] Two point two one nine square metres."
+  },
+  {
+   "id": "phone",
+   "gap": 1.4,
+   "lead": 0.4,
+   "text": "It beats the first bitten sofa by about the size of a phone, laid flat. Tiny, but real. And the bite is still there, with a different curve."
+  },
+  {
+   "id": "proof",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "But is that the biggest of all? [1.2] The puzzle was first asked in 1966. There are endless shapes and endless paths, so nobody can test them all. [0.4] Even with computers, by 2018 the best anyone could prove was a ceiling: no sofa beats two point three seven. [0.4] In between, nobody knew."
+  },
+  {
+   "id": "baek",
+   "gap": 1.2,
+   "lead": 0.4,
+   "hit": "best",
+   "text": "Then in late 2024, a young mathematician, Jineon Baek, posted a proof a hundred and nineteen pages long. [0.4] Gerver's sofa is the best. [0.6] It's still going through formal checks, but so far, experts think it holds."
+  },
+  {
+   "id": "ending",
+   "gap": 1.3,
+   "lead": 0.4,
+   "hit": "Back",
+   "tail": 3.0,
+   "text": "Back to the hallway. [0.4] That bite isn't damage. It's the exact path the corner takes through the sofa. [0.8] The biggest sofa that turns a corner needs a bite. [2.4] One more impossible fit: a hotel that's full, and still has room."
+  }
+ ],
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#101418",
+   "INK": "#E6EAED",
+   "DIM": "#7D8A94",
+   "GRID": "#1B2229",
+   "AXIS": "#33404B",
+   "AMBER": "#C6F432",
+   "ICE": "#6FD3FF",
+   "ROSE": "#FF6B5B",
+   "LIME": "#C6F432"
+  },
+  "math_font": "Rockwell",
+  "mono_font": "Consolas",
+  "bg_texture": "paper",
+  "bg_inner": [
+   30,
+   38,
+   46
+  ],
+  "bg_outer": [
+   7,
+   9,
+   11
+  ],
+  "bg_center": [
+   0.47,
+   0.39
+  ],
+  "bg_spread": 0.88,
+  "dust": false,
+  "camera_drift": 0.5,
+  "bg_grid": [
+   11,
+   14,
+   17
+  ],
+  "transition": "shutter"
+ },
+ "grade": {
+  "bloom": 0.15,
+  "threshold": 0.7,
+  "vignette": 0.25,
+  "grain": 8,
+  "eq": "eq=saturation=0.9"
+ },
+ "captions": {
+  "font": "Ink Free",
+  "size": 58,
+  "pop": 115,
+  "fade_in": 120,
+  "highlight": "#C6F432",
+  "color": "#E6EAED",
+  "outline": "#101418"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/Inkfree.ttf"
+ ],
+ "music": "../../music/Patrick Patrikios - Away.mp3",
+ "trailer": {
+  "layout": "under"
+ },
+ "bpm": 84.5,
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 0.48,
+    "loop": [
+     0.48,
+     31.72
+    ],
+    "gain": 0.65
+   },
+   {
+    "src": 31.72,
+    "loop": [
+     31.72,
+     77.16
+    ],
+    "gain": 0.6
+   },
+   {
+    "src": 77.16,
+    "loop": [
+     77.16,
+     102.72
+    ],
+    "gain": 0.3,
+    "fade": 1.2
+   },
+   {
+    "src": 0.48,
+    "loop": [
+     0.48,
+     31.72
+    ],
+    "gain": 0.3
+   },
+   {
+    "src": 31.72,
+    "loop": [
+     31.72,
+     77.16
+    ],
+    "gain": 0.42
+   },
+   {
+    "src": 102.72,
+    "loop": [
+     102.72,
+     133.97
+    ],
+    "gain": 0.7
+   },
+   {
+    "src": 116.93,
+    "loop": [
+     102.72,
+     133.97
+    ],
+    "gain": 0.8
+   },
+   {
+    "end_at": 151.0,
+    "gain": 0.6
+   }
+  ]
+ },
+ "shots3d": [
+  {
+   "comp": "moving_sofa_hall",
+   "start": 0,
+   "end": 13.33,
+   "fade": [
+    0,
+    0
+   ],
+   "props": {
+    "mode": "hook"
+   }
+  },
+  {
+   "comp": "moving_sofa_hall",
+   "start": "champion:watch",
+   "end": "champion:About",
+   "fade": [
+    0.4,
+    0.5
+   ],
+   "props": {
+    "mode": "swing"
+   }
+  },
+  {
+   "comp": "moving_sofa_hall",
+   "start": "wonder",
+   "end": "wonder:Cutting",
+   "fade": [
+    0.5,
+    0.5
+   ],
+   "props": {
+    "mode": "wonder"
+   }
+  },
+  {
+   "comp": "moving_sofa_hall",
+   "start": "ending",
+   "end": 255.41,
+   "fade": [
+    0.6,
+    0
+   ],
+   "props": {
+    "mode": "ending"
+   }
+  }
+ ]
+}

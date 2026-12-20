@@ -8,12 +8,14 @@ import {winL} from './curve';
 import {ev, Num, Vars} from './expr';
 import {HEROES, HeroCtx, HeroParams} from './heroes';
 import {Arrow, CornerNote, PinLabel, TextBlock, TextStyle} from './text';
+import {FrameSpec, SignatureFrame} from './frame';
 
 export type Layer = {template: string; params: Record<string, unknown>; in?: Num; out?: Num; fade?: number; custom?: string; note?: string};
 export type Spec = {
   kind: 'reel' | 'shot'; dur: number; design?: [number, number]; bg?: string;
   events: [number, string][]; ranges?: Record<string, [number, number]>; vars?: Record<string, number>;
   shots: Layer[];
+  frame?: FrameSpec;                                   // <reel>/frame.json, inlined by core/spec.py load()
 };
 export type Look = {text: Record<string, TextStyle>; arrow?: {color: string; width?: number; head?: number}; note?: {color: string; font?: string}};
 
@@ -62,6 +64,7 @@ export const SpecShot: React.FC<ShotProps> = (props) => {
             throw new Error(`unknown template ${s.template} (layer ${i})`);
         }
       })}
+      {spec.frame && <SignatureFrame f={spec.frame} t={t} k={k} dur={spec.dur} />}
     </AbsoluteFill>
   );
 };

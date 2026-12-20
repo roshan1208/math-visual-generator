@@ -1,0 +1,11 @@
+{
+ "name": "antipodes_reel",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 22.5,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {
+  "concurrency": "4"
+ }
+}

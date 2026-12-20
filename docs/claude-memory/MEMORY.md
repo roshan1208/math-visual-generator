@@ -20,5 +20,9 @@
 - [real world + motion](math-series-real-world-and-motion.md) — magenta draft: no black void bg, no static holds, real photos/cases + on-screen credibility numbers
 - [black hole long-form](black-hole-longform.md) — planned 10-min black hole video; 'Interstellar wrong on purpose' angle; proof shot (gravity switches on) gates everything
 - [channel retention rules](channel-retention-rules.md) — 2026-12-15 YouTube data: opening gate, exact-script SRT, US-time scheduling; everyday-track Build queue in SERIES.md
-- [shorts week data](shorts-week-data.md) — 2026-12-18 Shorts views: planets_gap 16.5k (21 s bet) vs 1.4k (57 s statement); baseline ~1.5k; viral scores validated
+- [shorts week data](shorts-week-data.md) — Shorts views: planets_gap 16.5k vs 1.4k trailer; orange_stack 5k in 6 h (2026-12-20); famous-claim formula 2 for 2; baseline ~1.5k
+- [engagement science hypotheses](engagement-science-hypotheses.md) — dopamine/curiosity loop mapped to pipeline; saved for later: commit-to-wrong-answer, open next loop before closing
+- [niche research 2026-12-20](niche-research-2026-12-20.md) — Shorts outliers: persistent question header + live counter + one sim; 99.6% new viewers; validated topics (iss_falling, moving sofa)
+- [tools evaluated](tools-evaluated.md) — 2026-12-20: ClipsAI/Postiz/yt-dlp/Hyperframes rejected; only Remotion official skills worth a trial
 - [reels posted snapshot](reels-posted-snapshot.md) — 2026-12-18 snapshot + winning title form; live board is now reels/REEL_STATUS.md (standalone reels in reels/<name>/)
+- [reel static/flat lesson](reel-static-flat-lesson.md) — iss_falling v1 rejected: 10 s static climb + flat lighting; check 1-fps sheet, event every 2-3 s, depth in space shots

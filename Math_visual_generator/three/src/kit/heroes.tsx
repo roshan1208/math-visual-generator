@@ -16,6 +16,8 @@ import {OrangeStackReel} from '../shots/orange_stack_reel';
 import {CoinRotationReel} from '../shots/coin_rotation_reel';
 import {WaterBallReel} from '../shots/water_ball_reel';
 import {SaturnFloatReel} from '../shots/saturn_float_reel';
+import {AntipodesReel} from '../shots/antipodes_reel';
+import {IssFallingReel} from '../shots/iss_falling_reel';
 
 export type HeroParams = {camera?: Record<string, Curve>; switches?: Record<string, string | [Num, Num]>; at?: [Num, Num]; [k: string]: unknown};
 export type HeroCtx = {p: ShotProps; t: number; k: number; vars: Vars; hp: HeroParams; W: number; H: number};
@@ -74,5 +76,11 @@ const WaterBallHero: Hero = {Comp: (c) => <WaterBallReel {...c} />};
 // ---- saturn_float: "Sink or float?" every planet dropped into one ocean (custom: shots/saturn_float_reel.tsx); beats from the events ----
 const SaturnFloatHero: Hero = {Comp: (c) => <SaturnFloatReel {...c} />};
 
-export const HEROES: Record<string, Hero> = {saturn_float: SaturnFloatHero, water_ball: WaterBallHero, coin_rotation: CoinRotationHero, orange_stack: OrangeStackHero, black_hole_disk: BlackHoleDisk, sunlight_reel: SunlightReelHero, magenta_reel: MagentaReelHero,
+// ---- antipodes_reel: "Dig down from the US: China?" (custom: shots/antipodes_reel.tsx); beats from the events ----
+const AntipodesHero: Hero = {Comp: (c) => <AntipodesReel {...c} />};
+
+// ---- iss_falling: "Is there gravity on the ISS?" (custom: shots/iss_falling_reel.tsx); beats from the events ----
+const IssFallingHero: Hero = {Comp: (c) => <IssFallingReel {...c} />};
+
+export const HEROES: Record<string, Hero> = {iss_falling: IssFallingHero, antipodes_reel: AntipodesHero, saturn_float: SaturnFloatHero, water_ball: WaterBallHero, coin_rotation: CoinRotationHero, orange_stack: OrangeStackHero, black_hole_disk: BlackHoleDisk, sunlight_reel: SunlightReelHero, magenta_reel: MagentaReelHero,
   bayes_positive: BayesPositiveHero, monty_doors: MontyDoorsHero, tv4k_reel: Tv4kReelHero, none: None};

@@ -434,3 +434,79 @@ def bloop(f0=330.0, secs=0.45):
     t = np.arange(n) / SR
     f = f0 * (1 + 2.0 * (1 - np.exp(-t / 0.08)))
     return (np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.25 * np.sin(4 * np.pi * np.cumsum(f) / SR)) * env(n, 0.004, 0.16) * 0.7
+
+
+# ---- the signature frame's sound logo (REEL_CARD "Signature frame", 2026-12-20): the SAME in every reel ----
+def logo_sting():
+    """Frame 0: a short bright zap up into a struck gold bell (the bolt-N), over a soft low thump. ~1.4 s."""
+    n = int(SR * 1.4)
+    t = np.arange(n) / SR
+    zap = np.sin(2 * np.pi * np.cumsum(900 + 2600 * np.minimum(1, t / 0.07)) / SR) * env(n, 0.001, 0.05) * 0.35
+    bellp = sum(a * np.sin(2 * np.pi * hz(88) * m * t) * np.exp(-t * d) for m, a, d in ((1, 0.6, 3.2), (2.0, 0.25, 5), (2.76, 0.18, 7), (5.4, 0.06, 10)))
+    bellp = np.concatenate([np.zeros(int(SR * 0.05)), bellp[:n - int(SR * 0.05)]])
+    thump = np.sin(2 * np.pi * np.cumsum(48 + 70 * np.exp(-t / 0.04)) / SR) * env(n, 0.002, 0.25) * 0.8
+    return zap + 0.55 * bellp + thump
+
+
+def logo_chime():
+    """The payoff: three bell strikes rising to an open A (A5, E6, A6), no third, so it sits over any key's landing."""
+    n = int(SR * 3.2)
+    t = np.arange(n) / SR
+    out = np.zeros(n)
+    for i, (m, g) in enumerate(((81, 0.55), (88, 0.5), (93, 0.6))):
+        s = int(SR * 0.07 * i)
+        tt = t[:n - s]
+        b = sum(a * np.sin(2 * np.pi * hz(m) * k * tt) * np.exp(-tt * d) for k, a, d in ((1, 1, 1.3), (2.0, 0.4, 2.2), (2.76, 0.22, 3.2), (5.4, 0.07, 6)))
+        out[s:] += g * b * np.minimum(1, tt / 0.002)
+    return out * 0.6
+
+
+# ---- iss_falling: mission control ----
+def quindar(high=True, secs=0.25):
+    """NASA's Quindar tone (2525 Hz opens a transmission, 2475 Hz closes it): a pure beep with soft edges."""
+    n = int(SR * secs)
+    t = np.arange(n) / SR
+    f = 2525.0 if high else 2475.0
+    e = np.minimum(1, t / 0.006) * np.minimum(1, (secs - t) / 0.01)
+    return np.sin(2 * np.pi * f * t) * e * 0.35
+
+
+def fan_hum(secs, seed=0):
+    """A spacecraft cabin: steady broadband fan noise with a soft 120 Hz electrical hum."""
+    n = int(SR * secs)
+    t = np.arange(n) / SR
+    r = np.random.default_rng(seed)
+    fan = lp(r.normal(0, 1, n), 1800) * 0.18 + bp(r.normal(0, 1, n), 300, 700) * 0.12
+    return fan + 0.05 * np.sin(2 * np.pi * 120 * t) + 0.02 * np.sin(2 * np.pi * 240 * t)
+
+
+def lift_whine(secs, f0=110.0, f1=330.0, curve=None):
+    """An electric lift motor: a whine with harmonics gliding f0 -> f1 (curve: array 0..1 per sample, default linear)."""
+    n = int(SR * secs)
+    k = np.linspace(0, 1, n) if curve is None else curve
+    f = f0 * (f1 / f0) ** k
+    ph = np.cumsum(f) / SR
+    x = sum(np.sin(2 * np.pi * ph * h) / h ** 1.4 for h in (1, 2, 3, 5))
+    e = np.minimum(1, np.arange(n) / (SR * 0.4)) * np.minimum(1, (n - np.arange(n)) / (SR * 0.25))
+    return lp(x, 2400) * e * 0.18
+
+
+def doppler(secs=2.0, seed=0, f_hi=1400.0, f_lo=420.0):
+    """A pass-by: a tone + air band that swells to the middle and drops in pitch as it goes past."""
+    n = int(SR * secs)
+    k = np.linspace(-1, 1, n)
+    f = f_lo + (f_hi - f_lo) * (1 - np.tanh(k * 3.2)) / 2
+    tone = np.sin(2 * np.pi * np.cumsum(f) / SR)
+    r = np.random.default_rng(seed)
+    noise = bp(r.normal(0, 1, n), 600, 5000)
+    sw = 1 / (1 + (k * 4.0) ** 2)
+    return (0.35 * tone + 0.6 * noise) * sw
+
+
+def apple_thud(seed=0):
+    """An apple landing on grass: a dull low knock and a short grass rustle."""
+    n = int(SR * 0.6)
+    t = np.arange(n) / SR
+    knock = np.sin(2 * np.pi * np.cumsum(140 + 120 * np.exp(-t / 0.01)) / SR) * env(n, 0.001, 0.06)
+    rustle = bp(np.random.default_rng(seed).normal(0, 1, n), 1500, 7000) * env(n, 0.002, 0.08) * 0.35
+    return knock + rustle

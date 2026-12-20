@@ -1,6 +1,6 @@
 ---
 name: shorts-week-data
-description: "Shorts view counts 11–15 Dec 2026 (as of 2026-12-18) and what they showed — bet-title A/B on planets_gap, baseline ~1.4–2k, viral scores validated"
+description: "Shorts views 11–20 Dec 2026: bet-title A/B on planets_gap, baseline ~1.4–2k, viral scores validated; orange_stack 5k in 6 h (famous-claim 2 for 2)"
 metadata:
   node_type: memory
   type: project
@@ -77,6 +77,14 @@ Decided 2026-12-18:
 - Results are logged in videos/REEL_LEDGER.md 72 h after each upload.
 - Don't wait for more data. Review the rules after 5–6 v3 reels (about 2 weeks).
 - core/reel_hook_check.py (with the hook_feed.png feed mock) is to be built by a fresh Sonnet chat.
+
+**orange_stack reel (2026-12-20):** about 5k views in its first 6 h, the fastest start on the channel. It is the second
+famous-claim reel ("DO 1.3 MILLION EARTHS FIT?", NASA's number, true-scale Sun + Earths, a 752k → 938k → 1.30M counter,
+22 s, hard-cut loop, calm opening). Famous-claim formula is now 2 for 2. Both winners are true-scale space objects
+with a famous NASA number (a pattern, not yet a rule). Applied: REEL_CARD formula heading says "prefer famous claims";
+water_ball and saturn_float (same family) moved to the top of "Ready to post". A hard cut and a calm opening didn't
+block a fast start, so the seamless loop stays a hypothesis. The 72-h stayed %, rewatch level and traffic are still
+needed for the ledger. The long orange_stack video stays parked: the reel's draw was the Sun/Earth claim, not Kepler.
 
 **Why:** this evidence drives the Reel v3 plan (2026-12-18).
 **How to apply:** build "will it fit" / "guess which" bets first. Still missing: viewed-vs-swiped and traffic source.

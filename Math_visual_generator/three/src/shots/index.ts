@@ -74,11 +74,14 @@ import {SunlightAgeCut} from './sunlight_age_cut';
 import {SunlightAgeTank} from './sunlight_age_tank';
 import {FoucaultGlobe} from './foucault_globe';
 import {FoucaultReal} from './foucault_real';
+import {MovingSofaHall} from './moving_sofa_hall';
 // spec-driven shots (core/SPEC.md): one component renders any shots.json
 import {SpecShot} from '../kit/SpecShot';
+import {SignatureFrameComp} from '../kit/frame';
 
 export const SHOTS = {
   spec_shot: SpecShot,
+  signature_frame: SignatureFrameComp,
   black_hole_proof: BlackHoleProof,
   black_hole_reel: BlackHoleReel,
   magenta_room: MagentaRoom,
@@ -94,6 +97,7 @@ export const SHOTS = {
   sunlight_age_tank: SunlightAgeTank,
   foucault_globe: FoucaultGlobe,
   foucault_real: FoucaultReal,
+  moving_sofa_hall: MovingSofaHall,
   einstein_tile_hook: EinsteinTileHook,
   einstein_tile_flip: EinsteinTileFlip,
   einstein_tile_spectre: EinsteinTileSpectre,

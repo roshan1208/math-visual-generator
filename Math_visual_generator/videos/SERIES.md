@@ -24,30 +24,34 @@ names an already-published video + an end screen (one video, subscribe). One pur
 v3: question bet, never a cut of the long video). If an idea can't fill 4:00 honestly, chat A converts it to a reel in
 `reels/<name>/`, adds it to `reels/REEL_STATUS.md`, and moves on to the next entry.
 
-1. ~~`tv_4k`~~ built (Your phone is lying to you, ep 1)
-2. ~~`afterimage_colour`~~ reel only (2026-12-17: too familiar/textbook for a long video; script kept in its folder for a reel; colour-resolution layer moves to `jpeg_missing`)
-3. `pizza_size`
-4. `blind_spot` (How pictures really work, ep 4)
-5. `qr_damage` (Your phone is lying to you, ep 2)
-6. `crash_floors` (stopping distance merged in)
-7. `jpeg_missing` (How pictures really work, ep 5)
-8. `missing_bass` (Your phone is lying to you, ep 3)
-9. `compound_72`
-10. `braess` (Why traffic is weird, ep 1)
-11. `phantom_jam` (Why traffic is weird, ep 2)
-12. `gps_relativity`
-13. `phone_ir` (Your phone is lying to you, ep 4)
-14. `wait_paradox`
-15. `coriolis_drain`
-16. `polarized_screen` (Your phone is lying to you, ep 5)
-17. `percent_trap`
-18. `battery_lie`
-19. `wifi_room`
-20. `noise_cancel`
+Done: ~~`tv_4k`~~ built (Your phone is lying to you, ep 1) · ~~`afterimage_colour`~~ reel only (colour-resolution layer moves to `jpeg_missing`).
+**Top 20, re-ranked 2026-12-20 against Studio Research (Shorts outliers): pizza_size is trending now; moving_sofa added.**
+1. `pizza_size` (a "Pizza math" Short got 19k views in 1 day, 2026-12-19)
+2. `blind_spot` (How pictures really work, ep 4)
+3. `qr_damage` (Your phone is lying to you, ep 2)
+4. `crash_floors` (stopping distance merged in)
+5. `moving_sofa` (new: the biggest sofa that turns a corner; 11M + 2.7M Short outliers; Gerver's sofa ≈ 2.2195, Baek's 2024 proof. Chat A fact-checks first; its reel is reel #2)
+6. `jpeg_missing` (How pictures really work, ep 5)
+7. `missing_bass` (Your phone is lying to you, ep 3)
+8. `compound_72`
+9. `braess` (Why traffic is weird, ep 1)
+10. `phantom_jam` (Why traffic is weird, ep 2)
+11. `gps_relativity`
+12. `phone_ir` (Your phone is lying to you, ep 4)
+13. `wait_paradox`
+14. `coriolis_drain`
+15. `polarized_screen` (Your phone is lying to you, ep 5)
+16. `percent_trap`
+17. `battery_lie`
+18. `wifi_room`
+19. `noise_cancel`
+20. `microwave_spots`
+Re-rank the long videos again once the Research tab has been checked with the filter on long videos (CHANNEL.md "Monthly trend check").
 - Separate flagship track: `black_hole` (videos/black_hole/; starts after the user approves the proof shot).
-- Later, in this order unless re-ranked: `microwave_spots`, `turing_spots`, `shuffle_random`, `spf_math`, `wing_lift`,
+- Later, in this order unless re-ranked: `turing_spots`, `shuffle_random`, `spf_math`, `wing_lift`,
   `mirror_flip`, `moon_illusion`, `rainbow_circle`, `toast_drop`, `wobbly_table`, `piano_tuning`, `light_speed_view`
   (the ideas without a table row are in IDEAS_NEXT15.md "Pool, checked 2026-12-17").
+- Timed: `eclipse_2027` (the total solar eclipse of 2 Aug 2027, about 6 min at Luxor): publish mid-July 2027.
 - "Your phone is lying to you" (added 2026-12-17, the screen_yellow formula): a claim about the device in the
   viewer's hand, plus a test they run right now on their own screen/ears/camera. The test is on screen by 0:40.
 - Short/reel only (visual, already well covered as long videos): `falling_slinky`, `brachistochrone`.

@@ -20,7 +20,11 @@ export type TextStyle = {
   ripple?: number;                                    // ripple: px a damped wave lifts the letters by as it travels left to right and settles
                                                       //   (like a water surface going still); each letter clears from a faint blur
   bob?: number;                                       // bob: px each word drops in from above by, dips below its line and bobs back up
-};                                                    //   to rest, one word after another (like a float landing on water)
+                                                      //   to rest, one word after another (like a float landing on water)
+  pierce?: string;                                    // pierce: a glowing needle of this colour streaks through the line left to right and
+                                                      //   the words appear in its wake (withdraws right to left on the way out)
+  decode?: boolean;                                   // decode: each letter flickers through random glyphs and locks in, left to right,
+};                                                    //   like a telemetry readout resolving (scrambles back out right to left)
 const backOut = (x: number) => { const c = 1.9, y = x - 1; return 1 + (c + 1) * y * y * y + c * y * y; };
 const swingCss = (o: number, deg: number) => ({transform: `perspective(900px) rotateX(${(-deg * (1 - backOut(o))).toFixed(2)}deg)`, transformOrigin: '50% 0%'});
 
@@ -96,6 +100,35 @@ const bobLines = (text: string, o: number, amp: number, k: number) => {
   });
 };
 
+/** pierce: the line is revealed behind a bright needle travelling left to right (clip wipe + a glowing bar at the edge). */
+const pierceWrap = (body: React.ReactNode, o: number, c: string, k: number) => {
+  const e = Math.min(1, Math.max(0, o)), f = 1 - (1 - e) ** 3, lv = 100 * f, bar = Math.sin(Math.PI * Math.min(1, e * 1.08));
+  return (
+    <span style={{position: 'relative', display: 'inline-block'}}>
+      <span style={{display: 'inline-block', clipPath: `inset(-30% ${(100 - lv).toFixed(2)}% -30% -8%)`}}>{body}</span>
+      {bar > 0.01 && <span style={{position: 'absolute', left: `${lv.toFixed(2)}%`, top: '8%', bottom: '8%', width: 5 * k, marginLeft: -2.5 * k,
+        borderRadius: 3 * k, background: '#fff', opacity: bar, boxShadow: `0 0 ${10 * k}px ${c}, 0 0 ${28 * k}px ${c}, 0 0 ${54 * k}px ${c}`}} />}
+    </span>
+  );
+};
+
+/** decode: letters lock in left to right; the ones not locked yet show a glyph that changes ~20 times a second (seeded). */
+const GLYPHS = 'ABCDEFGHJKLMNPQRSTUVWXYZ0123456789';
+const decodeLines = (text: string, o: number) => {
+  const chars = [...text.replace(/\n/g, '')].length, e = Math.min(1, Math.max(0, o));
+  let n = 0;
+  return text.split('\n').flatMap((l, li) => {
+    const row = [...l].map((ch, ci) => {
+      const i = n++, lock = (i + 1) / chars;
+      if (ch === ' ' || e >= lock * 0.85 + 0.15) return <span key={ci}>{ch}</span>;
+      if (e < lock * 0.85 - 0.12) return <span key={ci} style={{opacity: 0}}>{ch}</span>;
+      const g = GLYPHS[Math.floor(Math.abs(Math.sin((i + 1) * 91.7 + Math.floor(e * 60) * 13.1)) * 43758.5) % GLYPHS.length];
+      return <span key={ci} style={{display: 'inline-block', width: 0, overflow: 'visible', whiteSpace: 'pre', opacity: 0.75}}><span style={{display: 'inline-block'}}>{g}</span><span style={{visibility: 'hidden'}}>{ch}</span></span>;
+    });
+    return li ? [<br key={`b${li}`} />, ...row] : row;
+  });
+};
+
 /** A text block: headline, sub-line, CTA... (template "text"). */
 export const TextBlock: React.FC<{o: number; k: number; x: number; y: number; w: number; align?: 'left' | 'center' | 'right'; style: TextStyle; text: string}> =
   ({o, k, x, y, w, align = 'center', style: s, text}) => (
@@ -106,8 +139,9 @@ export const TextBlock: React.FC<{o: number; k: number; x: number; y: number; w:
     ...(s.lineHeight !== undefined ? {lineHeight: s.lineHeight} : {}),
     ...(s.letterSpacing !== undefined ? {letterSpacing: s.letterSpacing * k} : {}),
     color: s.color, ...(s.shadow ? {textShadow: shadowCss(s.shadow, k)} : {}), ...(s.fill ? fillCss(o, s.color, s.fill, s.shadow, k) : {}),
-    ...(s.roll || s.ripple || s.bob ? {opacity: 1} : {})}}>
-    {s.roll ? rollLines(text, o, s.roll) : s.ripple ? rippleLines(text, o, s.ripple, k) : s.bob ? bobLines(text, o, s.bob, k) : lines(text)}</div>
+    ...(s.roll || s.ripple || s.bob ? {opacity: 1} : {}), ...(s.pierce ? {opacity: Math.min(1, 4 * o)} : {}), ...(s.decode ? {opacity: Math.min(1, 3 * o)} : {})}}>
+    {s.roll ? rollLines(text, o, s.roll) : s.ripple ? rippleLines(text, o, s.ripple, k) : s.bob ? bobLines(text, o, s.bob, k)
+      : s.pierce ? pierceWrap(lines(text), o, s.pierce, k) : s.decode ? decodeLines(text, o) : lines(text)}</div>
 );
 
 /** A callout arrow from one design-space point to another (template "arrow"). */

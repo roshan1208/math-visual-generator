@@ -18,13 +18,16 @@ CORE = Path(__file__).resolve().parent
 LOOKS = CORE / "looks"
 ROOT = CORE.parent
 TEMPLATES = {"text", "arrow", "note", "pin"}          # three/src/kit/SpecShot.tsx
-HEROES = {"black_hole_disk", "sunlight_reel", "magenta_reel", "bayes_positive", "monty_doors", "tv4k_reel", "orange_stack", "coin_rotation", "water_ball", "saturn_float", "none"}                   # three/src/kit/heroes.tsx
+HEROES = {"black_hole_disk", "sunlight_reel", "magenta_reel", "bayes_positive", "monty_doors", "tv4k_reel", "orange_stack", "coin_rotation", "water_ball", "saturn_float", "antipodes_reel", "iss_falling", "none"}                   # three/src/kit/heroes.tsx
 SAFE = {"top": 220, "bottom": 1500, "right": 940}      # 1080x1920: top 220, bottom 420, right 140 px stay clear
 
 
 def load(path: Path) -> tuple[dict, dict]:
     spec = json.loads(Path(path).read_text(encoding="utf-8"))
     look = json.loads((LOOKS / f"{spec['look']}.json").read_text(encoding="utf-8"))
+    frame = Path(path).with_name("frame.json")          # the signature frame (REEL_CARD), drawn by three/src/kit/frame.tsx
+    if frame.exists():
+        spec["frame"] = json.loads(frame.read_text(encoding="utf-8"))
     return spec, look
 
 
@@ -100,12 +103,26 @@ def check(d: Path) -> bool:
             bot = y + rows * st["size"] * st.get("lineHeight", 1.2)
             if reel and (y < SAFE["top"] or bot > SAFE["bottom"] or x + w > SAFE["right"]):
                 say("FAIL", f"layer {i} '{q['text'][:30]}' box y {y:.0f}-{bot:.0f}, x to {x + w:.0f} leaves the safe band")
+    fr = spec.get("frame")
+    if reel and fr:
+        # the signature frame (frame.json): its header, counter and chips are text items too; the question is the frame-0 bet
+        q0 = fr["question"] if "question" in fr else fr["header"][0][1]
+        texts.append((fr.get("in", -1), fr.get("out", dur + 1), None, q0.replace("\n", " ").replace("*", "")))
+        if fr.get("counter"):
+            texts.append((fr["counter"].get("in", -1), fr["counter"].get("out", dur + 1), None, fr["counter"]["label"]))
+        for c in (fr["chips"] if isinstance(fr.get("chips"), list) else [fr["chips"]] if fr.get("chips") else []):
+            spans, a = [], c["in"]
+            for h0, h1 in sorted(c.get("hide", [])):
+                spans.append((a, h0)); a = h1
+            spans.append((a, c.get("out", dur + 1)))
+            texts += [(a, b, None, " ".join(c["items"])) for a, b in spans]
     if reel:
         worst = max((sum(1 for a, b, *_ in texts if a + 0.25 <= t < b - 0.25) for t in [k / 20 for k in range(int(dur * 20))]), default=0)
         say("PASS" if worst <= 3 else "FAIL", f"at most {worst} text items at once (card: <= 3)")
         first = [x for x in texts if x[0] <= 0 < x[1]]
         words = len(re.findall(r"\d+(?:[.,]\d+)*|\w+", first[0][3])) if first else 0   # "1.3" and "1,300,000" are one word
-        say("PASS" if first and words <= 5 else "FAIL", f"frame-0 bet on screen ({words} words, card: <= 5)" if first else "no text at frame 0")
+        cap = 6 if fr else 5                               # the signature frame's question: 3-6 words (REEL_CARD)
+        say("PASS" if first and words <= cap else "FAIL", f"frame-0 bet on screen ({words} words, card: <= {cap})" if first else "no text at frame 0")
     if reel and "sound" not in spec and not (d / "audio.py").exists():
         say("FAIL", 'no "sound" score and no custom audio.py')
     print("\n".join(res))
