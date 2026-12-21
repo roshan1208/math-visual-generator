@@ -1,4 +1,0 @@
-[
- {"name": "A", "t": 4.0, "scrim": false, "text": "NOT A|*4D CUBE*", "box": [0.04, 0.10, 0.46, 0.55]},
- {"name": "B", "t": 298.5, "scrim": false, "text": "INSIDE|*OUT*", "box": [0.04, 0.10, 0.44, 0.55]}
-]

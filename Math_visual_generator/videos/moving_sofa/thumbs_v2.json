@@ -1,0 +1,66 @@
+[
+ {
+  "name": "A",
+  "concept": "close 3/4 on the bright lime sofa, the wall corner sitting in the bite it was carved for",
+  "comp": "thumb-moving-sofa",
+  "props": {
+   "view": "A",
+   "s": 22,
+   "keyI": 0.5,
+   "env": 0.5,
+   "hemi": 0.6,
+   "slab": "#E9DCC0",
+   "exposure": 1.0,
+   "wh": 0.35,
+   "orbit": [
+    3.4,
+    62,
+    48,
+    34
+   ]
+  },
+  "backdrop": [
+   "#F1E6C9",
+   "#E2CFA3"
+  ],
+  "text": "THE SOFA|*CAN'T TURN*",
+  "box": [
+   0.03,
+   0.05,
+   0.42,
+   0.36
+  ],
+  "accent": "#FF4D3D"
+ },
+ {
+  "name": "B",
+  "concept": "high view, the sofa mid-turn inside the 1 m L-hallway, snug against both walls",
+  "comp": "thumb-moving-sofa",
+  "props": {
+   "view": "B",
+   "s": 26,
+   "keyI": 0.5,
+   "env": 0.5,
+   "hemi": 0.6,
+   "wh": 0.6,
+   "orbit": [
+    5.0,
+    75,
+    66,
+    30
+   ]
+  },
+  "backdrop": [
+   "#16232B",
+   "#0A1217"
+  ],
+  "text": "CARVED FOR|*THE CORNER*",
+  "box": [
+   0.03,
+   0.05,
+   0.42,
+   0.36
+  ],
+  "accent": "#C6F432"
+ }
+]

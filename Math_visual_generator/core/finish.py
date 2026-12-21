@@ -297,6 +297,17 @@ def main():
     sf.write(BUILD / "sfx.wav", np.stack([sfx, sfx], 1).astype(np.float32), SR)
 
     w, h = video_size(silent)
+    # Native 4K: blur the glow at the HD size so the bloom looks the same; give the encoder 4K bitrate;
+    # captions.ass is laid out at 1920x1080, so libass must scale its outlines and shadows with the fonts.
+    gw, gh = (w * 1080 // h // 4, 270) if h > 1080 else (w // 4, h // 4)
+    rate = ["-maxrate", "45M", "-bufsize", "90M"] if h > 1080 else ["-maxrate", "12M", "-bufsize", "24M"]
+    subs = "captions.ass"
+    if h > 1080:
+        ass = (BUILD / "captions.ass").read_text(encoding="utf-8")
+        if "ScaledBorderAndShadow" not in ass:
+            ass = ass.replace("WrapStyle:", "ScaledBorderAndShadow: yes\nWrapStyle:", 1)
+        (BUILD / "captions_4k.ass").write_text(ass, encoding="utf-8")
+        subs = "captions_4k.ass"
     gr = {"bloom": 0.55, "threshold": 0.38, "vignette": 0.5, "grain": 4, "eq": ""}
     gr.update(script.get("grade", {}))
     eq = f"{gr['eq']}," if gr["eq"] else ""
@@ -311,17 +322,17 @@ def main():
         "alimiter=limit=0.68:level=0[a];"  # samples ≤ −3.3 dBFS: true (inter-sample) peaks after AAC run ~2–3 dB higher (sunlight_age: −2.0 sample, 0.0 true)
         # Grade: bloom from highlights only, gentle vignette, fine moving grain.
         "[0:v]format=gbrp,split[base][hi];"  # blend in RGB: YUV screen-blend shifts hue
-        f"[hi]curves=all='0/0 {gr['threshold']}/0 1/1',scale={w // 4}:{h // 4},gblur=sigma=7,scale={w}:{h}[glow];"
+        f"[hi]curves=all='0/0 {gr['threshold']}/0 1/1',scale={gw}:{gh},gblur=sigma=7,scale={w}:{h}[glow];"
         f"[base][glow]blend=all_mode=screen:all_opacity={gr['bloom']},vignette=angle={gr['vignette']},{eq}format=yuv420p,"
         f"noise=c0s={gr['grain']}:c0f=t+u,"
         # Captions last, so the bloom and grain don't touch them.
-        "subtitles=captions.ass:fontsdir=fonts[vout]"
+        f"subtitles={subs}:fontsdir=fonts[vout]"
     )
     cmd = [
         ffmpeg(), "-y", "-v", "error", "-i", str(silent.resolve()),
         "-i", str(BUILD / "music_edit.wav"), "-i", str(BUILD / "voice_lev.wav"), "-i", str(BUILD / "sfx.wav"),
         "-filter_complex", fc, "-map", "[vout]", "-map", "[a]",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p",
+        "-c:v", "libx264", "-preset", "medium", "-crf", "16", *rate, "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "256k", "-ar", str(SR), "-t", f"{end:.3f}", "-movflags", "+faststart", str(out.resolve()),
     ]
     subprocess.run(cmd, check=True, cwd=BUILD)  # subtitles= wants a relative path on Windows

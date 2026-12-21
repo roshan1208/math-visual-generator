@@ -1,0 +1,111 @@
+{
+ "name": "hallway_day",
+ "about": "A daylit apartment hallway: pale plaster, oak floor, warm side light, a lime upholstered sofa; Rockwell slab-serif lines on soft shadows; wall thumps, a dragging sofa, a hand-brush walking bass, a bright resolving chord.",
+ "identity": {
+  "palette": "slate_lime",
+  "fonts": "Rockwell / Consolas",
+  "captions": "inkfree_hand",
+  "voice": "kokoro:am_michael",
+  "grade": 4
+ },
+ "palette": {
+  "bg": "#101418",
+  "main": "#E6EAED",
+  "accent": "#C6F432",
+  "dim": "#7D8A94"
+ },
+ "light": {
+  "kind": "daylight",
+  "key": {
+   "color": "#FFE3C0",
+   "intensity": 3.0,
+   "dir": [
+    0.85,
+    1.7,
+    0.2
+   ]
+  },
+  "rim": {
+   "color": "#F6F2EA",
+   "intensity": 0.6
+  },
+  "env": "RoomEnvironment 0.35",
+  "shadows": "soft"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.12,
+  "grain": 2,
+  "vignette": 0.25
+ },
+ "text": {
+  "headline": {
+   "font": "Rockwell, 'Rockwell Nova', Georgia, serif",
+   "weight": 700,
+   "size": 90,
+   "lineHeight": 1.05,
+   "letterSpacing": 2,
+   "color": "#E6EAED",
+   "shadow": {
+    "dy": 3,
+    "blur": 16,
+    "a": 0.9,
+    "glow": 40,
+    "ga": 0.7
+   }
+  },
+  "subline": {
+   "font": "Rockwell, 'Rockwell Nova', Georgia, serif",
+   "weight": 700,
+   "size": 54,
+   "lineHeight": 1.15,
+   "letterSpacing": 1,
+   "color": "#E6EAED",
+   "shadow": {
+    "dy": 3,
+    "blur": 16,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.75
+   }
+  },
+  "cta": {
+   "font": "Rockwell, 'Rockwell Nova', Georgia, serif",
+   "weight": 700,
+   "size": 46,
+   "letterSpacing": 1,
+   "color": "#C6F432",
+   "shadow": {
+    "dy": 3,
+    "blur": 16,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.75
+   }
+  }
+ },
+ "arrow": {
+  "color": "#6FD3FF",
+  "width": 4,
+  "head": 22
+ },
+ "note": {
+  "color": "#7D8A94",
+  "font": "Consolas, monospace"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "A minor -> A major",
+  "palette": [
+   "wall thump",
+   "sofa drag",
+   "upright-bass walk + brushes",
+   "bite pop",
+   "bright resolving chord"
+  ],
+  "music_style": "moving-day walking bass, light brushes, sparse"
+ },
+ "used_by": [
+  "moving_sofa/reel"
+ ]
+}

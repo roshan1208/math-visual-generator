@@ -43,12 +43,12 @@ const poseAt = (s: number): Pose => {
 };
 type Place = Pose & {d: V2};                       // d: extra slide in world (x, y)
 /** Sofa frame -> hallway-local world (x, y). */
-const toWorld = (pl: Place, p: V2): V2 => {
+export const toWorld = (pl: Place, p: V2): V2 => {
   const [x, y] = R(-pl.a, [p[0] - pl.c[0], p[1] - pl.c[1]]);
   return [x + pl.d[0], y + pl.d[1]];
 };
 const v3 = (p: V2, h = 0) => new THREE.Vector3(p[0], h, p[1]);
-const APEX: V2 = (D.bite as V2[]).reduce((m, q) => (q[1] > m[1] ? q : m), [0, 0] as V2);
+export const APEX: V2 = (D.bite as V2[]).reduce((m, q) => (q[1] > m[1] ? q : m), [0, 0] as V2);
 
 // camera: spherical keyframes, interpolated per parameter
 type CP = {look: THREE.Vector3; dist: number; az: number; el: number; fov: number};
@@ -97,7 +97,7 @@ const fabricMat = (color: string) => new THREE.MeshPhysicalMaterial({color, roug
   sheen: 1, sheenColor: new THREE.Color('#F2FFB8'), sheenRoughness: 0.5});
 
 /** Oak planks along X, 2 m x 2 m per tile (uv = metres / 2). */
-const useWoodTex = () => React.useMemo(() => {
+export const useWoodTex = () => React.useMemo(() => {
   const N = 2048, cv = document.createElement('canvas'); cv.width = cv.height = N;
   const g = cv.getContext('2d')!;
   let s = 9; const rnd = () => { s = (s * 16807) % 2147483647; return s / 2147483647; };
@@ -125,7 +125,7 @@ const useWoodTex = () => React.useMemo(() => {
   return t;
 }, []);
 
-const Env: React.FC<{intensity: number}> = ({intensity}) => {
+export const Env: React.FC<{intensity: number}> = ({intensity}) => {
   const {gl, scene} = useThree();
   const env = React.useMemo(() => {
     const pm = new THREE.PMREMGenerator(gl); const t = pm.fromScene(new RoomEnvironment(), 0.04).texture; pm.dispose(); return t;
@@ -136,7 +136,7 @@ const Env: React.FC<{intensity: number}> = ({intensity}) => {
 };
 
 /** Warm daylight down the first arm (from far -X, a little from the inner side), soft fill. `lit` dims it all. */
-const Lights: React.FC<{lit: number; focus: THREE.Vector3}> = ({lit, focus}) => {
+export const Lights: React.FC<{lit: number; focus: THREE.Vector3}> = ({lit, focus}) => {
   const key = React.useMemo(() => {
     const l = new THREE.DirectionalLight('#FFE3C0', 3.0);
     l.castShadow = true; l.shadow.mapSize.set(4096, 4096); l.shadow.bias = -0.0003; l.shadow.normalBias = 0.015;
@@ -159,7 +159,7 @@ const Lights: React.FC<{lit: number; focus: THREE.Vector3}> = ({lit, focus}) => 
 
 /** The hallway as a 1 m trench cut into a solid slab: pale plaster sides, oak floor, dark matte top (reads as a plan
  * from above, like the 2D canvas). wh sinks the slab (ending: the walls become plan lines). */
-const Hallway: React.FC<{wh: number; wood: THREE.Texture; floorK?: number}> = ({wh, wood, floorK = 1}) => {
+export const Hallway: React.FC<{wh: number; wood: THREE.Texture; floorK?: number; slab?: string}> = ({wh, wood, floorK = 1, slab = SLAB}) => {
   const floor = React.useMemo(() => {
     const L: V2[] = [[-ARM, 0], [0, 0], [0, -ARM], [1, -ARM], [1, 1], [-ARM, 1]];
     const g = new THREE.ShapeGeometry(shapeOf(L)); g.rotateX(-Math.PI / 2);
@@ -167,10 +167,10 @@ const Hallway: React.FC<{wh: number; wood: THREE.Texture; floorK?: number}> = ({
   }, []);
   const mats = React.useMemo(() => {
     const wall = new THREE.MeshStandardMaterial({color: '#F2EEE6', roughness: 0.93});
-    const top = new THREE.MeshStandardMaterial({color: SLAB, roughness: 0.9});
+    const top = new THREE.MeshStandardMaterial({color: slab, roughness: 0.9});
     return {floor: new THREE.MeshStandardMaterial({map: wood, roughness: 0.55, metalness: 0}),
       block: [wall, wall, top, wall, wall, wall], skirt: new THREE.MeshStandardMaterial({color: '#FBFAF6', roughness: 0.4})};
-  }, [wood]);
+  }, [wood, slab]);
   mats.floor.color.setScalar(floorK);
   const B = 8;
   // slab blocks as [x0, x1, z0, z1]: the inner corner block, the outer L (two)
@@ -199,7 +199,7 @@ const Hallway: React.FC<{wh: number; wood: THREE.Texture; floorK?: number}> = ({
 
 /** The sofa, placed. glow: the bite edge in LIME; emit: fabric self-light for the dark ending. */
 type Piece = {o: number; lift: number; rose: number};
-const Sofa: React.FC<{pl: Place; glow: number; emit: number; lime: string; piece?: Piece; rose?: string}> =
+export const Sofa: React.FC<{pl: Place; glow: number; emit: number; lime: string; piece?: Piece; rose?: string}> =
   ({pl, glow, emit, lime, piece, rose = '#FF6B5B'}) => {
   const g = useSofaGeo();
   const mats = React.useMemo(() => ({
@@ -257,7 +257,7 @@ const CapScrim: React.FC = () => (
 );
 const CornerNote: React.FC<{text: string; o: number; u: number; color: string}> = ({text, o, u, color}) => o <= 0.01 ? null : (
   <div style={{position: 'absolute', top: 34 * u, right: 44 * u, fontFamily: MONO_F, fontSize: 22 * u, letterSpacing: 3 * u,
-    color, opacity: o}}>{text}</div>
+    color, opacity: o, textShadow: `0 0 ${6 * u}px rgba(16,20,24,0.9), 0 ${1 * u}px ${2 * u}px rgba(16,20,24,0.9)`}}>{text}</div>
 );
 const Pill: React.FC<{x: number; y: number; text: string; o: number; u: number; color: string; bg: string; size?: number}> =
   ({x, y, text, o, u, color, bg, size = 40}) => o <= 0.01 ? null : (
@@ -277,7 +277,7 @@ const pal = (p: ShotProps) => ({BG: p.palette.BG ?? '#101418', INK: p.palette.IN
   LIME: p.palette.LIME ?? '#C6F432', ICE: p.palette.ICE ?? '#6FD3FF', ROSE: p.palette.ROSE ?? '#FF6B5B'});
 const NOTE = 'HALLWAY 1 M WIDE';
 const NOTE_C = 'rgba(176,186,194,0.85)';
-const place = (s: number, d: V2 = [0, 0]): Place => ({...poseAt(s), d});
+export const place = (s: number, d: V2 = [0, 0]): Place => ({...poseAt(s), d});
 
 // ---------- modes ----------
 export const MovingSofaHall: React.FC<ShotProps> = (p) => {

@@ -1,0 +1,474 @@
+{
+ "name": "moving_sofa_reel",
+ "kind": "reel",
+ "look": "hallway_day",
+ "about": "Can this sofa turn the corner? (REELS_PLANS #47). Frame 0: the uncut Hammersley sofa flush in a 1 m hallway, area 2.84 m2; it slams the walls and cannot turn (0.18 deg fits); a 1 m square just slides round; top-down plan ghost: the inner corner rides a half circle through the part in the way; cut it out (2.84 -> 2.21); the bitten sofa slides in, swings round and out (payoff, 13.5 s); hold beside the 1 m square.",
+ "dur": 19.5,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#101418",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   1.0,
+   "slam1"
+  ],
+  [
+   2.0,
+   "slam2"
+  ],
+  [
+   2.5,
+   "away"
+  ],
+  [
+   3.0,
+   "square"
+  ],
+  [
+   4.5,
+   "square2"
+  ],
+  [
+   5.0,
+   "crane"
+  ],
+  [
+   6.0,
+   "ghost"
+  ],
+  [
+   7.0,
+   "corner"
+  ],
+  [
+   9.5,
+   "cut"
+  ],
+  [
+   11.0,
+   "reset"
+  ],
+  [
+   12.0,
+   "swing"
+  ],
+  [
+   13.5,
+   "payoff"
+  ],
+  [
+   15.0,
+   "lift"
+  ],
+  [
+   16.0,
+   "hold"
+  ],
+  [
+   17.0,
+   "full"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2"
+ },
+ "shots": [
+  {
+   "template": "hero:moving_sofa_reel",
+   "custom": "three/src/shots/moving_sofa_reel.tsx",
+   "note": "3D hero: Hammersley sofa (exact), 1 m L-hallway, plan ghost + corner path, cut, swing, top-down hold",
+   "params": {}
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "x": 50,
+    "y": 585,
+    "w": 870,
+    "text": "1 m wide. No tipping."
+   },
+   "in": 0.5,
+   "out": "slam2 - 0.1",
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "x": 50,
+    "y": 585,
+    "w": 870,
+    "text": "A square just slides round."
+   },
+   "in": "square",
+   "out": 4.5,
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "x": 50,
+    "y": 585,
+    "w": 870,
+    "text": "The corner digs in here.",
+    "style_over": {
+     "color": "#FF8B7D"
+    }
+   },
+   "in": "corner + 0.2",
+   "out": "cut - 0.2",
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "subline",
+    "x": 50,
+    "y": 585,
+    "w": 870,
+    "text": "So cut that part out."
+   },
+   "in": "cut",
+   "out": "reset - 0.2",
+   "fade": 0.3
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "cta",
+    "x": 50,
+    "y": 1410,
+    "w": 870,
+    "text": "Why it works → full video"
+   },
+   "in": "full",
+   "out": "dur - 0.4",
+   "fade": 0.3
+  }
+ ],
+ "sound": {
+  "tail": 0.7,
+  "cuts": {
+   "bet": [
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "hit0()",
+     0.55
+    ],
+    [
+     "tick(60, 1.5)",
+     0.32
+    ]
+   ],
+   "slam1": [
+    [
+     "door_slam(1, 0.8, 0.7)",
+     0.75
+    ],
+    [
+     "rumble(0.7, 2)",
+     0.2
+    ],
+    [
+     "tick(61, 1.5)",
+     0.32
+    ]
+   ],
+   "slam2": [
+    [
+     "door_slam(2, 0.7, 1.0)",
+     0.95
+    ],
+    [
+     "rumble(1.0, 3)",
+     0.3
+    ],
+    [
+     "glass(4, 900)",
+     0.12
+    ],
+    [
+     "tick(62, 1.5)",
+     0.32
+    ]
+   ],
+   "away": [
+    [
+     "whoosh(0.9, 5, False)",
+     0.4
+    ],
+    [
+     "rumble(1.1, 6)",
+     0.28
+    ],
+    [
+     "tick(63, 1.5)",
+     0.32
+    ]
+   ],
+   "square": [
+    [
+     "whoosh(0.7, 7, True)",
+     0.35
+    ],
+    [
+     "pluck(hz(57), 0.4, 1.2)",
+     0.28
+    ],
+    [
+     "tick(64, 1.5)",
+     0.32
+    ]
+   ],
+   "square2": [
+    [
+     "tick(8, 1.3)",
+     0.3
+    ],
+    [
+     "whoosh(0.6, 9, False)",
+     0.25
+    ]
+   ],
+   "crane": [
+    [
+     "whoosh(1.3, 10, True)",
+     0.5
+    ],
+    [
+     "glass(11, 2600)",
+     0.25
+    ],
+    [
+     "tick(66, 1.5)",
+     0.32
+    ]
+   ],
+   "ghost": [
+    [
+     "glass(12, 3000)",
+     0.3
+    ],
+    [
+     "tick(13, 1.4)",
+     0.3
+    ]
+   ],
+   "corner": [
+    [
+     "riser(2.4, 14, 0.7)",
+     0.55
+    ],
+    [
+     "glass(15, 3400)",
+     0.3
+    ],
+    [
+     "tick(68, 1.5)",
+     0.32
+    ]
+   ],
+   "cut": [
+    [
+     "kick(16, 0.7)",
+     0.5
+    ],
+    [
+     "glass(17, 3600)",
+     0.35
+    ],
+    [
+     "zipper(0.9, 40, 1.4, 0.7)",
+     0.2
+    ],
+    [
+     "tick(69, 1.5)",
+     0.32
+    ]
+   ],
+   "reset": [
+    [
+     "whoosh(1.0, 18, False)",
+     0.4
+    ],
+    [
+     "tick(70, 1.5)",
+     0.32
+    ]
+   ],
+   "swing": [
+    [
+     "whoosh(1.4, 19, True)",
+     0.45
+    ],
+    [
+     "rumble(1.5, 20)",
+     0.3
+    ],
+    [
+     "tick(71, 1.5)",
+     0.32
+    ]
+   ],
+   "payoff": [
+    [
+     "drop_hit()",
+     0.85
+    ],
+    [
+     "sub_drop(2.4)",
+     0.35
+    ],
+    [
+     "logo_chime()",
+     0.9
+    ],
+    [
+     "bell(hz(69), 3.0)",
+     0.25,
+     -0.2
+    ],
+    [
+     "bell(hz(73), 3.0)",
+     0.22,
+     0.2
+    ],
+    [
+     "bell(hz(76), 3.0)",
+     0.22,
+     0.0
+    ],
+    [
+     "tick(72, 1.5)",
+     0.32
+    ]
+   ],
+   "lift": [
+    [
+     "whoosh(1.2, 21, True)",
+     0.35
+    ],
+    [
+     "tick(73, 1.5)",
+     0.32
+    ]
+   ],
+   "hold": [
+    [
+     "bell(hz(81), 2.8)",
+     0.2,
+     0.1
+    ],
+    [
+     "tick(22, 1.4)",
+     0.25
+    ]
+   ],
+   "full": [
+    [
+     "glass(23, 3300)",
+     0.14
+    ],
+    [
+     "tick(75, 1.5)",
+     0.32
+    ]
+   ]
+  },
+  "bed": [
+   {
+    "sound": "pad([45, 52, 57, 60, 64], 0.0, payoff, LONG, 900, 0.035)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "pad([45, 52, 57, 61, 64, 69], payoff, LONG, LONG, 1400, 0.1)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "pluck(hz([33, 40, 38, 40, 36, 43, 41, 43][i % 8] + (12 if h >= payoff else 0)), 0.45, 0.8)",
+    "every": [
+     "0.5",
+     "LONG",
+     "0.5"
+    ],
+    "gain": "0.12 + 0.1 * (h >= payoff)",
+    "pan": -0.1,
+    "avoid_cuts": 0.06
+   },
+   {
+    "sound": "air(0.22, 30 + i)",
+    "every": [
+     "0.75",
+     "payoff",
+     "1.0"
+    ],
+    "gain": 0.07,
+    "pan": 0.25,
+    "avoid_cuts": 0.06
+   },
+   {
+    "id": "ticks_cut",
+    "sound": "tick(50 + j, 1.2)",
+    "each": [
+     9.5,
+     9.56,
+     9.62,
+     9.68,
+     9.74,
+     9.8,
+     9.86,
+     9.92,
+     9.98,
+     10.04,
+     10.1,
+     10.16,
+     10.22,
+     10.28,
+     10.34,
+     10.4,
+     10.46,
+     10.52,
+     10.58,
+     10.64,
+     10.7,
+     10.76
+    ],
+    "at": "n",
+    "gain": 0.22,
+    "pan": 0.1
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.2,
+    0.1
+   ],
+   "b_reverb": [
+    2.0,
+    0.18
+   ],
+   "a_drive": 1.1,
+   "b_drive": 1.15
+  }
+ }
+}

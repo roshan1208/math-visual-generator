@@ -524,5 +524,23 @@
   "ending": 2,
   "story": "mystery",
   "narration": "storyteller"
+ },
+ "moving_sofa": {
+  "palette": "slate_lime",
+  "texture": "paper",
+  "fonts": "Rockwell / Consolas",
+  "captions": "inkfree_hand",
+  "transition": "shutter",
+  "structure": "steady",
+  "grade": 4,
+  "voice": "kokoro:am_michael",
+  "music": "Patrick Patrikios - Away.mp3",
+  "trailer": "under",
+  "camera": "travelling",
+  "hits": "sparks",
+  "opening": 3,
+  "ending": 3,
+  "story": "thought_experiment",
+  "narration": "curious_friend"
  }
 }

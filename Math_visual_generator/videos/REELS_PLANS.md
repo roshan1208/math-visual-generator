@@ -4,8 +4,8 @@ Rules live in `cards/REEL_CARD.md`. Built reels (entry + build notes) moved to `
 
 ## Build order (2026-12-18, the user's pick: beautiful look + question hook + ladder of wow moments + satisfying ending; scale journeys first)
 The live board with posted / ready / todo is `reels/REEL_STATUS.md`. Before building, check frame 0 against REEL_CARD "Reel v3" proven rules (a question/guess bet, a familiar subject) and adapt the entry; say what changed.
-Built (ready to post): #30 orange_stack, #28 water_ball, #26 saturn_float, #10 coin_rotation. **Next, top 20 (2026-12-20, Research tab):** 1. #37 iss_falling · 2. moving_sofa (new: entry + fact check first) · 3. #40 rolling_race · 4. #35 domino_chain · 5. #38 tallest_mountain · 6. #3 sunflower · 7. #44 earth_marble (after the black_hole proof) · 8. #39 earth_smooth · 9. #36 penny_drop · 10. #27 jump_space · 11. #29 all_gold · 12. #46 antipodes (building) · 13. #7 wagon_wheel · 14. #43 honeycomb · 15. #41 ice_glass · 16. #42 thunder_count · 17. #8 fourier_draw · 18. #12 why_three · 19. afterimage_colour · 20. #11 infinite_jar. The live order is reels/REEL_STATUS.md.
-- Waiting (viral ≤ 7): #15, #18, #20–#22. #9 fourth_dimension is out until its deleted folder is resolved.
+Posted: #30 orange_stack (2026-12-20). Built (ready to post): #28 water_ball, #26 saturn_float, #10 coin_rotation, #37 iss_falling, #47 moving_sofa, #46 antipodes. **Next, top 20 (re-ranked 2026-12-21: famous-claim family first):** 1. #27 jump_space · 2. #29 all_gold · 3. #48 red_spot · 4. #49 everest_trench · 5. #50 great_wall · 6. #40 rolling_race · 7. #35 domino_chain · 8. #3 sunflower · 9. #38 tallest_mountain · 10. #52 eclipse_400 · 11. #53 saturn_rings · 12. #39 earth_smooth · 13. #36 penny_drop · 14. #44 earth_marble (after the black_hole proof) · 15. #54 summer_closer · 16. #55 dead_stars · 17. #51 sugar_cube · 18. #7 wagon_wheel · 19. #43 honeycomb · 20. #41 ice_glass. After these: #42 thunder_count, #8 fourier_draw, #12 why_three, afterimage_colour, #11 infinite_jar. The live order is reels/REEL_STATUS.md.
+- Waiting (viral ≤ 7): #15, #18, #20–#22. #9 fourth_dimension is dropped (the user deleted its folder on 2026-12-20).
 - Reels with no built long video go in `reels/<name>/`, not `videos/`.
 - **Bet lines changed to questions (REEL_CARD v3, 2026-12-19):** earth_marble "Squeeze Earth into a marble?" · sunflower "Can you stop the dial at the perfect angle?" · fourier_draw "Can one line draw this?" · coin_rotation "How many turns?". Use these on frame 0 and in the title, whatever the entry below says.
 
@@ -444,6 +444,78 @@ Later (checked, lower priority): `pizza_fold` (Gauss's Theorema Egregium), `frid
 - **Viral score 8:** the most famous dig-through myth (US-heavy audience, US-time scheduling), yes/no bet in second one, a fail then a twist that lands on a real country, and a comment bait everyone can answer about their own town. Risk: antipode maps are known to trivia fans; the drill + flip + ghost-map payoff are the fresh parts.
 - **Built (2026-12-20):** spec-first (`reel/shots.json`, hero `three/src/shots/antipodes_reel.tsx`, new look plum_study over the plum identity, new opt-in text animation `pierce` in kit/text.tsx), 22.5 s, payoff 13.0 s (58%), held 2.5 s, ends on a hit. Changes from the plan: a lacquered desk globe on a brass stand in a study instead of a globe in space (water_ball already owns the space Earth); the globe spins on its stand under the needle (westward throughout, with a hand flick between digs) instead of a camera orbit; x-ray glass shows the true-scale core; the payoff caption is one-way "ARGENTINA → CHINA." (73% of Argentina is opposite China, only 22% of China opposite Argentina); the map step became a tracing-paper copy that flips about the equator then slides 180°, landing on "ONLY 1 IN 7 HITS LAND." (13.3–13.8% by resolution, so no exact %); masks and numbers from Natural Earth 1:50m (`reel/bake.py`), re-checked independently in `verify.py`; sound moved off saturn_float's steelpan/plunge and water_ball's E key to a synthesized splash, harp-like plucks and F minor → F major.
 
+### 47. moving_sofa: "Can this sofa turn the corner?" · 3D · M · **viral 9** (famous-claim formula; planned 2026-12-20 from the finished video; folder `moving_sofa/reel/`, the long video exists so it is NOT standalone; Studio Research: 11M + 2.7M Short outliers)
+- **Mechanic:** cut-to-fit (new; not in the Mechanic check list): a too-big sofa jams, then a bite is cut out and it gets round while its area counter goes *down*.
+- **Frame 0 (and cover):** bright apartment hallway, 1 m wide, one sharp turn; a huge sofa (a lounge-sofa shape in plan, 2.84 m²) already wedged at the corner, a "1 M" dimension line across the hallway. Header: "CAN THIS SOFA TURN?" (4 words, yes/no bet). Counter "AREA 2.84 m²". Readable at feed size: one big object stuck in one corner.
+- **First 3 s:** sound hit on frame 0 (heavy thump); by 0.5 s the sofa shoves forward and the corner wall flashes ROSE where it jams; by 1.5 s "1 M WIDE · NO TIPPING" in one small line (rules). No reading load after.
+- **Build (≥ 3 states):** (1) ~2–5 s the fail (~25%): it grinds, jams, the ROSE contact points pulse; a 1 m² square ghost slides round the same corner easily beside it ("a square gets round: 1.0"). (2) ~6–10 s the way out: the camera cranes top-down; the inner corner's path is drawn as a glowing ICE half circle through the sofa's body: "WHERE THE CORNER GOES" (one-picture why). (3) ~10–13 s the cut: that half circle is scooped out (a bite, the counter drops 2.84 → 2.21: "LESS SOFA").
+- **Payoff (~14 s, ~62%):** the bitten sofa slides in, swings through the turn with the corner dot riding the bite's edge, and slides out the far arm with the biggest hit and brightest frame; chime. Held 2.5 s top-down beside the 1 m² square ghost: header turns into "THE BITE LETS IT TURN." with "2.2 m² · 2.2× A SQUARE". Feeling: "no way" / "oh, that's why". Ends on a hit with a resolving chord.
+- **Clarity:** one subject (the sofa), one device (the corner dot's path), one counter (m²). ≤ 3 text items; never "Hammersley", "locus" or "area function" on screen.
+- **Maths (verify.py, from `sofa_geom.py` / `build/sofa_geom.json`, nothing hardcoded):** Hammersley sofa = two quarter discs r = 1 + a 1 × 4/π block − a half disc r = 2/π: area π/2 + 2/π = 2.2074; uncut shape = π/2 + 4/π = 2.844; the corner path during the turn lies exactly on the bite arc (distance to the hallway walls ≥ 0 at every pose, touching both walls); the uncut shape collides at some pose. Square = 1.0.
+- **Honest (description + ready replies):** this is Hammersley's 1968 sofa (2.2074). Gerver's 1992 sofa (2.2195) is bigger, and Jineon Baek's 2024 proof that it is the best is a 119-page preprint still under formal checks (re-check status before upload; the long video hedges the same way). Hallway is 1 m wide with one right-angle turn; the sofa may slide and rotate, never tip. Ready replies: "Why not tip it?" (the puzzle is 2D by definition), "Real sofas have legs/depth" (it's a plan-view model), "Is 2.2 the max?" (Gerver 2.2195, proven best in 2024 preprint).
+- **Comment bait:** "Would YOU have cut the sofa?" Also, the pinned comment: guess before watching.
+- **Loop:** answer → bet cut: the held top-down answer hard-cuts back to frame 0's jammed sofa and "CAN THIS SOFA TURN?".
+- **Look:** 3D, **paper_lab** daylit pale hallway claimed by the long video for its 3D hero only; for the reel a new look **hallway_day** variant: warm side light through a doorway, soft contact shadows, plush upholstered sofa (rounded extruded plan, fabric normal), slate-lime identity accents (LIME = sofa that fits, ROSE = collision, ICE = the corner's path). Setting differs from every reel (a real apartment hallway: tv_4k is a living room, bayes a bathroom); camera: a **follow rig** that rides above-behind the sofa and cranes to top-down at the cut (check at build against the last 3 reels' camera: iss_falling, antipodes, saturn_float); music bed: upright-bass walking line + brushes ("moving day"), checked against the last 3 beds at build. Look register row at build.
+- **Titles:** 1. "Can this sofa turn the corner? 🛋️" 2. "The sofa that only fits because of a bite" 3. "Cut a piece out, get a bigger sofa?"
+- **Effort:** M (3D). Opus 5.5, `/effort high`. Stills (frame 0, the jam, the corner-path picture, the payoff) for the user's OK before animating.
+- **Viral score 9:** famous puzzle everyone has lived (moving a sofa), a yes/no bet in second one, a visible fail, a counterintuitive reversal (cut to get bigger) and a one-picture why. Risk: the Moving Sofa puzzle is known to math fans; the bite and the dropping counter are the fresh parts.
+
+**Built (2026-12-21):** Frame 0 is the uncut sofa flush in the hallway (it fits only 0.18 deg of rotation, so it truly cannot turn); the corner's half-circle path is shown as a plan ghost through the piece in the way. The final hold is rotated so the sofa lies horizontal in the safe band beside the 1 m square. New: `hallway_day` look, `reel/bake.py`, `moving_sofa_reel.tsx` hero, `moving_sofa_reel` in core/spec.py HEROES. Payoff 13.5 s (69%), held 3.5 s. Loop is an answer-to-bet hard cut.
+
+### 48–55. Famous-claim family (planned 2026-12-21, after orange_stack's ~5k views in 6 h made the formula 2 for 2)
+Same shape as planets_gap and orange_stack: a well-known claim on frame 0 as a yes/no bet, real objects at true scale, a counter or ruler that moves, a fake-out near 30%, an exact checkable answer. All standalone → `reels/<name>/`. Numbers below are the plan; **each build re-checks them in verify.py from primary sources** (marked "check" where the figure moves or varies by source). None reuses orange_stack's pour-and-stack mechanic (no same-mechanic reel within 30 days).
+
+#### 48. red_spot: "Does Earth still fit in the Great Red Spot?" · 3D · M · **viral 9**
+- **Mechanic:** year scrubber: a true-size Earth sits inside the storm while a year counter runs and the storm shrinks around it.
+- **Fake-out (~30%):** 1879, about 3 Earths fit side by side: "EASY?"
+- **Payoff:** today it's about 1.3 Earths wide: Earth still fits, just: "YES. FOR NOW." Hold on Earth almost touching the storm's edge.
+- **Facts (check):** ~39,000 km wide in 1879 → 16,350 km (Juno, 2017) → ~14,000 km in recent Hubble/OPAL measurements; Earth 12,742 km. Never predict a date it stops fitting; say "still shrinking".
+- **Look:** real Juno/Hubble imagery (NASA, credit), Earth Blue Marble. Niche outlier: "Jupiter vs planets" 832k.
+
+#### 49. everest_trench: "Does Everest fit in the deepest ocean?" · 3D · M · **viral 9**
+- **Mechanic:** sink-and-measure: Everest lowered into the Challenger Deep, a depth gauge on the tall frame as the ruler.
+- **Fake-out (~30%):** the peak goes under 8,849 m… and keeps going: "TOO TIGHT?"
+- **Payoff:** it settles on the floor with about 2 km of water above the summit: "2,086 M TO SPARE." (computed).
+- **Facts (check):** Everest 8,848.86 m (2020 China–Nepal survey); Challenger Deep ~10,935 m (GEBCO/recent surveys; sources differ by ~±20 m, quote the one used).
+- **Spacing:** keep 30+ days from tallest_mountain and earth_smooth (both use Everest).
+
+#### 50. great_wall: "Can you see the Great Wall from space?" · 3D · M · **viral 9**
+- **Mechanic:** eye-pixel test: zoom out from the wall to ISS height while a grid of the eye's "pixels" (1 arcminute) grows over it.
+- **Fake-out (~30%):** at 10 km up it's still a clear line: "EASY?"
+- **Payoff:** at ~420 km one eye-pixel is ~120 m wide and the wall ~6 m: "1/20 OF A PIXEL. NO." Then what *can* be seen (cities at night, big reservoirs).
+- **Facts (check):** 420 km × tan(1′) ≈ 122 m; wall top width ~4–7 m, colour close to the ground around it; astronaut Yang Liwei (2003) said he could not see it. Honest caveat in the description: very long high-contrast lines can be spotted below the eye's resolution; the wall's low contrast is why it can't.
+
+#### 51. sugar_cube: "All of humanity in a sugar cube?" · 3D · M · **viral 8**
+- **Mechanic:** empty the atoms: dive into one atom to show it's almost all empty space, then the crowd collapses at nuclear density.
+- **Fake-out (~30%):** squeezed shoulder to shoulder, 8.1 billion people still fill a city: "TOO BIG?"
+- **Payoff:** without the empty space everyone fits in about 2 cm³: a sugar cube. "AND IT WEIGHS 400 BILLION KG."
+- **Facts (check, compute in verify.py):** ~8.1 × 10⁹ people × ~50 kg average (children included) ≈ 4 × 10¹¹ kg; nuclear density ≈ 2.3 × 10¹⁷ kg/m³ → ≈ 1.8 cm³. Tie-in: this is what a neutron star is.
+- **Spacing:** keep 30+ days from earth_marble (also a squeeze).
+
+#### 52. eclipse_400: "400× bigger and 400× farther: exactly?" · 3D · M · **viral 8**
+- **Mechanic:** line-up rulers: Sun and Moon on two true-scale rulers that slide until they cover each other exactly.
+- **Fake-out (~30%):** the ratio isn't fixed: it swings between about 360 and 420 over the year, so some eclipses leave a ring of fire.
+- **Payoff:** the Moon drifts 3.8 cm farther every year; in roughly 600 million years total eclipses end: "WE LIVE IN THE WINDOW."
+- **Facts (check):** Sun 1,391,400 km / Moon 3,474.8 km ≈ 400.4; distance ratio 149.6 M / 384,400 ≈ 389 (range from perigee/apogee + perihelion/aphelion); 3.8 cm/yr from lunar laser ranging. Post with the 2 Aug 2027 eclipse (timed).
+
+#### 53. saturn_rings: "Are Saturn's rings thinner than paper?" · 3D · M · **viral 8**
+- **Mechanic:** scale swap: the rings turn edge-on and vanish; then they're shrunk to a sheet of paper's thickness.
+- **Fake-out (~30%):** the rings span ~273,000 km: "THICK, SURELY?"
+- **Payoff:** about 10 m thick: at paper's 0.1 mm the sheet would be ~2.7 km across: "THINNER THAN PAPER."
+- **Facts (check):** main rings ~10 m thick (some parts up to ~1 km: say "mostly"); A-ring outer edge ~136,800 km radius; the 23 Mar 2025 ring-plane crossing when the rings almost disappeared from Earth's view (real images if licensable).
+
+#### 54. summer_closer: "Is Earth closer to the Sun in summer?" · 3D · M · **viral 8**
+- **Mechanic:** calendar orbit: Earth travels a true-scale orbit with a date counter and a distance readout.
+- **Fake-out (~30%):** July: 152.1 million km, the farthest of the year: "WAIT, WHAT?"
+- **Payoff:** closest in early January (147.1 million km); the 23.4° tilt makes the seasons: "THE TILT, NOT THE DISTANCE." Bonus: it's summer in Australia then.
+- **Facts (check):** perihelion ~3–4 Jan, aphelion ~3–4 Jul (that year's dates); orbit looks like a circle at true scale (e ≈ 0.017). US-heavy audience, so the northern bet works.
+
+#### 55. dead_stars: "Are the stars you see already dead?" · 3D · M · **viral 8**
+- **Mechanic:** light-age tags: each bright star gets a tag (when its light left) beside its life left.
+- **Fake-out (~30%):** "The light is old…" Betelgeuse's light left ~550–700 years ago and it will explode one day.
+- **Payoff:** almost certainly **none** of the stars you can see is dead: their light is hundreds of years old, their lives last millions to billions. Then the twist: Andromeda's light left 2.5 million years ago, before humans.
+- **Facts (check):** naked-eye stars mostly within ~1,000 light-years (Deneb ~2,600); compute the expected number dead from light-time ÷ lifetime per star in verify.py.
+
 ### Dropped (score under 6)
 - **lagrange_points (5):** the honest mechanic is a 3-body sim in the rotating frame. A marble-on-a-sheet game would be wrong, because L4 and L5 are potential *hills* kept stable by the Coriolis force. Honest version: weak hook.
 - **antipodes (5):** "two opposite places with the same temperature" needs a weather field and an argument. No first-second image grabs. **Re-judged 2026-12-20: see #46 (dig-to-China angle, viral 8).**
@@ -480,6 +552,7 @@ Later (checked, lower priority): `pizza_fold` (Gauss's Theorema Egregium), `frid
 | saturn_float | sea / plain (reel: new sunlit_sea look: a bright blue daylight sky over one endless ocean, clear blue depths with light shafts and caustics; true-size planets from NASA-based maps; GOLD #FFC94A only for Saturn's chip, its density and the answer; standalone reel) | real place, imagined (the open sea, split at the waterline) | over-under (a split-level camera fixed at the waterline, half sky half sea; close on the rocky four, one log pull-back to the giants, a slow push-in on the floating Saturn) | steel-pan notes per planet, deep plunges + splash bursts sized by planet, bubble glugs, a held breath, a bright rising bloop, G major steel-pan chord | bob (words drop in, dip below their line and bob back up like a float) |
 | antipodes | plum / mottled (reel: new plum_study look: a lacquered Blue Marble desk globe on a brass stand, walnut desk in a dusky plum study, warm lamp key + lilac window rim; MAG #FF5FA8 only for China/Argentina, the needle's glowing path and the answer; ICE lilac for the US) | tabletop (a desk globe in a study) → a flat map | spin-the-globe (a near-locked lens while the globe spins on its stand under the needle: crane from high to eye level, a hand flick, a push-in on the strike; then the globe peels flat toward the lens and the camera pushes into the southern half) | earth + desk: glass tap, rumble rising with depth, core boom, hissing splash + falling pluck, globe-bearing zipper whirr, crunch-through + sub drop, harp-like plucks over F minor → F major bells | pierce (a glowing needle streaks through each line; the words appear in its wake) |
 | iss_falling | orbit (standalone; new orbit_window look: true-scale Earth from orbit with MODIS cloud streets over Florida and the Bahamas, Black Marble city lights past the terminator, a raymarched blue limb, a starfield; a glossy scanned apple in sunlight; GOLD for the counter, the crash arcs and the answers, ICE #7FE3FF for the orbit that never lands) | orbit (a 420 km launch tower at Cape Canaveral, true-scale Earth below) | Newton's-cannon sequence: a close-up of the floating apple, a ruler shot of the ISS's height, a low chase camera behind the tower watching the arcs fall away over the horizon, a crane up over a quarter of Earth, a near face-on orbit view as the ring closes, a push-in to the apple flying with the ISS, back to the close-up (seamless) | mission control: signature sting and chime, Quindar beeps, launch whooshes with rising plucks, crash booms (kick + rumble + crack) growing per throw, a riser and doppler for the orbit, A minor → A major bells | decode (sublines flicker through telemetry glyphs and lock in); the header/counter/chips are the signature frame |
+| moving_sofa | slate_lime / plain (reel: new hallway_day look: a daylit apartment hallway, warm wood floor, plush upholstered sofa; LIME = the sofa that fits, ROSE = collision and the cut-out piece, ICE = the corner's path) | real place (an apartment hallway) | follow-then-crane (rides above-behind the sofa, cranes to a top-down plan for the cut, rotated top-down hold for the payoff) | upright-bass walking line + brushes, door slams, drop hit + bell chord at the payoff (A minor pad turning A major) | fade-up (rose line on the collision) |
 
 ## Loop summary
 | Loop type | Reels |
@@ -494,7 +567,7 @@ Later (checked, lower priority): `pizza_fold` (Gauss's Theorema Egregium), `frid
 stop-the-knife (done) · wait-for-the-split · x-ray reveal · tune-the-dial · Tetris fit · ride-the-stack · pick-then-tally ·
 perception poll · single-line draw · shell game · count-along · predict-the-number · settings toggle · lottery drum ·
 domino wave · infinite zoom · find-the-real-one · higher-or-lower · A/B/C quiz · bet-on-a-lane · leaderboard race ·
-rhythm game · bar-chart race · doomed countdown · redline the speedometer · snap the stencil · fast-forward the clock · eyedropper hunt · you-in-the-crowd · hundred-door cascade · 1.5× chain · catch or dodge · side-by-side drop · change the ruler · inspector's gauge · rank the four · brim watch · drop the pin · cheapest tiling · squeeze slider · tape-measure walk · drain-the-sea race (a growing ball beside a fixed rival).
+rhythm game · bar-chart race · doomed countdown · redline the speedometer · snap the stencil · fast-forward the clock · eyedropper hunt · you-in-the-crowd · hundred-door cascade · 1.5× chain · catch or dodge · side-by-side drop · change the ruler · inspector's gauge · rank the four · brim watch · drop the pin · cheapest tiling · squeeze slider · tape-measure walk · drain-the-sea race (a growing ball beside a fixed rival) · year scrubber · sink-and-measure · eye-pixel test · empty the atoms · line-up rulers · scale swap · calendar orbit · light-age tags.
 
 ## Shared kit: `core/reel/` (extract after approval)
 | From slice_einstein | Becomes | Generalised to |

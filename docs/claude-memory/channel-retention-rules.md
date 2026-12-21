@@ -89,3 +89,10 @@ live source.
 
 falling_slinky and brachistochrone are Short/reel only. coastline and orange_stack are parked. The second layer for
 each idea is in IDEAS_NEXT15.md under "Everyday track".
+
+**Long-video views 2026-12-21 (Studio list):** screen_yellow 1,608 · planets 346 · gravity_tunnel 331 · infinite_hotel 262 ·
+time_dilation 228 · monty 211 · paper_fold 130 · bayes 115 · birthday 96 · solar 50. Only the everyday "your device" topic
+broke out, which confirms the everyday track leading the queue. A/B tests run until about 27–30 Dec. planets and
+infinite_hotel had no A/B running, though their v2 thumbnails exist. The planets reel (16.6k) gave its long video only
+~346 views, so check the Related video link. No card change (2026-12-21).
+

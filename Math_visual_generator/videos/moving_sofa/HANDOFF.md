@@ -1,4 +1,4 @@
-# HANDOFF: moving_sofa (chat B3: stills OK'd, 480p draft done + preflight clean; WAITING for the user's notes on the first 45 s)
+# HANDOFF: moving_sofa (chat C DONE 2026-12-20: built; waiting on the user's upload + 48 h check)
 
 ## Done in chat A (2026-12-20)
 Script approved (`script_review.md` stamped), `verify.py` ALL PASS, `shots.json` plan (device = THE CARVING, colours,
@@ -84,9 +84,27 @@ still not formally peer-reviewed in May 2026; the narration hedges this. Re-chec
   the sofa (cv(0, −0.95)); proof ruler `ry` = −1.45 + (v − 2)·8.6 and Gerver's sofa lifted to −0.35 (out of the
   caption band); punch on "hits" 0.05.
 
-## Next
-Apply the user's notes on the 480p draft → HD: `render.py --quality h --jobs 12` → `shot3d.py` → `finish.py videos/moving_sofa`
-→ `preflight.py videos/moving_sofa` → fix every FAIL, justify every WARN → HD PREFLIGHT PASS → stop (chat C wraps up).
+## Opening rework (user asked "is the first 10 s catchy?", 2026-12-20)
+The verdict was no: an abstract close-up at 0:00, a "trough" that didn't read as a sofa, a near-still 3.6–8.6 s, and
+"cut a piece out" never shown. Changes: the back band now wraps both ends into armrests (bake3d `outer` y > 0.015);
+the hook opens on the whole sofa already turning (s 10 → 23 over 0–3 s); K0 dist 4.1 → hero → slow orbit to az 76;
+"Cut": the missing piece (`piece` in the JSON) fills the bite, turns ROSE on "out" and lifts away (no shadow);
+the swing glimpse is on "smaller". Audio: song part 0 gain 0.45 → 0.65; scene.py sfx pop on "Cut", whoosh on "out" #2,
+thud on "smaller". The extreme close-up from the plan is dropped. The corner note now has a dark text shadow (lands at HD).
+
+## HD (2026-12-20)
+`moving_sofa.mp4` (1080p60, 4:15). Preflight: final_check PASS (format, loudness, dead air), captions PASS, qa 1 WARN:
+- STILL 250.75 s (4 s): the dimmed end-screen hold under the pointer line, by design (the YouTube end-screen elements sit
+  on it). Accepted.
+- Fixed in HD: STILL at 96 s (3 s hold on "So watch where the corner goes") → slow camera push on the corner dot.
+- The HOOK/SPARSE/STILL/HIT lines printed before the summary come from the 2D-only render under the 3D shots; ignore.
+
+## Next: chat C (`Model: Sonnet 5.5. Continue moving_sofa from videos/moving_sofa/HANDOFF.md (chat C, BUILD_CARD.md).`, /effort medium)
+BUILD_CARD step 5: identity check → register; UPLOAD.md (3 titles, description with chapters from narration.json,
+AUTHENTICITY block, music credit Patrick Patrikios – Away, 3 hashtags; end screen = infinite_hotel + subscribe);
+two v2 thumbnails (thumb_moving_sofa.tsx: the bright 3D sofa with the corner in the bite works, see the hook at 0:03);
+captions_srt.py; master4k.py in the background; re-check Baek's peer-review status before upload (the narration hedges
+it); SERIES.md row → built; queue the reel (`/reel moving_sofa`, reel #2 in REEL_STATUS).
 
 ## Known 3D nits (fix at QA if the user agrees)
 - Hook 0:00 close-up is mostly flat lime fabric (no weave texture); the slab top is plain matte.
@@ -107,3 +125,10 @@ Apply the user's notes on the 480p draft → HD: `render.py --quality h --jobs 1
 - End pointer: infinite_hotel (published) → the end screen's video element.
 - Reel = reel #2 in REEL_STATUS (its own `/reel moving_sofa` chat later).
 - `shapely` was pip-installed in chat B (sofa_geom.py and bake3d.py need it). matplotlib isn't installed (use PIL).
+
+## Chat C done (2026-12-20)
+identity registered (IDENTITY OK); `UPLOAD.md` (3 titles, chapters, description, tags, pinned comment, end screen = infinite_hotel);
+thumbnails v2 A/B (`thumb_moving_sofa.tsx`, `thumbs_v2.json`; sheet in build/thumb_sheet.jpg; hallway/sofa pieces exported from
+moving_sofa_hall.tsx); `moving_sofa.en.srt` (112 cues); `moving_sofa_4k.mp4` via master4k.py (log build/master4k.log; check it
+finished before upload); SERIES.md = built. Baek re-check 2026-12-20: still under review at Annals of Mathematics, narration hedge holds.
+Left for the user: upload, Test & compare, authenticity single-video check not run, 48 h numbers into NOTES.md; reel = fresh `/reel moving_sofa`.

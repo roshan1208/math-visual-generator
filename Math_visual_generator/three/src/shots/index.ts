@@ -20,6 +20,8 @@ import {ThumbWagonWheel} from './thumb_wagon_wheel';
 import {ThumbChaosPendulum} from './thumb_chaos_pendulum';
 import {ThumbSunflower} from './thumb_sunflower';
 import {ThumbSunlightAge} from './thumb_sunlight_age';
+import {ThumbMovingSofa} from './thumb_moving_sofa';
+import {ThumbFourierDraw} from './thumb_fourier_draw';
 import {ThumbFoucault} from './thumb_foucault';
 import {ThumbFourthDimension} from './thumb_fourth_dimension';
 import {ThumbCoinRotation} from './thumb_coin_rotation';
@@ -123,6 +125,8 @@ export const SHOTS = {
   thumb_chaos_pendulum: ThumbChaosPendulum,
   thumb_sunflower: ThumbSunflower,
   thumb_sunlight_age: ThumbSunlightAge,
+  thumb_moving_sofa: ThumbMovingSofa,
+  thumb_fourier_draw: ThumbFourierDraw,
   thumb_foucault: ThumbFoucault,
   thumb_fourth_dimension: ThumbFourthDimension,
   thumb_coin_rotation: ThumbCoinRotation,

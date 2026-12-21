@@ -1,0 +1,165 @@
+[
+ {
+  "name": "A",
+  "concept": "a chain of polished gold rings, each spinning on the rim of the one before, its pen finishing a glowing pink cat",
+  "comp": "thumb-fourier-draw",
+  "hook": "thumb_hook.py:props",
+  "props": {
+   "shape": "cat",
+   "n": 300,
+   "t": 0.9,
+   "show": 40,
+   "orbit": [
+    13.8,
+    90,
+    52,
+    20
+   ],
+   "look": [
+    -1.2,
+    0,
+    0.25
+   ],
+   "key": [
+    -3,
+    8,
+    5
+   ],
+   "keyI": 2.4,
+   "env": 0.9,
+   "exposure": 1.0,
+   "neon": "#FF2E9A",
+   "ringC": "#E8B64C",
+   "panels": [
+    [
+     "#FFD27A",
+     [
+      0,
+      8,
+      4
+     ]
+    ],
+    [
+     "#FF2E9A",
+     [
+      7,
+      3,
+      -5
+     ],
+     0.5
+    ]
+   ],
+   "halo": 0.35,
+   "lift": 0.14,
+   "shadow": 0.32,
+   "traceR": 0.045
+  },
+  "backdrop": [
+   "#2E5BFF",
+   "#1433C4",
+   [
+    0.66,
+    0.45,
+    0.4
+   ]
+  ],
+  "text": "CIRCLES|*DREW THIS*",
+  "box": [
+   0.02,
+   0.2,
+   0.4,
+   0.78
+  ],
+  "accent": "#FFD23F"
+ },
+ {
+  "name": "B",
+  "concept": "fifty chrome rings, every one perfectly round, their pen turning a dead-sharp corner of a glowing square",
+  "comp": "thumb-fourier-draw",
+  "hook": "thumb_hook.py:props",
+  "props": {
+   "shape": "square",
+   "n": 50,
+   "t": 0.985,
+   "show": 50,
+   "scale": 0.95,
+   "orbit": [
+    17.0,
+    90,
+    55,
+    20
+   ],
+   "look": [
+    0.0,
+    0,
+    0.15
+   ],
+   "key": [
+    3,
+    8,
+    5
+   ],
+   "keyI": 2.4,
+   "env": 0.9,
+   "exposure": 1.0,
+   "neon": "#22D8FF",
+   "ringC": "#E6E8EC",
+   "lift": 0.14,
+   "shadow": 0.32,
+   "halo": 0.14,
+   "traceR": 0.065,
+   "thick": 0.045,
+   "panels": [
+    [
+     "#FFFFFF",
+     [
+      0,
+      8,
+      4
+     ]
+    ],
+    [
+     "#22D8FF",
+     [
+      -7,
+      3,
+      -5
+     ],
+     0.6
+    ],
+    [
+     "#FFFFFF",
+     [
+      7,
+      4,
+      -3
+     ],
+     0.5
+    ]
+   ],
+   "roll": 0.75
+  },
+  "backdrop": [
+   "#FF9A2E",
+   "#F2541B",
+   [
+    0.4,
+    0.5,
+    0.5
+   ]
+  ],
+  "text": "CORNERS|FROM|*CIRCLES*",
+  "box": [
+   0.63,
+   0.12,
+   0.98,
+   0.88
+  ],
+  "accent": "#28E0FF",
+  "crop": [
+   0.69,
+   0.5,
+   1.32
+  ]
+ }
+]

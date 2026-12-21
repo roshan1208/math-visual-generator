@@ -255,6 +255,7 @@ class MovingSofa(BaseScene):
         sh(PH["split"] - 0.2, (xs + 0.9, -0.25), 1.1, 2.0, io)
         sh(T["swing"] - 0.3, (xs + 0.6, -0.4), 1.12, 1.4, io)
         sh(T["hits"] + 1.4, (xs + 1.1, -1.0), 1.45, 3.8, io)                 # the rewind: push in on the block
+        sh(T["b_watch"] - 0.3, (xs + 1.3, -0.95), 1.65, 2.9, io)            # "watch where the corner goes": creep in on the dot
         sh(T["clears"] - 1.4, (xs + 0.6, 0.2), 1.0, 1.4, io)
         sh(PH["tradeoff"] - 0.2, (xt, 0.3), 1.0, 2.0, io)
         sh(T["here"] - 0.05, (xc, 0.4), 1.0, 0.01)

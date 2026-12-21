@@ -25,8 +25,8 @@ def main(path):
     dur = int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3])
     v = re.search(r"Video: .*?(\d{3,4})x(\d{3,4})[ ,].*?([\d.]+) fps", info)
     fails, warns = [], []
-    if not v or (v[1], v[2]) != ("1920", "1080") or float(v[3]) < 29:
-        fails.append(f"format: {v[1] + 'x' + v[2] + ' ' + v[3] + ' fps' if v else 'no video stream'} (want 1920x1080)")
+    if not v or (v[1], v[2]) not in (("1920", "1080"), ("3840", "2160")) or float(v[3]) < 29:
+        fails.append(f"format: {v[1] + 'x' + v[2] + ' ' + v[3] + ' fps' if v else 'no video stream'} (want 1920x1080 or 3840x2160)")
     if "Audio:" not in info:
         fails.append("no audio stream")
     a = subprocess.run([FF, "-nostats", "-i", path, "-vn", "-af",

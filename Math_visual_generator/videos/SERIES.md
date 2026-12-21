@@ -30,7 +30,7 @@ Done: ~~`tv_4k`~~ built (Your phone is lying to you, ep 1) · ~~`afterimage_colo
 2. `blind_spot` (How pictures really work, ep 4)
 3. `qr_damage` (Your phone is lying to you, ep 2)
 4. `crash_floors` (stopping distance merged in)
-5. `moving_sofa` (new: the biggest sofa that turns a corner; 11M + 2.7M Short outliers; Gerver's sofa ≈ 2.2195, Baek's 2024 proof. Chat A fact-checks first; its reel is reel #2)
+5. ~~`moving_sofa`~~ **built** 2026-12-20, upload pending; reel #2 in REEL_STATUS (new: the biggest sofa that turns a corner; 11M + 2.7M Short outliers; Gerver's sofa ≈ 2.2195, Baek's 2024 proof. Chat A fact-checks first; its reel is reel #2)
 6. `jpeg_missing` (How pictures really work, ep 5)
 7. `missing_bass` (Your phone is lying to you, ep 3)
 8. `compound_72`

@@ -85,6 +85,17 @@ with a famous NASA number (a pattern, not yet a rule). Applied: REEL_CARD formul
 water_ball and saturn_float (same family) moved to the top of "Ready to post". A hard cut and a calm opening didn't
 block a fast start, so the seamless loop stays a hypothesis. The 72-h stayed %, rewatch level and traffic are still
 needed for the ledger. The long orange_stack video stays parked: the reel's draw was the Sun/Earth claim, not Kepler.
+2026-12-21 (user said yes): 8 new famous-claim reels planned as REELS_PLANS #48–55 (red_spot, everest_trench,
+great_wall, sugar_cube, eclipse_400, saturn_rings, summer_closer, dead_stars); REEL_STATUS top 20 re-ranked with
+jump_space, all_gold, red_spot, everest_trench, great_wall first.
+
+**Review 2026-12-21 (user's hypothesis "great visual + informative gets pushed"):** partly true. Visual + info is the
+entry ticket, not the trigger. The proof is the planets_gap pair: the same visuals and facts got 16.6k as a 21 s question
+reel and 1.4k as a 57 s statement trailer. black_hole (the most stunning visual, informative, statement) stayed at
+baseline at 2.1k. Questions on dark or abstract frames (slice_einstein 1.4k, gravity_tunnel 1.7k) also stayed at
+baseline. Breakouts need all of: a bet in second 1, a familiar bright hero, ≤ 30 s, and a visible payoff. No card change
+made. New: chaos_pendulum ("1,000 pendulums. Wait for it…", pure spectacle) is growing late, 1.6k → 2.55k. orange_stack
+was NOT in the YouTube Shorts list on 2026-12-21; the user was asked which platform the 5k came from.
 
 **Why:** this evidence drives the Reel v3 plan (2026-12-18).
 **How to apply:** build "will it fit" / "guess which" bets first. Still missing: viewed-vs-swiped and traffic source.
