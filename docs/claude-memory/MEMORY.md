@@ -27,3 +27,4 @@
 - [reels posted snapshot](reels-posted-snapshot.md) — 2026-12-18 snapshot + winning title form; live board is now reels/REEL_STATUS.md (standalone reels in reels/<name>/)
 - [reel static/flat lesson](reel-static-flat-lesson.md) — iss_falling v1 rejected: 10 s static climb + flat lighting; check 1-fps sheet, event every 2-3 s, depth in space shots
 - [channel data log](channel-data-log.md) — Studio snapshots + conclusions live in channel/DATA_LOG.md; add a dated entry whenever the user shares data
+- [laptop2 batch](laptop2-batch.md) — 2026-12-21: 15 reels + 5 long videos built on a second laptop (branch laptop2, /LAPTOP2.md); don't build those here; 'merge laptop2'
