@@ -3,7 +3,7 @@ render, so it misses everything inside 3D shots and everything finish.py does to
 
   python core/final_check.py videos/<name>/<name>.mp4      # prints FAIL/WARN lines, exit 1 on any FAIL
 
-FAIL: wrong format, loudness off -14 LUFS by > 1, true peak above 0 dBTP (clipped), dead air (true silence,
+FAIL: wrong format (854x480 drafts only WARN), loudness off -14 LUFS by > 1, true peak above 0 dBTP (clipped), dead air (true silence,
 music included) of >= 1.5 s in the first 45 s.
 WARN: a peak above -1 dBFS, dead air >= 2.5 s later, a frozen picture >= 4 s, more than 20% of 3 s windows with almost no visible change,
 more than 2 s of near-black frames. Decide each one: fix it, or say in the wrap-up why it is intended.
@@ -25,7 +25,9 @@ def main(path):
     dur = int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3])
     v = re.search(r"Video: .*?(\d{3,4})x(\d{3,4})[ ,].*?([\d.]+) fps", info)
     fails, warns = [], []
-    if not v or (v[1], v[2]) not in (("1920", "1080"), ("3840", "2160")) or float(v[3]) < 29:
+    if v and (v[1], v[2]) == ("854", "480") and float(v[3]) >= 29:
+        warns.append("format: 854x480 draft (fine for the draft preflight; the final must be 1920x1080 or 3840x2160)")
+    elif not v or (v[1], v[2]) not in (("1920", "1080"), ("3840", "2160")) or float(v[3]) < 29:
         fails.append(f"format: {v[1] + 'x' + v[2] + ' ' + v[3] + ' fps' if v else 'no video stream'} (want 1920x1080 or 3840x2160)")
     if "Audio:" not in info:
         fails.append("no audio stream")

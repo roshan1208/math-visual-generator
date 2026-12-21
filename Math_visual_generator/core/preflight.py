@@ -75,6 +75,13 @@ def long_video(d: Path, video: Path, out: Path):
         if l.startswith(("FAIL", "WARN")) and "(" not in l[:6]:
             add(l[:4], "final_check", l[5:].strip())
     add("PASS" if code == 0 else "FAIL", "final_check", txt.strip().splitlines()[-1] if txt.strip() else "no output")
+    # every spoken number, as the reel path already does (BUILD_CARD: verify.py PASS/FAIL on every spoken number)
+    if (d / "verify.py").exists():
+        code, txt = run_tool([str(d / "verify.py")], cwd=d)
+        vf = [l for l in txt.splitlines() if l.startswith("FAIL")]
+        add("PASS" if code == 0 and not vf else "FAIL", "verify.py", f"{len(vf)} fail(s)" + "".join(f"\n        {f}" for f in vf[:8]))
+    else:
+        add("WARN", "verify.py", "missing: every spoken number needs a check")
     # captions: the frame at the middle of each phrase, bottom band only; captions must sit inside the frame
     # captions change every few words: sample one word in eight across the narration
     words = [w for p in narr["phrases"] for w in p.get("words", [])]

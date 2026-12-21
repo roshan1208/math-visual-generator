@@ -1,0 +1,144 @@
+# DATA_LOG: channel numbers and what they taught us (newest first)
+
+Add a dated entry each time the user shares Studio data. Keep the numbers and the conclusion; change rules only when the
+data clearly shows it (the user's standing rule). Per-reel results go in `videos/REEL_LEDGER.md`; per-video 48-hour
+checks go in `videos/<name>/NOTES.md`.
+
+When a retention graph is shared, read it against the script's beat times (`build/narration.json`): where the bet
+starts, the first reward, the hardest step, the payoff. A dip or spike means look at that scene before deciding:
+a spike can be confusion (rewinds), not interest. For Shorts, note engaged views beside views when Studio shows them.
+
+## 2026-12-21: Shorts list and Videos list (Studio → Content, sorted by views)
+
+### Shorts
+| Short | Length | Title form | Views |
+|---|---|---|---|
+| planets_gap reel ("Every planet vs the gap to the Moon. Will they fit?") | 0:21 | question bet | 16,640 (plateaued) |
+| paper_fold ("Guess which fold reaches the Moon (most people are way off)") | 0:29 | guess bet | 4,104 |
+| chaos_pendulum ("There are 1,000 pendulums here. Wait for it…") | 0:21 | promise | 2,550 (still growing: 1,614 on 12-18) |
+| black_hole ("Every black hole drawing is wrong. Here's the real one.") | 0:29 | statement | 2,078 |
+| time_dilation ("This particle should die after 660 m. It falls 15 km.") | 0:23 | statement | 1,902 |
+| gravity_tunnel ("London → Paris or straight through the Earth: which ball wins?") | 0:21 | question | 1,721 |
+| solar_motion ("That Famous Solar System Animation Is Wrong") | 0:51 | statement | 1,525 |
+| infinite_hotel ("Every room is full. Infinite rooms. One more guest.") | — | statement | 1,471 |
+| slice_einstein ("Can you guess who? (it's harder than you think)") | 0:30 | question | 1,445 |
+| planets_gap trailer ("Every Planet Fits Between the Earth and the Moon") | 0:57 | statement | 1,422 |
+
+orange_stack (reported ~5k in 6 h on 2026-12-20) is not in this list. Confirm the platform before relying on the
+"famous-claim formula 2 for 2" note in REEL_CARD.
+
+**Conclusion (user's hypothesis: "great visual + informative gets pushed"):** partly true. Visual + information is the
+entry ticket, not the trigger.
+- The planets_gap pair is the clearest test. Same visuals and facts: 16.6k as a 21 s question reel, 1.4k as a 57 s
+  statement trailer.
+- black_hole (the most stunning visual, informative, statement opening) stayed at the ~1.5–2k baseline.
+- Questions on dark or abstract frames (slice_einstein, gravity_tunnel) also stayed at baseline.
+- **A breakout needs all four:** a bet in second 1, a bright familiar real object, ≤ 30 s, a visible satisfying payoff.
+  All four are already in REEL_CARD, so no rule change.
+- Watch: chaos_pendulum (pure spectacle + "wait for it") is the only one growing late. Check it again next screenshot.
+
+### Long videos
+| Video | Topic type | Length | Views | Thumbnail A/B |
+|---|---|---|---|---|
+| Your Screen Has Never Shown You Yellow | everyday: the viewer's own device | 5:42 | 1,608 | running |
+| Every Planet Fits Between the Earth and the Moon | space | 1:53 | 346 | **none** (v2 files exist) |
+| Fall Through the Earth and You Pop Out in 42 Minutes | physics | 7:04 | 331 | running |
+| Hilbert's Hotel: The Hotel That's Full, and Still Has Room | abstract maths | 4:06 | 262 | **none** (v2 files exist) |
+| Why Moving Clocks Run Slow (and How Muons Prove It) | physics | 4:23 | 228 | running |
+| The Game Show Question That Fooled Mathematicians | probability | 4:01 | 211 | running |
+| Fold Paper 42 Times and It Reaches the Moon | maths | 1:47 | 130 | running |
+| A 99% Accurate Test Says You're Sick. You Probably Aren't. | probability | 5:07 | 115 | running |
+| Just 23 People, and It's a Coin Flip Two Share a Birthday | probability | 4:14 | 96 | running |
+| That Famous Solar System Animation Is Wrong | space | — | 50 | running |
+
+**Conclusion:**
+- Only the everyday "your device" topic broke out (5× the next). This confirms the everyday track leading SERIES.md.
+- Retention is not the problem (58–60% average viewed, 2026-12-20 data); reach is. 99.6% of viewers are new.
+- Length doesn't explain it: the 1:47 and 1:53 videos did no better.
+- Thumbnail rules wait for the A/B results, about 27–30 Dec.
+- Funnel leak: the planets reel (16.6k) sent its long video only ~346 views. Check every reel's Related video link.
+- No card change.
+
+### Subscribers
++38 in 28 days; planets_gap reel 16.6k views → +17 (≈ 1 per 1,000, the normal Shorts rate). Long videos convert about
+10× better, but get few views. Actions: post 1 ready reel a day at 3:30 am IST; Related video on every reel; a channel-page
+promise line; the "Subscriber test" in REEL_CARD (series kicker + pinned promise on jump_space, all_gold, red_spot;
+keep it if subscribers per 1,000 views at least double).
+
+## 2026-12-20: long-video Studio insights, Research tab (Shorts outliers) and Audience tab
+
+### Long videos (since published)
+| Video | Length | Views | Impressions | CTR | Still watching at 0:30 | Avg viewed | Likes | Traffic |
+|---|---|---|---|---|---|---|---|---|
+| screen_yellow | 5:42 | 1.6k | 13.4k | 3.7% | 64% | 31% | 83% | browse 75% |
+| monty_hall v2 | 4:01 | 211 | 1.3k | 2.9% | 73% | 58% | 100% | |
+| bayes_test v2 | 5:07 | 115 | 1.2k | 3.5% | 74% | 60% | 83% | |
+| planets long | 1:53 | 345 | 3.7k | 5.2% | 55% | 50% | | suggested 81% (from the reel) |
+| card_shuffle | 3:10 | 17 | 109 | 7.3% | | | | sample too small |
+
+screen_yellow's curve leaks steadily with no plateau; monty and bayes go flat after 0:30.
+**Conclusion:** the story engine holds viewers (58–60% average viewed at 4–5 min is strong). The bottleneck is reach
+(topic and CTR), plus broad-topic videos paying off their promise late, which confirms the "promise shown by 0:40" rule.
+Goal: a screen_yellow-style topic with a monty/bayes-style structure. Added Spikes/Dips to the 48-hour check
+(BUILD_CARD). No other card change.
+
+### Audience
+18.8k monthly audience: 99.6% new, 0.4% casual, 0% regular. +38 subscribers in 28 days. "Videos growing your
+audience": only the planets_gap reel is High. With no returning viewers, long-video test pools stay small, which is
+why long-video impressions are low.
+
+### Research tab: Shorts outliers in our niche
+- **The repeated format** (dozens of examples; matches planets_gap): a question header that stays at the top for the
+  whole Short ("How many clacks?", "Which crowd syncs first: 10, 100 or 300?"), a live counter under it, one clean
+  simulation, the answer at the end. Multiple choice ("which one first?") makes the viewer commit.
+- The top niche channels (Inside The Surface, MathCa, MathMotion) reuse ONE signature template across subjects.
+  Small channels (1k–15k subscribers) break out at 10–100× their usual views, so topic and format do the work.
+- **Validated topics we already had:** iss_falling (a similar Short: 3.8M, 67×), sunflower (82k), earth_marble
+  ("if Earth shrank to the size of a virus"), saturn_float, paper folding (saturated).
+- **Outlier topics we didn't have:** moving sofa (11M + 2.7M; proved by Baek, 2024), rice on a chessboard / Tower of
+  Hanoi, metronome sync, hourglass flow, light vs the scale of the universe, Jupiter vs all planets (832k in 2 days),
+  Britain's power grid at half-time (8.5M). Each needs a fact check.
+
+**Applied (user OK):** both queues re-ranked to a top 20 (moving_sofa added to both); reels got one fixed signature
+frame (REEL_CARD "Signature frame") while long videos keep full variety; 4K upload master added. The research
+screenshots were Shorts only; for long-video research, switch the Research filter to long videos.
+
+## 2026-12-18: Shorts views and reel insights
+
+| Short | Length | Title | Views | Stayed to watch | Notes |
+|---|---|---|---|---|---|
+| planets_gap reel | 21 s | "…Will they fit?" (bet) | 16,479 | 74.8% | feed 77%, search 18%; ~13 s per view; retention starts ~160% (loops); +17 subs, 104 likes; plateaued after 2–3 days |
+| paper_fold | 29 s | "Guess which fold reaches the Moon (most people are way off)" | 3,843 | 69.0% | feed 94%; middle leaks steadily (~150% → 95% by 0:24); +2 subs |
+| black_hole proof Short | 29 s | "Every black hole drawing is wrong" | 2,066 | 56.6% | best like rate 1.5%, 4 comments |
+| time_dilation | 23 s | statement | 1,886 | 56.8% | flat from day 1 |
+| slice_einstein | 30 s | "Can you guess who?" (darkish frame) | 1,438 | 67.2% | few rewatches (~115% at 0:00) |
+| infinite_hotel | 21 s | statement | 1,455 | 52.5% | flat from day 1 |
+| solar_motion | 51 s | statement | 1,521 | 48.9% | 28% from search |
+| planets_gap trailer | 57 s | "Every Planet Fits…" (statement) | 1,417 | | cut from the long video |
+
+**Conclusions:**
+- Baseline: about 1.4–2k is the feed's first test batch.
+- The ladder: stayed 75% → 16.5k, 69% → 3.8k, 57% → 1.8k, 52% → 1.4k. Below about 65% the feed stops after the test
+  batch, so frame 0 decides everything.
+- A question/guess bet is the strongest swipe factor; the push also needs rewatches (the loop) and a satisfying payoff.
+- The purpose-built reel beat the trailer cut from the long video 11.6× (not a pure title test), which backs "no
+  trailers".
+- Viral scores predicted the order (planets_gap 9, paper_fold 8, time_dilation 6).
+
+**Applied:** REEL_CARD v3 enforces only the proven rules (a question/guess bet on frame 0, a familiar subject, viral
+≥ 8, every reel logged in REEL_LEDGER). Bright frame 0, length, loop timing and packaging extras stay hypotheses.
+
+## 2026-12-15: first week of YouTube data (long videos)
+- Only about 60–65% of viewers were still watching at 0:30; retention after that was healthy.
+- screen_yellow likes 85.7%: its title promise (a yellow pixel) first appears at 2:44.
+- Audience US/CA/UK; 46–54% of watch time is on TV. Claim-style thumbnails got 3.8–6.5% CTR.
+
+**Applied:** SCRIPT_CARD "Opening gate" (first sentence is the claim; the thumbnail's image on screen at 0:00–0:03;
+proof underway by 0:30; promise shown by 0:40; a second layer by 2:30), `core/opening_check.py`, `core/captions_srt.py`
+(exact-script subtitles), scheduled uploads 2–3 h before the US peak (about 3:30–5:30 am IST), Test & compare run in
+full, likes judged only after 50+ votes. Built videos keep their openings (user decision). The everyday track was
+started (the goal: a real audience and a second income).
+
+## Sources
+The same snapshots, with more detail, are in `docs/claude-memory/channel-retention-rules.md`, `shorts-week-data.md`
+and `niche-research-2026-12-20.md`. Per-reel results: `videos/REEL_LEDGER.md`.

@@ -43,6 +43,12 @@ Why: 99.6% of our viewers are new and 0% return. The niche's breakout Shorts, an
 - Animated and rendered reels need no AI label. Tick "altered or synthetic content" only if a photoreal render could be mistaken for real footage of a real event; also put "SIMULATION" in a corner note.
 - The UPLOAD.md "HOW THIS VIDEO WAS MADE" line stays.
 
+## Subscriber test (2026-12-21, an experiment, not a rule): the next 3 reels built (jump_space, all_gold, red_spot)
+Why: Shorts give about 1 subscriber per 1,000 views (planets_gap: 16.6k views, +17 subscribers). Viewers like a reel but have no reason to follow.
+- **On screen:** a small series kicker above the question header, "FAMOUS CLAIMS, TESTED" (no number, so posting order doesn't matter), part of the signature frame (`frame.json` "kicker"), inside the safe zone, at least 42 px tall, in the frame's ink colour (the logo orange stays for the counter). Visible from frame 0 until the payoff. If `three/src/kit/frame.tsx` has no optional "kicker" field yet, the first of the 3 builds adds it (off by default, so older reels are unchanged) and shows it in the stills.
+- **Pinned comment:** first line "A famous claim, tested every day. Which one should I test next?", then the reel's usual pinned question.
+- **Ledger:** log "subscriber test" as a hypothesis for each of the 3. Judge 7 days after the third is posted: subscribers per 1,000 views vs the posted reels without it (baseline about 1 per 1,000). Keep it if it's at least 2× the baseline, drop it otherwise, and tell the user either way.
+
 ## Reel v3 (channel data 2026-12-18): only what the data clearly shows
 Data from 7 posted reels, in `videos/REEL_LEDGER.md`. "Stayed to watch" decides the push: the two reels with 69–75% got 3.8k–16.5k views; every reel at 49–57% stopped at the ~1.5k test batch.
 **Proven, apply now:**

@@ -15,6 +15,7 @@
 | `banner.png` | Banner image. The title sits inside the 1546×423 safe area, so it shows on phone, desktop and TV | 2560×1440 |
 | `watermark.png` | Video watermark (Customization → Branding → "Entire video") | 150×150, transparent |
 | `brand.py` | Regenerates all three (commands at the top of the file) | |
+| `DATA_LOG.md` | Every Studio data snapshot the user shares, with the conclusion drawn (newest first) | |
 
 Brand colours: night `#06080C`/`#161B28`, gold `#FFB13B`, cream `#ECE8E1`, cyan `#7FD8FF`.
 Fonts: Segoe UI Heavy (name), Georgia Italic (tagline). The videos deliberately don't share one look, so the

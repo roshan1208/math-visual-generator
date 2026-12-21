@@ -20,7 +20,14 @@ from reel.checks import FF, probe  # noqa: E402
 # brightness is judged on the 95th-percentile luma (the hero's highlights: 139 / 54 / 200). infinite_hotel is bright
 # and fails on motion (0.61) instead.
 T = dict(motion=(2.0, 0.8), peak_db=(-20.0, -30.0), p95=(120.0, 90.0), contrast=(42.0, 36.0),
-         bet_px=(90, 70), loop=2.0, dur=(18.0, 25.0))  # (pass_at_least, warn_at_least)
+         bet_px=(90, 70), loop=2.0, dur=(15.0, 30.0, 35.0))  # (pass_at_least, warn_at_least)
+# 2026-12-21: motion / audio / brightness / contrast were calibrated on 3 reels, so they cap at WARN (look, then fix
+# or give a reason); a missing loop is WARN (REEL_CARD: loops are a bonus). Length follows REEL_CARD: 15-35 s, and
+# over 30 s is WARN (every breakout so far is <= 30 s).
+
+
+def _soft(lv):
+    return "WARN" if lv == "FAIL" else lv
 
 
 def _frames(vid, ss, n, w=270, h=480):
@@ -67,13 +74,13 @@ def hook_check(video: Path) -> list[tuple[str, str, str]]:
     fr = _frames(video, 0, 30)
     last = _frames(video, max(probe(video)["dur"] - 0.2, 0), 12)
     m = float(np.abs(np.diff(fr[:30], axis=0)).mean()) if len(fr) > 1 else 0.0
-    r.append((_grade(m, T["motion"]), "motion 0-0.5s", f"mean frame diff {m:.2f}/255"))
+    r.append((_soft(_grade(m, T["motion"])), "motion 0-0.5s", f"mean frame diff {m:.2f}/255"))
     pk = _audio_peak_db(video)
-    r.append((_grade(pk, T["peak_db"]), "audio hit <0.1s", f"peak {pk:.1f} dBFS"))
+    r.append((_soft(_grade(pk, T["peak_db"])), "audio hit <0.1s", f"peak {pk:.1f} dBFS"))
     f0 = fr[0]
     luma, p95, rms = float(f0.mean()), float(np.percentile(f0, 95)), float(f0.std())
-    r.append((_grade(p95, T["p95"]), "frame0 brightness", f"p95 luma {p95:.0f}/255 (mean {luma:.0f})"))
-    r.append((_grade(rms, T["contrast"]), "frame0 contrast", f"RMS contrast {rms:.0f}"))
+    r.append((_soft(_grade(p95, T["p95"])), "frame0 brightness", f"p95 luma {p95:.0f}/255 (mean {luma:.0f})"))
+    r.append((_soft(_grade(rms, T["contrast"])), "frame0 contrast", f"RMS contrast {rms:.0f}"))
     bet = _bet_px(video.parent.parent) or _bet_px(video.parent)
     if bet and bet[0]:
         px, words = bet
@@ -84,9 +91,10 @@ def hook_check(video: Path) -> list[tuple[str, str, str]]:
     else:
         r.append(("WARN", "bet text", "no shots.json bet layer at t=0; skipped"))
     ld = float(np.abs(last[-1] - f0).mean()) if len(last) else 255.0
-    r.append(("PASS" if ld < T["loop"] else "FAIL", "last vs frame0", f"mean diff {ld:.2f}/255 (<{T['loop']:.0f})"))
+    r.append(("PASS" if ld < T["loop"] else "WARN", "last vs frame0", f"mean diff {ld:.2f}/255 (<{T['loop']:.0f})"))
     dur = probe(video)["dur"]
-    r.append(("PASS" if T["dur"][0] <= dur <= T["dur"][1] else "FAIL", "length", f"{dur:.1f} s (18-25)"))
+    lo, ok, hi = T["dur"]
+    r.append(("PASS" if lo <= dur <= ok else "WARN" if ok < dur <= hi else "FAIL", "length", f"{dur:.1f} s ({lo:.0f}-{ok:.0f}, WARN to {hi:.0f})"))
     return r
 
 
