@@ -162,3 +162,11 @@ started (the goal: a real audience and a second income).
 ## Sources
 The same snapshots, with more detail, are in `docs/claude-memory/channel-retention-rules.md`, `shorts-week-data.md`
 and `niche-research-2026-12-20.md`. Per-reel results: `videos/REEL_LEDGER.md`.
+
+## 2026-12-22 (evening): reels from long videos vs standalone reels
+- User: reels made after a long video "follow the same template and visuals and feel ordinary"; standalone reels feel better.
+- Board check: reels planned from a finished long video, 2 of 12 over 3k views (planets_gap 16.6k, paper_fold 4.1k; the rest 640–2.5k). Standalone reels, 2 of 3 (water_ball ~9.5k in 24 h, orange_stack ~5k in 6 h; saturn_float ~1.4k, failed the mute test).
+- Likely causes: the video's topic was chosen to be *explained* in 10 min, not *seen* in 20 s; the reel chat read the video's scenes and reused its models and look, so the reel looked like a trailer.
+- Decision: reels are standalone ideas (REEL_CARD rule 3). A video gets a reel only if its topic passes the reel gate on its own; planned blind from verified facts; new hero, own look, no reused models. Small sample (3 standalone): re-check after the next 5 standalone reels.
+- Same day: antipodes v2 text fix → REEL_CARD "Text test" (headers alone tell the story; labels ≥ 60 px, ≥ 1 s).
+

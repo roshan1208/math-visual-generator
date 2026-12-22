@@ -382,7 +382,7 @@ export const AntipodesReel: React.FC<HeroCtx> = ({p: props, t, k, vars: v}) => {
   const usGhostP = mapLab(-39.0, 81.5), cnGhostP = mapLab(-35.5, -76.5);
   const tagO = smooth((t - v.land - 0.15) / 0.3) * (1 - smooth((t - v.cta + 0.1) / 0.35));
 
-  const pin = (p: {x: number; y: number}, text: string, color: string, o: number, side: 'l' | 'r', sub?: string, size = 46) => o <= 0.01 ? null : (
+  const pin = (p: {x: number; y: number}, text: string, color: string, o: number, side: 'l' | 'r', sub?: string, size = 62) => o <= 0.01 ? null : (
     <div style={{position: 'absolute', left: p.x, top: p.y, opacity: o, textAlign: side === 'l' ? 'right' : 'left', fontFamily: FONT, whiteSpace: 'nowrap',
       transform: side === 'l' ? `translate(calc(-100% - ${30 * k}px),-50%)` : `translate(${30 * k}px,-50%)`}}>
       <div style={{position: 'absolute', [side === 'l' ? 'right' : 'left']: -30 * k, top: '50%', width: 20 * k, height: 3 * k, background: color, boxShadow: `0 0 ${8 * k}px ${color}`}} />
@@ -459,16 +459,16 @@ export const AntipodesReel: React.FC<HeroCtx> = ({p: props, t, k, vars: v}) => {
       {/* depth counter */}
       {counterO > 0.01 && (
         <div style={{position: 'absolute', left: 140 * k, width: 800 * k, top: 1290 * k, textAlign: 'center', opacity: Math.min(1, counterO), fontFamily: FONT, textShadow: '0 3px 18px rgba(0,0,0,0.95)'}}>
-          <div style={{fontSize: 42 * k, letterSpacing: 6 * k, color: atCentre ? C.ROSE : C.DIM}}>{atCentre ? 'CENTRE OF THE EARTH' : 'STRAIGHT DOWN'}</div>
+          <div style={{fontSize: 54 * k, letterSpacing: 5 * k, color: atCentre ? C.ROSE : C.INK}}>{atCentre ? 'CENTRE OF THE EARTH' : 'STRAIGHT DOWN'}</div>
           <div style={{fontSize: 84 * k, color: C.INK, lineHeight: 1.05, fontVariantNumeric: 'tabular-nums', transform: `scale(${1 + slam(v.centre) + slam(v.centre2)})`}}>{fmt(depthKm)} km</div>
         </div>
       )}
       {/* pins */}
-      {pin(usP, 'USA', C.ICE, (1 - smooth((t - v.plunge - 0.9) / 0.4)) * (facing(US_C) ? 1 : 0), 'r')}
-      {pin(cnP, 'CHINA', C.MAG, (1 - smooth((t - v.plunge - 0.9) / 0.4)) * (facing(CN_C) ? 1 : 0), 'l')}
-      {pin(cnP, 'CHINA', C.MAG, smooth((t - v.miss) / 0.35) * (1 - smooth((t - v.flip) / 0.3)) * (facing(CN_C) ? 1 : 0), 'r', `${fmt(Math.round(AP.exit_to_beijing_km / 50) * 50)} km away`)}
-      {pin(arP, 'ARGENTINA', C.MAG, smooth((t - v.flip - 1.1) / 0.3) * (1 - smooth((t - v.plunge2 - 0.05) / 0.25)) * (facing(ARG) ? 1 : 0), 'l')}
-      {pin(bjP, 'CHINA', C.MAG, smooth((t - v.china - 0.1) / 0.25) * (1 - smooth((t - v.unroll) / 0.3)), 'l', undefined, 54)}
+      {pin(usP, 'USA', C.ICE, (1 - smooth((t - v.plunge - 1.4) / 0.4)) * (facing(US_C) ? 1 : 0), 'r')}
+      {pin(cnP, 'CHINA', C.MAG, (1 - smooth((t - v.plunge - 1.4) / 0.4)) * (facing(CN_C) ? 1 : 0), 'l')}
+      {pin(cnP, 'CHINA', C.MAG, smooth((t - v.miss) / 0.35) * (1 - smooth((t - v.flip) / 0.3)) * (facing(CN_C) ? 1 : 0), 'r')}
+      {pin(arP, 'ARGENTINA', C.MAG, smooth((t - v.flip - 0.8) / 0.3) * (1 - smooth((t - v.plunge2 + 0.05) / 0.25)) * (facing(ARG) ? 1 : 0), 'l')}
+      {pin(bjP, 'CHINA', C.MAG, smooth((t - v.china - 0.1) / 0.25) * (1 - smooth((t - v.unroll) / 0.3)), 'l', undefined, 72)}
       {/* map tags: each copy, where it landed */}
       {pin(usGhostP, 'USA', C.ICE, tagO, 'r', undefined, 44)}
       {pin(cnGhostP, 'CHINA', C.MAG, tagO, 'r', undefined, 44)}

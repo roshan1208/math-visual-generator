@@ -20,8 +20,8 @@ topics (money, sound) are kept apart.
 **Standard every queued video must meet (SCRIPT_CARD "Opening gate" + Ending; checked at chat A's script gate):** the
 first sentence is the claim (no greeting/logo/"in this video"); the contradiction is felt by 0:15; the proof is
 underway by 0:30; the promise is shown by 0:40; a second layer by 2:30; a turn every 30–40 s; **≥ 4:00**; the ending
-names an already-published video + an end screen (one video, subscribe). One purpose-built reel per video (REEL_CARD
-v3: question bet, never a cut of the long video). If an idea can't fill 4:00 honestly, chat A converts it to a reel in
+names an already-published video + an end screen (one video, subscribe). A reel only when the topic passes the reel gate on its own,
+planned as a standalone idea (REEL_CARD rule 3, 2026-12-22); otherwise the video gets no reel. If an idea can't fill 4:00 honestly, chat A converts it to a reel in
 `reels/<name>/`, adds it to `reels/REEL_STATUS.md`, and moves on to the next entry.
 
 Done: ~~`tv_4k`~~ built (Your phone is lying to you, ep 1) · ~~`afterimage_colour`~~ reel only (colour-resolution layer moves to `jpeg_missing`).

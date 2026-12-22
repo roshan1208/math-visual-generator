@@ -20,7 +20,7 @@
 - [real world + motion](math-series-real-world-and-motion.md) — magenta draft: no black void bg, no static holds, real photos/cases + on-screen credibility numbers
 - [black hole long-form](black-hole-longform.md) — planned 10-min black hole video; 'Interstellar wrong on purpose' angle; proof shot (gravity switches on) gates everything
 - [channel retention rules](channel-retention-rules.md) — 2026-12-15 YouTube data: opening gate, exact-script SRT, US-time scheduling; everyday-track Build queue in SERIES.md
-- [shorts week data](shorts-week-data.md) — Shorts views: planets_gap 16.5k; water_ball 9.5k in 24 h (2026-12-22); orange_stack 5k in 6 h; saturn_float 1.4k flop; famous claim 3 of 4, not enough alone; mute test with 4 visual checks on frames; baseline ~1.5k
+- [shorts week data](shorts-week-data.md) — Shorts views: planets_gap 16.5k; water_ball 9.5k in 24 h (2026-12-22); orange_stack 5k in 6 h; saturn_float 1.4k flop; famous claim 3 of 4, not enough alone; mute test with 4 visual checks on frames; reels = standalone ideas, not video by-products; text test; baseline ~1.5k
 - [engagement science hypotheses](engagement-science-hypotheses.md) — dopamine/curiosity loop mapped to pipeline; saved for later: commit-to-wrong-answer, open next loop before closing
 - [niche research 2026-12-20](niche-research-2026-12-20.md) — Shorts outliers: persistent question header + live counter + one sim; 99.6% new viewers; validated topics (iss_falling, moving sofa)
 - [tools evaluated](tools-evaluated.md) — 2026-12-20: ClipsAI/Postiz/yt-dlp/Hyperframes rejected; only Remotion official skills worth a trial
@@ -28,3 +28,4 @@
 - [reel static/flat lesson](reel-static-flat-lesson.md) — iss_falling v1 rejected: 10 s static climb + flat lighting; check 1-fps sheet, event every 2-3 s, depth in space shots
 - [channel data log](channel-data-log.md) — Studio snapshots + conclusions live in channel/DATA_LOG.md; add a dated entry whenever the user shares data
 - [laptop2 batch](laptop2-batch.md) — 2026-12-21: 15 reels + 5 long videos built on a second laptop (branch laptop2, /LAPTOP2.md); don't build those here; 'merge laptop2'
+- [reel purpose: curiosity](reel-purpose-curiosity.md) — reel pays off the bet, then opens a loop only the full video closes; hooks shown not read; no busy mosaics

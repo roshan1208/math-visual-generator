@@ -68,7 +68,7 @@ def maths():
     s_ind = share(us, anti(ind) & ~land_a)
     check(s_ind > 0.99, f"...and that ocean is the Indian Ocean box (20-147 E, south of 30 N): {s_ind:.2%}")
     s = share(ar, anti(cn))
-    check(s > 0.70, f"Argentina -> China: {s:.1%} of Argentina ('ARGENTINA → CHINA.'; baked {BAKED['argentina_to_china_share']:.1%})")
+    check(s > 0.70, f"Argentina -> China: {s:.1%} of Argentina ('ARGENTINA CAN!'; baked {BAKED['argentina_to_china_share']:.1%})")
     s2 = share(cn, anti(ar))
     print(f"INFO caveat for the description: only {s2:.0%} of China comes out in Argentina; {share(cn, land_a):.0%} of China is opposite any land")
     lol = share(land, land_a)
@@ -96,7 +96,7 @@ def maths():
 def ending():
     pay, held = EV["china"], EV["unroll"] - EV["china"]
     check(0.55 <= pay / DUR <= 0.8 and held >= 2.0, f"payoff at {pay} s ({pay / DUR:.0%}), held {held:.1f} s")
-    words = "ARGENTINA → CHINA.".replace("→", "").split()
+    words = "ARGENTINA CAN!".split()
     check(len(words) <= 5, f"answer caption is {len(words)} big words")
     import soundfile as sf
     f = HERE / "build/audio_b.wav"
@@ -124,7 +124,7 @@ def kit():
         print(f"INFO no HD export yet; checking the draft {f.name}")
         check_format(f, w=540, h=960, hi=35.0)
     check_loudness(f, -14)
-    print("INFO loop: answer -> bet hard cut (the held map -> frame 0's 'DIG DOWN… CHINA?'); seamless check not applicable")
+    print("INFO loop: answer -> bet hard cut (the held map -> frame 0's 'DIG FROM THE USA TO CHINA?'); seamless check not applicable")
     # scenery that runs off the right edge: the needle's shaft during the digs (y ~600-950), the unrolled map's east edge
     # (y ~1200-1260 while flat) and, after the push-in, the map's top and bottom edges crossing the strip (y ~555-590 as the push-in continues, ~1305). No text, tag or
     # counter is placed at x > 940 (pins are left-anchored), so this band only exempts scenery.

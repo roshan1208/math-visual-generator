@@ -95,7 +95,7 @@
    "template": "text",
    "params": {
     "style": "headline",
-    "text": "DIG DOWN…\nCHINA?",
+    "text": "DIG FROM THE USA\nTO CHINA?",
     "x": 20,
     "y": 250,
     "w": 900
@@ -121,7 +121,7 @@
    "template": "text",
    "params": {
     "style": "headline",
-    "text": "SO WHO DIGS\nTO CHINA?",
+    "text": "WHO CAN DIG\nTO CHINA?",
     "x": 20,
     "y": 250,
     "w": 900
@@ -134,7 +134,7 @@
    "template": "text",
    "params": {
     "style": "headline",
-    "text": "ARGENTINA\n→ CHINA.",
+    "text": "ARGENTINA\nCAN!",
     "x": 20,
     "y": 250,
     "w": 900,

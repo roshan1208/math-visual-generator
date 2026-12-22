@@ -1,6 +1,6 @@
-# Upload: antipodes reel "Dig down from the US: China?" (0:22.5, 1080×1920)
+# Upload: antipodes reel "Dig from the USA to China?" (0:15.1, 1080×1920)
 
-One file: `antipodes_reel.mp4`, my own synthesized sound (−14 LUFS). No trend sound, so nothing needs attaching in-app.
+One file: **`antipodes_reel_15s.mp4`** (2026-12-22 v2: ends on the "ARGENTINA CAN!" payoff and loops to the question; the map ending failed the mute test, so it moved to the description. Clearer headers and bigger globe labels per REEL_CARD's text test; peak-limited to −1.2 dBTP). `antipodes_reel.mp4` is the full 22.5 s v2 for reference, not for posting. Sound: my own synthesized sound (−14 LUFS). No trend sound, so nothing needs attaching in-app.
 
 ## Title
 1. **Dig straight down from the US. Do you reach China? 🌍** ← recommended (a yes/no question, the form behind the 67–75% stayed-to-watch reels)
@@ -31,7 +31,7 @@ Animation made by me, every number double-checked. No AI-generated images or vid
 Instagram: add `#reels #geographyfacts #didyouknow`; skip `#shorts`.
 
 ## Cover
-`cover.png` (the frame at 0:00.5: "DIG DOWN… CHINA?", the globe with the US and China tagged, the needle touching Kansas). It asks the question and gives nothing away. Never use a frame after 0:05 (the Indian Ocean) or after 0:13 (Argentina → China).
+`cover.png` (the frame at 0:00.5: "DIG FROM THE USA TO CHINA?", the globe with the US and China tagged, the needle touching Kansas). It asks the question and gives nothing away. Never use a frame after 0:05 (the Indian Ocean) or after 0:13 (Argentina).
 
 ## Pinned comment
 > Where does YOUR town come out? Guess first, then tell me your city and I'll tell you where you'd land. (Most of us end up in the ocean.)

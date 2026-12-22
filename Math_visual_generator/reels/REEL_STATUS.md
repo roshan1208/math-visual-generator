@@ -35,7 +35,7 @@ Post in this order (re-ranked 2026-12-22 after saturn_float flopped; mute test j
 | # | Reel | Folder | Famous claim? | Mute test |
 |---|---|---|---|---|
 | 1 | coin_rotation | videos/coin_rotation/reel | yes (the famous test question) | pass, seen: two big coins, one counter 0 → 1 → 2 |
-| 2 | antipodes | videos/antipodes/reel | yes ("dig to China") | first half pass, seen ("NOPE. INDIAN OCEAN."); the flipped-map ending is small and busy |
+| 2 | antipodes | videos/antipodes/reel | yes ("dig to China") | v2 2026-12-22: post `antipodes_reel_15s.mp4` (ends on "ARGENTINA CAN!", map ending cut; headers + labels pass the text test) |
 | 3 | moving_sofa | videos/moving_sofa/reel (re-check Baek's proof status before upload) | no | partial, seen: the bite is clear, but the hallway is small, dark and keeps rotating |
 | 4 | iss_falling | reels/iss_falling | yes ("no gravity in space") | partial, seen: big apple at first, then thin throw arcs on a huge Earth |
 | 5 | square_drill (v2) | videos/square_drill/reel | no | not seen yet: check the sheet before posting |
@@ -49,6 +49,7 @@ The "fail" reels go last: they are built (free views), but expect baseline (~1.5
 ## To build: top 20 in priority (`laptop 2` rows are built on the second laptop, see /LAPTOP2.md; `/reel next` here skips them) (re-ranked 2026-12-21: famous-claim family first, after orange_stack made it 2 for 2; plans in videos/REELS_PLANS.md)
 | # | Reel | Type | Status |
 |---|---|---|---|
+| 0 | pizza_size ("Which is more pizza?") | video reel (#56) → videos/pizza_size/reel; famous claim; trending (pizza math Short 19k in 1 day) | building (plan waiting for the user's OK) |
 | 1 | jump_space | video reel (#27) → reels/jump_space; famous claim | todo |
 | 2 | all_gold | video reel (#29) → reels/all_gold; famous claim | todo |
 | 3 | red_spot ("Does Earth still fit in the Great Red Spot?") | standalone → reels/red_spot (#48, new); Jupiter outlier 832k | laptop 2 (see /LAPTOP2.md) |
