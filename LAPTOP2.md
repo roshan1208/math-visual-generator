@@ -2,12 +2,18 @@
 
 Written 2026-12-21. Every Claude chat on laptop 2 reads **Rules** below before anything else. The main laptop keeps
 posting, fixes, channel data and its own short list; laptop 2 builds only the items it owns, on its own branch, so
-the two never collide. When the batch is done, the main laptop merges it (see **Merge back**).
+the two never collide. **Laptop 2 has no GitHub access:** the code arrives as zips and the work goes back on a USB
+drive as one send-back zip (section 6); nothing on laptop 2 ever pushes or downloads from GitHub.
 
 ## 1. Set up laptop 2 (about 1 hour, once)
-1. Follow [SETUP.md](SETUP.md) steps 1–4 (tools, clone, `pip install`, `npm ci` + the node_modules link).
+1. **Unzip, don't clone.** Unzip `1_shorts-factory_code_and_reel_assets.zip` (it creates `shorts-factory/`, the repo
+   with its git history and the reel assets). Unzip `2_music_for_long_videos.zip` and `3_voice_models_required.zip`
+   *inside* `shorts-factory/`. Then move the folders inside `shorts-factory/huggingface_cache/hub/` to
+   `%USERPROFILE%\.cache\huggingface\hub\` (the narration word timer: the code never downloads it, it must be
+   there). The voice model lands in `models/kokoro/` by itself (it can't download from GitHub here).
+   Then SETUP.md steps 1, 2 (only `pip install`), 3 (`npm ci` + the node_modules link).
 2. Restore Claude's memory: [CONTINUE.md](CONTINUE.md) step 2. Check it: a new chat should know the three-chat rule.
-3. **Copy the asset pack by hand** (not in git; USB drive or your personal cloud, same paths):
+3. **Assets** (already inside the zips; listed so a chat can check them):
    - `Math_visual_generator/three/public/` (~155 MB: planet/Earth/Moon textures, the brand mark in every reel's
      signature frame, 3D models + draco decoder, photos). **Needed for reels and long videos.**
    - `Math_visual_generator/assets/` (~5 MB: world-map borders for map shots). Tiny; copy it with the above.
@@ -32,14 +38,15 @@ this order, highest viral odds first):
 
 **5 long videos** (the top of `Math_visual_generator/videos/SERIES.md` "Build queue"; the everyday track is the only
 long-video type that has broken out so far):
-1 pizza_size (trending now: do first) · 2 blind_spot · 3 qr_damage · 4 crash_floors · 5 jpeg_missing
+1 blind_spot · 2 qr_damage · 3 crash_floors · 4 jpeg_missing · 5 missing_bass
+(pizza_size is built on the main laptop, decided 2026-12-21.)
 
 **The main laptop keeps:** jump_space, all_gold, sunflower, wagon_wheel (their long videos' renders live there),
 earth_marble (waits for the black_hole proof), posting, fixes and Studio data. In `reels/REEL_STATUS.md` and
 `SERIES.md` the laptop-2 items are marked `laptop 2`, so `/reel next` and chat A on the main laptop skip them.
 
 ## 3. Rules (every laptop-2 chat follows these; they override the cards where they differ)
-1. Work only on branch `laptop2`. Never check out, merge or push `main`.
+1. Work only on branch `laptop2`. Never check out or merge `main`, and never push (no GitHub here).
 2. **Don't edit the shared boards:** `reels/REEL_STATUS.md`, `videos/SERIES.md`, `channel/*`, `videos/cards/*`,
    `.claude/skills/*`, `videos/REEL_LEDGER.md`. Record status, looks and notes in the **Board** at the bottom of this
    file instead. In `videos/REELS_PLANS.md` only add a "Built (laptop 2)" note under your own entry.
@@ -51,10 +58,10 @@ earth_marble (waits for the black_hole proof), posting, fixes and Studio data. I
    `verify.py` on every number, and the user's two stops for reels (peek sheet, 480p draft).
 6. **Cost:** one stage per fresh chat; past ~120k tokens (`/context`) write HANDOFF.md and stop; at most 2 chats at
    once (one reel + one long video) and never two renders at the same moment; don't poll renders.
-7. **Push** (only when the user asks): code + .md only, never media:
+7. **Commit locally** when an item is finished (code + .md only; media travels in the send-back zip):
    ```
-   git add -A -- . ':!*.jpg' ':!*.jpeg' ':!*.png' ':!*.webp' ':!*.gif' ':!*.bmp' ':!*.ttf' ':!*.otf' ':!*.glb' ':!*.gltf' ':!*.bin' ':!*.wasm' ':!*.srt' ':!Math_visual_generator/three/public' ':!numberstruct_v2'
-   git commit -m "laptop2: <what>"   &&   git push origin laptop2
+   git add -A -- . ':!*.jpg' ':!*.jpeg' ':!*.png' ':!*.webp' ':!*.gif' ':!*.bmp' ':!*.ttf' ':!*.otf' ':!*.glb' ':!*.gltf' ':!*.bin' ':!*.wasm' ':!*.srt' ':!Math_visual_generator/three/public' ':!numberstruct_v2' ':!huggingface_cache'
+   git commit -m "laptop2: <what>"
    ```
    Before committing, check the staged list for secrets (`.env`, keys, tokens) and files over 1 MB.
 
@@ -106,7 +113,7 @@ every 30–40 s). Never pad: if the script can't hold 8 minutes honestly, it sto
   ```
 
 ### Suggested order
-Day 1: setup → R0 (approve plans) → pizza_size A. Then R1 → pizza_size B, with reels 1–3 alongside → **budget
+Day 1: setup → R0 (approve plans) → blind_spot A. Then R1 → blind_spot B, with reels 1–3 alongside → **budget
 check** → the rest, one reel chat + one long-video chat at a time.
 
 ## 5. Budget (API list prices; on a subscription, read these as usage)
@@ -119,16 +126,28 @@ check** → the rest, one reel chat + one long-video chat at a time.
 | Spare for fixes / one redo | $30 |
 | **Total** | **~$247** |
 
-**Budget check** after reel 3 and pizza_size's chat B: run `python Math_visual_generator/core/cost_report.py` and
+**Budget check** after reel 3 and blind_spot's chat B: run `python Math_visual_generator/core/cost_report.py` and
 read the laptop-2 rows in `videos/COST_LEDGER.md`. If spend is more than 20% over these estimates, drop the last
-items in order (ice_glass, honeycomb, sugar_cube, then jpeg_missing) rather than lowering quality. Redos are the
+items in order (ice_glass, honeycomb, sugar_cube, then missing_bass) rather than lowering quality. Redos are the
 biggest risk (one rejected reel cost 3× a normal one): never skip the plan and stills approvals.
 
-## 6. Merge back (on the main laptop)
-When the batch is done (or weekly), push `laptop2`, then tell a main-laptop chat: "merge laptop2". It merges the
-branch into main, moves the Board rows into `reels/REEL_STATUS.md` / `SERIES.md` / the Look register, resolves
-`videos/identities.json` and `core/looks/*.json`, reviews the Code changes, and pushes. The finished .mp4 files stay on
-laptop 2 (they are never in git): post from there, or copy the folders over.
+## 6. Send back and merge (by USB, no GitHub)
+**On laptop 2** (when the batch is done, or weekly), a fresh chat (`/model sonnet`, `/effort low`):
+```
+Read LAPTOP2.md section 6. Make the send-back zip: commit any finished work (rule 7), then create
+laptop2_sendback/laptop2.bundle with `git bundle create laptop2_sendback/laptop2.bundle main..laptop2`
+(it must include every laptop2 commit), and zip into laptop2_sendback_<date>.zip: the bundle; every Board item's
+folder (reels/<name>/ and videos/<name>/) without build/, media/ and __pycache__/; and every file in
+Math_visual_generator/three/public/ newer than the unzip (new 3D heroes, textures). Keep paths relative to
+shorts-factory/. Tell me the zip's path and size, and list what's in it.
+```
+Copy that zip to the main laptop by USB.
+
+**On the main laptop**, tell a chat: "merge laptop2 from <path to the zip>". It unzips next to the repo, fetches the
+bundle (`git fetch <bundle> laptop2:laptop2`), merges into main, copies the media folders and three/public files into
+place, moves the Board rows into `reels/REEL_STATUS.md` / `SERIES.md` / the Look register, resolves
+`videos/identities.json` and `core/looks/*.json`, reviews the Code changes, then pushes (code + .md only).
+Finished .mp4 files arrive in the zip, so you can post from the main laptop.
 
 ## Board (laptop 2 edits only this section)
 | Item | Status (todo / planned / building / ready to post) | Look (setting · camera · music bed) | Folder | Notes |
@@ -148,11 +167,11 @@ laptop 2 (they are never in git): post from there, or copy the folders over.
 | sugar_cube | todo | | reels/sugar_cube | |
 | honeycomb | todo | | reels/honeycomb | |
 | ice_glass | todo | | reels/ice_glass | |
-| pizza_size (long) | todo | | videos/pizza_size | |
 | blind_spot (long) | todo | | videos/blind_spot | |
 | qr_damage (long) | todo | | videos/qr_damage | |
 | crash_floors (long) | todo | | videos/crash_floors | |
 | jpeg_missing (long) | todo | | videos/jpeg_missing | |
+| missing_bass (long) | todo | | videos/missing_bass | |
 
 **Code changes** (file · one line why):
 - (none yet)

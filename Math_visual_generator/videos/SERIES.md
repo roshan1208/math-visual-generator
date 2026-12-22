@@ -26,13 +26,13 @@ v3: question bet, never a cut of the long video). If an idea can't fill 4:00 hon
 
 Done: ~~`tv_4k`~~ built (Your phone is lying to you, ep 1) · ~~`afterimage_colour`~~ reel only (colour-resolution layer moves to `jpeg_missing`).
 **Top 20, re-ranked 2026-12-20 against Studio Research (Shorts outliers): pizza_size is trending now; moving_sofa added.**
-1. `pizza_size` (a "Pizza math" Short got 19k views in 1 day, 2026-12-19) **(laptop 2, see /LAPTOP2.md)**
+1. `pizza_size` (a "Pizza math" Short got 19k views in 1 day, 2026-12-19) (main laptop, in progress 2026-12-21)
 2. `blind_spot` (How pictures really work, ep 4) **(laptop 2, see /LAPTOP2.md)**
 3. `qr_damage` (Your phone is lying to you, ep 2) **(laptop 2, see /LAPTOP2.md)**
 4. `crash_floors` (stopping distance merged in) **(laptop 2, see /LAPTOP2.md)**
 5. ~~`moving_sofa`~~ **built** 2026-12-20, upload pending; reel #2 in REEL_STATUS (new: the biggest sofa that turns a corner; 11M + 2.7M Short outliers; Gerver's sofa ≈ 2.2195, Baek's 2024 proof. Chat A fact-checks first; its reel is reel #2)
 6. `jpeg_missing` (How pictures really work, ep 5) **(laptop 2, see /LAPTOP2.md)**
-7. `missing_bass` (Your phone is lying to you, ep 3)
+7. `missing_bass` (Your phone is lying to you, ep 3) **(laptop 2, see /LAPTOP2.md)**
 8. `compound_72`
 9. `braess` (Why traffic is weird, ep 1)
 10. `phantom_jam` (Why traffic is weird, ep 2)

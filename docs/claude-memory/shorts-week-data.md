@@ -100,3 +100,6 @@ was NOT in the YouTube Shorts list on 2026-12-21; the user was asked which platf
 **Why:** this evidence drives the Reel v3 plan (2026-12-18).
 **How to apply:** build "will it fit" / "guess which" bets first. Still missing: viewed-vs-swiped and traffic source.
 Related: [[trend-reels]], [[channel-retention-rules]].
+
+**water_ball (2026-12-22):** ~9.5k views in its first 24 h (posted 3:30 am IST): second-best start after planets_gap. Famous-claim formula now 3 for 3. Same day the user's film-expert friend said the winners are the reels a viewer understands with no voice; data agrees (breakouts pass, black_hole/time_dilation/infinite_hotel/solar_motion fail), so REEL_CARD v3 rule 2 gained the **mute test** at plan approval. Logged in channel/DATA_LOG.md.
+**saturn_float (2026-12-22):** famous claim but ~1.4k and stopped in 8 h; the user found it unclear. Frames fail the mute test (small planets in empty sky/sea, 7 similar sinks = a list, the float looks like the sinks, answer in g/cm³). Famous claim now 3 of 4: not enough alone. REEL_CARD mute test now has 4 visual checks (one hero big, one thing builds, payoff looks different, no unit needed), judged on feed-size frames, never from the plan text — I had rated saturn_float "pass" from memory and was wrong.

@@ -8,6 +8,26 @@ When a retention graph is shared, read it against the script's beat times (`buil
 starts, the first reward, the hardest step, the payoff. A dip or spike means look at that scene before deciding:
 a spike can be confusion (rewinds), not interest. For Shorts, note engaged views beside views when Studio shows them.
 
+## 2026-12-22 (later): saturn_float reel flopped (user report)
+- saturn_float ("Sink or float?", the famous "Saturn would float in water" claim), posted 2026-12-22: **~1,400 views,
+  then stopped** within 8 h. The user also found it visually unclear.
+- Its contact sheet shows why (all four mute-test visual checks fail): small planets in a wide empty sky and sea; seven
+  similar sinkings in a row (a list, not a build); the float looks like the sinks (Jupiter sat half-under at the
+  surface before sinking); the answer is read in g/cm³.
+- Conclusion: a famous claim is not enough on its own (now 3 of 4). The mute test decides, and it must be judged on the
+  frames at feed size, not from the plan (saturn_float was rated "pass" from its plan). REEL_CARD v3 rule 2 gained the
+  four visual checks; the /reel skill judges them at the peek-sheet stop; the post queue was re-ranked from the sheets.
+
+## 2026-12-22: water_ball reel, first 24 h (user report)
+- water_ball ("Is all of Earth's water bigger than the Moon?"), posted 2026-12-22 3:30 am IST: **~9,500 views in 24 h**.
+  Second-best start after planets_gap; ahead of orange_stack's pace (~5k at 6 h).
+- It has every ingredient: a yes/no bet on a famous claim with a checkable number, a bright familiar real object in 3D
+  (Earth, the Moon as the rival), ≤ 30 s, a visible payoff, and it passes the mute test (the ball vs the Moon shows the
+  answer with no explanation).
+- Conclusion: the famous-claim formula is now 3 for 3, and the mute test (REEL_CARD v3 rule 2, added 2026-12-22 from
+  the user's film-expert friend's observation) fits every result so far. No other rule change. Due at 72 h: stayed %,
+  rewatch at 0:00, traffic sources.
+
 ## 2026-12-21: Shorts list and Videos list (Studio → Content, sorted by views)
 
 ### Shorts

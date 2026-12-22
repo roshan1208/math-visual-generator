@@ -203,24 +203,31 @@
 "date": "2026-12-14",
 "session": "1fb8ecc7-9047-4343-9285-ce2832cd48c2",
 "title": "NUMBERSTRUCK cost overhaul, part A (Math_visual_generator). Goal: futu",
-"videos": {},
+"videos": {
+"cards": 13,
+"infinite_hotel": 6,
+"archive": 5,
+"VISUAL_STANDARD": 1
+},
 "models": {
-"claude-sonnet-5-5": 0.5217
+"claude-sonnet-5-5": 1.9058
 },
 "tokens": {
-"in": 12,
-"out": 10290,
-"cw": 92454,
-"cr": 489377
+"in": 60,
+"out": 55725,
+"cw": 206895,
+"cr": 5208097
 },
-"cost": 0.5217,
-"turns": 6,
+"cost": 1.9058,
+"turns": 30,
 "drivers": {
-"cache writes (new context added)": 0.2311,
-"output + thinking tokens": 0.1029,
-"cache reads (context re-billed each turn)": 0.0489,
-"rework rounds (turns after a fix/redo/wrong-style user message)": 0.4373,
-"subagent work": 0.0
+"cache writes (new context added)": 0.5172,
+"output + thinking tokens": 0.5573,
+"cache reads (context re-billed each turn)": 0.5208,
+"rework rounds (turns after a fix/redo/wrong-style user message)": 1.8214,
+"context over 150k tokens": 1.2622,
+"subagent work": 0.0,
+"big documents re-read (.md Reads >3k tokens)": 0.2235
 }
 },
 "223acc9e-7354-45c1-b0e8-80d6c32ac133": {
@@ -345,23 +352,52 @@
 "date": "2026-12-14",
 "session": "2aef1ed1-a5f4-46bb-8753-17162f62ff39",
 "title": "Continue our NUMBERSTRUCK planning discussion (Math_visual_generator).",
-"videos": {},
+"videos": {
+"cards": 56,
+"black_hole": 2,
+"tv_4k": 4,
+"planets_gap": 3,
+"paper_fold": 1,
+"time_dilation": 1,
+"gravity_tunnel": 5,
+"chaos_pendulum": 3,
+"infinite_hotel": 3,
+"that-famous-solar-system-animation-is-wrong": 1,
+"bayes_test": 4,
+"birthday": 3,
+"monty_hall": 2,
+"square_drill": 1,
+"card_shuffle": 2,
+"einstein_tile": 1,
+"magenta": 1,
+"sunlight_age": 1,
+"afterimage_colour": 4,
+"fourth_dimension": 1,
+"coin_rotation": 1,
+"antipodes": 1,
+"moving_sofa": 9,
+"fourier_draw": 59,
+"screen_yellow": 1,
+"sunflower": 2
+},
 "models": {
-"claude-opus-5-5": 1.0096
+"claude-opus-5-5": 33.3239
 },
 "tokens": {
-"in": 62,
-"out": 23946,
-"cw": 33885,
-"cr": 1296639
+"in": 894,
+"out": 361025,
+"cw": 1956420,
+"cr": 55186014
 },
-"cost": 1.0096,
-"turns": 22,
+"cost": 33.3239,
+"turns": 367,
 "drivers": {
-"cache writes (new context added)": 0.1694,
-"output + thinking tokens": 0.4789,
-"cache reads (context re-billed each turn)": 0.2593,
-"subagent work": 0.0
+"cache writes (new context added)": 9.7821,
+"output + thinking tokens": 7.2205,
+"cache reads (context re-billed each turn)": 11.0372,
+"rework rounds (turns after a fix/redo/wrong-style user message)": 3.3402,
+"context over 150k tokens": 20.22,
+"subagent work": 3.8215
 }
 },
 "33330816-9435-4fd6-a304-d5f6fbc4e68e": {
@@ -588,25 +624,28 @@
 "session": "5f7fb8a3-f5a1-4b4e-a955-74ba5ade9fca",
 "title": "NUMBERSTRUCK black hole: proof-of-concept shot (Math_visual_generator)",
 "videos": {
-"black_hole": 22
+"black_hole": 133,
+"gravity_tunnel": 8
 },
 "models": {
-"claude-opus-5-5": 2.7873
+"claude-opus-5-5": 11.3497,
+"claude-haiku-5-5": 0.0215
 },
 "tokens": {
-"in": 58,
-"out": 67612,
-"cw": 114855,
-"cr": 2579925
+"in": 342,
+"out": 193732,
+"cw": 463148,
+"cr": 24311629
 },
-"cost": 2.7873,
-"turns": 28,
+"cost": 11.3711,
+"turns": 151,
 "drivers": {
-"cache writes (new context added)": 0.5743,
-"output + thinking tokens": 1.3522,
-"cache reads (context re-billed each turn)": 0.516,
-"rework rounds (turns after a fix/redo/wrong-style user message)": 2.6369,
-"subagent work": 0.0
+"cache writes (new context added)": 1.8212,
+"output + thinking tokens": 3.6669,
+"cache reads (context re-billed each turn)": 4.7966,
+"rework rounds (turns after a fix/redo/wrong-style user message)": 2.9839,
+"context over 150k tokens": 7.2568,
+"subagent work": 0.0215
 }
 },
 "6075dbfa-85a2-4c95-93c9-bdd73399a5cc": {
@@ -1255,25 +1294,28 @@
 "session": "beb19d37-c3ea-47dd-a960-8b1fae0094cc",
 "title": "Continue magenta following videos/magenta/REVISION_PLAN.md",
 "videos": {
-"magenta": 104,
-"einstein_tile": 2
+"magenta": 126,
+"einstein_tile": 3,
+"antipodes": 2,
+"cards": 1,
+"screen_yellow": 1
 },
 "models": {
-"claude-opus-5-5": 10.3978
+"claude-opus-5-5": 13.9938
 },
 "tokens": {
-"in": 234,
-"out": 126060,
-"cw": 327681,
-"cr": 26271045
+"in": 356,
+"out": 170180,
+"cw": 463849,
+"cr": 34389896
 },
-"cost": 10.3978,
-"turns": 110,
+"cost": 13.9938,
+"turns": 170,
 "drivers": {
-"cache writes (new context added)": 1.6384,
-"output + thinking tokens": 2.5212,
-"cache reads (context re-billed each turn)": 5.2542,
-"context over 150k tokens": 8.7968,
+"cache writes (new context added)": 2.3192,
+"output + thinking tokens": 3.4036,
+"cache reads (context re-billed each turn)": 6.878,
+"context over 150k tokens": 9.6622,
 "subagent work": 0.0
 }
 },
@@ -66260,6 +66302,1154 @@
 "cache writes (new context added)": 0.1539,
 "output + thinking tokens": 0.2424,
 "cache reads (context re-billed each turn)": 0.0567,
+"subagent work": 0.0
+}
+},
+"0437aad8-a087-4446-84e9-265a6c2c1f72": {
+"date": "2026-12-15",
+"session": "0437aad8-a087-4446-84e9-265a6c2c1f72",
+"title": "Continue sunlight_age from videos/sunlight_age/HANDOFF.md (chat A stil",
+"videos": {
+"sunlight_age": 50,
+"cards": 2,
+"magenta": 1,
+"infinite_hotel": 4
+},
+"models": {
+"claude-opus-5-5": 6.6718
+},
+"tokens": {
+"in": 184,
+"out": 114680,
+"cw": 225339,
+"cr": 12873587
+},
+"cost": 6.6718,
+"turns": 82,
+"drivers": {
+"cache writes (new context added)": 1.1267,
+"output + thinking tokens": 2.2936,
+"cache reads (context re-billed each turn)": 2.5747,
+"context over 150k tokens": 3.9833,
+"subagent work": 0.0
+}
+},
+"06be6d46-6c7d-4fbc-9977-99beb69dcb62": {
+"date": "2026-12-18",
+"session": "06be6d46-6c7d-4fbc-9977-99beb69dcb62",
+"title": "Model: Sonnet 5.5. In Math_visual_generator, build core/reel_hook_chec",
+"videos": {
+"cards": 1,
+"planets_gap": 1,
+"card_shuffle": 32
+},
+"models": {
+"claude-sonnet-5-5": 1.2683
+},
+"tokens": {
+"in": 166,
+"out": 27199,
+"cw": 100049,
+"cr": 5957832
+},
+"cost": 1.2683,
+"turns": 62,
+"drivers": {
+"cache writes (new context added)": 0.2501,
+"output + thinking tokens": 0.272,
+"cache reads (context re-billed each turn)": 0.5958,
+"rework rounds (turns after a fix/redo/wrong-style user message)": 0.2075,
+"subagent work": 0.0
+}
+},
+"0c837b27-ac49-46b1-9bcc-8016b6820aa8": {
+"date": "2026-12-21",
+"session": "0c837b27-ac49-46b1-9bcc-8016b6820aa8",
+"title": "Model: Opus 5.5. Continue pizza_size from videos/pizza_size/HANDOFF.md",
+"videos": {
+"infinite_hotel": 3,
+"pizza_size": 15,
+"moving_sofa": 3
+},
+"models": {
+"claude-opus-5-5": 2.806
+},
+"tokens": {
+"in": 78,
+"out": 44059,
+"cw": 141983,
+"cr": 3943268
+},
+"cost": 2.806,
+"turns": 38,
+"drivers": {
+"cache writes (new context added)": 0.7099,
+"output + thinking tokens": 0.8812,
+"cache reads (context re-billed each turn)": 0.7887,
+"context over 150k tokens": 0.5963,
+"subagent work": 0.0
+}
+},
+"1295fc8c-8f35-4b53-82fe-a37d73d0d509": {
+"date": "2026-12-20",
+"session": "1295fc8c-8f35-4b53-82fe-a37d73d0d509",
+"title": "reel /reel moving_sofa",
+"videos": {
+"moving_sofa": 116,
+"cards": 4,
+"tv_4k": 5
+},
+"models": {
+"claude-sonnet-5-5": 3.9465
+},
+"tokens": {
+"in": 210,
+"out": 102637,
+"cw": 307050,
+"cr": 16914771
+},
+"cost": 3.9465,
+"turns": 93,
+"drivers": {
+"cache writes (new context added)": 0.7676,
+"output + thinking tokens": 1.0264,
+"cache reads (context re-billed each turn)": 1.6915,
+"context over 150k tokens": 2.6233,
+"subagent work": 0.0
+}
+},
+"1dac54ac-bc21-47df-b740-64588126c076": {
+"date": "2026-12-19",
+"session": "1dac54ac-bc21-47df-b740-64588126c076",
+"title": "reel /reel saturn_float",
+"videos": {
+"cards": 5,
+"planets_gap": 4
+},
+"models": {
+"claude-opus-5-5": 10.2608,
+"<synthetic>": 0.0
+},
+"tokens": {
+"in": 252,
+"out": 145351,
+"cw": 292078,
+"cr": 25080769
+},
+"cost": 10.2608,
+"turns": 117,
+"drivers": {
+"cache writes (new context added)": 1.4604,
+"output + thinking tokens": 2.907,
+"cache reads (context re-billed each turn)": 5.0162,
+"context over 150k tokens": 7.9677,
+"rework rounds (turns after a fix/redo/wrong-style user message)": 0.2997,
+"subagent work": 0.0
+}
+},
+"26ae0704-23c4-4929-b98b-e989ed1805af": {
+"date": "2026-12-20",
+"session": "26ae0704-23c4-4929-b98b-e989ed1805af",
+"title": "reel /reel iss_falling",
+"videos": {
+"cards": 3,
+"antipodes": 2,
+"gravity_tunnel": 1,
+"coin_rotation": 1
+},
+"models": {
+"claude-opus-5-5": 30.8643
+},
+"tokens": {
+"in": 488,
+"out": 325532,
+"cw": 1052506,
+"cr": 79658316
+},
+"cost": 30.8643,
+"turns": 222,
+"drivers": {
+"cache writes (new context added)": 5.2625,
+"output + thinking tokens": 6.5106,
+"cache reads (context re-billed each turn)": 15.9317,
+"context over 150k tokens": 28.7147,
+"subagent work": 0.0
+}
+},
+"27f2596b-5596-4330-97b0-765952c1719b": {
+"date": "2026-12-15",
+"session": "27f2596b-5596-4330-97b0-765952c1719b",
+"title": "Model: Opus 5.5. Continue foucault from videos/foucault/HANDOFF.md (ch",
+"videos": {
+"foucault": 33,
+"infinite_hotel": 1,
+"sunlight_age": 8
+},
+"models": {
+"claude-opus-5-5": 6.0978
+},
+"tokens": {
+"in": 136,
+"out": 104959,
+"cw": 243661,
+"cr": 10243737
+},
+"cost": 6.0978,
+"turns": 64,
+"drivers": {
+"cache writes (new context added)": 1.2183,
+"output + thinking tokens": 2.0992,
+"cache reads (context re-billed each turn)": 2.0487,
+"context over 150k tokens": 3.7776,
+"subagent work": 0.0
+}
+},
+"2971f533-cc87-43e0-8847-02aa848a2f20": {
+"date": "2026-12-21",
+"session": "2971f533-cc87-43e0-8847-02aa848a2f20",
+"title": "Model: Sonnet 5.5. In Math_visual_generator, make 4K upload masters wi",
+"videos": {},
+"models": {
+"claude-sonnet-5-5": 0.4882
+},
+"tokens": {
+"in": 114,
+"out": 12608,
+"cw": 35806,
+"cr": 2186492
+},
+"cost": 0.4882,
+"turns": 39,
+"drivers": {
+"cache writes (new context added)": 0.0895,
+"output + thinking tokens": 0.1261,
+"cache reads (context re-billed each turn)": 0.2186,
+"subagent work": 0.0
+}
+},
+"2a7ec5fd-426a-40f3-ba66-3118e4421980": {
+"date": "2026-12-20",
+"session": "2a7ec5fd-426a-40f3-ba66-3118e4421980",
+"title": "Model: Opus 5.5. Chat A for moving_sofa in Math_visual_generator/video",
+"videos": {
+"infinite_hotel": 2,
+"moving_sofa": 19,
+"tv_4k": 3
+},
+"models": {
+"claude-opus-5-5": 2.4716,
+"claude-haiku-5-5": 0.0058
+},
+"tokens": {
+"in": 78,
+"out": 52719,
+"cw": 137691,
+"cr": 3257947
+},
+"cost": 2.4774,
+"turns": 36,
+"drivers": {
+"cache writes (new context added)": 0.5191,
+"output + thinking tokens": 0.9976,
+"cache reads (context re-billed each turn)": 0.6516,
+"subagent work": 0.0058
+}
+},
+"2bd2c3be-ed63-4099-b219-0a8dccd59f7b": {
+"date": "2026-12-16",
+"session": "2bd2c3be-ed63-4099-b219-0a8dccd59f7b",
+"title": "reel /reel monty_hall \u2014 build the NEW v2 reel from REELS_PLANS.md entr",
+"videos": {
+"monty_hall": 100,
+"cards": 2,
+"bayes_test": 10
+},
+"models": {
+"claude-opus-5-5": 8.7503
+},
+"tokens": {
+"in": 180,
+"out": 134042,
+"cw": 283792,
+"cr": 18991871
+},
+"cost": 8.7503,
+"turns": 85,
+"drivers": {
+"cache writes (new context added)": 1.419,
+"output + thinking tokens": 2.6808,
+"cache reads (context re-billed each turn)": 3.7984,
+"context over 150k tokens": 6.7805,
+"subagent work": 0.0
+}
+},
+"2c508753-2e12-4c49-beb8-cfa06a515c1f": {
+"date": "2026-12-15",
+"session": "2c508753-2e12-4c49-beb8-cfa06a515c1f",
+"title": "reel /reel magenta",
+"videos": {
+"magenta": 63,
+"cards": 1,
+"sunlight_age": 4
+},
+"models": {
+"claude-opus-5-5": 5.7533
+},
+"tokens": {
+"in": 160,
+"out": 78007,
+"cw": 220013,
+"cr": 12162299
+},
+"cost": 5.7533,
+"turns": 70,
+"drivers": {
+"cache writes (new context added)": 1.1001,
+"output + thinking tokens": 1.5601,
+"cache reads (context re-billed each turn)": 2.4325,
+"context over 150k tokens": 3.6796,
+"subagent work": 0.0
+}
+},
+"34ca2688-540a-4297-b0e9-ab6c276539dc": {
+"date": "2026-12-15",
+"session": "34ca2688-540a-4297-b0e9-ab6c276539dc",
+"title": "Model: Opus 5.5. Continue foucault from videos/foucault/HANDOFF.md (ch",
+"videos": {
+"cards": 2,
+"foucault": 11,
+"sunlight_age": 2,
+"infinite_hotel": 1
+},
+"models": {
+"claude-opus-5-5": 3.4124
+},
+"tokens": {
+"in": 104,
+"out": 63484,
+"cw": 147203,
+"cr": 4823582
+},
+"cost": 3.4124,
+"turns": 50,
+"drivers": {
+"cache writes (new context added)": 0.736,
+"output + thinking tokens": 1.2697,
+"cache reads (context re-billed each turn)": 0.9647,
+"context over 150k tokens": 0.7477,
+"subagent work": 0.0
+}
+},
+"4b98c1c3-3106-4c23-9cc6-ea3aa91d8030": {
+"date": "2026-12-20",
+"session": "4b98c1c3-3106-4c23-9cc6-ea3aa91d8030",
+"title": "Model: Opus 5.5. Continue moving_sofa from videos/moving_sofa/HANDOFF.",
+"videos": {
+"cards": 1,
+"moving_sofa": 6,
+"sunlight_age": 4,
+"point_nine": 3
+},
+"models": {
+"claude-opus-5-5": 4.2909
+},
+"tokens": {
+"in": 60,
+"out": 89119,
+"cw": 206613,
+"cr": 4276846
+},
+"cost": 4.2909,
+"turns": 29,
+"drivers": {
+"cache writes (new context added)": 1.0331,
+"output + thinking tokens": 1.7824,
+"cache reads (context re-billed each turn)": 0.8554,
+"context over 150k tokens": 2.7209,
+"subagent work": 0.0
+}
+},
+"4e41d819-76ce-43c1-8d25-5d1ffb8faccd": {
+"date": "2026-12-15",
+"session": "4e41d819-76ce-43c1-8d25-5d1ffb8faccd",
+"title": "Model: Sonnet 5.5. Continue foucault from videos/foucault/HANDOFF.md (",
+"videos": {
+"foucault": 20,
+"sunlight_age": 4,
+"gravity_tunnel": 1
+},
+"models": {
+"claude-sonnet-5-5": 0.578
+},
+"tokens": {
+"in": 48,
+"out": 14119,
+"cw": 69812,
+"cr": 1574730
+},
+"cost": 0.578,
+"turns": 23,
+"drivers": {
+"cache writes (new context added)": 0.1745,
+"output + thinking tokens": 0.1412,
+"cache reads (context re-billed each turn)": 0.1575,
+"rework rounds (turns after a fix/redo/wrong-style user message)": 0.4979,
+"subagent work": 0.0
+}
+},
+"548fe20c-717b-41ae-a3a2-140b4fdb82c5": {
+"date": "2026-12-15",
+"session": "548fe20c-717b-41ae-a3a2-140b4fdb82c5",
+"title": "reel /reel sunlight_age",
+"videos": {
+"cards": 2,
+"black_hole": 6,
+"sunlight_age": 51,
+"screen_yellow": 2
+},
+"models": {
+"claude-opus-5-5": 6.1356
+},
+"tokens": {
+"in": 190,
+"out": 83623,
+"cw": 208464,
+"cr": 13973213
+},
+"cost": 6.1356,
+"turns": 84,
+"drivers": {
+"cache writes (new context added)": 1.0423,
+"output + thinking tokens": 1.6725,
+"cache reads (context re-billed each turn)": 2.7946,
+"context over 150k tokens": 3.8841,
+"subagent work": 0.0
+}
+},
+"57ff6dae-e01e-464c-a1a6-8f8c93aaa4de": {
+"date": "2026-12-19",
+"session": "57ff6dae-e01e-464c-a1a6-8f8c93aaa4de",
+"title": "reel /reel water_ball",
+"videos": {
+"cards": 2,
+"paper_fold": 5,
+"sunlight_age": 1
+},
+"models": {
+"claude-opus-5-5": 9.8093,
+"<synthetic>": 0.0
+},
+"tokens": {
+"in": 254,
+"out": 117193,
+"cw": 421183,
+"cr": 20474704
+},
+"cost": 9.8093,
+"turns": 116,
+"drivers": {
+"cache writes (new context added)": 2.1059,
+"output + thinking tokens": 2.3439,
+"cache reads (context re-billed each turn)": 4.0949,
+"context over 150k tokens": 7.3377,
+"rework rounds (turns after a fix/redo/wrong-style user message)": 0.6482,
+"subagent work": 0.0
+}
+},
+"58187548-29ba-4500-a7bb-e77c6b323dc3": {
+"date": "2026-12-20",
+"session": "58187548-29ba-4500-a7bb-e77c6b323dc3",
+"title": "Model: Opus 5.5. Continue moving_sofa from videos/moving_sofa/HANDOFF.",
+"videos": {
+"cards": 3,
+"moving_sofa": 8,
+"infinite_hotel": 1,
+"antipodes": 1,
+"sunlight_age": 2
+},
+"models": {
+"claude-opus-5-5": 2.3158
+},
+"tokens": {
+"in": 80,
+"out": 31238,
+"cw": 116533,
+"cr": 3792383
+},
+"cost": 2.3158,
+"turns": 40,
+"drivers": {
+"cache writes (new context added)": 0.5827,
+"output + thinking tokens": 0.6248,
+"cache reads (context re-billed each turn)": 0.7585,
+"subagent work": 0.0
+}
+},
+"6c6001ea-341b-441f-aa84-96064bd92120": {
+"date": "2026-12-15",
+"session": "6c6001ea-341b-441f-aa84-96064bd92120",
+"title": "Model: Opus 5.5. Chat A for foucault in Math_visual_generator/videos f",
+"videos": {
+"foucault": 20,
+"sunlight_age": 4,
+"gravity_tunnel": 1,
+"magenta": 1,
+"infinite_hotel": 1
+},
+"models": {
+"claude-opus-5-5": 2.8415,
+"claude-haiku-5-5": 0.0055
+},
+"tokens": {
+"in": 76,
+"out": 64107,
+"cw": 148278,
+"cr": 3472880
+},
+"cost": 2.8471,
+"turns": 37,
+"drivers": {
+"cache writes (new context added)": 0.5784,
+"output + thinking tokens": 1.2293,
+"cache reads (context re-billed each turn)": 0.6946,
+"subagent work": 0.0055
+}
+},
+"6f7f3668-2889-434c-a9b3-2ee5b7f8c830": {
+"date": "2026-12-15",
+"session": "6f7f3668-2889-434c-a9b3-2ee5b7f8c830",
+"title": "Model: Opus 5.5. Continue sunlight_age from videos/sunlight_age/HANDOF",
+"videos": {
+"sunlight_age": 8
+},
+"models": {
+"claude-opus-5-5": 4.2582
+},
+"tokens": {
+"in": 110,
+"out": 75928,
+"cw": 178260,
+"cr": 6565525
+},
+"cost": 4.2582,
+"turns": 51,
+"drivers": {
+"cache writes (new context added)": 0.8913,
+"output + thinking tokens": 1.5186,
+"cache reads (context re-billed each turn)": 1.3131,
+"context over 150k tokens": 1.7474,
+"subagent work": 0.0
+}
+},
+"710c53b2-abd8-4056-9a3c-a7663ab97744": {
+"date": "2026-12-17",
+"session": "710c53b2-abd8-4056-9a3c-a7663ab97744",
+"title": "Model: Opus 5.5. Continue tv_4k from videos/tv_4k/HANDOFF.md (chat B, ",
+"videos": {
+"tv_4k": 43,
+"cards": 2,
+"sunlight_age": 2
+},
+"models": {
+"claude-opus-5-5": 5.3187
+},
+"tokens": {
+"in": 154,
+"out": 91028,
+"cw": 205543,
+"cr": 9265900
+},
+"cost": 5.3187,
+"turns": 71,
+"drivers": {
+"cache writes (new context added)": 1.0277,
+"output + thinking tokens": 1.8206,
+"cache reads (context re-billed each turn)": 1.8532,
+"context over 150k tokens": 2.7057,
+"subagent work": 0.0
+}
+},
+"74e5f572-a9ef-4b50-a51c-9634a9d3b9d7": {
+"date": "2026-12-18",
+"session": "74e5f572-a9ef-4b50-a51c-9634a9d3b9d7",
+"title": "reel /reel orange_stack",
+"videos": {
+"cards": 4,
+"sunlight_age": 7,
+"gravity_tunnel": 1,
+"tv_4k": 1,
+"foucault": 1,
+"screen_yellow": 1
+},
+"models": {
+"claude-opus-5-5": 16.1441
+},
+"tokens": {
+"in": 346,
+"out": 192453,
+"cw": 700209,
+"cr": 33459924
+},
+"cost": 16.1441,
+"turns": 162,
+"drivers": {
+"cache writes (new context added)": 3.501,
+"output + thinking tokens": 3.8491,
+"cache reads (context re-billed each turn)": 6.692,
+"context over 150k tokens": 12.7734,
+"subagent work": 0.0
+}
+},
+"74f2ea34-ebbc-4d8a-afb2-539713e56520": {
+"date": "2026-12-15",
+"session": "74f2ea34-ebbc-4d8a-afb2-539713e56520",
+"title": "Model: Opus 5.5. Continue sunlight_age from videos/sunlight_age/HANDOF",
+"videos": {
+"sunlight_age": 105,
+"cards": 1
+},
+"models": {
+"claude-opus-5-5": 4.6243
+},
+"tokens": {
+"in": 212,
+"out": 54163,
+"cw": 155292,
+"cr": 11489367
+},
+"cost": 4.6243,
+"turns": 94,
+"drivers": {
+"cache writes (new context added)": 0.7765,
+"output + thinking tokens": 1.0833,
+"cache reads (context re-billed each turn)": 2.2979,
+"context over 150k tokens": 1.9032,
+"subagent work": 0.0
+}
+},
+"85feded5-73a6-4a05-bbdd-fea73b3a3369": {
+"date": "2026-12-18",
+"session": "85feded5-73a6-4a05-bbdd-fea73b3a3369",
+"title": "Model: Sonnet 5.5. Continue tv_4k from videos/tv_4k/HANDOFF.md (chat C",
+"videos": {
+"tv_4k": 41,
+"cards": 3,
+"infinite_hotel": 2,
+"fourier_draw": 1,
+"infinite_jar": 2,
+"square_drill": 1,
+"screen_yellow": 1,
+"magenta": 2
+},
+"models": {
+"claude-sonnet-5": 3.0514
+},
+"tokens": {
+"in": 160,
+"out": 37789,
+"cw": 159076,
+"cr": 10184420
+},
+"cost": 3.0514,
+"turns": 80,
+"drivers": {
+"cache writes (new context added)": 0.3977,
+"output + thinking tokens": 0.3779,
+"cache reads (context re-billed each turn)": 2.0369,
+"context over 150k tokens": 1.5131,
+"subagent work": 0.0,
+"big documents re-read (.md Reads >3k tokens)": 0.0573
+}
+},
+"9a6994c6-3615-4160-a495-0265d4772c15": {
+"date": "2026-12-15",
+"session": "9a6994c6-3615-4160-a495-0265d4772c15",
+"title": "The command below was run directly in Claude Code, not sent to you as ",
+"videos": {
+"cards": 15,
+"sunlight_age": 3,
+"screen_yellow": 27,
+"magenta": 1,
+"foucault": 1
+},
+"models": {
+"claude-opus-5-5": 8.9428
+},
+"tokens": {
+"in": 234,
+"out": 96705,
+"cw": 523258,
+"cr": 14108278
+},
+"cost": 8.9428,
+"turns": 96,
+"drivers": {
+"cache writes (new context added)": 2.6163,
+"output + thinking tokens": 1.9341,
+"cache reads (context re-billed each turn)": 2.8217,
+"context over 150k tokens": 5.2446,
+"rework rounds (turns after a fix/redo/wrong-style user message)": 3.104,
+"subagent work": 0.0
+}
+},
+"9d23e655-5775-48d7-8fdb-3be8236cbe2b": {
+"date": "2026-12-21",
+"session": "9d23e655-5775-48d7-8fdb-3be8236cbe2b",
+"title": "Model: Opus 5.5. Continue pizza_size from videos/pizza_size/HANDOFF.md",
+"videos": {
+"pizza_size": 15,
+"cards": 1
+},
+"models": {
+"claude-opus-5-5": 1.8535
+},
+"tokens": {
+"in": 50,
+"out": 22205,
+"cw": 118360,
+"cr": 2311684
+},
+"cost": 1.8535,
+"turns": 24,
+"drivers": {
+"cache writes (new context added)": 0.5918,
+"output + thinking tokens": 0.4441,
+"cache reads (context re-billed each turn)": 0.4623,
+"subagent work": 0.0
+}
+},
+"a0667e37-9a04-441b-af0d-e6831e89c8ec": {
+"date": "2026-12-17",
+"session": "a0667e37-9a04-441b-af0d-e6831e89c8ec",
+"title": "Model: Opus 5.5. Continue tv_4k from videos/tv_4k/HANDOFF.md (chat B, ",
+"videos": {
+"cards": 1,
+"tv_4k": 105,
+"screen_yellow": 1,
+"sunlight_age": 1
+},
+"models": {
+"claude-opus-5-5": 11.8273
+},
+"tokens": {
+"in": 218,
+"out": 132836,
+"cw": 585460,
+"cr": 22430337
+},
+"cost": 11.8273,
+"turns": 96,
+"drivers": {
+"cache writes (new context added)": 2.9273,
+"output + thinking tokens": 2.6567,
+"cache reads (context re-billed each turn)": 4.4861,
+"context over 150k tokens": 10.03,
+"subagent work": 0.0
+}
+},
+"a20809c2-0113-4729-993c-ab5d2fe6b215": {
+"date": "2026-12-14",
+"session": "a20809c2-0113-4729-993c-ab5d2fe6b215",
+"title": "NUMBERSTRUCK cost overhaul, part B (Math_visual_generator). Goal: new ",
+"videos": {
+"cards": 7,
+"black_hole": 6,
+"card_shuffle": 4,
+"magenta": 4,
+"einstein_tile": 1
+},
+"models": {
+"claude-opus-5-5": 8.6084,
+"claude-haiku-5-5": 0.0056
+},
+"tokens": {
+"in": 218,
+"out": 106385,
+"cw": 449215,
+"cr": 15921929
+},
+"cost": 8.614,
+"turns": 101,
+"drivers": {
+"cache writes (new context added)": 2.1206,
+"output + thinking tokens": 2.0387,
+"cache reads (context re-billed each turn)": 3.1834,
+"rework rounds (turns after a fix/redo/wrong-style user message)": 5.6819,
+"context over 150k tokens": 5.9403,
+"subagent work": 0.0056
+}
+},
+"aac05f4f-335b-4a4d-baab-ad4012d374da": {
+"date": "2026-12-20",
+"session": "aac05f4f-335b-4a4d-baab-ad4012d374da",
+"title": "reel /reel antipodes",
+"videos": {
+"antipodes": 127,
+"cards": 2,
+"gravity_tunnel": 2,
+"tv_4k": 6,
+"coin_rotation": 1
+},
+"models": {
+"claude-opus-5-5": 11.7291
+},
+"tokens": {
+"in": 266,
+"out": 129252,
+"cw": 513006,
+"cr": 25194548
+},
+"cost": 11.7291,
+"turns": 119,
+"drivers": {
+"cache writes (new context added)": 2.565,
+"output + thinking tokens": 2.585,
+"cache reads (context re-billed each turn)": 5.0389,
+"context over 150k tokens": 9.4927,
+"subagent work": 0.0
+}
+},
+"ab3b886e-be78-4831-94ec-e1f7a0470457": {
+"date": "2026-12-18",
+"session": "ab3b886e-be78-4831-94ec-e1f7a0470457",
+"title": "reel /reel tv_4k",
+"videos": {
+"cards": 1,
+"monty_hall": 1,
+"magenta": 5,
+"tv_4k": 112
+},
+"models": {
+"claude-opus-5-5": 10.7238
+},
+"tokens": {
+"in": 282,
+"out": 124106,
+"cw": 304837,
+"cr": 29009123
+},
+"cost": 10.7238,
+"turns": 126,
+"drivers": {
+"cache writes (new context added)": 1.5242,
+"output + thinking tokens": 2.4821,
+"cache reads (context re-billed each turn)": 5.8018,
+"context over 150k tokens": 8.7999,
+"subagent work": 0.0
+}
+},
+"b756455f-7a1f-49f3-93be-88796a7fd99e": {
+"date": "2026-12-21",
+"session": "b756455f-7a1f-49f3-93be-88796a7fd99e",
+"title": "make 4k for tv_4k",
+"videos": {
+"tv_4k": 1
+},
+"models": {
+"claude-sonnet-5-5": 0.1889
+},
+"tokens": {
+"in": 26,
+"out": 1783,
+"cw": 30630,
+"cr": 485217
+},
+"cost": 0.1889,
+"turns": 10,
+"drivers": {
+"cache writes (new context added)": 0.0766,
+"output + thinking tokens": 0.0178,
+"cache reads (context re-billed each turn)": 0.0485,
+"subagent work": 0.0
+}
+},
+"c27f3a8d-83e3-4454-8ed7-d9e0b61bc609": {
+"date": "2026-12-15",
+"session": "c27f3a8d-83e3-4454-8ed7-d9e0b61bc609",
+"title": "Model: Opus 5.5. Chat A for the next video in Math_visual_generator/vi",
+"videos": {
+"sunlight_age": 8,
+"cards": 2,
+"infinite_hotel": 1
+},
+"models": {
+"claude-opus-5-5": 2.7148,
+"claude-haiku-5-5": 0.0063
+},
+"tokens": {
+"in": 76,
+"out": 57347,
+"cw": 156213,
+"cr": 3353150
+},
+"cost": 2.721,
+"turns": 37,
+"drivers": {
+"cache writes (new context added)": 0.6142,
+"output + thinking tokens": 1.0699,
+"cache reads (context re-billed each turn)": 0.6706,
+"subagent work": 0.0063
+}
+},
+"c6694042-2cb4-484d-9252-dd321fea2979": {
+"date": "2026-12-18",
+"session": "c6694042-2cb4-484d-9252-dd321fea2979",
+"title": "reel /reel coin_rotation",
+"videos": {
+"coin_rotation": 75,
+"cards": 3,
+"screen_yellow": 1
+},
+"models": {
+"claude-opus-5-5": 7.4986
+},
+"tokens": {
+"in": 210,
+"out": 111121,
+"cw": 239898,
+"cr": 16780875
+},
+"cost": 7.4986,
+"turns": 98,
+"drivers": {
+"cache writes (new context added)": 1.1995,
+"output + thinking tokens": 2.2224,
+"cache reads (context re-billed each turn)": 3.3562,
+"context over 150k tokens": 4.9186,
+"subagent work": 0.0
+}
+},
+"c809632f-b0ae-4a6d-80af-256da46304ee": {
+"date": "2026-12-15",
+"session": "c809632f-b0ae-4a6d-80af-256da46304ee",
+"title": "Model: Opus 5.5. Continue foucault from videos/foucault/HANDOFF.md (ch",
+"videos": {
+"foucault": 58,
+"cards": 1,
+"sunlight_age": 1
+},
+"models": {
+"claude-opus-5-5": 3.3757
+},
+"tokens": {
+"in": 174,
+"out": 34869,
+"cw": 131524,
+"cr": 8127133
+},
+"cost": 3.3757,
+"turns": 79,
+"drivers": {
+"cache writes (new context added)": 0.6576,
+"output + thinking tokens": 0.6974,
+"cache reads (context re-billed each turn)": 1.6254,
+"context over 150k tokens": 0.3825,
+"subagent work": 0.0
+}
+},
+"c96a51cd-66f2-4642-86f4-d39717d7cc1b": {
+"date": "2026-12-20",
+"session": "c96a51cd-66f2-4642-86f4-d39717d7cc1b",
+"title": "Model: Opus 5.5. Continue moving_sofa from videos/moving_sofa/HANDOFF.",
+"videos": {
+"cards": 1,
+"moving_sofa": 40
+},
+"models": {
+"claude-opus-5-5": 9.8515
+},
+"tokens": {
+"in": 230,
+"out": 118852,
+"cw": 442600,
+"cr": 19663816
+},
+"cost": 9.8515,
+"turns": 98,
+"drivers": {
+"cache writes (new context added)": 2.213,
+"output + thinking tokens": 2.377,
+"cache reads (context re-billed each turn)": 3.9328,
+"context over 150k tokens": 7.3641,
+"subagent work": 0.0
+}
+},
+"cc38279a-9cca-4ab7-a7b2-51db1606ee6e": {
+"date": "2026-12-16",
+"session": "cc38279a-9cca-4ab7-a7b2-51db1606ee6e",
+"title": "reel /reel bayes_test \u2014 build the NEW v2 reel from REELS_PLANS.md entr",
+"videos": {
+"cards": 1,
+"sunlight_age": 2,
+"magenta": 4,
+"bayes_test": 76
+},
+"models": {
+"claude-opus-5-5": 10.4376
+},
+"tokens": {
+"in": 204,
+"out": 174043,
+"cw": 307990,
+"cr": 22459972
+},
+"cost": 10.4376,
+"turns": 93,
+"drivers": {
+"cache writes (new context added)": 1.5399,
+"output + thinking tokens": 3.4809,
+"cache reads (context re-billed each turn)": 4.492,
+"context over 150k tokens": 8.0644,
+"rework rounds (turns after a fix/redo/wrong-style user message)": 0.1533,
+"subagent work": 0.0
+}
+},
+"d0047e87-c0f7-4c53-8ce2-d69b34b64a17": {
+"date": "2026-12-21",
+"session": "d0047e87-c0f7-4c53-8ce2-d69b34b64a17",
+"title": "Model: Opus 5.5. Chat A for the pizza_size in Math_visual_generator/vi",
+"videos": {
+"pizza_size": 21,
+"cards": 3,
+"infinite_hotel": 2,
+"moving_sofa": 4
+},
+"models": {
+"claude-sonnet-5-5": 0.0795,
+"claude-opus-5-5": 2.6895,
+"claude-haiku-5-5": 0.0078
+},
+"tokens": {
+"in": 88,
+"out": 52865,
+"cw": 173958,
+"cr": 4084094
+},
+"cost": 2.7769,
+"turns": 43,
+"drivers": {
+"cache writes (new context added)": 0.6559,
+"output + thinking tokens": 0.9199,
+"cache reads (context re-billed each turn)": 0.8098,
+"subagent work": 0.0078
+}
+},
+"d0b13aa8-7eda-40ce-b9f3-0f2dc8351b3e": {
+"date": "2026-12-17",
+"session": "d0b13aa8-7eda-40ce-b9f3-0f2dc8351b3e",
+"title": "Model: Opus 5.5. Chat A for tv_4k in Math_visual_generator/videos foll",
+"videos": {
+"cards": 2,
+"tv_4k": 6,
+"infinite_hotel": 1,
+"paper_fold": 1,
+"wagon_wheel": 2,
+"screen_yellow": 2,
+"sunlight_age": 1
+},
+"models": {
+"claude-opus-5-5": 2.4617,
+"claude-haiku-5-5": 0.0088
+},
+"tokens": {
+"in": 74,
+"out": 55413,
+"cw": 159588,
+"cr": 2882324
+},
+"cost": 2.4705,
+"turns": 36,
+"drivers": {
+"cache writes (new context added)": 0.5559,
+"output + thinking tokens": 1.0089,
+"cache reads (context re-billed each turn)": 0.5756,
+"subagent work": 0.0088
+}
+},
+"d46d0343-756c-4318-bfab-526694465946": {
+"date": "2026-12-17",
+"session": "d46d0343-756c-4318-bfab-526694465946",
+"title": "Model: Opus 5.5. Chat A for afterimage_colour in Math_visual_generator",
+"videos": {
+"afterimage_colour": 17,
+"magenta": 5
+},
+"models": {
+"claude-opus-5-5": 3.7351,
+"claude-haiku-5-5": 0.0115
+},
+"tokens": {
+"in": 108,
+"out": 87861,
+"cw": 203428,
+"cr": 5037344
+},
+"cost": 3.7466,
+"turns": 49,
+"drivers": {
+"cache writes (new context added)": 0.6965,
+"output + thinking tokens": 1.6293,
+"cache reads (context re-billed each turn)": 1.0075,
+"rework rounds (turns after a fix/redo/wrong-style user message)": 0.4627,
+"context over 150k tokens": 0.4989,
+"subagent work": 0.0115
+}
+},
+"e918afc1-bea8-4473-ae0c-e733d4ef421d": {
+"date": "2026-12-20",
+"session": "e918afc1-bea8-4473-ae0c-e733d4ef421d",
+"title": "Model: Sonnet 5.5. Continue moving_sofa from videos/moving_sofa/HANDOF",
+"videos": {
+"moving_sofa": 32,
+"infinite_hotel": 4,
+"cards": 1,
+"sunlight_age": 4
+},
+"models": {
+"claude-sonnet-5-5": 1.129
+},
+"tokens": {
+"in": 66,
+"out": 15814,
+"cw": 178007,
+"cr": 2587207
+},
+"cost": 1.129,
+"turns": 32,
+"drivers": {
+"cache writes (new context added)": 0.445,
+"output + thinking tokens": 0.1581,
+"cache reads (context re-billed each turn)": 0.2587,
+"subagent work": 0.0,
+"big documents re-read (.md Reads >3k tokens)": 0.0177
+}
+},
+"eb7bedfc-2f59-4f19-82fa-841347846a17": {
+"date": "2026-12-15",
+"session": "eb7bedfc-2f59-4f19-82fa-841347846a17",
+"title": "Continue sunlight_age from videos/sunlight_age/HANDOFF.md (chat C, BUI",
+"videos": {
+"sunlight_age": 34,
+"cards": 1,
+"infinite_hotel": 4,
+"magenta": 1,
+"antipodes": 1
+},
+"models": {
+"claude-sonnet-5-5": 0.7016
+},
+"tokens": {
+"in": 58,
+"out": 14918,
+"cw": 82503,
+"cr": 2223162
+},
+"cost": 0.7016,
+"turns": 28,
+"drivers": {
+"cache writes (new context added)": 0.2063,
+"output + thinking tokens": 0.1492,
+"cache reads (context re-billed each turn)": 0.2223,
 "subagent work": 0.0
 }
 }

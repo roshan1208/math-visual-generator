@@ -20,7 +20,7 @@
 - [real world + motion](math-series-real-world-and-motion.md) — magenta draft: no black void bg, no static holds, real photos/cases + on-screen credibility numbers
 - [black hole long-form](black-hole-longform.md) — planned 10-min black hole video; 'Interstellar wrong on purpose' angle; proof shot (gravity switches on) gates everything
 - [channel retention rules](channel-retention-rules.md) — 2026-12-15 YouTube data: opening gate, exact-script SRT, US-time scheduling; everyday-track Build queue in SERIES.md
-- [shorts week data](shorts-week-data.md) — Shorts views: planets_gap 16.5k vs 1.4k trailer; orange_stack 5k in 6 h (2026-12-20); famous-claim formula 2 for 2; baseline ~1.5k
+- [shorts week data](shorts-week-data.md) — Shorts views: planets_gap 16.5k; water_ball 9.5k in 24 h (2026-12-22); orange_stack 5k in 6 h; saturn_float 1.4k flop; famous claim 3 of 4, not enough alone; mute test with 4 visual checks on frames; baseline ~1.5k
 - [engagement science hypotheses](engagement-science-hypotheses.md) — dopamine/curiosity loop mapped to pipeline; saved for later: commit-to-wrong-answer, open next loop before closing
 - [niche research 2026-12-20](niche-research-2026-12-20.md) — Shorts outliers: persistent question header + live counter + one sim; 99.6% new viewers; validated topics (iss_falling, moving sofa)
 - [tools evaluated](tools-evaluated.md) — 2026-12-20: ClipsAI/Postiz/yt-dlp/Hyperframes rejected; only Remotion official skills worth a trial

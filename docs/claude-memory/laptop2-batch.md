@@ -7,8 +7,8 @@ metadata:
 
 Decided 2026-12-21: the user runs a parallel batch on a second laptop with about $250 of Claude credit. Instructions
 are in `/LAPTOP2.md` at the repo root (setup, asset pack, rules, prompts, budget, Board).
-- Laptop 2 owns 15 standalone reels (red_spot … ice_glass) and 5 long videos (pizza_size, blind_spot, qr_damage,
-  crash_floors, jpeg_missing). They are marked `laptop 2` in reels/REEL_STATUS.md and videos/SERIES.md.
+- Laptop 2 owns 15 standalone reels (red_spot … ice_glass) and 5 long videos (blind_spot, qr_damage, crash_floors,
+  jpeg_missing, missing_bass; pizza_size moved back to the main laptop 2026-12-21). They are marked `laptop 2` in reels/REEL_STATUS.md and videos/SERIES.md.
 - The main laptop keeps jump_space, all_gold, sunflower, wagon_wheel, earth_marble, posting, fixes and data.
 - Laptop 2 works on branch `laptop2`, doesn't edit the shared boards, and logs status in the LAPTOP2.md Board.
 

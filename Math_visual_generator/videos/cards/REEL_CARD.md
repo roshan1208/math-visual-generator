@@ -54,6 +54,11 @@ Data from 7 posted reels, in `videos/REEL_LEDGER.md`. "Stayed to watch" decides 
 **Proven, apply now:**
 1. **The bet is a question or guess on frame 0 and in the title, never a statement.** All 3 question/guess openings kept 67–75%; all 4 statement openings 49–57%.
 2. **A familiar subject with no word to learn first** (planets, paper, a face; not a muon or an abstract hotel). Plan only ideas with viral score ≥ 8: the scores predicted every result.
+   **Mute test (2026-12-22, applied at plan approval):** sound off, reading only the header, a stranger can say *what happened* in one sentence at the payoff ("Every planet fits in the gap", "The paper reaches the Moon"). If the point needs an explanation (why it looks like that, relativity, infinity, probability), it's a long-video topic, not a reel. Data: the breakouts (planets_gap, orange_stack, paper_fold) pass it; the stunning-but-baseline reels (black_hole, time_dilation, infinite_hotel, solar_motion) fail it. Reels have no narration, so the picture is the whole explanation. **Judge it on the frames at feed size (360×640), never from the plan text** (saturn_float was rated "pass" from its plan and failed). Four visual checks, all must pass:
+   - **One hero, big:** one subject (plus at most one rival) fills about a third of the frame width or more. Fail: saturn_float's small planets in a wide empty sky and sea.
+   - **One thing builds to one moment:** a gap fills, a stack grows, a ball grows, a counter climbs. Fail: a parade of separate, similar events (saturn_float: seven planets sinking one after another reads as a list).
+   - **The payoff looks unlike every earlier frame:** a stranger sees the difference without labels. Fail: saturn_float's float looked like the sinks (Jupiter sat half-under at the surface before it sank).
+   - **No unit or concept needed to read the answer:** g/cm³, m², km/s may confirm it, never carry it.
 3. **New footage, never a cut of the long video:** the purpose-built planets_gap reel got 16.5k; cuts of long videos got 1,417, 1,148 and 86. One reel per video.
 4. **Measure every reel:** log stayed %, views, rewatch (retention at 0:00) and search share in REEL_LEDGER.md 72 h after upload. Success = ≥ 70% stayed (Studio "Viewed vs swiped away").
 **Hypotheses, NOT rules yet** (v2 rules below stand until the review point): a bright frame 0 (slice_einstein got 67% on a darkish frame); shorter length; payoff hold and loop timing; rewatches driving the push (planets_gap ~165% vs slice_einstein ~115% at 0:00); emoji, series name, searchable words, cadence. Note them per reel in the ledger.
@@ -67,7 +72,7 @@ Data from 7 posted reels, in `videos/REEL_LEDGER.md`. "Stayed to watch" decides 
 ## Reel v2
 Never end on a *new* question (give the full reward). Payoff = an event, not a caption. Never fade to −20…−30 dB at the end. Length 15–35 s set by the story.
 
-## Famous-claim formula (2 for 2: planets_gap 17k+; orange_stack ~5k in its first 6 h, 2026-12-20)
+## Famous-claim formula (3 of 4: planets_gap 17k+; orange_stack ~5k in its first 6 h; water_ball ~9.5k in its first 24 h; but saturn_float stopped at ~1.4k, 2026-12-22: the claim alone isn't enough, the picture must pass the mute test)
 When choosing the next reel, prefer a famous claim with a checkable number over other bet types.
 Test a famous claim: yes/no on frame 0, whole puzzle visible, the tall frame as ruler; one piece per beat; fail once (~30%), offer a way out, pay off at ~60%; true-scale real objects; caveat *after* the answer; exact checkable numbers, ready replies.
 

@@ -7,6 +7,7 @@ The live board with posted / ready / todo is `reels/REEL_STATUS.md`. Before buil
 Posted: #30 orange_stack (2026-12-20). Built (ready to post): #28 water_ball, #26 saturn_float, #10 coin_rotation, #37 iss_falling, #47 moving_sofa, #46 antipodes. **Next, top 20 (re-ranked 2026-12-21: famous-claim family first):** 1. #27 jump_space · 2. #29 all_gold · 3. #48 red_spot · 4. #49 everest_trench · 5. #50 great_wall · 6. #40 rolling_race · 7. #35 domino_chain · 8. #3 sunflower · 9. #38 tallest_mountain · 10. #52 eclipse_400 · 11. #53 saturn_rings · 12. #39 earth_smooth · 13. #36 penny_drop · 14. #44 earth_marble (after the black_hole proof) · 15. #54 summer_closer · 16. #55 dead_stars · 17. #51 sugar_cube · 18. #7 wagon_wheel · 19. #43 honeycomb · 20. #41 ice_glass. After these: #42 thunder_count, #8 fourier_draw, #12 why_three, afterimage_colour, #11 infinite_jar. The live order is reels/REEL_STATUS.md.
 - Waiting (viral ≤ 7): #15, #18, #20–#22. #9 fourth_dimension is dropped (the user deleted its folder on 2026-12-20).
 - Reels with no built long video go in `reels/<name>/`, not `videos/`.
+- **Mute test (2026-12-22, after saturn_float flopped):** every unbuilt plan must pass REEL_CARD v3 rule 2's four visual checks (one hero big, one thing builds, the payoff looks different, no unit needed), judged on the peek-sheet frames. This laptop's next five (jump_space, all_gold, sunflower, wagon_wheel, earth_marble) have a **Mute test** line under their entry with the fixes; laptop 2 judges its own 15.
 - **Bet lines changed to questions (REEL_CARD v3, 2026-12-19):** earth_marble "Squeeze Earth into a marble?" · sunflower "Can you stop the dial at the perfect angle?" · fourier_draw "Can one line draw this?" · coin_rotation "How many turns?". Use these on frame 0 and in the title, whatever the entry below says.
 
 ## Plans and index (ranked, reviewed 2026-12-12)
@@ -15,6 +16,7 @@ Posted: #30 orange_stack (2026-12-20). Built (ready to post): #28 water_ball, #2
 - #2 square_drill: built, see `videos/square_drill/NOTES.md`
 
 ### 3. sunflower: "Stop the dial at the perfect angle" · Manim · S · **viral 9**
+- **Mute test (2026-12-22): pass.** The flower is the big hero; the gaps visibly shrink toward the lock (add a small 'gaps' meter dropping to 0 if the sheet shows the progress is unclear); the locked sunflower looks unlike the spokes; the angle readout only confirms.
 - **Mechanic:** tune the dial. A turn-angle dial sweeps, and a 500-seed flower re-forms live at each angle: spokes, gaps, spirals. The viewer tries to stop where there are no gaps.
 - **Frame 0 (thumbnail):** golden seeds on deep green in a striking wrong pattern (140°: curved arms with dark gaps), with a big brass dial and a red needle.
 - **On-screen line:** "Stop it at zero gaps"
@@ -33,6 +35,7 @@ Posted: #30 orange_stack (2026-12-20). Built (ready to post): #28 water_ball, #2
 - #6 monty_hall: built, see `videos/monty_hall/NOTES.md`
 
 ### 7. wagon_wheel: "Which way is it spinning?" · Manim · S · **viral 8**
+- **Mute test (2026-12-22): partial, fix the reveal.** The split screen halves the hero and needs labels to read. Instead keep ONE wheel in place: freeze, a red spoke appears, then the same wheel slows down in place until you can see it turning forward. No labels needed.
 - **Mechanic:** a perception poll. A spoked wheel truly spins *forward* faster and faster, but at our 60 fps it appears to stop, crawl back and race backwards.
 - **Frame 0 (thumbnail):** a chrome spoked rim on black, sharp, lit from one side. The spokes are frozen mid-turn, so you can't tell which way it is moving.
 - **On-screen line:** "…which way it's spinning?" (the second half of a sentence loop)
@@ -220,6 +223,7 @@ Posted: #30 orange_stack (2026-12-20). Built (ready to post): #28 water_ball, #2
 
 
 ### 27. jump_space: "Can you jump into space?" · 3D · M · **viral 9** (famous-claim formula; planned 2026-12-14, before its video)
+- **Mute test (2026-12-22, REEL_CARD v3 rule 2): pass if built this way.** One hero, big: the camera stays close on the same suited figure (it fills about a third of the frame), cutting world to world. One thing builds: a persistent height bar beside the figure that climbs (46 cm → 2.8 m → 16 m → 2.4 km) so the five jumps read as one escalation, not a parade; keep each world under ~3 s. Keep the Deimos fake-out short (one beat). The payoff (drifting away, Bennu shrinking) already looks unlike every earlier frame.
 - **Frame 0:** a suited figure (stylised, no agency logos) crouched on grey regolith, hard sunlight, Earth in the black sky. Line: "CAN YOU JUMP INTO SPACE?"
 - **Build (the same standing jump everywhere, 3 m/s take-off = a 46 cm jump on Earth):** Earth 46 cm → Moon 2.8 m → Ceres 16 m (the camera tilts to follow) → **Deimos: 2.4 km up** ("ESCAPED?"), a time-lapse of an hour, and it lands again (fake-out).
 - **Payoff (~0:17, ~70%):** asteroid Bennu (real OSIRIS-REx shape model and mosaic): one gentle hop and the figure never comes back. Bennu shrinks to a dot below. Held on the figure drifting among stars: "GONE. FOREVER." Escape speed there is about 20 cm/s.
@@ -243,6 +247,7 @@ Posted: #30 orange_stack (2026-12-20). Built (ready to post): #28 water_ball, #2
 
 
 ### 29. all_gold: "Will it fill this stadium?" · 3D · M · **viral 8** (famous-claim formula; planned 2026-12-14, before its video)
+- **Mute test (2026-12-22): pass after two fixes.** (1) One hero, big: at the payoff the camera is low and near the cube so it fills about a third of the frame, with the stadium behind for scale (not a wide shot where it 'stands small'). (2) **Drop the Earth's-core twist**: it is a second idea after the payoff (antipodes' busy ending is the warning); put that fact in the description instead. The era-by-era growth is the build; the finished cube is the payoff.
 - **Claim tested:** the World Gold Council: all the gold ever mined would form a cube about 22 m on each side.
 - **Frame 0:** an empty floodlit football stadium at night, one gold bar falling toward the centre spot. Line: "ALL THE GOLD EVER MINED: WILL IT FILL THIS?"
 - **Build (era by era on the beats, from USGS historical production):** the ancient world (a small pile) → 1849 gold rush → 1950 → today. About two-thirds was mined since 1950, so the last beats make the cube surge.
@@ -403,6 +408,7 @@ Build order = the numbering. Each one: stills (frame 0, the moment of progress, 
 - **Facts:** wall per unit area for regular tilings: triangle > square > hexagon. Hales, "The Honeycomb Conjecture" (1999/2001).
 
 #### 44. earth_marble: "Squeeze Earth until it becomes a black hole" · 3D · M · **viral 9** (after the black_hole proof shot is approved; reuses its engine)
+- **Mute test (2026-12-22): pass after two fixes.** (1) One hero, big: the camera pushes in as Earth shrinks so it stays large on screen, with a real marble (or fingertips) beside it for scale. (2) Payoff = Earth becomes a black hole the size of that marble, bending the light behind it. The 'Moon keeps orbiting' point needs an explanation (same mass, same pull): move it to the long video.
 - **Mechanic:** squeeze slider. Earth shrinks with a size counter; at 8.9 mm radius (~1.8 cm across) it turns black and bends the room behind it.
 - **Payoff:** the Moon keeps orbiting exactly as before (same mass, same pull at its distance).
 - **Facts:** r_s = 2GM/c² = 8.87 mm for Earth's mass. Teaser for the black_hole long video.

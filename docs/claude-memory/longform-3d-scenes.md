@@ -43,3 +43,5 @@ Episode 3 (2026-12-10, "The Moon Doesn't Orbit Earth the Way You Picture It"): s
 - Another session often runs Math_visual manim/ffmpeg jobs; wait for them before GPU stills/renders.
 
 Related: [[longform-pipeline]], [[ask-before-touching-production]]
+
+**3D→2D match cuts via plates (pizza_size, 2026-12-21):** render the 2D backdrop/objects from the 3D shot's *own* final camera (wider fov for margin, objects alone with alpha, crop in PIL), never from a camera above each object: glossy specular is view-dependent and the hotspots won't match. If the 3D comp draws a CapScrim, draw the same in 2D (stacked vector bands; an RGBA-gradient ImageMobject rendered flat). Verify numerically (3D frame vs peek frame mean diff); pizza_size reached 5.7/255. Constantia lacks ″ (U+2033): use ". See [[math-visual-pipeline]].

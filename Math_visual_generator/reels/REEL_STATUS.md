@@ -13,6 +13,8 @@
 | Reel | Folder | Posted | Views (2026-12-21; * = 2026-12-18, not in the latest screenshot) |
 |---|---|---|---|
 | planets_gap | videos/planets_gap/reel | 2026-12-13 | 16,640 (plateaued) |
+| saturn_float | reels/saturn_float | 2026-12-22 | ~1,400, stopped after the first hours (user report, 8 h after posting): fails the mute test on the frames |
+| water_ball | reels/water_ball | 2026-12-22 (3:30 am IST) | ~9,500 in the first 24 h (user report, 2026-12-22): second-best start after planets_gap |
 | orange_stack | reels/orange_stack | 2026-12-20 | ~5,000 in the first 6 h (user report); not in the 2026-12-21 YouTube Shorts list, so confirm the platform |
 | paper_fold | videos/paper_fold/reel | 2026-12-15 | 4,104 |
 | black_hole (proof Short) | videos/black_hole/reel | 2026-12-14 | 2,078 |
@@ -29,22 +31,21 @@ gravity_tunnel and birthday were rebuilt as v2 on 2026-12-14. Check which versio
 
 ## Ready to post (built, not uploaded): post these first, as free views
 Before posting, make sure the title and the on-screen bet are a question (REEL_CARD "Reel v3").
-| Reel | Folder |
-|---|---|
-| water_ball | reels/water_ball (famous-claim formula, like orange_stack: post first) |
-| saturn_float | reels/saturn_float (same family: post second) |
-| antipodes | videos/antipodes/reel |
-| tv_4k | videos/tv_4k/reel |
-| square_drill (v2) | videos/square_drill/reel |
-| card_shuffle | videos/card_shuffle/reel |
-| einstein_tile (v2) | videos/einstein_tile/reel |
-| magenta | videos/magenta/reel |
-| sunlight_age | videos/sunlight_age/reel |
-| coin_rotation | videos/coin_rotation/reel |
-| iss_falling (first signature-frame reel) | reels/iss_falling |
-| moving_sofa | videos/moving_sofa/reel (re-check Baek's proof status before upload) |
-| bayes_test v1 / monty_hall v1 | videos/bayes_test/reel, videos/monty_hall/reel (superseded by v2: probably skip) |
-
+Post in this order (re-ranked 2026-12-22 after saturn_float flopped; mute test judged on each reel's contact sheet where marked "seen").
+| # | Reel | Folder | Famous claim? | Mute test |
+|---|---|---|---|---|
+| 1 | coin_rotation | videos/coin_rotation/reel | yes (the famous test question) | pass, seen: two big coins, one counter 0 → 1 → 2 |
+| 2 | antipodes | videos/antipodes/reel | yes ("dig to China") | first half pass, seen ("NOPE. INDIAN OCEAN."); the flipped-map ending is small and busy |
+| 3 | moving_sofa | videos/moving_sofa/reel (re-check Baek's proof status before upload) | no | partial, seen: the bite is clear, but the hallway is small, dark and keeps rotating |
+| 4 | iss_falling | reels/iss_falling | yes ("no gravity in space") | partial, seen: big apple at first, then thin throw arcs on a huge Earth |
+| 5 | square_drill (v2) | videos/square_drill/reel | no | not seen yet: check the sheet before posting |
+| 6 | magenta | videos/magenta/reel | no | not seen yet (likely partial) |
+| 7 | tv_4k | videos/tv_4k/reel | no | not seen yet (likely partial) |
+| 8 | einstein_tile (v2) | videos/einstein_tile/reel | no | fail (abstract) |
+| 9 | sunlight_age | videos/sunlight_age/reel | no | fail (abstract) |
+| 10 | card_shuffle | videos/card_shuffle/reel | yes, but the answer is a number | fail |
+| - | bayes_test v1 / monty_hall v1 | videos/bayes_test/reel, videos/monty_hall/reel | superseded by v2: skip | |
+The "fail" reels go last: they are built (free views), but expect baseline (~1.5k).
 ## To build: top 20 in priority (`laptop 2` rows are built on the second laptop, see /LAPTOP2.md; `/reel next` here skips them) (re-ranked 2026-12-21: famous-claim family first, after orange_stack made it 2 for 2; plans in videos/REELS_PLANS.md)
 | # | Reel | Type | Status |
 |---|---|---|---|

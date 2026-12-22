@@ -51,7 +51,7 @@ Make the reel for `Math_visual_generator/videos/<video>/` into its `reel/` subfo
 
    `<name>` is the folder name, or the short name from the queue.
 5. **Stop** for the user twice:
-   - After the peek sheet. It shows frame 0 at feed size, stills at 0.5 s, 1.5 s and 3 s, the 50% moment, the payoff, and the frames either side of the loop seam. Give the one-sentence stranger test for the 3 s still and the payoff still, and the **satisfaction test** (one word for how a stranger feels in the last 2 s; "so?"/"huh?" fails). Also give the **feed row**: this reel's frame 0 beside every finished reel's frame 0, at feed size, with a one-line verdict on whether it looks like a sibling of any of them.
+   - After the peek sheet. It shows frame 0 at feed size, stills at 0.5 s, 1.5 s and 3 s, the 50% moment, the payoff, and the frames either side of the loop seam. Give the **mute test** judged on the feed-size frames (REEL_CARD v3 rule 2: the one sentence a stranger says at the payoff, plus its four visual checks: one hero big, one thing builds, the payoff looks different, no unit needed; any fail: fix the picture before going on), the one-sentence stranger test for the 3 s still and the payoff still, and the **satisfaction test** (one word for how a stranger feels in the last 2 s; "so?"/"huh?" fails). Also give the **feed row**: this reel's frame 0 beside every finished reel's frame 0, at feed size, with a one-line verdict on whether it looks like a sibling of any of them.
    - After the 480p draft with sound: repeat the satisfaction test, and say where the payoff lands (s and % of the reel), how long it is held, and whether the sound ends on a hit or a fade.
 
    Then render HD and run verify.py.
