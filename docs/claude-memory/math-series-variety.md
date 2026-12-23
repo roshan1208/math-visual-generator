@@ -30,3 +30,5 @@ a HANDOFF.md in the video folder and suggest continuing in a fresh chat rather t
 no tokens; long conversations do. See [[llm-cost]].
 
 Per-video loop: videos/cards/BUILD_CARD.md is the one-chat-per-video playbook (pick next "idea" row in SERIES.md, design identity, verify, narrate, scene, render, finish, log the identity table). As of 2026-12-07: built time_dilation, paper_fold, card_shuffle; only 2 unused music tracks (Faith, Golden), so the user must add more.
+
+**Text form varies too (2026-12-22):** the user saw long-video text cards as "almost the same"; fonts varied but the form didn't (bottom caption, label-over-number HUD, tiny labels). BUILD_CARD "Text test": readable (≥ 40 px cap height at 1080p) or gone, ≤ 3 text items, designed full cards for claim/proof/reveal, each video its own caption + label form, not repeating the last 3.

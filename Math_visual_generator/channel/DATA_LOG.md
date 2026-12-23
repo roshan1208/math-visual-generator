@@ -170,3 +170,11 @@ and `niche-research-2026-12-20.md`. Per-reel results: `videos/REEL_LEDGER.md`.
 - Decision: reels are standalone ideas (REEL_CARD rule 3). A video gets a reel only if its topic passes the reel gate on its own; planned blind from verified facts; new hero, own look, no reused models. Small sample (3 standalone): re-check after the next 5 standalone reels.
 - Same day: antipodes v2 text fix → REEL_CARD "Text test" (headers alone tell the story; labels ≥ 60 px, ≥ 1 s).
 
+## 2026-12-22 (night): long-video text looks the same
+- User: text cards in long videos look almost the same every time. Checked frames from screen_yellow, moving_sofa, antipodes, gravity_tunnel, coin_rotation: fonts vary (11 caption fonts across 32 videos), but the form is identical (small bottom word-highlight caption, size 40–60; small-caps label over a big number; many tiny labels unreadable at phone size; big claims as corner notes).
+- Not a retention problem in the data (long videos hold 58–60%; reach is the issue), so this is about premium feel and clarity. Decision: BUILD_CARD "Text test" (readable or gone, ≤ 3 text items, designed cards for big moments, each video its own type form). Untested idea: one video with no burned captions (SRT as CC only), compare retention.
+
+## 2026-12-23: reel header text looks the same in every reel
+- User noticed every reel's text card has the same font and style. True by design (signature frame, 2026-12-20). Frame 0 of 12 reels: same white bold centred 2-line question; winners (planets_gap, water_ball, orange_stack, paper_fold) and flops (black_hole, infinite_hotel, saturn_float) share it, so it isn't what decides views; 99.6% of viewers are new.
+- Test (next 3 reels): the header's font, colour and entrance follow the reel's world; position, size, word limit and the answer swap stay fixed. Compare stayed % after 3 reels; keep or revert.
+

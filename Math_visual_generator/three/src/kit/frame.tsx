@@ -4,14 +4,15 @@
  *  3. optional choice chips (2-3) under the counter; the winner lights up gold at `chips.win_at`
  *  4. the bolt-N mark beside the header, low contrast
  * Fixed brand: one font family (Segoe UI: Black for the header and number, Semibold for labels), white + soft shadow, gold
- * #FFB13B. Never restyle per reel: only frame.json changes (words, times, numbers, an optional y for the stack).
+ * #FFB13B. Layout never changes per reel. Header type test (REEL_CARD, 2026-12-23): frame.json "type" may set the header's font,
+ * weight, colour, accent, letter spacing, a contrast plate and the answer's entrance; omitted = the brand look above.
  * Times are reel seconds. Drawn in design px (1080 wide) and scaled by k. Used by SpecShot (spec.frame) and by the
  * transparent `signature-frame` comp, so Manim / python reels can composite the same overlay. */
 import React from 'react';
 import {AbsoluteFill, staticFile, useCurrentFrame} from 'remotion';
 
 type Chips = {items: string[]; in: number; out?: number; hide?: [number, number][]; win?: number; win_at?: number};
-type Key = [number, number | null] | [number, number | null, string, string?, number?];   // [t, value, label?, unit?, decimals?]
+type Key = [number, number | string | null] | [number, number | string | null, string, string?, number?];   // [t, value, label?, unit?, decimals?]; a string value is shown as is (e.g. "0.999…")
 export type FrameSpec = {
   question?: string;                      // "\n" splits lines; 3-6 words
   answer?: {text: string; at: number};    // *word* = gold
@@ -22,6 +23,16 @@ export type FrameSpec = {
     keys: Key[]};                          // step keys: [time, value]; null shows the placeholder; a key may switch label/unit/decimals
   chips?: Chips | Chips[];                // one set, or several sets one after another
   mark?: boolean;
+  type?: HeaderType;                      // header type treatment from the reel's world (2026-12-23 test); position and size stay fixed
+};
+export type HeaderType = {
+  font?: string;                          // CSS font-family, e.g. "'Rockwell Extra Bold', Rockwell, serif"
+  weight?: number;                        // default 900
+  color?: string;                         // header ink, default white
+  accent?: string;                        // *word* colour and the swap glow, default the brand gold
+  spacing?: number;                       // letter spacing, design px
+  plate?: string;                         // optional rgba plate behind the header for contrast on busy/bright scenes
+  entrance?: 'rise' | 'stamp' | 'wipe';   // how each new step (the answer) arrives; default rise
 };
 
 export const GOLD = '#FFB13B';
@@ -37,8 +48,8 @@ const backOut = (x: number) => { const t = clamp01(x), c = 1.7, y = t - 1; retur
 const win = (t: number, a: number, b: number, f = 0.25) => ease((t - a) / f) * (1 - ease((t - b) / f));
 
 /** "*90%*" -> gold span */
-const rich = (s: string) => s.split('\n').flatMap((line, li) => {
-  const parts = line.split('*').map((p, i) => (i % 2 ? <span key={`${li}-${i}`} style={{color: GOLD}}>{p}</span> : p));
+const rich = (s: string, accent = GOLD) => s.split('\n').flatMap((line, li) => {
+  const parts = line.split('*').map((p, i) => (i % 2 ? <span key={`${li}-${i}`} style={{color: accent}}>{p}</span> : p));
   return li ? [<br key={`br${li}`} />, ...parts] : parts;
 });
 
@@ -62,15 +73,22 @@ export const SignatureFrame: React.FC<{f: FrameSpec; t: number; k: number; dur: 
   const sw = si > 0 ? clamp01((t - at) / 0.45) : 1;
   const prevO = si > 0 ? 1 - ease(sw / 0.3) : 0, curO = si > 0 ? ease((sw - 0.3) / 0.7) : 1;
   const flash = si > 0 && t > at ? Math.exp(-(t - at - 0.2) * 3.2) * (t > at + 0.2 ? 1 : (t - at) / 0.2) : 0;
-  const line = (txt: string, o: number, dy: number, fl: number) => (
+  const ty = f.type ?? {};
+  const accent = ty.accent ?? GOLD, ent = ty.entrance ?? 'rise';
+  const glow = (fl: number) => fl > 0 ? `, 0 0 ${40 * fl * k}px ${accent}${Math.round(0xCC * Math.min(1, fl)).toString(16).padStart(2, '0')}` : '';
+  const line = (txt: string, o: number, dy: number, fl: number, p = 1) => (
     <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center',
-      fontFamily: HEAD, fontWeight: 900, fontSize: HEAD_PX * k * (1 + 0.06 * fl), lineHeight: HEAD_LH, color: INK, opacity: o,
-      textShadow: `${SHADOW(k)}, 0 0 ${40 * fl * k}px rgba(255,177,59,${0.8 * fl})`, transform: `translateY(${dy * k}px)`}}><span>{rich(txt)}</span></div>
+      fontFamily: ty.font ?? HEAD, fontWeight: ty.weight ?? 900, letterSpacing: (ty.spacing ?? 0) * k, fontSize: HEAD_PX * k * (1 + 0.06 * fl),
+      lineHeight: HEAD_LH, color: ty.color ?? INK, opacity: o, textShadow: `${SHADOW(k)}${glow(fl)}`,
+      transform: ent === 'stamp' ? `scale(${1 + 0.35 * (1 - backOut(p))})` : `translateY(${dy * k}px)`,
+      clipPath: ent === 'wipe' && p < 1 ? `inset(0 ${100 * (1 - ease(p))}% 0 0)` : undefined}}><span>{rich(txt, accent)}</span></div>
   );
+  const inP = si > 0 ? clamp01((sw - 0.3) / 0.7) : 1;
   const head = (
     <div style={{position: 'absolute', left: L * k, top: y0 * k, width: W * k, height: headH * k, opacity: hO}}>
+      {ty.plate && <div style={{position: 'absolute', inset: `${-18 * k}px ${-24 * k}px`, borderRadius: 18 * k, background: ty.plate}} />}
       {prevO > 0.002 && line(steps[si - 1][1], prevO, -26 * ease(sw / 0.3), 0)}
-      {curO > 0.002 && line(steps[si][1], curO, si > 0 ? 30 * (1 - backOut((sw - 0.3) / 0.7)) : 0, flash)}
+      {curO > 0.002 && line(steps[si][1], ent === 'rise' ? curO : (si > 0 ? Math.min(1, inP * 3) : 1), si > 0 ? 30 * (1 - backOut(inP)) : 0, flash, inP)}
     </div>
   );
 
@@ -92,7 +110,7 @@ export const SignatureFrame: React.FC<{f: FrameSpec; t: number; k: number; dur: 
     const label = (key && key[2]) ?? c.label, unit = (key && key[3]) ?? c.unit ?? '', dec = (key && key[4]) ?? c.decimals ?? 0;
     const since = key ? t - key[0] : 9;
     const pop = i > 0 ? Math.exp(-since * 14) : 0;
-    const txt = v === null ? (c.placeholder ?? '?') : `${v.toFixed(dec)}${unit}`;
+    const txt = v === null ? (c.placeholder ?? '?') : typeof v === 'string' ? `${v}${unit}` : `${v.toFixed(dec)}${unit}`;
     if (o > 0.002) counter = (
       <div style={{position: 'absolute', left: L * k, top: cy * k, width: W * k, display: 'flex', justifyContent: 'center', alignItems: 'baseline',
         gap: 22 * k, opacity: o, whiteSpace: 'nowrap'}}>

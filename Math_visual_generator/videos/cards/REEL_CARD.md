@@ -8,7 +8,7 @@ Why: 99.6% of our viewers are new and 0% return. The niche's breakout Shorts, an
 **Fixed in every reel (the brand):**
 1. **Question header**, top of the safe band (y ≈ 230–420 px).
    - 3–6 words (it is the frame-0 line), ≤ 2 lines, the reel's bet as a question.
-   - One brand font and weight: white with a soft shadow.
+   - One brand font and weight: white with a soft shadow. **Test from 2026-12-23 (next 3 reels, user: "every reel's text looks the same"):** the font, colour and entrance follow the reel's world (pizza: a menu-board face; coin: engraved; space: thin cold type), with a shadow or plate strong enough for feed contrast. Position, size (≥ 90 px), ≤ 6 words and the question → answer swap in the same place stay fixed. Winners and flops shared the same text form, so this is for premium feel, not views. Log each reel's type choice in the Look register and REEL_LEDGER; after 3 reels, compare stayed % with the baseline and keep or revert. Set it in `frame.json` "type": `font` (CSS family), `weight`, `color`, `accent` (#RRGGBB, the *word* colour and swap glow), `spacing`, `plate` (rgba contrast plate), `entrance` (`rise` default, `stamp`, `wipe`); omitted = the brand look.
    - It stays on screen from frame 0 until the payoff. At the payoff it **turns into the answer in the same place**; that swap is the reward.
 2. **Live counter** under the header: a short label plus a number in the brand accent (the logo orange).
    - Tabular digits, so the number doesn't jitter. It ticks on the beat, with a click.
@@ -90,7 +90,7 @@ Bet in second one (yes/no, pick or guess committed before 2 s, ≤ 5 big words).
 - **Gate:** at the 480p draft, raise any frame that looks ordinary as a still before HD (full AA, high samples); kit format checks pass.
 - **Frame 0** moves, no title card, no narration, works on mute; at most one main line of 3–5 words in the safe band; readable at 200 px tall, never the answer. By 0.5 s something surprising; by 1.5 s name the subject in plain words and the stakes; sound hit on frame 0. Games/puzzles: rules on screen by 3 s in ≤ 2 short lines.
 - **Payoff at ~60–80%**, held 2–3 s. Loops are a bonus: seamless only if it doesn't dilute the ending; else hard cut answer → bet. Overlays leave before the seam. Kit loop check: last ≈ frame 0 (mean diff < 2/255) and motion continuity.
-- **Variety (inside the signature frame):** the look comes from the video's identity. Reel-only axes: setting, camera, music bed. The text, counter and sound logo are the fixed frame, so they are not variety axes.
+- **Variety (inside the signature frame):** the look comes from the video's identity. Reel-only axes: setting, camera, music bed. The counter, header position/size and sound logo are the fixed frame; the header's font, colour and entrance are a variety axis under the 2026-12-23 test (see Signature frame).
   - Differ from every finished reel on ≥ 2 of the 3 axes, and from the last 3 reels on both camera and music bed.
   - Log a Look-register row. Variety never costs quality. Feed-row check: frame 0 beside every finished reel's at feed size. The shared frame is intended; the subject and scene must not look like a sibling's.
 - **Format:** 1080×1920, 60 fps, 15–35 s. **Safe zones:** nothing in the top 220 px, bottom 420 px, right 140 px.
