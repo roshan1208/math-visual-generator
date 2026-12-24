@@ -522,6 +522,39 @@ Same shape as planets_gap and orange_stack: a well-known claim on frame 0 as a y
 - **Payoff:** almost certainly **none** of the stars you can see is dead: their light is hundreds of years old, their lives last millions to billions. Then the twist: Andromeda's light left 2.5 million years ago, before humans.
 - **Facts (check):** naked-eye stars mostly within ~1,000 light-years (Deneb ~2,600); compute the expected number dead from light-time ÷ lifetime per star in verify.py.
 
+### 57–60. Standalone maths reels (planned 2026-12-24, blind; each passes the mute test on the picture alone)
+The pure-maths long videos (divide_zero, pi_hidden, prime_lock, huge_number, fake_proofs' 1 = 2, paint_horn) fail the
+mute test (the point needs an explanation), so they get **no reel**. These four do: the picture shows the event.
+Each **Watch** item becomes a verify.py or peek-stop check (REEL_CARD rule 2).
+
+#### 57. ball_drop: "Drop them together: how high?" · 3D (physics sim) · M · **viral 9**
+- **Mechanic:** a tennis ball resting on a basketball, dropped onto a gym floor; a height counter. One ball bounces back to the hand; the pair sends the tennis ball rocketing far above it. Then three balls stacked.
+- **Frame 0:** the two balls held at shoulder height, the tennis ball on top, the camera low on the floor.
+- **Payoff:** the tennis ball flies past the ceiling line; header "UP TO 9× HIGHER" (three balls: up to 49×).
+- **Facts:** ideal elastic, heavy bottom ball: 3× the speed, 9× the height; three balls 49×. Real balls lose energy (~4–7×): measure from a real drop video or a simulated restitution.
+- **Watch:** "up to" on screen, never a flat 9× for real balls; the balls must stay aligned in the sim (they don't in real life without care); keep ≥ 2 reels away from colliding_blocks (both elastic collisions); a reel of the ball_drop long video's fact is fine only because this was planned first and blind.
+
+#### 58. pi_four: "So π = 4?" · 3D (or Manim) · S · **viral 8**
+- **Mechanic:** a square of string around a round cake; its corners fold in, then again and again. A counter "STRING = 4" never changes while the shape hugs the cake ever closer.
+- **Frame 0:** the string square around the cake, the counter, header "SO π = 4?".
+- **Payoff:** a magnifier dives in: the "circle" is still stairs at every zoom. Header: "NO: IT'S STILL STAIRS". A smooth red string around the cake reads 3.14.
+- **Facts:** every fold keeps the perimeter 4 (for a unit-diameter circle); the shapes converge but their lengths don't.
+- **Watch:** the zoom must show stairs at every level (no smoothing from anti-aliasing at feed size); the fake_proofs long video must use a different hero (not a cake or string) since this reel owns the staircase; header has no "perimeter" or "limit" words.
+
+#### 59. rope_cat: "Add 1 m of rope to a rope around Earth: can a cat crawl under?" · 3D · M · **viral 8**
+- **Mechanic:** a rope hugs a true-scale Earth's equator; 1 m is spliced in; the rope lifts evenly all the way round. Dive to the ground: a cat crawls under it.
+- **Frame 0:** the rope tight around the globe, a 1 m coil in a hand, header "ADD 1 METRE: HOW HIGH?".
+- **Payoff:** the cat squeezes under at 16 cm; loop: the same 1 m on a football also lifts 16 cm.
+- **Facts:** gap = 1 m ÷ 2π = 15.9 cm, for any size of circle.
+- **Watch:** a 16 cm lift is invisible at globe scale, so the lift must be shown at ground level (don't draw the rope miles high); a cat crawling, not standing (a standing cat is ~25 cm); no "2π" on screen.
+
+#### 60. comb_ball: "Can you comb this flat?" · 3D · M · **viral 8**
+- **Mechanic:** a fuzzy ball (a giant tennis-ball fuzz) combed stroke by stroke from every direction; after each attempt one tuft still stands up somewhere; a counter "TRIES".
+- **Frame 0:** the fuzzy ball with a comb mid-stroke and one tuft sticking up, header "CAN YOU COMB THIS FLAT?".
+- **Payoff:** "NO ONE CAN, EVER." The tuft keeps moving but never disappears. Loop: the comb starts again.
+- **Facts:** hairy ball theorem (Poincaré 1885, Brouwer 1912): any smooth combing of a sphere leaves a point where the hair stands up or swirls.
+- **Watch:** no partings or cuts (a parting cheats the theorem: show the comb never lifting); don't use a human head as proof (a head isn't a whole sphere); own hero, not the no_wind long video's globe; a swirl counts as well as a tuft, so show one honestly.
+
 ### Dropped (score under 6)
 - **lagrange_points (5):** the honest mechanic is a 3-body sim in the rotating frame. A marble-on-a-sheet game would be wrong, because L4 and L5 are potential *hills* kept stable by the Coriolis force. Honest version: weak hook.
 - **antipodes (5):** "two opposite places with the same temperature" needs a weather field and an argument. No first-second image grabs. **Re-judged 2026-12-20: see #46 (dig-to-China angle, viral 8).**

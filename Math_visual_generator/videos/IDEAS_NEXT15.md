@@ -322,7 +322,7 @@ Scores: Click, Visual, Script (×3), Proof, Demand (×2), Distinct (×1). Payoff
 |---|---|---|---|---|---|---|
 | 1 | `minus_twelfth` | Does 1 + 2 + 3 + … = −1/12? | 5 4 5 4 5 4 | 64 | 9.1 | **Building** (chat B2, HANDOFF.md). Act 2 is the folded rearrange_sum. Myth-buster: as a sum false, as a fingerprint true |
 | 2 | `colliding_blocks` | Two blocks collide, and count the digits of π | 5 5 4 4 5 4 | 64 | 9.1 | Mass ratios 1, 100, 10⁴, 10⁶ give 3, 31, 314, 3141. Strongest proven demand (3Blue1Brown ~6.7M); our own story and look |
-| 3 | `no_wind` | You can't comb a hairy ball flat (so somewhere there's no wind) | 5 5 4 3 3 3 | 57 | 8.1 | Hook: the cowlick on every head / a coconut you can't comb flat. Second layer: the globe's wind always has a calm spot (horizontal wind, smooth model: hedge). Proof is a combing demonstration, not a full proof: say so |
+| 3 | `no_wind` | You can't comb a hairy ball flat (so somewhere there's no wind) | 5 5 4 3 3 3 | 57 | 8.1 | Hook: a fuzzy ball / coconut you can't comb flat. A head is not a whole sphere, so the crown whorl is only a look-alike: never call it proof. Second layer: the globe's wind always has a calm spot (horizontal wind, smooth model: hedge). Proof is a combing demonstration, not a full proof: say so |
 | 4 | `paint_horn` | A horn you can fill with paint but never paint | 5 4 5 4 4 4 | 62 | 8.9 | y = 1/x from x = 1, spun: volume π, surface infinite. Slices: volume pieces shrink like ½ + ¼ + … (stops), rim pieces like 1 + ½ + ⅓ + … (never stops). **block_stack folded in** as the second layer: the same never-ending sum lets a stack of books hang as far past the table as you like. Honest catch: real paint has thickness |
 | 5 | `ball_drop` | Drop a tennis ball on a basketball: it flies 9× higher | 4 5 4 5 4 3 | 60 | 8.6 | Ideal 9×, ~7× with real masses, three balls 49×. Keep 2+ videos after colliding_blocks (both elastic collisions). Chat A must find an honest 4:00 second layer, or it becomes a reel |
 
@@ -333,3 +333,21 @@ Scores: Click, Visual, Script (×3), Proof, Demand (×2), Distinct (×1). Payoff
 - `one_equals_two` (49, 7.0): Visual 2, a short puzzle not a 4:00 video, and minus_twelfth already proves 0 = 1 with fake moves.
 - `pi_birthday` (48, 6.9): the payoff is "unproven", an anticlimax; Script 3, Proof 3.
 - `rope_earth` (Script 3 as a long video: can't fill 4:00): reel candidate only (picture: a cat walking under a rope lifted around the whole Earth); must pass the REEL_CARD mute test.
+
+## Pure maths five (2026-12-24): merged ideas, all scored ≥ 8.0
+The user liked divide_zero and pi_birthday; each is merged with a related idea until it clears the bar.
+Every number is a starting point for verify.py; hedge records and dates at build.
+
+| Folder | Title (click line) | What's merged | C V S P D Dist | /70 | /10 | Notes |
+|---|---|---|---|---|---|---|
+| `divide_zero` | What is 1 ÷ 0? | divide_zero + the point at infinity | 5 5 4 5 5 4 | 66 | 9.4 | Viewer commits to ∞, 0 or "error". 1/x races to +∞ from one side and −∞ from the other, so ordinary arithmetic has no answer. Second layer: bend the number line into a circle and +∞ and −∞ meet at one point, where 1 ÷ 0 = ∞ is allowed (projective line; the sphere version for the plane). Give it a different story shape from minus_twelfth's "both half right" |
+| `pi_hidden` | Is your phone number hidden in π? | pi_birthday + the "infinite and never repeating" myth + the digit record | 5 4 5 4 5 4 | 64 | 9.1 | Search real digits for a birthday on screen. Myth: "π never ends and never repeats, so it contains everything". False reasoning: 0.1010010001… never repeats and has no 2 at all. The truth: π looks "normal" in every digit checked (record ~300 trillion, 2025: verify) but nobody has proved it. Must say "unproven" on screen |
+| `fake_proofs` | π = 4. Find the mistake. | one_equals_two + the π = 4 staircase + a famous wrong proof | 5 5 4 5 4 4 | 64 | 9.1 | Fold a square's corners in forever: it hugs the circle, its perimeter stays 4. Then 1 = 2 (divide by zero: callback to divide_zero). Second layer: a real wrong proof stood for 11 years (Kempe's four-colour proof, 1879; Heawood found the flaw, 1890: verify). Not next to minus_twelfth (both use fake moves) |
+| `prime_lock` | Your bank card is protected by prime numbers | primes + why there are infinitely many | 4 4 5 4 4 4 | 60 | 8.6 | Multiplying two primes takes a blink; undoing it takes a computer longer than the universe has existed (hedge key sizes). Second layer: Euclid's proof that primes never run out, simple enough for a 12-year-old. Different angle from cicada_primes (security, not nature); no prime spirals (sunflower) |
+| `huge_number` | A number so big your head would become a black hole | googol → googolplex → Graham's number | 5 4 4 4 5 3 | 61 | 8.7 | A scale journey up the arrow ladder (3↑3, 3↑↑3, …), each step dwarfing the last. The black-hole line is a famous physics bound: hedge it. Distinct 3: card_shuffle already did one big number, so the look must be different |
+
+**Combined build order (pure maths alternating with physics):** minus_twelfth → colliding_blocks → divide_zero →
+no_wind → pi_hidden → paint_horn → prime_lock → ball_drop → fake_proofs → huge_number.
+fake_proofs comes after divide_zero so its 1 = 2 can call back to it.
+
+Reels: only four of these topics pass the reel mute test; their standalone plans are REELS_PLANS.md 57–60 (ball_drop, pi_four, rope_cat, comb_ball).
