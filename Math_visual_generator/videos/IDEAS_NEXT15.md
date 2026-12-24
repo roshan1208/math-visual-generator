@@ -109,6 +109,8 @@ videos (bayes 12, galton 19, friendship 22) are spread out.
    | Distinct | ×1 | Unlike our 10 |
 
    Maximum 70.
+   **Quality bar (2026-12-24):** overall = total ÷ 7, out of 10. Build only at ≥ 8.0 (≥ 56) with Click, Visual
+   and Script each ≥ 4 (BUILD_CARD chat A topic gate). A topic below it is folded into a stronger video, made a reel, or dropped.
 4. **Fact test:** the core claim of every pick was checked by computation (all pass), before anything was written.
 5. **Order:** subjects alternate, so the three probability/statistics topics are spread out.
 
@@ -224,9 +226,9 @@ computation.
 - Collatz (58: no proof, so no satisfying payoff)
 
 ## Rejected
-- Banach–Tarski and 1+2+3+… = −1/12: can't be explained honestly to a 12-year-old.
+- Banach–Tarski: can't be explained honestly to a 12-year-old. (1+2+3+… = −1/12 revived 2026-12-23 as a myth-buster, see below.)
 - Mandelbrot zoom: needs complex numbers.
-- Gabriel's horn: needs calculus.
+- Gabriel's horn: needs calculus. (Revived 2026-12-23 with the paint framing, see below.)
 - Prime spirals: too close to sunflower.
 - The bottom of a rolling wheel standing still: too close to coin_rotation.
 - Falling Moon: the Moon is already in three videos.
@@ -311,3 +313,23 @@ GW170817 (Abbott et al. 2017) and kilonova papers (e.g. Kasen et al. 2017); Pyyk
 | `wobbly_table` | Any wobbly table can be fixed by turning it | Intermediate value theorem | A quarter turn and it stops | Baritompa, Löwen, Polster, Ross (2005): continuous floor, not too steep |
 | `piano_tuning` | Every piano is out of tune on purpose | 2^(1/12); the comma that can't close | Pure vs piano chord: hear the beats | Equal-tempered fifth 700 cents vs pure 701.955 |
 | `light_speed_view` | Star Wars hyperspace is wrong | Terrell rotation, first shown in a lab in 2025 (TU Wien, Communications Physics) | The cube looks rotated, not squashed | Reuses the black hole engine; build after black_hole |
+
+## After point_nine (decided 2026-12-23, rescored 2026-12-24 against the 8/10 bar)
+point_nine is pulling views. Read: a claim everyone thinks is false, in school notation, that starts a comment fight.
+Scores: Click, Visual, Script (×3), Proof, Demand (×2), Distinct (×1). Payoffs are checked by verify.py at build time.
+
+| # | Folder | Title (click line) | C V S P D Dist | /70 | /10 | Notes |
+|---|---|---|---|---|---|---|
+| 1 | `minus_twelfth` | Does 1 + 2 + 3 + … = −1/12? | 5 4 5 4 5 4 | 64 | 9.1 | **Building** (chat B2, HANDOFF.md). Act 2 is the folded rearrange_sum. Myth-buster: as a sum false, as a fingerprint true |
+| 2 | `colliding_blocks` | Two blocks collide, and count the digits of π | 5 5 4 4 5 4 | 64 | 9.1 | Mass ratios 1, 100, 10⁴, 10⁶ give 3, 31, 314, 3141. Strongest proven demand (3Blue1Brown ~6.7M); our own story and look |
+| 3 | `no_wind` | You can't comb a hairy ball flat (so somewhere there's no wind) | 5 5 4 3 3 3 | 57 | 8.1 | Hook: the cowlick on every head / a coconut you can't comb flat. Second layer: the globe's wind always has a calm spot (horizontal wind, smooth model: hedge). Proof is a combing demonstration, not a full proof: say so |
+| 4 | `paint_horn` | A horn you can fill with paint but never paint | 5 4 5 4 4 4 | 62 | 8.9 | y = 1/x from x = 1, spun: volume π, surface infinite. Slices: volume pieces shrink like ½ + ¼ + … (stops), rim pieces like 1 + ½ + ⅓ + … (never stops). **block_stack folded in** as the second layer: the same never-ending sum lets a stack of books hang as far past the table as you like. Honest catch: real paint has thickness |
+| 5 | `ball_drop` | Drop a tennis ball on a basketball: it flies 9× higher | 4 5 4 5 4 3 | 60 | 8.6 | Ideal 9×, ~7× with real masses, three balls 49×. Keep 2+ videos after colliding_blocks (both elastic collisions). Chat A must find an honest 4:00 second layer, or it becomes a reel |
+
+**Cut (below 8.0), 2026-12-24:**
+- `rearrange_sum` (~7.5): folded into minus_twelfth by its chat (no gut belief to defend, weak comment fight).
+- `block_stack` (8.0 at best, Demand 3, Distinct 3): folded into paint_horn, which shares its sum.
+- `divide_zero` (54, 7.7): Visual 3 (a 1/x graph), crowded topic.
+- `one_equals_two` (49, 7.0): Visual 2, a short puzzle not a 4:00 video, and minus_twelfth already proves 0 = 1 with fake moves.
+- `pi_birthday` (48, 6.9): the payoff is "unproven", an anticlimax; Script 3, Proof 3.
+- `rope_earth` (Script 3 as a long video: can't fill 4:00): reel candidate only (picture: a cat walking under a rope lifted around the whole Earth); must pass the REEL_CARD mute test.

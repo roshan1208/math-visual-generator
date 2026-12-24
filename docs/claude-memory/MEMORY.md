@@ -10,7 +10,7 @@
 - [long-form pipeline v2](longform-pipeline.md) — Remotion studio engine + shared media library; portable Node + --use-system-ca; Kokoro fp32
 - [math series variety](math-series-variety.md) — every video differs (look/voice/music/captions/structure); hand off builds to fresh chats to save cost
 - [math series storytelling](math-series-storytelling.md) — script is key: familiar problem → wonder pause → why; ~2.4 w/s; sparse music; long-form OK
-- [math series: content first](math-series-content-first.md) — script quality #1 (SCRIPT_CARD + gate, user approves scripts); only am_michael + af_heart; voice -2% + duck_db -21 (2026-12-11)
+- [math series: content first](math-series-content-first.md) — script quality #1 (SCRIPT_CARD + gate, user approves scripts); only am_michael + af_heart; voice -2% + duck_db -21 (2026-12-11); topic gate ≥ 8/10 (2026-12-24)
 - [long-form 3D scenes](longform-3d-scenes.md) — studio 'three' scene type, lock_3d, threesheet stills, lf_shortcut vertical cut; QA director picks; EP3 MoonPath lessons
 - [math series: opening build-up](math-series-opening-buildup.md) — no sudden full-diagram open: hero close-up + '?', challenge line, HUD appears as narrated, opening audio designed
 - [personal repo backup](personal-repo-backup.md) — private GitHub backup of shorts-factory (code+docs), SETUP.md, how to update
