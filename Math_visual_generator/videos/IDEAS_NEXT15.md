@@ -320,7 +320,7 @@ Scores: Click, Visual, Script (×3), Proof, Demand (×2), Distinct (×1). Payoff
 
 | # | Folder | Title (click line) | C V S P D Dist | /70 | /10 | Notes |
 |---|---|---|---|---|---|---|
-| 1 | `minus_twelfth` | Does 1 + 2 + 3 + … = −1/12? | 5 4 5 4 5 4 | 64 | 9.1 | **Building** (chat B2, HANDOFF.md). Act 2 is the folded rearrange_sum. Myth-buster: as a sum false, as a fingerprint true |
+| 1 | `minus_twelfth` | Does 1 + 2 + 3 + … = −1/12? | 5 4 5 4 5 4 | 64 | 9.1 | **built** 2026-12-24 (6:27, 4K; upload pending, UPLOAD.md; no reel: fails the standalone reel gate). Act 2 is the folded rearrange_sum. Myth-buster: as a sum false, as a fingerprint true |
 | 2 | `colliding_blocks` | Two blocks collide, and count the digits of π | 5 5 4 4 5 4 | 64 | 9.1 | Mass ratios 1, 100, 10⁴, 10⁶ give 3, 31, 314, 3141. Strongest proven demand (3Blue1Brown ~6.7M); our own story and look |
 | 3 | `no_wind` | You can't comb a hairy ball flat (so somewhere there's no wind) | 5 5 4 3 3 3 | 57 | 8.1 | Hook: a fuzzy ball / coconut you can't comb flat. A head is not a whole sphere, so the crown whorl is only a look-alike: never call it proof. Second layer: the globe's wind always has a calm spot (horizontal wind, smooth model: hedge). Proof is a combing demonstration, not a full proof: say so |
 | 4 | `paint_horn` | A horn you can fill with paint but never paint | 5 4 5 4 4 4 | 62 | 8.9 | y = 1/x from x = 1, spun: volume π, surface infinite. Slices: volume pieces shrink like ½ + ¼ + … (stops), rim pieces like 1 + ½ + ⅓ + … (never stops). **block_stack folded in** as the second layer: the same never-ending sum lets a stack of books hang as far past the table as you like. Honest catch: real paint has thickness |
@@ -346,8 +346,23 @@ Every number is a starting point for verify.py; hedge records and dates at build
 | `prime_lock` | Your bank card is protected by prime numbers | primes + why there are infinitely many | 4 4 5 4 4 4 | 60 | 8.6 | Multiplying two primes takes a blink; undoing it takes a computer longer than the universe has existed (hedge key sizes). Second layer: Euclid's proof that primes never run out, simple enough for a 12-year-old. Different angle from cicada_primes (security, not nature); no prime spirals (sunflower) |
 | `huge_number` | A number so big your head would become a black hole | googol → googolplex → Graham's number | 5 4 4 4 5 3 | 61 | 8.7 | A scale journey up the arrow ladder (3↑3, 3↑↑3, …), each step dwarfing the last. The black-hole line is a famous physics bound: hedge it. Distinct 3: card_shuffle already did one big number, so the look must be different |
 
-**Combined build order (pure maths alternating with physics):** minus_twelfth → colliding_blocks → divide_zero →
-no_wind → pi_hidden → paint_horn → prime_lock → ball_drop → fake_proofs → huge_number.
+**Build order:** see SERIES.md "Next up (2026-12-25)", which merges these with the tv_4k-level maths below.
 fake_proofs comes after divide_zero so its 1 = 2 can call back to it.
 
 Reels: only four of these topics pass the reel mute test; their standalone plans are REELS_PLANS.md 57–60 (ball_drop, pi_four, rope_cat, comb_ball).
+
+## tv_4k-level maths (2026-12-25)
+The user's favourite: tv_4k (visual, explanation, narration). Its pattern: a claim about something the viewer owns or uses
+("your couch"), a mystery with clues and a false "case closed… not quite", one invented device that makes the hidden maths
+visible (the eye's net), one photoreal everyday room, a try-it-yourself moment (tape measure, thumb), and a practical Act 2
+(what does help). Each idea below has all six. Facts to verify at build.
+
+| Folder | Title (click line) | Device + room | "Not quite" turn | Try it | C V S P D Dist | /70 | /10 | Watch |
+|---|---|---|---|---|---|---|---|---|
+| `shuffle_random` | Your shuffle isn't random. On purpose. | Rain falling on a tiled floor: true random clumps. A phone, earbuds, a playlist | "So shuffle is fair, case closed." Not quite: Apple (2005, "less random to feel more random") and Spotify (2014 engineering blog) changed theirs | Write 20 "random" coin flips, then flip 20 real ones: the fake has no long streaks | 5 4 5 4 5 5 | 65 | 9.3 | Already in the pool (2026-12-17); verify both quotes and dates; don't name a song catalogue on screen |
+| `lottery_pick` | Your lottery numbers don't change your odds. They change your prize. | 292 million tickets filling a stadium, one gold (Powerball 1 in 292,201,338). A kitchen table, a ticket | "Every pick is equal, case closed." Not quite: birthdays crowd 1–31, so popular picks split the jackpot (2005: 110 second-prize winners from fortune-cookie numbers) | Your own favourite numbers: are they all ≤ 31? | 5 4 5 5 4 5 | 65 | 9.3 | Never encourage playing (show the expected loss); no real lottery logos; verify the 2005 case |
+| `spf_math` | SPF 50 isn't twice as strong as SPF 25 | UV rays as a crowd hitting a skin wall: 1 in 25 vs 1 in 50 gets through (96% vs 98%). A beach bag | "So buy SPF 50, case closed." Not quite: people apply ¼–½ of the tested 2 mg/cm², which cuts the real protection far more | The two-finger rule on your own arm | 5 4 4 4 4 5 | 60 | 8.6 | Already in the pool; SPF is UVB only (say so); hedge the dose effect; no medical advice beyond "apply enough" |
+| `password_crack` | Your password would fall in under an hour | A combination lock gaining dials: each character multiplies the rooms ×95. A desk, a laptop | "Add a symbol, case closed." Not quite: length beats symbols; four random words beat P@ssw0rd! | Count your password's characters (never type it anywhere) | 5 4 4 4 4 4 | 59 | 8.4 | Hedge crack speeds (they depend on the hash and hardware); don't copy xkcd's framing or words; keep apart from prime_lock (both security) |
+
+Borderline, not picked: `card_check` (your card number's last digit is a checksum, Luhn) 56 = 8.0, Demand 3 and close to qr_damage.
+Already queued and in this style: compound_72, wait_paradox, percent_trap (SERIES.md build queue).

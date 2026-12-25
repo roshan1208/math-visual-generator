@@ -24,7 +24,16 @@ names an already-published video + an end screen (one video, subscribe). A reel 
 planned as a standalone idea (REEL_CARD rule 3, 2026-12-22); otherwise the video gets no reel. If an idea can't fill 4:00 honestly, chat A converts it to a reel in
 `reels/<name>/`, adds it to `reels/REEL_STATUS.md`, and moves on to the next entry.
 
-Done: ~~`tv_4k`~~ built (Your phone is lying to you, ep 1) · ~~`afterimage_colour`~~ reel only (colour-resolution layer moves to `jpeg_missing`).
+Done: ~~`tv_4k`~~ built (Your phone is lying to you, ep 1) · ~~`minus_twelfth`~~ built 2026-12-24 (Infinite sums ep 2, after point_nine; pure-maths list in IDEAS_NEXT15.md) · ~~`afterimage_colour`~~ reel only (colour-resolution layer moves to `jpeg_missing`).
+**Next up (2026-12-25): build these first, in this order** (all scored ≥ 8/10, rows in IDEAS_NEXT15.md "After point_nine",
+"Pure maths five" and "tv_4k-level maths"). Everyday tv_4k-style claims alternate with pure-maths wonders; probability topics
+are kept apart; each chat A copies the row's Watch notes into script_review.md.
+1. `lottery_pick` (tv_4k style, 9.3) · 2. `colliding_blocks` (9.1) · 3. `spf_math` (tv_4k style, 8.6) · 4. `divide_zero` (9.4) ·
+5. `shuffle_random` (tv_4k style, 9.3) · 6. `no_wind` (8.1) · 7. `password_crack` (tv_4k style, 8.4) · 8. `pi_hidden` (9.1) ·
+9. `paint_horn` (8.9, block_stack folded in) · 10. `ball_drop` (8.6) · 11. `fake_proofs` (9.1, after divide_zero and the `pi_four` reel) ·
+12. `prime_lock` (8.6, far from password_crack) · 13. `huge_number` (8.7, a look unlike card_shuffle).
+Then the Top 20 below (laptop-2 rows stay on laptop 2).
+
 **Top 20, re-ranked 2026-12-20 against Studio Research (Shorts outliers): pizza_size is trending now; moving_sofa added.**
 1. `pizza_size` (a "Pizza math" Short got 19k views in 1 day, 2026-12-19) (main laptop, in progress 2026-12-21)
 2. `blind_spot` (How pictures really work, ep 4) **(laptop 2, see /LAPTOP2.md)**
