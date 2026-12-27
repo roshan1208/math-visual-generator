@@ -6,6 +6,12 @@ AI narration and stylised visuals are allowed; what counts is original insight. 
 channel's main theme, its most-viewed and newest videos, and those with the most watch time, so every new upload
 is on show. Re-read the live policy in YouTube Studio once a quarter; YPP terms change on 2027-02-01.
 
+**July 2026 clarification (checked 2026-12-27):** using AI doesn't affect eligibility by itself. Refused: (1) generic or
+repetitive, mass-produced videos with little original input; (2) off-putting or distressing content; (3) AI personas on
+sensitive topics. YouTube also named channels that **re-explain material already widely available**, AI or not. Our risks,
+in order: one synthetic voice on every long video, high volume, famous topics many channels cover, and (until Reel v4)
+one reel template. A refused channel can reapply after 90 days.
+
 **Quality comes first.** Variety is enforced at the identity and script stage, where it costs nothing. A finished
 video is never re-rendered just to dodge a repeat.
 
@@ -25,9 +31,15 @@ video is never re-rendered just to dodge a repeat.
 
 ## Rules for every build chat
 - Find this topic's own angle and Act 2; no shared intro, outro or sign-off line between videos.
+- **Original-angle line (2026-12-27, against the "widely available material" rule):** at the topic gate, look at the top 3
+  YouTube results for the topic and write in `script_review.md` one sentence: what this video shows that they don't (a
+  new picture, a real-world case, a checkable number, a second layer). No such sentence = fold or drop the topic.
 - Every number is checked in verify.py; credit the people behind the idea in the description.
 - Never borrow another channel's framing or visuals (3Blue1Brown, Veritasium, Vsauce...).
-- Altered/synthetic content: **No** (animated graphics, not realistic people or events).
+- Altered/synthetic content: **No** for animated graphics. **Yes** when a photoreal render could be mistaken for real
+  footage of a real event (a rifle test on a salt flat, a plane on a belt, a person-scale scene), and put a small
+  "SIMULATION" corner note in the video (cards/REEL_CARD.md, cards/BUILD_CARD.md). The label doesn't hurt reach; a
+  realistic fake without it is what gets punished. UPLOAD.md states the choice and why.
 - **End every description with the "HOW THIS VIDEO WAS MADE" block below** (decided 2026-12-13). It says plainly
   what the user does, what is made by the user, and where AI helps, so nobody can fairly call the channel "fully AI". Keep it
   true: if a video differs (stock or NASA photos, no verify.py, a human voice), change the matching bullet.
@@ -59,6 +71,18 @@ video is never re-rendered just to dodge a repeat.
   photo used, the music credit, Altered/synthetic **No**, and an episode-specific pinned comment. Since 2026-12-13
   the `youtube.json` writers (`lf_studio.py write_youtube`, legacy `lf_render.py`) produce all of this, except the
   pinned comment: it says "WRITE BY HAND" until you write it (or until the script gives a `pinned_question`).
+
+## Before applying to YPP (at 1,000 subscribers; a person reviews the channel)
+1. Run `/authenticity all` (videos and reels) and fix what it finds.
+2. Look at the channel page as a reviewer would: the most-viewed, the newest and the most-watched videos.
+3. **Duplicate Shorts:** 6 early Shorts are 39–58 s cut-downs of long videos that also have (or had) a reel, against "one
+   video, one Short": `lk-aiwPL3A0` (planets, 1.4k), `qNbHHMCnLdc` (paper fold, 1.2k), `wEImJJ-ZyvE` (Hilbert, 570),
+   `9yEHpLmRVbY` (closest planet, 348), `iY2CNvyw_-8` (game show, 93), `iYNumt9bYOc` (99% test, 39). Decide then whether
+   to make them private. Shorts don't count toward the 4,000 hours, so hiding them costs no YPP progress. The user
+   decides; never hide or delete anything from a chat.
+4. Reels that fail the mute test are never posted (einstein_tile, sunlight_age).
+5. Consider your own voice on at least some long videos (hook and ending, or whole videos): the clearest "a person made
+   this" signal. Optional; it changes the two-voice rule, so it's the user's call.
 
 ## Your part (the pipeline can't do these)
 1. **Music:** 50 videos need about 25 more tracks in `music/`. YouTube Studio > Audio Library is safe for

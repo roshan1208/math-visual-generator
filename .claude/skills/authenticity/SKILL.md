@@ -12,7 +12,8 @@ should see **one person's work, assisted by AI**. They should never see a templa
 Quality first: never make a video worse to make it look "less AI". The rules live in `videos/AUTHENTICITY.md`,
 `videos/cards/SCRIPT_CARD.md` and `channel/CHANNEL.md`; read them first.
 
-Argument: `all` (every folder in `Math_visual_generator/videos/` that has a final video and UPLOAD.md), or one video
+Argument: `all` (every folder in `Math_visual_generator/videos/` that has a final video and UPLOAD.md, **plus every
+standalone reel in `Math_visual_generator/reels/<name>/` with an UPLOAD.md**), or one video
 folder name. cards/BUILD_CARD.md's wrap-up runs the single-video form for every new video.
 
 ## Hard limits
@@ -51,6 +52,11 @@ video, compare it against all the others.
 - **Thumbnails:** the text style and layout vary (look at all `thumbnail_A/B.jpg` on one sheet with
   `core/contact_sheet.py` or PIL); no single formula on every one.
 - **Openings and end cards:** no identical intro or outro card, sting or sign-off line in all videos.
+- **Reels (2026-12-27):** frame 0 of every posted and ready reel on one feed-size sheet (`build/FEED_ROW.jpg` style); flag a
+  shared text card, layout or structure. `core/reel/variety_register.json`: no structure or text form 3 reels in a row
+  (the REEL_CARD v4 scale-claim exception may repeat A/E only if the text form and wows differ). Reel titles and pinned
+  comments: no formula shared by more than 2.
+- **Original angle:** each video's `script_review.md` has its original-angle line (AUTHENTICITY.md); flag any missing.
 
 **C. Honest disclosure and the user's part**
 - Every description ends with the right "HOW THIS VIDEO WAS MADE" block (the maths-video or long-form version, or

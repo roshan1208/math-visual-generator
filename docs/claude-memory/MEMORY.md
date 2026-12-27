@@ -31,6 +31,8 @@
 - [reel purpose: curiosity](reel-purpose-curiosity.md) — reel pays off the bet, then opens a loop only the full video closes; hooks shown not read; no busy mosaics
 - [music fit lesson](music-fit-lesson.md) — Thunderstorm bed rejected on minus_twelfth; audition 2–3 tracks on the real opening; user picked The Rising
 - [reel quality bar, delegated](reel-quality-bar-delegated.md) — when the user says "you decide if it's stunning": judge peeks hard, send toy-looking reels back before drafting
+- [video6 batch](video6-batch.md) — 2026-12-27: 6 video reels (wagon_wheel, fourier_draw, fourth_dimension, infinite_jar, why_three, sunlight_age v4 fix) by subagents; reels/VIDEO6_BRIEF.md
 - [mixed5 batch](mixed5-batch.md) — 2026-12-27: reels #65–69 built by 5 parallel subagents; brief reels/MIXED5_BRIEF.md, render lock, HANDOFF.md per reel
 - [reel v4 picture first](reel-v4-picture-first.md) — 2026-12-27: no-text test, wows, structure menu, text in scene, seeded variety_draw.py; "not the same template"
 - [YouTube API report](youtube-api-report.md) — channel/yt_report.py read-only stats; pick NUMBERSTRUCK at sign-in; SUBSCRIBER = browse; check before posting advice
+- [YPP / AI policy](ypp-ai-policy.md) — July 2026 rules: AI ok, repetitive/widely-available not; original-angle line, SIMULATION label, YPP checklist in AUTHENTICITY.md
