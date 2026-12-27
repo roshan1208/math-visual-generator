@@ -258,7 +258,7 @@ class PointNine(BaseScene):
         self.Z.to(tz0, 1.6, 0.0, rate_functions.ease_in_out_cubic)
         self.XF.to(tz0, 1.6, 4.6, rate_functions.ease_in_out_cubic)
         # ending: back to the start, then ease into S*
-        tz1 = w("ending", "Look") - 0.2
+        tz1 = w("ending", "names") + 0.3
         self.XF.to(tz1, 2.2, 1.5, rate_functions.ease_in_out_cubic)
         self.Z.to(tz1, 2.2, 1.2, rate_functions.ease_in_out_cubic)
 
@@ -292,7 +292,7 @@ class PointNine(BaseScene):
         self.Z.to(w("ending", "never", 2) - 0.1, 1.1, 0.0, rate_functions.ease_in_out_cubic)
         self.M_snap.to(w("ending", "never", 2) - 0.1, 0.6, 1.0, rate_functions.ease_in_cubic)
         self.M_op = lambda t: max(vis(t, w("cold", "Zero") - 0.1, w("exact", "Exactly") + 0.5, 0.3),
-                                  vis(t, te0 - 0.1, w("ending", "It's") - 0.3, 0.3))
+                                  vis(t, te0 - 0.1, w("ending", "Now") - 0.3, 0.3))
         self.hair = [(w("cold", "hair") - 0.3, w("cold", "doesn't") + 0.2), (w("ending", "Not") - 0.2, w("ending", "never", 2) + 0.2)]
 
         # ---- the post at 1 (height) ----
@@ -323,7 +323,7 @@ class PointNine(BaseScene):
         # walls of tenths that light up (trial teaser, twins, ending): (t_in, t_out, pennants)
         self.walls = [(w("trial", "spots") - 0.3, w("names", "First"), 1.1),
                       (w("twins", "twin") - 0.1, w("ruler", "Cut") + 0.4, 0.5),
-                      (w("ending", "Now"), w("ending", "Look") + 0.4, 1.1)]
+                      (w("ending", "Now"), w("ending", "names") + 0.7, 1.1)]
 
         # ---- tags ----
         T = []
@@ -486,11 +486,15 @@ class PointNine(BaseScene):
               ("9", ACC, w("ending", "nine", 3))]
         en += [("9", ACC, w("ending", "and") + 0.25 + 0.14 * i) for i in range(5)]
         en += [("…", ACC, w("ending", "end") - 0.1)]
-        R.append(Row(2.7, s84, -3.75, en, t_out=w("ending", "Look") - 0.3, glow=True))
-        star2 = [(c, col, w("ending", "Look") - 0.1 + (0.35 if c in "=1" else 0)) for c, col, _ in star]
+        R.append(Row(2.7, s84, -3.75, en, t_out=w("ending", "names") + 0.2, glow=True))
+        star2 = [(c, col, w("ending", "names") + 0.4 + (0.35 if c in "=1" else 0)) for c, col, _ in star]
         R.append(Row(2.7, s84, -2.9, star2, glow=True))
         self.phrases_top = [("infinitely close, yet different?", INK, w("close", "Couldn't"), w("close", "never") + 0.3),
                             ("still one point", ACC, w("close", "Still", 2), w("close", "limit") - 0.3)]
+        # the big moments get a designed card (Text test): picture dimmed, centred, held >= 2 s
+        self.big_cards = [("0.999… = 1", "ONE NUMBER  ·  TWO NAMES", w("verdict", "names") + 0.6, w("fence", "Because") - 0.2),
+                          ("never about nines", "EVERY WAY OF SLICING HAS WALLS", w("thirds3", "never") - 0.25,
+                           w("close", "One") - 0.5)]
         self.rows = R
         self.doubt = (w("belief", "wrong") - 0.1, w("trial", "So"))
         self.under = [(w("belief", "zero") - 0.1, ROSE, 0), (w("belief", "one") - 0.1, ICE, 1)]
@@ -570,8 +574,8 @@ class PointNine(BaseScene):
         sh(w("ending", "Nine") - 0.1, (3.0, -0.4), 1.25, 0.8)
         sh(w("ending", "nine", 3) - 0.1, (3.3, -0.5), 1.5, 0.8)
         sh(w("ending", "and") - 0.1, (3.4, -0.5), 1.75, 1.8, io)
-        sh(w("ending", "It's") - 0.2, (0, 0), 1.0, 1.6)
-        sh(w("ending", "Look") - 0.2, *star, 2.2)
+        sh(w("ending", "Now") - 0.2, (0, 0), 1.0, 1.6)
+        sh(w("ending", "names") + 0.3, *star, 2.2)
         sh(END - 1.7, (1.3, 0.55), 1.8, 1.7, rate_functions.ease_in_cubic)
 
     def effects(self):
@@ -837,7 +841,7 @@ class PointNine(BaseScene):
                 a = vis(t, e0 + 0.35 * i, e1 - 0.1 * (2 - i), 0.35)
                 if a <= 0.01:
                     continue
-                c = np.array([-4.3 + 4.3 * i, 0.75, 0])
+                c = np.array([-4.6 + 4.6 * i, 0.75, 0])
                 if i == 0:
                     ic = VGroup(*[RoundedRectangle(corner_radius=0.05, width=0.62, height=0.3, stroke_width=0, fill_color=ICE,
                                                    fill_opacity=0.85).move_to(c + np.array([-0.7 + 0.7 * k, 0.2, 0])) for k in range(3)])
@@ -851,9 +855,9 @@ class PointNine(BaseScene):
                 else:
                     ic = VGroup(Dot(c + np.array([-0.6, 0.1, 0]), radius=0.1, color=ACC), Dot(c + np.array([0.6, 0.1, 0]), radius=0.1, color=ICE),
                                 txt("?", 40, ROSE).move_to(c + UP * 0.2))
-                num = txt(["I", "II", "III"][i], 30, ACC, MONO).move_to(c + np.array([0, 1.0, 0]))
-                lab = txt(["thirds", "measure the gap", "find one between"][i], 28, INK, MONO).move_to(c + DOWN * 0.55)
-                card = RoundedRectangle(corner_radius=0.18, width=3.6, height=2.35, fill_color=PANEL, fill_opacity=0.95,
+                num = txt(["I", "II", "III"][i], 40, ACC, MONO).move_to(c + np.array([0, 1.0, 0]))
+                lab = txt(["thirds", "measure the gap", "find one between"][i], 40, INK, MONO).move_to(c + DOWN * 0.55)
+                card = RoundedRectangle(corner_radius=0.18, width=4.3, height=2.5, fill_color=PANEL, fill_opacity=0.95,
                                         stroke_color=AXIS, stroke_width=1.5).move_to(c + UP * 0.2)
                 rise = (1 - ease((t - e0 - 0.35 * i) / 0.5)) * 0.3
                 g.add(fade(VGroup(shadow(card, (0.04, -0.08), 0.12, 0.45), card, ic, num, lab).shift(UP * -rise), a))
@@ -987,8 +991,8 @@ class PointNine(BaseScene):
                 parts = []
                 for s_, col in lines:
                     if parts:
-                        parts.append(txt("·", 30, DIM, MONO))
-                    parts.append(txt(s_, 30, col, MONO))
+                        parts.append(txt("·", 42, DIM, MONO))
+                    parts.append(txt(s_, 42, col, MONO))
                 grp = VGroup(*parts).arrange(RIGHT, buff=0.22)
                 if x1 - xl > 2:
                     grp.move_to([(xl + x1) / 2, YL + 1.72, 0])
@@ -1020,7 +1024,7 @@ class PointNine(BaseScene):
             if za > 0.01:
                 zz = self.Z(t)
                 st = f"zoom ×{int(round(10 ** round(zz))):,}" if zz < 6.5 else None
-                mob = txt(st, 34, ICE, MONO) if st else VGroup(txt("zoom ", 34, ICE, MONO), self.pow10(zz, 34, ICE, "×")).arrange(RIGHT, buff=0.1)
+                mob = txt(st, 44, ICE, MONO) if st else VGroup(txt("zoom ", 44, ICE, MONO), self.pow10(zz, 44, ICE, "×")).arrange(RIGHT, buff=0.1)
                 g.add(fade(mob.move_to([self.XF(t), YL - 1.0, 0]), za))
         return g
 
@@ -1078,6 +1082,22 @@ class PointNine(BaseScene):
                     m = VGroup(m, q)
                 g.add(fade(VGroup(halo(m, ACC, 0.12, 0.3), m) if col == ACC else m, a))
         self.docket(t, g)
+        for big, sub, t0, t1 in self.big_cards:
+            a = vis(t, t0, t1, 0.4)
+            if a <= 0.01:
+                continue
+            rise = (1 - ease((t - t0) / 0.5)) * 0.15
+            scrim = Rectangle(width=config.frame_width * 1.3, height=config.frame_height * 1.3, stroke_width=0,
+                              fill_color=BG, fill_opacity=0.68)
+            m = txt(big, 104, ACC)
+            sub_m = txt(sub, 46, INK, MONO).next_to(m, DOWN, buff=0.5)
+            body = VGroup(m, sub_m).move_to([0, 0.45 - rise, 0])
+            half = max(m.width, sub_m.width) / 2 + 0.6
+            rules = VGroup(*[Line([-half, yy, 0], [half, yy, 0], stroke_color=ACC, stroke_width=2.5, stroke_opacity=0.7)
+                             for yy in (body.get_top()[1] + 0.45, body.get_bottom()[1] - 0.45)])
+            panel = RoundedRectangle(corner_radius=0.25, width=2 * half + 0.6, height=body.height + 1.6, stroke_width=0,
+                                     fill_color=BG, fill_opacity=0.9).move_to(body)
+            g.add(fade(scrim, a), fade(VGroup(panel, halo(m, ACC, 0.14, 0.35), m, sub_m, rules), a))
         return self.screen(g)
 
     def hud_extras(self, t, g):
@@ -1124,7 +1144,7 @@ class PointNine(BaseScene):
             row.add(lim)
             g.add(fade(VGroup(halo(row, ACC, 0.1, 0.25), row), aa))
             if t > w("turn", "All"):
-                lab = txt("every nine, all at once", 28, DIM, MONO).move_to([0.2, 1.6, 0])
+                lab = txt("every nine, all at once", 46, ICE, MONO).move_to([0.2, 1.6, 0])
                 g.add(fade(lab, aa * ease((t - w("turn", "All")) / 0.4)))
         # between: the empty slot, then it collapses
         b0, b1, b2 = self.box
@@ -1146,9 +1166,7 @@ class PointNine(BaseScene):
             g.add(fade(hl, vis(t, s0, self.dip[1], 0.3)))
             da2 = vis(t, *self.dip, 0.3)
             if da2 > 0.01:
-                g.add(fade(txt("≤ 8", 34, ROSE, MONO).move_to([x, -0.2, 0]), da2))
-                lt = txt("smaller", 26, ROSE, MONO).move_to([-4.3, 0.55, 0])
-                g.add(fade(lt, vis(t, w("between", "dips") - 0.2, self.dip[1], 0.3)))
+                g.add(fade(txt("≤ 8", 46, ROSE, MONO).move_to([x, -0.2, 0]), da2))
         for s_, colk, t0 in self.ghosts:
             a = vis(t, t0, t0 + 1.3, 0.25)
             if a > 0.01:
@@ -1165,9 +1183,8 @@ class PointNine(BaseScene):
         if a <= 0.01:
             return
         y = 3.56
-        head = txt("CLAIM", 22, DIM, MONO)
         swapped = t > self.swap
-        claim = txt("0.999… = 1" if swapped else "0.999… < 1", 36, ACC if swapped else ROSE)
+        claim = txt("0.999… = 1" if swapped else "0.999… < 1", 42, ACC if swapped else ROSE)
         ca = ease((t - self.dk_claim) / 0.4)
         sw_a = ease((t - self.swap) / 0.4) if swapped else 1.0
         fade(claim, ca * sw_a)
@@ -1179,7 +1196,7 @@ class PointNine(BaseScene):
             col = ACC if ok else (INK if on else DIM)
             c = Circle(radius=0.2, stroke_color=col, stroke_width=2.5,
                        fill_color=ACC if ok else BG, fill_opacity=0.9 if ok else 0.0)
-            lab = txt(st, 18, BG if ok else col, MONO).move_to(c)
+            lab = txt(st, 22, BG if ok else col, MONO).move_to(c)
             p = VGroup(c, lab)
             if i == 0 and self.pip_q[0] < t < self.pip_q[1]:
                 p.add(txt("?", 26, ROSE).next_to(c, UR, buff=-0.05))
@@ -1190,12 +1207,12 @@ class PointNine(BaseScene):
             p.scale(1 + 0.25 * pulse)
             pips.add(fade(p, pa))
         pips.arrange(RIGHT, buff=0.22)
-        body = VGroup(head, claim, pips).arrange(RIGHT, buff=0.38)
+        body = VGroup(claim, pips).arrange(RIGHT, buff=0.38)
         card = self.card(body, pad=(0.6, 0.32))
         card.move_to([0, y, 0])
         if t > self.strike and not swapped:
             k = ease((t - self.strike) / 0.35)
-            cl = card[2][1]
+            cl = claim
             st = Line(cl.get_left() + LEFT * 0.05, cl.get_left() + RIGHT * (cl.width + 0.1) * k + LEFT * 0.05,
                       stroke_color=ROSE, stroke_width=4)
             card.add(st)
@@ -1362,7 +1379,7 @@ class PointNine(BaseScene):
             xb = GX + hw(GTOP) + 0.35
             br = VGroup(Line([xb, y0 + 0.03, 0], [xb + 0.18, y0 + 0.03, 0]), Line([xb + 0.18, y0 + 0.03, 0], [xb + 0.18, y1 - 0.03, 0]),
                         Line([xb, y1 - 0.03, 0], [xb + 0.18, y1 - 0.03, 0])).set_stroke(ACC, 2.5)
-            lab = self.world(txt(s_, 28, ACC, MONO).move_to([xb + 0.65, (y0 + y1) / 2, 0]))
+            lab = self.world(txt(s_, 36, ACC, MONO).move_to([xb + 0.65, (y0 + y1) / 2, 0]))
             g.add(fade(VGroup(br, lab), a))
         # what's left (left side)
         la = vis(t, w("glass", "fill") - 0.2, w("binary", "Written"), 0.3)
@@ -1372,8 +1389,8 @@ class PointNine(BaseScene):
             else:
                 k = max(1, int(math.floor(-math.log2(max(1e-12, 1 - L)) + 1e-6)))
                 s_, col = f"space left: 1/{2 ** k:,}", ROSE
-            lab = txt(s_, 24, col, MONO)
-            lab.move_to([GX - 0.8, GTOP + 0.38, 0])
+            lab = txt(s_, 38, col, MONO)
+            lab.move_to([GX + 0.1, GTOP + 0.45, 0])
             g.add(fade(lab, la))
         # binary: 0.111... = 1 (in halves), and the old twin 0.999...
         tb = w("binary", "point")
@@ -1393,7 +1410,7 @@ class PointNine(BaseScene):
             a = ease((t - te) / 0.35)
             eq = VGroup(txt("=", 64, INK), txt("1", 72, ICE)).arrange(RIGHT, buff=0.25).move_to([bx0 + 0.62 * 6 + 0.85, by, 0])
             g.add(fade(eq, a))
-            g.add(fade(txt("in halves", 26, DIM, MONO).move_to([bx0 + 1.85, by - 0.85, 0]), a))
+            g.add(fade(txt("in halves", 38, ICE, MONO).move_to([bx0 + 1.85, by - 0.85, 0]), a))
         ts = w("binary", "same") - 0.1
         if t > ts:
             a = ease((t - ts) / 0.4)
@@ -1403,11 +1420,11 @@ class PointNine(BaseScene):
                 if i == 1:
                     m.shift(DOWN * 0.24)
             eq = VGroup(txt("=", 64, INK), txt("1", 72, ICE)).arrange(RIGHT, buff=0.25).move_to([bx0 + 0.62 * 6 + 0.85, by - 2.1, 0])
-            lab = txt("in tens", 26, DIM, MONO).move_to([bx0 + 1.85, by - 2.95, 0])
+            lab = txt("in tens", 38, ICE, MONO).move_to([bx0 + 1.85, by - 2.95, 0])
             brace = VGroup(Line([bx0 + 5.4, by + 0.35, 0], [bx0 + 5.6, by + 0.35, 0]),
                            Line([bx0 + 5.6, by + 0.35, 0], [bx0 + 5.6, by - 2.45, 0]),
                            Line([bx0 + 5.4, by - 2.45, 0], [bx0 + 5.6, by - 2.45, 0])).set_stroke(ACC, 3)
-            tw_ = txt("twins", 30, ACC, MONO).rotate(-PI / 2).move_to([bx0 + 5.95, by - 1.05, 0])
+            tw_ = txt("twins", 40, ACC, MONO).rotate(-PI / 2).move_to([bx0 + 5.95, by - 1.05, 0])
             ba = ease((t - w("binary", "twin")) / 0.4)
             g.add(fade(VGroup(row, eq, lab), a), fade(VGroup(halo(brace, ACC, 0.1, 0.4), brace, tw_), ba))
         return g
@@ -1439,7 +1456,7 @@ class PointNine(BaseScene):
             ln = Line([X(0), y, 0], [X(1), y, 0], stroke_color=INK, stroke_width=3.2, stroke_opacity=0.85)
             ends = VGroup(Line([X(0), y - 0.2, 0], [X(0), y + 0.2, 0]), Line([X(1), y - 0.2, 0], [X(1), y + 0.2, 0])).set_stroke(INK, 3)
             g.add(fade(VGroup(ln, ends), ra))
-            g.add(fade(txt(name, 26, DIM, MONO).move_to([X(0) - 0.75, y + 0.3, 0]), ra * vis(t, tm + 1.3)))
+            g.add(fade(txt(name, 36, ICE, MONO).move_to([X(0) - 0.95, y + 0.3, 0]), ra * vis(t, tm + 1.3)))
             for i in range(1, n):
                 lit_ = (n == 3 and i == 1)
                 wall = Line([X(i / n), y - 0.12, 0], [X(i / n), y + 0.85, 0], stroke_color=ICE, stroke_width=2.4, stroke_opacity=0.6)
@@ -1465,7 +1482,7 @@ class PointNine(BaseScene):
             k = ease((t - w("thirds3", "gone") + 0.1) / 0.35)
             st = Line(old.get_left() + LEFT * 0.05, old.get_left() + RIGHT * (old.width + 0.1) * k, stroke_color=ROSE, stroke_width=4)
             g.add(fade(VGroup(old, st), ga))
-            g.add(fade(txt("(in tens)", 22, DIM, MONO).next_to(old, RIGHT, buff=0.15), ga))
+            g.add(fade(txt("(in tens)", 32, DIM, MONO).next_to(old, RIGHT, buff=0.15), ga))
         # route from below: 0.0222..._3 = nested last-thirds closing on the wall at 1/3
         rts = [w("thirds3", "zero"), w("thirds3", "two", 1), w("thirds3", "two", 2), w("thirds3", "two", 3)]
         rts += [w("thirds3", "forever") + 0.15 * i for i in range(4)]

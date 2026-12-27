@@ -1,0 +1,836 @@
+{
+ "header": [
+  [
+   0.0,
+   "MOON'S ORBIT:\nFITS IN THE SUN?"
+  ],
+  [
+   12.0,
+   "IT *FITS*, WITH\nROOM TO SPARE!"
+  ]
+ ],
+ "counter": {
+  "label": "ORBIT INSIDE",
+  "in": 2.3,
+  "out": 17.5,
+  "keys": [
+   [
+    2.3,
+    "0%",
+    "ORBIT INSIDE"
+   ],
+   [
+    2.367,
+    "0%",
+    "ORBIT INSIDE"
+   ],
+   [
+    2.433,
+    "0%",
+    "ORBIT INSIDE"
+   ],
+   [
+    2.5,
+    "0%",
+    "ORBIT INSIDE"
+   ],
+   [
+    2.567,
+    "1%",
+    "ORBIT INSIDE"
+   ],
+   [
+    2.633,
+    "2%",
+    "ORBIT INSIDE"
+   ],
+   [
+    2.7,
+    "2%",
+    "ORBIT INSIDE"
+   ],
+   [
+    2.767,
+    "3%",
+    "ORBIT INSIDE"
+   ],
+   [
+    2.833,
+    "4%",
+    "ORBIT INSIDE"
+   ],
+   [
+    2.9,
+    "5%",
+    "ORBIT INSIDE"
+   ],
+   [
+    2.967,
+    "6%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.033,
+    "7%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.1,
+    "8%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.167,
+    "8%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.233,
+    "9%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.3,
+    "10%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.367,
+    "10%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.433,
+    "11%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.5,
+    "12%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.567,
+    "12%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.633,
+    "13%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.7,
+    "14%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.767,
+    "14%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.833,
+    "15%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.9,
+    "16%",
+    "ORBIT INSIDE"
+   ],
+   [
+    3.967,
+    "16%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.033,
+    "17%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.1,
+    "18%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.167,
+    "18%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.233,
+    "19%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.3,
+    "20%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.367,
+    "21%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.433,
+    "21%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.5,
+    "22%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.567,
+    "23%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.633,
+    "24%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.7,
+    "25%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.767,
+    "26%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.833,
+    "26%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.9,
+    "27%",
+    "ORBIT INSIDE"
+   ],
+   [
+    4.967,
+    "28%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.033,
+    "29%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.1,
+    "30%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.167,
+    "31%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.233,
+    "32%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.3,
+    "33%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.367,
+    "33%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.433,
+    "34%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.5,
+    "35%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.567,
+    "36%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.633,
+    "37%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.7,
+    "37%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.767,
+    "38%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.833,
+    "39%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.9,
+    "40%",
+    "ORBIT INSIDE"
+   ],
+   [
+    5.967,
+    "40%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.033,
+    "41%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.1,
+    "42%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.167,
+    "42%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.233,
+    "43%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.3,
+    "44%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.367,
+    "44%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.433,
+    "45%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.5,
+    "46%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.567,
+    "46%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.633,
+    "47%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.7,
+    "47%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.767,
+    "48%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.833,
+    "48%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.9,
+    "49%",
+    "ORBIT INSIDE"
+   ],
+   [
+    6.967,
+    "49%",
+    "ORBIT INSIDE"
+   ],
+   [
+    7.033,
+    "49%",
+    "ORBIT INSIDE"
+   ],
+   [
+    7.1,
+    "50%",
+    "ORBIT INSIDE"
+   ],
+   [
+    7.167,
+    "50%",
+    "ORBIT INSIDE"
+   ],
+   [
+    7.233,
+    "50%",
+    "ORBIT INSIDE"
+   ],
+   [
+    7.3,
+    "51%",
+    "ORBIT INSIDE"
+   ],
+   [
+    7.367,
+    "51%",
+    "ORBIT INSIDE"
+   ],
+   [
+    7.433,
+    "51%",
+    "ORBIT INSIDE"
+   ],
+   [
+    7.5,
+    "51%",
+    "ORBIT INSIDE"
+   ],
+   [
+    7.567,
+    "52%",
+    "ORBIT INSIDE"
+   ],
+   [
+    7.633,
+    "17,400 km",
+    "SUN'S EDGE"
+   ],
+   [
+    7.7,
+    "16,100 km",
+    "SUN'S EDGE"
+   ],
+   [
+    7.767,
+    "14,800 km",
+    "SUN'S EDGE"
+   ],
+   [
+    7.833,
+    "13,700 km",
+    "SUN'S EDGE"
+   ],
+   [
+    7.9,
+    "12,500 km",
+    "SUN'S EDGE"
+   ],
+   [
+    7.967,
+    "11,500 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.033,
+    "10,500 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.1,
+    "9,600 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.167,
+    "8,900 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.233,
+    "8,200 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.3,
+    "7,700 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.367,
+    "7,300 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.433,
+    "7,100 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.5,
+    "7,000 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.567,
+    "7,200 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.633,
+    "7,900 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.7,
+    "8,900 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.767,
+    "10,200 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.833,
+    "11,800 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.9,
+    "13,600 km",
+    "SUN'S EDGE"
+   ],
+   [
+    8.967,
+    "15,500 km",
+    "SUN'S EDGE"
+   ],
+   [
+    9.033,
+    "17,500 km",
+    "SUN'S EDGE"
+   ],
+   [
+    9.1,
+    "19,600 km",
+    "SUN'S EDGE"
+   ],
+   [
+    9.167,
+    "21,700 km",
+    "SUN'S EDGE"
+   ],
+   [
+    9.233,
+    "23,700 km",
+    "SUN'S EDGE"
+   ],
+   [
+    9.3,
+    "56%",
+    "ORBIT INSIDE"
+   ],
+   [
+    9.367,
+    "56%",
+    "ORBIT INSIDE"
+   ],
+   [
+    9.433,
+    "57%",
+    "ORBIT INSIDE"
+   ],
+   [
+    9.5,
+    "57%",
+    "ORBIT INSIDE"
+   ],
+   [
+    9.567,
+    "57%",
+    "ORBIT INSIDE"
+   ],
+   [
+    9.633,
+    "58%",
+    "ORBIT INSIDE"
+   ],
+   [
+    9.7,
+    "59%",
+    "ORBIT INSIDE"
+   ],
+   [
+    9.767,
+    "59%",
+    "ORBIT INSIDE"
+   ],
+   [
+    9.833,
+    "60%",
+    "ORBIT INSIDE"
+   ],
+   [
+    9.9,
+    "61%",
+    "ORBIT INSIDE"
+   ],
+   [
+    9.967,
+    "62%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.033,
+    "63%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.1,
+    "64%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.167,
+    "66%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.233,
+    "67%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.3,
+    "68%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.367,
+    "69%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.433,
+    "69%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.5,
+    "70%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.567,
+    "71%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.633,
+    "72%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.7,
+    "73%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.767,
+    "74%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.833,
+    "75%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.9,
+    "76%",
+    "ORBIT INSIDE"
+   ],
+   [
+    10.967,
+    "77%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.033,
+    "78%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.1,
+    "79%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.167,
+    "79%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.233,
+    "80%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.3,
+    "81%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.367,
+    "81%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.433,
+    "82%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.5,
+    "82%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.567,
+    "82%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.633,
+    "83%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.7,
+    "83%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.767,
+    "83%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.833,
+    "83%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.9,
+    "85%",
+    "ORBIT INSIDE"
+   ],
+   [
+    11.967,
+    "90%",
+    "ORBIT INSIDE"
+   ],
+   [
+    12.0,
+    "100%",
+    "ORBIT INSIDE"
+   ],
+   [
+    14.5,
+    "0 km",
+    "ROOM TO SPARE"
+   ],
+   [
+    14.567,
+    "6,100 km",
+    "ROOM TO SPARE"
+   ],
+   [
+    14.633,
+    "23,100 km",
+    "ROOM TO SPARE"
+   ],
+   [
+    14.7,
+    "48,600 km",
+    "ROOM TO SPARE"
+   ],
+   [
+    14.767,
+    "80,700 km",
+    "ROOM TO SPARE"
+   ],
+   [
+    14.833,
+    "117,100 km",
+    "ROOM TO SPARE"
+   ],
+   [
+    14.9,
+    "155,600 km",
+    "ROOM TO SPARE"
+   ],
+   [
+    14.967,
+    "194,200 km",
+    "ROOM TO SPARE"
+   ],
+   [
+    15.033,
+    "230,600 km",
+    "ROOM TO SPARE"
+   ],
+   [
+    15.1,
+    "262,700 km",
+    "ROOM TO SPARE"
+   ],
+   [
+    15.167,
+    "288,200 km",
+    "ROOM TO SPARE"
+   ],
+   [
+    15.233,
+    "305,200 km",
+    "ROOM TO SPARE"
+   ],
+   [
+    15.3,
+    "311,300 km",
+    "ROOM TO SPARE"
+   ],
+   [
+    15.3,
+    "311,300 km",
+    "ROOM TO SPARE"
+   ]
+  ]
+ },
+ "type": {
+  "form": "scene",
+  "font": "Bahnschrift, 'DIN Alternate', 'Segoe UI', sans-serif",
+  "weight": 300,
+  "stretch": 75,
+  "size": 127,
+  "color": "#EAF6FF",
+  "accent": "#8FE3FF",
+  "spacing": 3,
+  "entrance": "type-in"
+ },
+ "mark": true
+}

@@ -7,7 +7,9 @@
 > - Title kept: it is the fight the video settles. Both thumbnails voice the doubt the title contradicts.
 > - Old `thumbnail_A/B.jpg` are kept but superseded. The files are in this folder. Leave the test running 1–2 weeks.
 
-- **File:** `point_nine.mp4` (6:30, 1920×1080 landscape: a regular video, not a Short)
+- **File:** `point_nine.mp4` (6:13, native 4K 3840×2160 landscape: a regular video, not a Short). Refreshed 2026-12-23 (v2: new mix, re-narrated, readable text, verdict cards); v1 kept as `build/point_nine_v1.mp4`.
+- **Subtitles:** upload `point_nine.en.srt` as English subtitles (exact script, regenerated from the v2 narration).
+- **Schedule** (don't publish manually): about 3:30–5:30 am IST, 2–3 h before the US-heavy peak.
 - **Playlist:** Infinity & Beyond (after infinite_jar)
 
 ## Title (pick one)
@@ -24,20 +26,20 @@ We put the doubt on trial with three tests (thirds, a pair of jaws that measure 
 Chapters
 0:00 Endless nines
 0:30 The belief on trial
-0:49 One amount, many names
-1:06 Test one: thirds
-1:37 Test two: the jaws
-2:04 How wide is the gap?
-2:27 Case closed? Not for your gut
-2:58 Test three: a number in between
-3:26 The verdict
-3:39 Why two names: a fence post
-4:17 Every stopping decimal has a twin
-4:32 Is base ten to blame?
-4:43 A glass filled by halves
-5:12 Thirds have walls too
-5:37 Infinitely close, yet different?
-6:10 Back where we began
+0:48 One amount, many names
+1:05 Test one: thirds
+1:35 Test two: the jaws
+2:00 How wide is the gap?
+2:22 Case closed? Not for your gut
+2:52 Test three: a number in between
+3:20 The verdict
+3:32 Why two names: a fence post
+4:04 Every stopping decimal has a twin
+4:18 Is base ten to blame?
+4:29 A glass filled by halves
+4:57 Thirds have walls too
+5:21 Infinitely close, yet different?
+5:52 Back where we began
 
 The math in this video
 • 0.999… = 9/10 + 9/100 + 9/1000 + … = 1 exactly. After n nines, the gap to 1 is exactly 1/10ⁿ.
@@ -68,7 +70,7 @@ Music: Vibe Tracks – Invisible
 - **Start with A** (CTR review 2026-12-10: challenges the title; B repeats it), then click **Test & compare** and add B. Remake: edit `thumbs.json`, run `python core/thumbnail.py videos/point_nine`.
 
 ## Vertical trailer (a YouTube Short)
-- **`point_nine_vertical.mp4`**: the hook (0:00–0:30): the nines chase 1, "a hair short?", "It is one. Exactly.", and the doubt.
+- **`point_nine_vertical.mp4`** (made from v1, its audio has the old mix; skip unless you want it): the hook (0:00–0:30): the nines chase 1, "a hair short?", "It is one. Exactly.", and the doubt.
 - Upload it as a Short and set its **Related video** to the full video.
 
 ## Pinned comment
@@ -77,7 +79,7 @@ Music: Vibe Tracks – Invisible
 ## Settings
 Category **Education** · Audience **No, not made for kids** · Language English · Altered/synthetic content: **No**
 (animated graphics, not realistic people or events) · Licence Standard · End screen: subscribe + `infinite_jar`
-· Add a card at 5:37 pointing to `infinite_hotel` (the same idea: infinity behaves differently from "very big").
+· Add a card at 5:21 pointing to `infinite_hotel` (the same idea: infinity behaves differently from "very big").
 
 ## Ready replies (likely comments)
 - *"0.999… just gets closer and closer to 1 but never reaches it."* Every number you can write with a last nine does fall short. But 0.999… has no last nine: all of them are already there, and the number they pin down is the one point inside every pair of jaws, which is 1.

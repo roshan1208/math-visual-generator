@@ -1,0 +1,9 @@
+{
+ "name": "zero_g",
+ "about": "Four airless worlds under one hard sun, black sky: grey lunar regolith with Earth in the sky, dark Ceres, dusty red-grey Deimos with a huge Mars overhead, boulder-strewn Bennu (the real OSIRIS-REx shape). One white-suited jumper with a gold visor; ICE #8FE3FF only for the height bar, the header accent and the answer; brand gold for the counter. Standalone reel jump_space.",
+ "identity": {"palette": "zero_g (reel-only look)", "fonts": "Century Gothic Bold", "captions": "none", "voice": "none", "grade": 2},
+ "palette": {"bg": "#000000", "main": "#EEF6FF", "accent": "#8FE3FF", "dim": "#2A2E36"},
+ "light": {"kind": "space", "key": {"color": "#FFF4E6", "intensity": 3.6, "dir": [-0.55, 0.42, 0.72]}, "rim": {"color": "#000000", "intensity": 0.0},
+  "env": "none (black sky; faint ground bounce only)", "shadows": "directional, hard"},
+ "grade": {"expo": 0.0, "bloom": 0.06, "grain": 3, "vignette": 0.25, "paper_texture": false}
+}

@@ -1,0 +1,386 @@
+{
+ "name": "australia_moon_reel",
+ "kind": "reel",
+ "look": "outback_orbit",
+ "about": "Is the Moon wider than Australia? A true-scale Moon (3,474.8 km) lowered onto a true-scale globe: the UK (695 km W-E, swamped), India (2,963 km, the Moon is wider), Australia (3,995 km Steep Point to Cape Byron: Australia is wider). Geography: bake.py. REELS_PLANS #62, standalone (winner sibling of planets_gap).",
+ "dur": 20.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#0A1A2C",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "measure"
+  ],
+  [
+   2.0,
+   "uk"
+  ],
+  [
+   2.5,
+   "uk_drop"
+  ],
+  [
+   3.0,
+   "uk_land"
+  ],
+  [
+   5.0,
+   "india"
+  ],
+  [
+   5.5,
+   "india_drop"
+  ],
+  [
+   6.0,
+   "india_land"
+  ],
+  [
+   8.0,
+   "aus"
+  ],
+  [
+   9.5,
+   "lower"
+  ],
+  [
+   12.0,
+   "payoff"
+  ],
+  [
+   14.5,
+   "spare"
+  ],
+  [
+   17.0,
+   "lift"
+  ],
+  [
+   18.5,
+   "retract"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "safe_scenery": [
+  [
+   220,
+   1500
+  ]
+ ],
+ "safe_floor": [
+  [
+   0.0,
+   20.0
+  ]
+ ],
+ "shots": [
+  {
+   "template": "hero:australia_moon_reel",
+   "custom": "three/src/shots/australia_moon_reel.tsx",
+   "note": "true-scale sunlit globe (Blue Marble NG) under a long lens; the true-scale Moon lowered over the UK, India, Australia; measuring lines and posts; Natural Earth outlines",
+   "params": {}
+  }
+ ],
+ "sound": {
+  "tail": 0.8,
+  "cuts": {
+   "bet": [
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "clapstick(1, 1.0, 1.2)",
+     0.5
+    ],
+    [
+     "moon_thud(1, 0.5)",
+     0.35
+    ]
+   ],
+   "measure": [
+    [
+     "zipper(0.8, 40, 0.8, 1.7, 2)",
+     0.45
+    ],
+    [
+     "clapstick(2)",
+     0.3
+    ]
+   ],
+   "uk": [
+    [
+     "whoosh(0.7, 3, False)",
+     0.4
+    ],
+    [
+     "zipper(0.5, 22, 0.9, 1.4, 3)",
+     0.45
+    ],
+    [
+     "kalimba(hz(74), 1.2)",
+     0.35
+    ]
+   ],
+   "uk_drop": [
+    [
+     "whoosh(0.5, 4, False)",
+     0.55,
+     0.55
+    ],
+    [
+     "zipper(0.45, 26, 1.3, 0.8, 4)",
+     0.3,
+     0.4
+    ],
+    [
+     "clapstick(4)",
+     0.3
+    ]
+   ],
+   "uk_land": [
+    [
+     "moon_thud(5, 0.9)",
+     0.9
+    ],
+    [
+     "kick(5, 0.8)",
+     0.4
+    ],
+    [
+     "clapstick(15, 0.85, 1.0)",
+     0.4
+    ]
+   ],
+   "india": [
+    [
+     "whoosh(0.7, 6, False)",
+     0.4
+    ],
+    [
+     "zipper(0.5, 30, 0.9, 1.6, 6)",
+     0.45
+    ],
+    [
+     "kalimba(hz(76), 1.2)",
+     0.35
+    ]
+   ],
+   "india_drop": [
+    [
+     "whoosh(0.5, 7, False)",
+     0.55,
+     -0.55
+    ],
+    [
+     "clapstick(7)",
+     0.3
+    ]
+   ],
+   "india_land": [
+    [
+     "moon_thud(8, 1.0)",
+     0.95
+    ],
+    [
+     "kick(8, 0.9)",
+     0.45
+    ],
+    [
+     "clapstick(16, 0.8, 1.0)",
+     0.4
+    ]
+   ],
+   "aus": [
+    [
+     "whoosh(0.7, 9, False)",
+     0.45
+    ],
+    [
+     "zipper(1.0, 52, 0.9, 1.9, 9)",
+     0.5
+    ],
+    [
+     "kalimba(hz(78), 1.4)",
+     0.4
+    ]
+   ],
+   "lower": [
+    [
+     "held_breath(2.4, 10)",
+     0.35
+    ],
+    [
+     "clapstick(10, 0.9)",
+     0.3
+    ]
+   ],
+   "payoff": [
+    [
+     "logo_chime()",
+     0.9
+    ],
+    [
+     "moon_thud(11, 1.3)",
+     0.9
+    ],
+    [
+     "drop_hit()",
+     0.75
+    ],
+    [
+     "bell(hz(62), 4.0)",
+     0.28
+    ],
+    [
+     "bell(hz(66), 4.0)",
+     0.22,
+     -0.2
+    ],
+    [
+     "bell(hz(69), 4.0)",
+     0.22,
+     0.2
+    ]
+   ],
+   "spare": [
+    [
+     "zipper(0.8, 40, 0.8, 1.7, 12)",
+     0.4
+    ],
+    [
+     "kalimba(hz(81), 2.0)",
+     0.3
+    ]
+   ],
+   "lift": [
+    [
+     "whoosh(2.0, 13, True)",
+     0.35
+    ],
+    [
+     "kalimba(hz(74), 2.0)",
+     0.22
+    ]
+   ],
+   "retract": [
+    [
+     "clapstick(14, 1.1)",
+     0.3
+    ],
+    [
+     "kalimba(hz(69), 2.0)",
+     0.2
+    ]
+   ],
+   "*": []
+  },
+  "bed": [
+   {
+    "sound": "didge(payoff + 0.4, hz(38), 1, 2.0)",
+    "at": 0,
+    "gain": 0.55
+   },
+   {
+    "sound": "didge(DUR - payoff + 1.0, hz(38), 2, 1.0, 0.6)",
+    "at": "payoff",
+    "gain": 0.4
+   },
+   {
+    "sound": "clapstick(100 + i, 1.0 + 0.04 * (i % 2), 0.8 + 0.2 * (i % 4 == 0))",
+    "every": [
+     "0.5",
+     "payoff - 0.01",
+     "0.5"
+    ],
+    "gain": 0.2,
+    "pan": "0.25 * ((i % 2) * 2 - 1)",
+    "avoid_cuts": 0.03
+   },
+   {
+    "sound": "clapstick(200 + i, 1.05, 0.7)",
+    "every": [
+     "payoff + 1.0",
+     "DUR - 0.4",
+     "1.0"
+    ],
+    "gain": 0.12
+   },
+   {
+    "sound": "kalimba(hz([62, 65, 69, 67, 65, 62, 60, 62][i % 8] + (0 if h < uk else 2 if h < india else 5 if h < aus else 7)), 0.9, 0.9)",
+    "every": [
+     "0.5",
+     "lower - 0.01",
+     "0.25"
+    ],
+    "gain": "0.05 + 0.025 * (i % 2 == 0)",
+    "pan": "0.3 * ((i % 2) * 2 - 1)"
+   },
+   {
+    "sound": "kalimba(hz([62, 66, 69, 74, 78, 81, 78, 74][i % 8]), 1.6, 0.8)",
+    "every": [
+     "payoff + 0.25",
+     "DUR - 0.5",
+     "0.25"
+    ],
+    "gain": "0.06 + 0.02 * (i % 4 == 0)",
+    "pan": "0.35 * np.sin(i * 1.3)"
+   },
+   {
+    "sound": "pad([38, 50, 53, 57], 0.0, payoff, payoff + 0.6, 800, 0.03)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "pad([38, 50, 54, 57, 62, 66], payoff, LONG, LONG, 1600, 0.06)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "riser(2.5, 3, 0.9)",
+    "at": "payoff - 2.5",
+    "gain": 0.35
+   },
+   {
+    "sound": "whoosh(0.6, 20, True)",
+    "at": 4.0,
+    "gain": 0.3,
+    "pan": -0.5
+   },
+   {
+    "sound": "sub_drop(3.0)",
+    "at": "payoff",
+    "gain": 0.45
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.2,
+    0.12
+   ],
+   "b_reverb": [
+    2.2,
+    0.2
+   ],
+   "a_drive": 1.2,
+   "b_drive": 1.2
+  }
+ }
+}

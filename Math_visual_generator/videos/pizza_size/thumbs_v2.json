@@ -1,0 +1,190 @@
+[
+ {
+  "name": "A",
+  "concept": "the video's two 12-inch pizzas side by side against one 18-inch, diner's-eye 3/4 view, on bright teal",
+  "comp": "thumb-pizza-size",
+  "props": {
+   "pizzas": [
+    [
+     12,
+     -19,
+     4,
+     0,
+     0,
+     0,
+     11
+    ],
+    [
+     12,
+     -5.5,
+     4,
+     0,
+     0,
+     0,
+     23
+    ],
+    [
+     18,
+     11.5,
+     3,
+     0,
+     0,
+     0,
+     37
+    ]
+   ],
+   "orbit": [
+    60,
+    90,
+    40,
+    32
+   ],
+   "look": [
+    -2.5,
+    0,
+    -4.5
+   ],
+   "key": [
+    -30,
+    22,
+    22
+   ],
+   "keyI": 2.2,
+   "env": 0.28,
+   "hemi": 0.25,
+   "exposure": 0.95,
+   "shadow": 0.42,
+   "panels": [
+    [
+     "#FFE2B0",
+     [
+      0,
+      8,
+      4
+     ]
+    ],
+    [
+     "#3FE0D0",
+     [
+      -7,
+      3,
+      -5
+     ],
+     0.5
+    ]
+   ],
+   "soft": 3
+  },
+  "backdrop": [
+   "#1FC8BC",
+   "#0A8C88",
+   [
+    0.55,
+    0.62,
+    0.5
+   ]
+  ],
+  "text": "WIDTH|*LIES*",
+  "box": [
+   0.02,
+   0.03,
+   0.42,
+   0.33
+  ],
+  "accent": "#FFE03A"
+ },
+ {
+  "name": "B",
+  "concept": "two 12-inch pizzas dropping onto one 18-inch, low angle, the big pizza's rim still showing around them, on hot pink",
+  "comp": "thumb-pizza-size",
+  "props": {
+   "pizzas": [
+    [
+     18,
+     0,
+     0,
+     0,
+     0,
+     0,
+     37
+    ],
+    [
+     12,
+     -5,
+     3,
+     6,
+     10,
+     -12,
+     11
+    ],
+    [
+     12,
+     0.5,
+     -3,
+     11.5,
+     -8,
+     9,
+     23
+    ]
+   ],
+   "orbit": [
+    50,
+    90,
+    30,
+    32
+   ],
+   "look": [
+    4,
+    4.5,
+    0
+   ],
+   "key": [
+    -26,
+    32,
+    18
+   ],
+   "keyI": 2.2,
+   "env": 0.28,
+   "hemi": 0.25,
+   "exposure": 0.95,
+   "shadow": 0.36,
+   "soft": 5,
+   "panels": [
+    [
+     "#FFE2B0",
+     [
+      0,
+      8,
+      4
+     ]
+    ],
+    [
+     "#FF5CA8",
+     [
+      7,
+      3,
+      -5
+     ],
+     0.5
+    ]
+   ]
+  },
+  "backdrop": [
+   "#FF4F9A",
+   "#C2186B",
+   [
+    0.5,
+    0.55,
+    0.5
+   ]
+  ],
+  "text": "YOU PICKED|*WRONG*",
+  "box": [
+   0.62,
+   0.06,
+   0.98,
+   0.46
+  ],
+  "accent": "#FFE03A"
+ }
+]

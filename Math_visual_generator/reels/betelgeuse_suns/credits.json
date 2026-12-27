@@ -1,0 +1,6 @@
+[
+ {"file": "(no image assets: the sky, Betelgeuse, orbits and planets are procedural in three/src/shots/betelgeuse_suns_reel.tsx)", "source": "own code", "author": "own", "licence": "own work", "checked": "2026-12-27"},
+ {"file": "(fact) Betelgeuse radius 764 +116/-62 R_sun", "source": "M. Joyce et al. 2020, ApJ 902, 63", "author": "Joyce, Leung, Molnar et al.", "licence": "fact cited, no material reproduced", "checked": "2026-12-27"},
+ {"file": "(data) Orion's main stars, J2000 positions, V and B-V", "source": "Yale Bright Star Catalogue / SIMBAD", "author": "Yale / CDS Strasbourg", "licence": "fact cited", "checked": "2026-12-27"},
+ {"file": "(data) orbits", "source": "JPL approximate planetary elements (ssd.jpl.nasa.gov)", "author": "NASA JPL", "licence": "public domain", "checked": "2026-12-27"}
+]

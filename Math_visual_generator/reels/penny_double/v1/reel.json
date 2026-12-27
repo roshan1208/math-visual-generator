@@ -1,0 +1,37 @@
+{
+ "name": "penny_double_reel",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 20.0,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "safe_scenery": [
+  [
+   220,
+   300
+  ],
+  [
+   560,
+   1300
+  ]
+ ],
+ "safe_floor": [
+  [
+   7.25,
+   8.75
+  ],
+  [
+   10.0,
+   10.5
+  ],
+  [
+   16.25,
+   20.0
+  ]
+ ]
+}

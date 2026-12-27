@@ -1,0 +1,13 @@
+{
+ "name": "paper_tube_reel",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 15.5,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ }
+}

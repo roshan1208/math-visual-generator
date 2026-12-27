@@ -1,0 +1,366 @@
+{
+ "name": "betelgeuse_suns_reel",
+ "kind": "reel",
+ "look": "red_giant",
+ "about": "Put Betelgeuse where the Sun is: does it swallow Earth? Orion in the real night sky; Betelgeuse flies into the Sun's place in a true-scale inner solar system and grows to 764 solar radii (Joyce et al. 2020; estimates vary), swallowing Mercury, Venus, Earth (payoff) and Mars, stopping short of Jupiter. Counter = volume in Suns (R^3). REELS_PLANS #63, standalone.",
+ "dur": 20.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#070102",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "flare"
+  ],
+  [
+   2.0,
+   "tilt"
+  ],
+  [
+   4.0,
+   "swap"
+  ],
+  [
+   6.0,
+   "mercury"
+  ],
+  [
+   8.0,
+   "venus"
+  ],
+  [
+   10.0,
+   "near"
+  ],
+  [
+   12.0,
+   "earth"
+  ],
+  [
+   13.5,
+   "full"
+  ],
+  [
+   16.0,
+   "pullout"
+  ],
+  [
+   17.0,
+   "jupiter"
+  ]
+ ],
+ "payoff": "earth",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "shots": [
+  {
+   "template": "hero:betelgeuse_suns_reel",
+   "custom": "three/src/shots/betelgeuse_suns_reel.tsx",
+   "note": "Orion sky (real positions) -> Betelgeuse flies into the Sun's place -> grows on the beats over true-scale orbits; boiling convection-cell shader, limb darkening; planets enlarged and labelled",
+   "params": {}
+  }
+ ],
+ "sound": {
+  "tail": 0.8,
+  "cuts": {
+   "bet": [
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "tick(70, 1.3)",
+     0.22
+    ],
+    [
+     "bg_timpani(hz(35), 0.8)",
+     0.55
+    ],
+    [
+     "bg_cello(hz(47), 1.0)",
+     0.35
+    ]
+   ],
+   "flare": [
+    [
+     "tick(71, 1.4)",
+     0.24
+    ],
+    [
+     "glass_tone(hz(83), 2.0, 0.01)",
+     0.16
+    ],
+    [
+     "bg_red_flare(1)",
+     0.5
+    ]
+   ],
+   "tilt": [
+    [
+     "tick(72, 1.3)",
+     0.22
+    ],
+    [
+     "whoosh(2.0, 3, True)",
+     0.42
+    ],
+    [
+     "bg_timpani(hz(42), 0.6)",
+     0.4
+    ]
+   ],
+   "swap": [
+    [
+     "tick(73, 1.5)",
+     0.3
+    ],
+    [
+     "bg_timpani(hz(35), 1.1)",
+     0.8
+    ],
+    [
+     "bg_swallow(4, 1.3, 0.7)",
+     0.55
+    ],
+    [
+     "bg_red_flare(5)",
+     0.45
+    ]
+   ],
+   "mercury": [
+    [
+     "tick(74, 1.4)",
+     0.26
+    ],
+    [
+     "bg_timpani(hz(40), 0.9)",
+     0.6
+    ],
+    [
+     "bg_swallow(6, 1.15, 0.75)",
+     0.6
+    ]
+   ],
+   "venus": [
+    [
+     "tick(75, 1.4)",
+     0.26
+    ],
+    [
+     "bg_timpani(hz(38), 1.0)",
+     0.66
+    ],
+    [
+     "bg_swallow(7, 1.0, 0.85)",
+     0.66
+    ]
+   ],
+   "near": [
+    [
+     "tick(76, 1.4)",
+     0.26
+    ],
+    [
+     "held_breath(1.8, 8)",
+     0.42
+    ],
+    [
+     "bg_timpani(hz(35), 0.6)",
+     0.4
+    ]
+   ],
+   "earth": [
+    [
+     "tick(77, 1.5)",
+     0.3
+    ],
+    [
+     "logo_chime()",
+     0.85
+    ],
+    [
+     "drop_hit()",
+     0.8
+    ],
+    [
+     "bg_swallow(9, 0.8, 1.1)",
+     0.8
+    ],
+    [
+     "bg_timpani(hz(35), 1.4)",
+     0.9
+    ],
+    [
+     "sub_drop(3.5)",
+     0.5
+    ],
+    [
+     "bell(hz(59), 4.0)",
+     0.26
+    ],
+    [
+     "bell(hz(63), 4.0)",
+     0.22,
+     -0.2
+    ],
+    [
+     "bell(hz(66), 4.0)",
+     0.2,
+     0.2
+    ]
+   ],
+   "full": [
+    [
+     "tick(78, 1.3)",
+     0.22
+    ],
+    [
+     "bg_timpani(hz(47), 0.7)",
+     0.42
+    ],
+    [
+     "rumble(1.4, 10)",
+     0.3
+    ]
+   ],
+   "pullout": [
+    [
+     "tick(79, 1.3)",
+     0.22
+    ],
+    [
+     "whoosh(1.4, 11, False)",
+     0.36
+    ]
+   ],
+   "jupiter": [
+    [
+     "tick(80, 1.4)",
+     0.24
+    ],
+    [
+     "bell(hz(71), 3.0)",
+     0.2
+    ],
+    [
+     "glass_tone(hz(78), 2.4, 0.03)",
+     0.14
+    ]
+   ],
+   "*": []
+  },
+  "bed": [
+   {
+    "sound": "bg_cello(hz([47, 42, 47, 50, 47, 42, 45, 42][i % 8]), 0.62, 0.9)",
+    "every": [
+     "0.0",
+     "12.0 - 0.01",
+     "0.5"
+    ],
+    "gain": "0.20 + 0.10 * min(1, h / 12)",
+    "avoid_cuts": 0.03
+   },
+   {
+    "sound": "bg_cello(hz([35, 35, 42, 42][i % 4]), 2.1, 0.7)",
+    "every": [
+     "0.0",
+     "12.0 - 0.01",
+     "2.0"
+    ],
+    "gain": 0.22
+   },
+   {
+    "sound": "bg_cello(hz([47, 51, 54, 51][i % 4]), 0.9, 0.9)",
+    "every": [
+     "12.0 + 1.0",
+     "DUR + 0.2",
+     "0.5"
+    ],
+    "gain": 0.24
+   },
+   {
+    "sound": "bg_cello(hz(35), 3.2, 0.7)",
+    "every": [
+     "12.0 + 0.5",
+     "DUR + 0.2",
+     "3.0"
+    ],
+    "gain": 0.3
+   },
+   {
+    "sound": "pad([47, 54, 59, 63, 66], 12.0, LONG, LONG, 1400, 0.05)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "bg_choir([59, 62, 66], 2.0, 12.0, LONG, 0.05)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "bg_choir([47, 59, 63, 66, 71], 12.0, LONG, LONG, 0.12)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "add": "drone(0, 12.0, 35, None, LONG)"
+   },
+   {
+    "sound": "bg_timp_roll(2.0, hz(35), 11)",
+    "at": 10.0,
+    "gain": 0.5
+   },
+   {
+    "sound": "riser(2.0, 12, 0.7)",
+    "at": 10.0,
+    "gain": 0.28
+   },
+   {
+    "sound": "bg_swallow(13, 0.9, 0.6)",
+    "at": 12.733,
+    "gain": 0.4
+   },
+   {
+    "sound": "bg_red_flare(14)",
+    "at": "12.0 + 0.6",
+    "gain": 0.3
+   },
+   {
+    "sound": "glass_tone(hz([71, 75, 78, 83][i % 4]), 2.2, 0.08)",
+    "every": [
+     "13.5 + 0.5",
+     "DUR - 0.6",
+     "1.0"
+    ],
+    "gain": 0.09,
+    "pan": "0.35 * ((i % 2) * 2 - 1)"
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.6,
+    0.14
+   ],
+   "b_reverb": [
+    2.8,
+    0.24
+   ],
+   "a_drive": 1.15,
+   "b_drive": 1.2
+  }
+ }
+}

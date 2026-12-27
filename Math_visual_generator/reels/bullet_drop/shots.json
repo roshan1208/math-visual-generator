@@ -1,0 +1,477 @@
+{
+ "name": "bullet_drop_reel",
+ "kind": "reel",
+ "look": "salt_dawn",
+ "about": "Fired or dropped: which lands first? A rifle on a bench rest fires level (850 m/s) at 1.00 m as a drop clamp beside the muzzle lets go of an identical bullet. Real speed first, then a slow-motion replay with a strobe. Both land at 0.452 s; the fired one 334 m downrange (air drag in the downrange distance; the vertical is drawn without air: small print \"\u2248 same time (air drag)\"). REELS_PLANS #69, standalone, Reel v4.",
+ "dur": 18.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#1B2740",
+ "beat_source": "own 120 BPM grid (no trend sound); the real-speed beats (cut, land0) follow the physics",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "bang"
+  ],
+  [
+   0.6,
+   "cut"
+  ],
+  [
+   0.9515,
+   "land0"
+  ],
+  [
+   1.5,
+   "rewind"
+  ],
+  [
+   2.0,
+   "again"
+  ],
+  [
+   2.5,
+   "fire"
+  ],
+  [
+   3.5,
+   "cruise"
+  ],
+  [
+   6.5,
+   "half"
+  ],
+  [
+   9.0,
+   "low"
+  ],
+  [
+   11.0,
+   "brace"
+  ],
+  [
+   12.0,
+   "payoff"
+  ],
+  [
+   12.5,
+   "merge"
+  ],
+  [
+   13.5,
+   "lines"
+  ],
+  [
+   15.0,
+   "tag"
+  ],
+  [
+   16.5,
+   "coda"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "shots": [
+  {
+   "template": "hero:bullet_drop_reel",
+   "custom": "three/src/shots/bullet_drop_reel.tsx",
+   "note": "salt flat at dawn, bench-rest rifle (plain silhouette), solenoid drop clamp, two copper bullets; real-speed face-off + split, rewind, the slow replay split (fired | dropped) with strobe ghosts, then one strobe picture",
+   "params": {}
+  }
+ ],
+ "sound": {
+  "tail": 0.8,
+  "cuts": {
+   "bet": [
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "bd_wind(1.0, 2)",
+     0.2
+    ],
+    [
+     "held_breath(0.5, 3)",
+     0.3
+    ]
+   ],
+   "bang": [
+    [
+     "bd_crack(5)",
+     1.0
+    ],
+    [
+     "bd_taiko(6, 1.0)",
+     0.6
+    ]
+   ],
+   "cut": [
+    [
+     "whoosh(0.3, 7, True)",
+     0.3
+    ]
+   ],
+   "land0": [
+    [
+     "bd_puff(8, 0.9, 1.3)",
+     0.8
+    ],
+    [
+     "bd_puff(9, 0.7, 1.5)",
+     0.7
+    ]
+   ],
+   "rewind": [
+    [
+     "bd_rewind(0.5, 10)",
+     0.8
+    ]
+   ],
+   "again": [
+    [
+     "bd_taiko(11, 0.9)",
+     0.6
+    ],
+    [
+     "bd_tick(12, 1.0)",
+     0.35
+    ]
+   ],
+   "fire": [
+    [
+     "bd_shot(13)",
+     1.0
+    ],
+    [
+     "bd_taiko(14, 1.0)",
+     0.7
+    ],
+    [
+     "whoosh(1.0, 15, False)",
+     0.35
+    ]
+   ],
+   "cruise": [
+    [
+     "bd_taiko(16, 0.8)",
+     0.55
+    ],
+    [
+     "bd_tick(17, 1.0)",
+     0.35
+    ]
+   ],
+   "half": [
+    [
+     "bd_taiko(18, 0.9)",
+     0.6
+    ],
+    [
+     "bd_tick(19, 1.0)",
+     0.35
+    ]
+   ],
+   "low": [
+    [
+     "bd_taiko(20, 1.0)",
+     0.65
+    ],
+    [
+     "bd_tick(21, 1.1)",
+     0.35
+    ]
+   ],
+   "brace": [
+    [
+     "bd_taiko(22, 1.0)",
+     0.6
+    ],
+    [
+     "held_breath(1.0, 23)",
+     0.3
+    ]
+   ],
+   "payoff": [
+    [
+     "bd_puff(24, 1.0)",
+     0.9
+    ],
+    [
+     "bd_puff(25, 0.8, 1.15)",
+     0.75
+    ],
+    [
+     "logo_chime()",
+     0.85
+    ],
+    [
+     "bd_odaiko(26)",
+     1.0
+    ],
+    [
+     "sub_drop(3.0)",
+     0.5
+    ]
+   ],
+   "merge": [
+    [
+     "bd_shutter(27)",
+     0.6
+    ],
+    [
+     "whoosh(0.5, 28, True)",
+     0.4
+    ],
+    [
+     "bd_taiko(29, 0.9)",
+     0.55
+    ]
+   ],
+   "lines": [
+    [
+     "bell(hz(74), 3.0)",
+     0.2
+    ],
+    [
+     "bd_tick(30, 1.2)",
+     0.25
+    ]
+   ],
+   "tag": [
+    [
+     "bd_koto(hz(69), 2.2)",
+     0.25
+    ],
+    [
+     "bd_tick(31, 1.0)",
+     0.2
+    ]
+   ],
+   "coda": [
+    [
+     "bell(hz(81), 3.0)",
+     0.16
+    ],
+    [
+     "bd_koto(hz(74), 2.2)",
+     0.2
+    ]
+   ],
+   "*": []
+  },
+  "bed": [
+   {
+    "sound": "bd_tick(100 + i, 0.8 + 0.25 * (b >= cruise))",
+    "every": [
+     "again",
+     "payoff - 0.01",
+     "0.5"
+    ],
+    "gain": 0.2,
+    "avoid_cuts": 0.1
+   },
+   {
+    "sound": "bd_taiko(200 + i, 0.6 + 0.4 * (b - fire) / (payoff - fire))",
+    "every": [
+     "fire + 1.0",
+     "payoff - 0.01",
+     "2.0"
+    ],
+    "offsets": [
+     [
+      0.75,
+      0.35
+     ],
+     [
+      1.25,
+      0.3
+     ]
+    ],
+    "gain": "g"
+   },
+   {
+    "sound": "bd_strobe(70, 1.00)",
+    "at": 2.5,
+    "gain": 0.42
+   },
+   {
+    "sound": "bd_strobe(71, 1.04)",
+    "at": 4.0,
+    "gain": 0.42
+   },
+   {
+    "sound": "bd_strobe(72, 1.08)",
+    "at": 5.0,
+    "gain": 0.42
+   },
+   {
+    "sound": "bd_strobe(73, 1.12)",
+    "at": 6.0,
+    "gain": 0.42
+   },
+   {
+    "sound": "bd_strobe(74, 1.16)",
+    "at": 7.0,
+    "gain": 0.42
+   },
+   {
+    "sound": "bd_strobe(75, 1.20)",
+    "at": 8.0,
+    "gain": 0.42
+   },
+   {
+    "sound": "bd_strobe(76, 1.24)",
+    "at": 9.0,
+    "gain": 0.42
+   },
+   {
+    "sound": "bd_strobe(77, 1.28)",
+    "at": 10.0,
+    "gain": 0.42
+   },
+   {
+    "sound": "bd_strobe(78, 1.32)",
+    "at": 11.0,
+    "gain": 0.42
+   },
+   {
+    "sound": "bd_strobe(79, 1.36)",
+    "at": 12.0,
+    "gain": 0.42
+   },
+   {
+    "sound": "bd_strobe(90, 1.25)",
+    "at": 12.65,
+    "gain": 0.3
+   },
+   {
+    "sound": "bd_strobe(91, 1.30)",
+    "at": 12.73,
+    "gain": 0.3
+   },
+   {
+    "sound": "bd_strobe(92, 1.35)",
+    "at": 12.81,
+    "gain": 0.3
+   },
+   {
+    "sound": "bd_strobe(93, 1.40)",
+    "at": 12.89,
+    "gain": 0.3
+   },
+   {
+    "sound": "bd_strobe(94, 1.45)",
+    "at": 12.97,
+    "gain": 0.3
+   },
+   {
+    "sound": "bd_strobe(95, 1.50)",
+    "at": 13.05,
+    "gain": 0.3
+   },
+   {
+    "sound": "bd_strobe(96, 1.55)",
+    "at": 13.13,
+    "gain": 0.3
+   },
+   {
+    "sound": "bd_strobe(97, 1.60)",
+    "at": 13.21,
+    "gain": 0.3
+   },
+   {
+    "sound": "bd_strobe(98, 1.65)",
+    "at": 13.29,
+    "gain": 0.3
+   },
+   {
+    "sound": "bd_strobe(99, 1.70)",
+    "at": 13.37,
+    "gain": 0.3
+   },
+   {
+    "sound": "bd_wind(DUR + 0.8, 30)",
+    "at": 0,
+    "gain": 0.16
+   },
+   {
+    "sound": "bd_rush(payoff - fire, 31)",
+    "at": "fire",
+    "gain": 0.2
+   },
+   {
+    "sound": "whoosh(0.7, 50, True)",
+    "at": 5.0919,
+    "gain": 0.35
+   },
+   {
+    "sound": "whoosh(0.7, 51, True)",
+    "at": 7.7407,
+    "gain": 0.35
+   },
+   {
+    "sound": "whoosh(0.7, 52, True)",
+    "at": 10.6129,
+    "gain": 0.35
+   },
+   {
+    "sound": "pad([38, 45, 50, 53], again, payoff, payoff + 0.5, 600, 0.03)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "bd_sub(payoff - again, 40)",
+    "at": "again",
+    "gain": 0.5
+   },
+   {
+    "sound": "riser(payoff - brace, 41, 0.8)",
+    "at": "brace",
+    "gain": 0.3
+   },
+   {
+    "sound": "pad([38, 45, 50, 54, 57, 62], payoff, LONG, LONG, 1500, 0.045)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "choir([50, 54, 57, 62], DUR - payoff + 0.8, 0.5, 0.045)",
+    "at": "payoff",
+    "gain": 1.0
+   },
+   {
+    "sound": "organ([38, 50, 57, 62, 66], DUR - lines + 0.8, 1.5, 1.0)",
+    "at": "lines",
+    "gain": 0.5
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.4,
+    0.12
+   ],
+   "b_reverb": [
+    2.8,
+    0.26
+   ],
+   "a_drive": 1.15,
+   "b_drive": 1.2
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "name": "outback_orbit",
+ "about": "A sunlit true-scale globe seen from far above through a long lens (NASA Blue Marble NG, July: ochre Australia, deep ocean blues), filling the frame; the true-scale LRO Moon lowered onto it. Cream ink, OCHRE #F2A65A only for the country's measuring line, the room-to-spare gaps and the header accent; a pale silver-blue line for the Moon's own width; brand gold for the counter. Standalone reel australia_moon.",
+ "identity": {"palette": "outback_orbit (reel-only look)", "fonts": "Palatino Linotype Bold", "captions": "none", "voice": "none", "grade": 2},
+ "palette": {"bg": "#0A1A2C", "main": "#FFF6E6", "accent": "#F2A65A", "dim": "#1C3550"},
+ "light": {"kind": "space", "key": {"color": "#FFF8EE", "intensity": 2.4, "dir": "camera frame (0.06 right, 0.36 up, 0.93 toward the lens)"}, "rim": {"color": "#000000", "intensity": 0.0},
+  "env": "none (thin atmosphere haze toward the limb)", "shadows": "analytic Moon shadow on the ground (exact sphere ray test, soft edge)"},
+ "grade": {"expo": 0.0, "bloom": 0.04, "grain": 3, "vignette": 0.22, "paper_texture": false}
+}

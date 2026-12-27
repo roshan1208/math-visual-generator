@@ -1,0 +1,9 @@
+{
+ "name": "salt_dawn",
+ "about": "A salt flat at dawn seen through a high-speed camera: pale cracked-salt polygons with a thin wet mirror sheen, blue hour overhead turning gold at the horizon, hazy violet mountains far off, a low sun behind the subject (rim light, long shadows). A plain dark rifle silhouette on a weathered wood bench, a black gloved hand, two copper bullets. Header in Franklin Gothic Demi Cond (salt white), REC red #FF5A4F only for the header accent, the trails and the answer; brand orange for the counter (the slow-mo clock). Standalone reel bullet_drop.",
+ "identity": {"palette": "salt_dawn (reel-only look)", "fonts": "Franklin Gothic Demi Cond, Consolas Bold (HUD)", "captions": "none", "voice": "none", "grade": 2},
+ "palette": {"bg": "#1B2740", "main": "#F7F4EE", "accent": "#FF5A4F", "dim": "#8E9BB8"},
+ "light": {"kind": "dawn, low sun behind the subject", "key": {"color": "#FFC48A", "intensity": 1.0, "dir": [0.35, 0.06, -0.94]}, "rim": {"color": "#FFD9A8", "intensity": 1.0},
+  "env": "procedural dawn sky (blue zenith, gold horizon at the sun, violet mountains) as PMREM env for the wet salt and the copper", "shadows": "one long soft sun shadow"},
+ "grade": {"expo": 0.0, "bloom": 0.1, "grain": 3, "vignette": 0.3, "paper_texture": false}
+}

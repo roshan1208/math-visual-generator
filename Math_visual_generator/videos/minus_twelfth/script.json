@@ -1,0 +1,376 @@
+{
+  "title": "Does 1 + 2 + 3 + ... = -1/12?",
+  "scene_class": "MinusTwelfth",
+  "output": "minus_twelfth.mp4",
+  "rate": "-2%",
+  "bpm": 91.0,
+  "key_shift": 0,
+  "caption_italic": [],
+  "caption_subs": {},
+  "structure": "steady",
+  "sections": [
+    {
+      "id": "cold",
+      "voice_at": 0.6,
+      "lead": 0.0,
+      "hit": "twelfth",
+      "text": "One plus two plus three plus four, and on, forever. [0.4] Add them all, and the famous answer is [0.6] minus one twelfth."
+    },
+    {
+      "id": "impossible",
+      "gap": 0.7,
+      "lead": 0.3,
+      "text": "Every number you add is positive. The total climbs past a million, past anything you can name. [0.4] And it lands below zero?"
+    },
+    {
+      "id": "stakes",
+      "gap": 0.8,
+      "lead": 0.3,
+      "text": "A famous proof gets there in three steps. [0.4] So, true or false? Pick one. [1.0] Whichever you picked, you're half right."
+    },
+    {
+      "id": "lamp",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Step one is a lamp. [0.3] Switch it on, off, on, off, forever. On is one, off is zero. [0.3] One, minus one, plus one, minus one. [0.4] After forever, is the lamp on or off? [1.0] The proof says: it's on half the time. Call it one half."
+    },
+    {
+      "id": "slide",
+      "gap": 0.8,
+      "lead": 0.3,
+      "text": "Step two. One minus two plus three minus four. [0.3] Write it twice, and slide the lower copy over by one place. [0.4] Now add the columns. One. Minus one. Plus one. Minus one. [0.4] It's the lamp again, worth a half. [0.3] So two copies make a half, and one copy is worth a quarter."
+    },
+    {
+      "id": "subtract",
+      "gap": 0.8,
+      "lead": 0.3,
+      "hit": "twelfth",
+      "text": "Step three. All the counting numbers on top. Call that the sum. The quarter sum underneath. Subtract, column by column. [0.4] Zero. Four. Zero. Eight. Zero. Twelve. [0.4] Four, eight, twelve. That's four times the very sum we want. [0.5] So the sum, minus a quarter, is four times the sum. [0.4] Then minus a quarter is three times the sum. [0.4] Divide by three, [0.8] and out comes minus one twelfth."
+    },
+    {
+      "id": "suspect",
+      "gap": 1.2,
+      "lead": 0.4,
+      "text": "Three steps, each one fair. [0.5] So where's the catch? [1.2] Try the same moves on a sum nobody argues about."
+    },
+    {
+      "id": "zero_one",
+      "gap": 0.8,
+      "lead": 0.3,
+      "hit": "Zero",
+      "text": "One plus one plus one, forever. Call it T. [0.4] Slide a copy over by one place, just like step two. [0.3] Top row: T. Bottom row: a one, then all of T. [0.4] So T is one plus T. [0.4] Take T away from both sides. [0.8] Zero equals one."
+    },
+    {
+      "id": "broken",
+      "gap": 1.2,
+      "lead": 0.4,
+      "text": "You might object: T is infinite. You can't just take it away. [0.4] Exactly. [0.4] And step three did the same thing, with a sum that's also infinite. [0.5] These moves work for lists that end. [0.3] On a list that never settles, they aren't adding. They're inventing. [0.6] And one plus two plus three never settles. [0.4] As a sum, it's infinite."
+    },
+    {
+      "id": "turn",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "But surely the rules hold for a sum that does settle? [1.0] Watch."
+    },
+    {
+      "id": "race",
+      "gap": 0.6,
+      "lead": 0.3,
+      "text": "One, minus a half, plus a third, minus a quarter, on forever. [0.4] Picture each number as a move. Forward one. Back a half. Forward a third. [0.4] A racer making those moves zigzags. One. Point five. Point eight three. Point five eight. [0.4] The swings shrink, and it settles here. [0.4] Point six nine three."
+    },
+    {
+      "id": "shuffle",
+      "gap": 0.9,
+      "lead": 0.4,
+      "hit": "half",
+      "text": "Now give a second racer the very same moves, in a new order. One forward, two back. [0.4] Nothing left out. Nothing used twice. [0.8] It settles at point three four seven. [0.4] Exactly half."
+    },
+    {
+      "id": "why_half",
+      "gap": 0.9,
+      "lead": 0.4,
+      "text": "Here's why. [0.3] Pair each forward move with the backward move right after it. Forward one, back a half: a half is left. Forward a third, back a sixth: a sixth is left. [0.4] Every forward move loses exactly half of itself. [0.4] So the whole trip shrinks to half size. Half of point six nine three."
+    },
+    {
+      "id": "riemann",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "And it gets stranger. Want the racer to finish at two? [0.3] Take forward moves until it passes two. Then backward moves until it drops below. Then forward again. [0.4] The moves keep shrinking, so the misses shrink, and it closes in on two. [0.5] Minus one works the same way. So does pi. [0.6] Bernhard Riemann proved this in the 1850s. [0.3] The forward moves alone add up to infinity. So do the backward ones. [0.4] Two infinities, pulling against each other, and the order decides who wins."
+    },
+    {
+      "id": "lesson",
+      "gap": 0.9,
+      "lead": 0.4,
+      "text": "So an endless sum isn't a very long addition. [0.4] Every rule you trust for a shopping list has to be earned again, one sum at a time."
+    },
+    {
+      "id": "doubt",
+      "gap": 1.2,
+      "lead": 0.4,
+      "text": "So is minus one twelfth just a mistake? [1.0] In 1913, a young clerk in India mailed it to a professor in Cambridge, and warned he'd be taken for a madman. [0.5] The professor took him seriously. [0.4] Today it shows up in physics books, and a cousin of it in a real experiment. [0.5] Something real is hiding in there. Here's how to find it, honestly."
+    },
+    {
+      "id": "road",
+      "gap": 1.0,
+      "lead": 0.4,
+      "hit": "twelfth",
+      "text": "Lay the numbers out as a road of tiles. One, two, three, running to the horizon. [0.4] Now roll in some fog. Near tiles count fully. Farther tiles fade, a little more with every step, until the far ones count for almost nothing. [0.5] With fog, the total stops at a real number. [0.4] Thin the fog, and the total grows. Thinner, and it grows faster. No fog at all, and it's infinite again. [0.5] But the growth follows a simple curve. [0.4] Watch the gap between the total and the curve. [1.0] It never changes. [1.2] The total always sits exactly one twelfth below it. [0.6] Minus one twelfth."
+    },
+    {
+      "id": "any_fog",
+      "gap": 1.2,
+      "lead": 0.4,
+      "text": "Try a different fog. One that fades evenly. One that lingers, then drops. One that fades slowly. [0.4] The curve changes every time. [0.4] The leftover never does. [0.8] Minus one twelfth. [0.3] Every fog. Every time. [0.6] As long as the fog fades smoothly, the sum leaves the same mark."
+    },
+    {
+      "id": "fingerprint",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "That's what the clerk saw. [0.3] One plus two plus three is not minus one twelfth. [0.4] Minus one twelfth is what's left when you peel the infinity away. [0.4] Like a fingerprint: a mark left behind, that belongs to this sum alone."
+    },
+    {
+      "id": "plates",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "And physics measures marks like this. [0.4] Between two metal plates, held much closer than a hair's width, empty space hums with waves. [0.3] Add up the energy of every wave, and you get an infinite sum. [0.4] Peel the infinity away with the same fog trick, and a tiny number is left, built from one over a hundred and twenty. [0.4] It predicts a real pull between the plates. [0.4] Predicted in 1948. [0.3] Measured in 1997."
+    },
+    {
+      "id": "ending",
+      "gap": 1.2,
+      "lead": 0.4,
+      "tail": 4.0,
+      "text": "So, true or false? [0.8] As a sum, false. It climbs forever, past every number. [0.5] But under that infinity sits one number that never changes, whatever fog you use. [0.6] If you picked true, you were half right. If you picked false, so were you. [1.0] The sum is infinite. Its fingerprint is minus one twelfth. [1.6] And point nine nine nine, from the last video? No fog needed. That one really is one."
+    }
+  ],
+  "voice": "kokoro:af_heart",
+  "style": {
+    "palette": {
+      "BG": "#0A0A0A",
+      "INK": "#F5F5F5",
+      "DIM": "#8A8A8A",
+      "GRID": "#1A1A1A",
+      "AXIS": "#333333",
+      "AMBER": "#FF3B30",
+      "ICE": "#D9D9D9",
+      "ROSE": "#FF3B30",
+      "LIME": "#FFFFFF"
+    },
+    "math_font": "Century Gothic",
+    "mono_font": "Century Gothic",
+    "bg_texture": "lines",
+    "bg_inner": [
+      28,
+      28,
+      28
+    ],
+    "bg_outer": [
+      4,
+      4,
+      4
+    ],
+    "bg_center": [
+      0.56,
+      0.45
+    ],
+    "bg_spread": 0.78,
+    "dust": true,
+    "camera_drift": 0.4,
+    "bg_grid": [
+      16,
+      16,
+      16
+    ],
+    "transition": "shutter"
+  },
+  "grade": {
+    "bloom": 0.22,
+    "threshold": 0.62,
+    "vignette": 0.62,
+    "grain": 6,
+    "eq": "eq=saturation=1.06"
+  },
+  "captions": {
+    "font": "Georgia",
+    "size": 50,
+    "pop": 105,
+    "fade_in": 160,
+    "rise": 12,
+    "shadow": 2.2,
+    "highlight": "#FF3B30",
+    "color": "#F5F5F5",
+    "outline": "#0A0A0A"
+  },
+  "caption_font_files": [
+    "C:/Windows/Fonts/georgia.ttf",
+    "C:/Windows/Fonts/georgiab.ttf"
+  ],
+  "music": "../../music/Aakash Gandhi - The Rising.mp3",
+  "trailer": {
+    "layout": "stack"
+  },
+  "mix": {
+    "duck_db": -21.0
+  },
+  "song": {
+    "start_at": 0.0,
+    "parts": [
+      {
+        "src": 9.89,
+        "loop": [
+          1.978,
+          20.44
+        ],
+        "gain": 1.0
+      },
+      {
+        "src": 30.989,
+        "loop": [
+          30.989,
+          115.386
+        ],
+        "gain": 0.55,
+        "fade": 0.3
+      },
+      {
+        "src": 136.485,
+        "loop": [
+          136.485,
+          168.134
+        ],
+        "gain": 0.6
+      },
+      {
+        "src": 73.19,
+        "loop": [
+          73.19,
+          115.386
+        ],
+        "gain": 0.5
+      },
+      {
+        "src": 52.09,
+        "loop": [
+          52.09,
+          73.19
+        ],
+        "gain": 0.4,
+        "fade": 1.2
+      },
+      {
+        "end_at": 170.772,
+        "gain": 1.0
+      }
+    ],
+    "marks": [
+      {
+        "at": "subtract:Step",
+        "gain": 0.28,
+        "fade": 1.5
+      },
+      {
+        "at": "road:Watch",
+        "gain": 0.05,
+        "fade": 0.8
+      }
+    ],
+    "note": "The Rising (91 BPM; user pick 2026-12-24 after Thunderstorm was rejected). Part 0 = the track's own faint intro (bars 3-6) under the cold open; part 1 cuts to the bar-11 build on the first -1/12; low under the algebra (mark); part 2 = the finale section (bar 51) on the proof result; part 3 = the bar-27 full entry on 0 = 1; part 4 = the lighter mid section (bars 19-26 looped) from 'Exactly half'; near-silence on 'Watch the gap ... It never changes' (mark); part 5 = the track's own last bars to its ending from 'one twelfth below it' (bar 27 entry on the cut when finale_bars = 37; breakdown bars 44-50 under the plates, finale section under the ending)."
+  },
+  "shots3d": [
+    {
+      "comp": "minus_twelfth_road",
+      "start": 0,
+      "end": "stakes",
+      "fade": [
+        0,
+        0.3
+      ],
+      "props": {
+        "mode": "open"
+      }
+    },
+    {
+      "comp": "minus_twelfth_lamp",
+      "start": "lamp",
+      "end": "slide",
+      "fade": [
+        0.3,
+        0
+      ],
+      "props": {
+        "mode": "lamp"
+      }
+    },
+    {
+      "comp": "minus_twelfth_lamp",
+      "start": "doubt:mailed",
+      "end": "doubt:Today",
+      "fade": [
+        0.6,
+        0.4
+      ],
+      "props": {
+        "mode": "letter"
+      }
+    },
+    {
+      "comp": "minus_twelfth_road",
+      "start": "road",
+      "end": "road:But",
+      "fade": [
+        0.4,
+        0.3
+      ],
+      "props": {
+        "mode": "fog"
+      }
+    },
+    {
+      "comp": "minus_twelfth_road",
+      "start": "any_fog",
+      "end": "any_fog:The",
+      "fade": [
+        0.3,
+        0.3
+      ],
+      "props": {
+        "mode": "anyfog"
+      }
+    },
+    {
+      "comp": "minus_twelfth_road",
+      "start": "fingerprint",
+      "end": "plates",
+      "fade": [
+        0.3,
+        0.5
+      ],
+      "props": {
+        "mode": "print"
+      }
+    },
+    {
+      "comp": "minus_twelfth_plates",
+      "start": "plates",
+      "end": "ending",
+      "fade": [
+        0.5,
+        0.5
+      ],
+      "props": {
+        "mode": "plates"
+      }
+    },
+    {
+      "comp": "minus_twelfth_road",
+      "start": "ending",
+      "end": 387.3428,
+      "fade": [
+        0.5,
+        0
+      ],
+      "props": {
+        "mode": "ending"
+      }
+    }
+  ]
+}

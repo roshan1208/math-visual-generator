@@ -1,0 +1,40 @@
+{
+ "source": "own 120 BPM grid (no trend sound); the real-speed beats (cut, land0) follow the physics",
+ "bpm": 120.0,
+ "kinds": [
+  "bet",
+  "bang",
+  "cut",
+  "land0",
+  "rewind",
+  "again",
+  "fire",
+  "cruise",
+  "half",
+  "low",
+  "brace",
+  "payoff",
+  "merge",
+  "lines",
+  "tag",
+  "coda"
+ ],
+ "cuts": [
+  0.0,
+  0.5,
+  0.6,
+  0.9515,
+  1.5,
+  2.0,
+  2.5,
+  3.5,
+  6.5,
+  9.0,
+  11.0,
+  12.0,
+  12.5,
+  13.5,
+  15.0,
+  16.5
+ ]
+}

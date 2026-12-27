@@ -1,0 +1,13 @@
+{
+ "name": "minus_twelfth_reel",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 19.5,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ }
+}

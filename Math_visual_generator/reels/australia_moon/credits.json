@@ -1,0 +1,5 @@
+[
+ {"file": "three/public/australia_moon/am_base.jpg, am_uk.jpg, am_india.jpg, am_australia.jpg (from real/world.topo.bathy.200407.3x21600x10800.jpg)", "source": "NASA Earth Observatory, Blue Marble Next Generation with topography and bathymetry, July 2004 (assets.science.nasa.gov)", "author": "NASA Earth Observatory (Reto Stöckli)", "licence": "public domain", "checked": "2026-12-27"},
+ {"file": "three/public/pf_moon.jpg", "source": "NASA SVS CGI Moon Kit, LRO LROC colour map", "author": "NASA/GSFC/Arizona State University", "licence": "public domain", "checked": "2026-12-27 (reused from paper_fold)"},
+ {"file": "three/src/shots/data/australia_moon.json (outlines, from real/ne10_ind.geojson)", "source": "Natural Earth 1:10m Cultural Vectors, Admin 0 countries, India point of view (github.com/nvkelso/natural-earth-vector)", "author": "Natural Earth", "licence": "public domain", "checked": "2026-12-27"}
+]

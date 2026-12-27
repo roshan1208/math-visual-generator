@@ -1,0 +1,25 @@
+{
+ "name": "moon_orbit_sun_reel",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 20.0,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "safe_scenery": [
+  [
+   220,
+   1500
+  ]
+ ],
+ "safe_floor": [
+  [
+   0.0,
+   20.0
+  ]
+ ]
+}

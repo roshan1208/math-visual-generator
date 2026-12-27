@@ -1,0 +1,30 @@
+{
+ "source": "own 120 BPM grid (no trend sound)",
+ "bpm": 120.0,
+ "kinds": [
+  "bet",
+  "setup",
+  "wash",
+  "wheels",
+  "side",
+  "wheel_close",
+  "half",
+  "rotate",
+  "liftoff",
+  "payoff",
+  "why"
+ ],
+ "cuts": [
+  0.0,
+  0.5,
+  2.5,
+  3.5,
+  5.5,
+  8.0,
+  10.0,
+  12.0,
+  13.0,
+  14.0,
+  16.5
+ ]
+}

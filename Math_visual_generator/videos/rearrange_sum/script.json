@@ -1,0 +1,193 @@
+{
+  "title": "Same numbers, different order, different answer",
+  "scene_class": "RearrangeSum",
+  "output": "rearrange_sum.mp4",
+  "rate": "-2%",
+  "bpm": 74.6,
+  "key_shift": 0,
+  "caption_italic": [],
+  "caption_subs": {},
+  "structure": "steady",
+  "sections": [
+    {
+      "id": "cold",
+      "voice_at": 0.8,
+      "lead": 0.0,
+      "hit": "trick",
+      "text": "Add the same numbers in a different order, and you get a different answer. [0.5] No trick."
+    },
+    {
+      "id": "belief",
+      "gap": 0.6,
+      "lead": 0.3,
+      "text": "That should be impossible. Three plus five is eight. Five plus three is eight. [0.3] You've trusted that since you were six. [0.4] A grain of salt breaks that rule. We'll get to salt."
+    },
+    {
+      "id": "race",
+      "gap": 0.8,
+      "lead": 0.3,
+      "text": "So, a race. Two racers, one list of moves. [0.3] Forward one. Back a half. Forward a third. Back a quarter. On forever, each move a little shorter. [0.4] Racer one goes in that order. [0.3] Racer two uses the same moves in a new order. One forward, two back."
+    },
+    {
+      "id": "finish",
+      "gap": 0.7,
+      "lead": 0.3,
+      "hit": "half",
+      "text": "Racer one settles just short of seven tenths. [0.4] Racer two settles at exactly half that."
+    },
+    {
+      "id": "doubt",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "So which racer cheated? [1.2] Neither. Every move racer one makes, racer two makes too. [0.3] Nothing left out. Nothing used twice. [0.5] Only the order changed."
+    },
+    {
+      "id": "racer_one",
+      "gap": 0.9,
+      "lead": 0.4,
+      "text": "Slow racer one down. [0.3] Forward one. Back a half, to point five. Forward a third, to point eight three. Back a quarter, to point five eight. [0.4] It overshoots, comes back, and overshoots a little less. [0.3] The swings shrink, and it closes in on one spot. [0.5] Point six nine three."
+    },
+    {
+      "id": "racer_two",
+      "gap": 0.9,
+      "lead": 0.4,
+      "text": "Racer two, slowly. Forward one, back a half, back a quarter. [0.3] It uses up the backward moves twice as fast. [0.3] But both lists go on forever, so it never runs out. [0.4] It closes in on point three four seven."
+    },
+    {
+      "id": "proof",
+      "gap": 1.0,
+      "lead": 0.4,
+      "hit": "distance",
+      "text": "Why exactly half? [0.6] Cut racer two's moves into groups of three. One forward, two back. [0.3] First group: forward one, back a half. Together, a half forward. Then back a quarter. [0.4] Next group: forward a third, back a sixth. Together, a sixth. Then back an eighth. [0.4] Each forward move loses exactly half of itself to the move after it. [0.5] What's left is a half, back a quarter, a sixth, back an eighth. [0.6] That's racer one's trip, [0.3] with every move cut in half. [0.8] Same list. Half the distance."
+    },
+    {
+      "id": "turn",
+      "gap": 1.2,
+      "lead": 0.4,
+      "text": "So one shuffle cut the finish in half. [0.4] Could another shuffle do more? [1.0]"
+    },
+    {
+      "id": "recipe",
+      "gap": 0.6,
+      "lead": 0.3,
+      "text": "Pick a finish line. Any one. Say, two. [0.4] Here's a recipe. Take forward moves, in order, until you pass two. [0.3] Then backward moves, until you drop below it. [0.3] Then forward again. [0.4] Every crossing uses smaller moves, so every miss is smaller. [0.5] It closes in on two. [0.6] Minus one? Start with backward moves. [0.3] It lands on minus one. [0.4] Pi? It lands on pi."
+    },
+    {
+      "id": "riemann",
+      "gap": 0.8,
+      "lead": 0.3,
+      "hit": "anything",
+      "text": "One list of moves, and any finish line you name. [0.4] With the right shuffle, it can total anything."
+    },
+    {
+      "id": "million",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Even a million. [0.3] It would need more moves than there are atoms in the universe. [0.4] But the moves never run out. [0.6] And that's the strange part. [0.3] Why don't they?"
+    },
+    {
+      "id": "piles",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Split the moves into two piles. Forward moves here. Backward moves there. [0.4] Stack the forward pile. One, a third, a fifth, a seventh. [0.3] The pieces shrink, but the stack never stops growing. [0.3] It passes two after eight pieces. Three after fifty-seven. [0.4] Ten takes about sixty-eight million. [0.3] Slow. But it never stops. [0.5] The backward pile never stops either."
+    },
+    {
+      "id": "fight",
+      "gap": 0.9,
+      "lead": 0.4,
+      "hit": "fight",
+      "text": "So this isn't one small sum. It's two endless piles, pulling against each other. [0.5] The order decides who's ahead, and for how long. [0.4] Lead with forward moves, and you finish high. Lead with backward moves, and you finish low. [0.6] A shuffle doesn't change the numbers. [0.3] It picks the winner of the fight. [0.6] Bernhard Riemann proved it in the 1850s. Any sum built from two endless piles like these can be shuffled to any total."
+    },
+    {
+      "id": "safe",
+      "gap": 1.2,
+      "lead": 0.4,
+      "text": "Does that break point nine nine nine? [0.8] No. It's nine tenths, plus nine hundredths, plus nine thousandths. [0.3] All forward moves, and they stack up to exactly one. One pile, and it stops growing. [0.4] When the piles stop growing, every shuffle lands in the same place. [0.3] So does any list that ends, like three plus five. [0.5] Trouble needs two endless piles."
+    },
+    {
+      "id": "salt",
+      "gap": 1.0,
+      "lead": 0.4,
+      "text": "Which brings us to salt. [0.3] A grain of salt is a grid of two kinds of atoms, taking turns. [0.3] Opposite charges pull. Matching charges push. [0.4] Pick one atom. Its six nearest neighbours pull on it. The next twelve push. The next eight pull. [0.4] The farther away an atom is, the weaker its pull or push, like our shrinking moves. [0.4] A grain holds about a billion billion atoms, so physicists treat the grid as endless. [0.4] Pulls count forward, pushes count back. Two endless piles."
+    },
+    {
+      "id": "salt_order",
+      "gap": 0.9,
+      "lead": 0.4,
+      "text": "Count the atoms in growing cubes, the shape salt crystals grow in, and the total settles near one point seven five. That number sets how strongly salt holds together. [0.6] Count them in growing balls, and the total swings wildly. It never settles at all. [0.6] The same atoms, counted in a different order. [0.4] So physicists can't just add them up. Since 1921, they've used a careful way of counting, so everyone gets the same answer."
+    },
+    {
+      "id": "ending",
+      "gap": 1.2,
+      "lead": 0.4,
+      "tail": 4.0,
+      "text": "Back to the race. [0.3] One list of moves. Racer one, point six nine three. Racer two, half that. [0.4] The right shuffle, any finish at all. [0.6] For numbers that stop, order never matters. [0.4] For endless sums, the order is the answer. [1.6] And point nine nine nine is still exactly one. The last video shows why."
+    }
+  ],
+  "voice": "kokoro:af_heart",
+  "style": {
+    "palette": {
+      "BG": "#160C1C",
+      "INK": "#F2E8F5",
+      "DIM": "#9A87A6",
+      "GRID": "#26162F",
+      "AXIS": "#4A2E5A",
+      "AMBER": "#FF5FA8",
+      "ICE": "#B49BFF",
+      "ROSE": "#FF8E6B",
+      "LIME": "#8CE7C4"
+    },
+    "math_font": "Bodoni MT",
+    "mono_font": "Franklin Gothic Medium",
+    "bg_texture": "felt",
+    "bg_inner": [
+      42,
+      20,
+      54
+    ],
+    "bg_outer": [
+      9,
+      4,
+      12
+    ],
+    "bg_center": [
+      0.52,
+      0.4
+    ],
+    "bg_spread": 0.93,
+    "dust": false,
+    "camera_drift": 0.6,
+    "bg_grid": [
+      16,
+      10,
+      19
+    ],
+    "transition": "wipe_up"
+  },
+  "grade": {
+    "bloom": 0.35,
+    "threshold": 0.5,
+    "vignette": 0.35,
+    "grain": 2,
+    "eq": "eq=contrast=1.05"
+  },
+  "captions": {
+    "font": "Verdana",
+    "bold": -1,
+    "size": 46,
+    "upper": true,
+    "box": true,
+    "pop": 106,
+    "outline_w": 7,
+    "highlight": "#FF5FA8",
+    "color": "#F2E8F5",
+    "outline": "#160C1C"
+  },
+  "caption_font_files": [
+    "C:/Windows/Fonts/verdanab.ttf"
+  ],
+  "music": "../../music/YouTube Audio Library - Thunderstorm.mp3",
+  "trailer": {
+    "layout": "under"
+  }
+}

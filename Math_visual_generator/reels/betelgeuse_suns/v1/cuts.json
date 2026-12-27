@@ -1,0 +1,30 @@
+{
+ "source": "own 120 BPM grid (no trend sound)",
+ "bpm": 120.0,
+ "kinds": [
+  "bet",
+  "flare",
+  "tilt",
+  "swap",
+  "mercury",
+  "venus",
+  "near",
+  "earth",
+  "full",
+  "pullout",
+  "jupiter"
+ ],
+ "cuts": [
+  0.0,
+  0.5,
+  2.0,
+  4.0,
+  6.0,
+  8.0,
+  10.0,
+  12.0,
+  13.5,
+  16.0,
+  17.0
+ ]
+}

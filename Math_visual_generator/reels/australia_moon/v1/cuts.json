@@ -1,0 +1,36 @@
+{
+ "source": "own 120 BPM grid (no trend sound)",
+ "bpm": 120.0,
+ "kinds": [
+  "bet",
+  "measure",
+  "uk",
+  "uk_drop",
+  "uk_land",
+  "india",
+  "india_drop",
+  "india_land",
+  "aus",
+  "lower",
+  "payoff",
+  "spare",
+  "lift",
+  "retract"
+ ],
+ "cuts": [
+  0.0,
+  0.5,
+  2.0,
+  2.5,
+  3.0,
+  5.0,
+  5.5,
+  6.0,
+  8.0,
+  9.5,
+  12.0,
+  14.5,
+  17.0,
+  18.5
+ ]
+}

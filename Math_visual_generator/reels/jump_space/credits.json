@@ -1,0 +1,7 @@
+[
+ {"file": "real/bennu.stl -> assets.py radius map -> three/public/js_bennu_pos.bin", "source": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Asteroid%20101955%20Bennu", "author": "NASA (OSIRIS-REx shape model, NASA 3D Resources)", "licence": "public domain (NASA media; no endorsement implied, no NASA logo used)", "checked": "2026-12-26"},
+ {"file": "real/deimos.jpg -> assets.py vertex albedo -> three/public/js_deimos_alb.bin", "source": "https://github.com/nasa/NASA-3D-Resources/tree/master/Images%20and%20Textures/Mars%20-%20Deimos", "author": "NASA (NASA 3D Resources, 'Mars - Deimos' map)", "licence": "public domain (NASA media; no endorsement implied)", "checked": "2026-12-26"},
+ {"file": "three/public/gtr_earth.jpg", "source": "NASA Earth Observatory, Blue Marble Next Generation", "author": "NASA Earth Observatory (Reto Stöckli)", "licence": "public domain", "checked": "2026-12-26 (reused from gravity_tunnel)"},
+ {"file": "three/public/sf_mars.jpg", "source": "https://www.solarsystemscope.com/textures/", "author": "Solar System Scope, based on NASA mission imagery", "licence": "CC BY 4.0", "checked": "2026-12-26 (reused from saturn_float)"},
+ {"file": "terrain (Moon, Ceres, Deimos craters), boulders, regolith normal map, the suited figure", "source": "procedural (assets.py, jump_space_reel.tsx)", "author": "own", "licence": "own", "checked": "2026-12-26"}
+]

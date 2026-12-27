@@ -1,0 +1,565 @@
+{
+ "name": "benford_reel",
+ "kind": "reel",
+ "look": "mint_floor",
+ "about": "'Which digit starts most numbers?' A daylit mint: 2,778 real 2023 money numbers (World Bank) ride brass plates into a coin press that punches out only the first digit as a coin; coins roll along a sorter rail into 9 deep glass tubes. 5 GDPs on the beat, then the flood; a rising fair-share line; tube 1 towers (28.4%), tube 9 is lowest (4.0%). Then 'same money, in yen': the USA plate flips to its yen side, every coin is tossed, flips, and rains into its yen tube: 29.1% start with 1. Seamless loop via the drain.",
+ "dur": 26.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#E6E1D8",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "p1"
+  ],
+  [
+   1.0,
+   "p2"
+  ],
+  [
+   1.5,
+   "p3"
+  ],
+  [
+   2.0,
+   "p4"
+  ],
+  [
+   2.5,
+   "p5"
+  ],
+  [
+   3.0,
+   "flood"
+  ],
+  [
+   5.5,
+   "fair"
+  ],
+  [
+   10.5,
+   "full"
+  ],
+  [
+   11.0,
+   "yen"
+  ],
+  [
+   11.5,
+   "yenflip"
+  ],
+  [
+   12.5,
+   "ghost"
+  ],
+  [
+   13.0,
+   "toss"
+  ],
+  [
+   15.0,
+   "rain"
+  ],
+  [
+   17.0,
+   "landed"
+  ],
+  [
+   18.0,
+   "payoff"
+  ],
+  [
+   20.5,
+   "cta"
+  ],
+  [
+   22.0,
+   "drain"
+  ],
+  [
+   23.5,
+   "back"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "shots": [
+  {
+   "template": "hero:benford_reel",
+   "custom": "three/src/shots/benford_reel.tsx",
+   "note": "3D hero: mint floor, plate conveyor, coin press, sorter rail, 9 deep glass tubes, 2,778 instanced coins, toss, drain",
+   "params": {}
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "cta",
+    "x": 50,
+    "y": 600,
+    "w": 870,
+    "text": "Why it happens → full video"
+   },
+   "in": "cta",
+   "out": "drain",
+   "fade": 0.3
+  }
+ ],
+ "sound": {
+  "tail": 0.7,
+  "cuts": {
+   "bet": [
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "kick(1, 0.8)",
+     0.35
+    ],
+    [
+     "whoosh(0.5, 2, False)",
+     0.25
+    ]
+   ],
+   "p1": [
+    [
+     "press_chunk(10)",
+     0.75
+    ],
+    [
+     "kick(20, 0.7)",
+     0.3
+    ]
+   ],
+   "p2": [
+    [
+     "press_chunk(11)",
+     0.75
+    ],
+    [
+     "kick(21, 0.7)",
+     0.3
+    ]
+   ],
+   "p3": [
+    [
+     "press_chunk(12)",
+     0.75
+    ],
+    [
+     "kick(22, 0.7)",
+     0.3
+    ]
+   ],
+   "p4": [
+    [
+     "press_chunk(13)",
+     0.75
+    ],
+    [
+     "kick(23, 0.7)",
+     0.3
+    ]
+   ],
+   "p5": [
+    [
+     "press_chunk(14)",
+     0.75
+    ],
+    [
+     "kick(24, 0.7)",
+     0.3
+    ]
+   ],
+   "flood": [
+    [
+     "whoosh(1.0, 3, True)",
+     0.4
+    ],
+    [
+     "riser(5.4, 11, 0.8)",
+     0.4
+    ],
+    [
+     "tick(62, 1.5)",
+     0.2
+    ]
+   ],
+   "fair": [
+    [
+     "glass_tone(hz(83), 1.4, 0.02)",
+     0.16
+    ],
+    [
+     "tick(63, 1.5)",
+     0.2
+    ]
+   ],
+   "full": [
+    [
+     "drop_hit()",
+     0.45
+    ],
+    [
+     "bell(hz(88), 2.0)",
+     0.3
+    ],
+    [
+     "sub_drop(1.4)",
+     0.25
+    ],
+    [
+     "tick(64, 1.5)",
+     0.2
+    ]
+   ],
+   "yen": [
+    [
+     "whoosh(0.8, 4, False)",
+     0.35
+    ],
+    [
+     "kick(30, 0.5)",
+     0.25
+    ],
+    [
+     "tick(65, 1.5)",
+     0.2
+    ]
+   ],
+   "yenflip": [
+    [
+     "whoosh(0.5, 5, True)",
+     0.3
+    ],
+    [
+     "coin_clink(7, hz(83), 1.0)",
+     0.5
+    ],
+    [
+     "bell(hz(83), 1.8)",
+     0.25
+    ]
+   ],
+   "ghost": [
+    [
+     "glass_tone(hz(88), 1.6, 0.03)",
+     0.18
+    ],
+    [
+     "lift_whine(0.6, 160, 420)",
+     0.2
+    ],
+    [
+     "tick(66, 1.5)",
+     0.2
+    ]
+   ],
+   "toss": [
+    [
+     "drop_hit()",
+     0.55
+    ],
+    [
+     "whoosh(1.4, 6, True)",
+     0.5
+    ],
+    [
+     "riser(2.0, 12, 0.9)",
+     0.45
+    ],
+    [
+     "held_breath(1.6, 4)",
+     0.2
+    ]
+   ],
+   "rain": [
+    [
+     "kick(31, 0.8)",
+     0.4
+    ],
+    [
+     "tick(67, 1.5)",
+     0.2
+    ]
+   ],
+   "landed": [
+    [
+     "coin_clink(9, hz(88), 1.0)",
+     0.4
+    ],
+    [
+     "tick(68, 1.5)",
+     0.25
+    ]
+   ],
+   "payoff": [
+    [
+     "drop_hit()",
+     0.85
+    ],
+    [
+     "sub_drop(2.6)",
+     0.4
+    ],
+    [
+     "logo_chime()",
+     0.9
+    ],
+    [
+     "brass([40, 52, 56, 59, 64], 4.5, 0.03, 1.1)",
+     0.5
+    ],
+    [
+     "tick(71, 1.5)",
+     0.3
+    ]
+   ],
+   "cta": [
+    [
+     "glass(19, 3300)",
+     0.14
+    ],
+    [
+     "tick(75, 1.3)",
+     0.2
+    ]
+   ],
+   "drain": [
+    [
+     "whoosh(1.2, 9, False)",
+     0.4
+    ],
+    [
+     "press_chunk(90, 0.6)",
+     0.3
+    ],
+    [
+     "tick(76, 1.3)",
+     0.2
+    ]
+   ],
+   "back": [
+    [
+     "lift_whine(1.8, 420, 150)",
+     0.18
+    ],
+    [
+     "riser(2.5, 13, 0.8)",
+     0.35
+    ],
+    [
+     "whoosh(1.2, 10, True)",
+     0.25
+    ],
+    [
+     "tick(77, 1.3)",
+     0.15
+    ]
+   ],
+   "*": [
+    [
+     "tick(65, 1.3)",
+     0.15
+    ]
+   ]
+  },
+  "bed": [
+   {
+    "sound": "slap(hz([40, 40, 43, 40, 45, 43, 38, 40][i % 8] - 12), 0.32)",
+    "every": [
+     "0.0",
+     "payoff - 0.01",
+     "0.5"
+    ],
+    "gain": 0.34,
+    "pan": -0.05,
+    "avoid_cuts": 0.02
+   },
+   {
+    "sound": "slap(hz([40, 40, 43, 40, 45, 43, 38, 40][(i + 3) % 8] - 12), 0.22, 1.4)",
+    "every": [
+     "flood + 0.25",
+     "payoff - 0.01",
+     "0.5"
+    ],
+    "gain": 0.2,
+    "pan": 0.05
+   },
+   {
+    "sound": "slap(hz([28, 32, 35, 40][i % 4]), 0.4)",
+    "every": [
+     "payoff",
+     "back - 0.01",
+     "0.5"
+    ],
+    "gain": 0.32
+   },
+   {
+    "sound": "slap(hz([40, 40, 43, 40, 45, 43, 38, 40][i % 8] - 12), 0.32)",
+    "every": [
+     "back",
+     "DUR - 0.01",
+     "0.5"
+    ],
+    "gain": 0.34,
+    "pan": -0.05
+   },
+   {
+    "sound": "clap(i)",
+    "every": [
+     "flood + 0.5",
+     "DUR - 0.01",
+     "1.0"
+    ],
+    "gain": 0.22,
+    "pan": 0.1
+   },
+   {
+    "sound": "tick(500 + i, 1.3)",
+    "every": [
+     "flood",
+     "DUR - 0.01",
+     "0.125"
+    ],
+    "gain": "0.035 if i % 2 else 0.06",
+    "pan": 0.35
+   },
+   {
+    "sound": "tick(300 + i, 1.0)",
+    "every": [
+     "0.0",
+     "flood - 0.01",
+     "0.25"
+    ],
+    "gain": 0.05,
+    "pan": 0.3
+   },
+   {
+    "sound": "pad([40, 47, 52, 55, 59], 0.0, payoff, payoff + 0.6, 1100, 0.03)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "pad([40, 47, 52, 56, 59, 64], payoff, back, back + 0.6, 2000, 0.05)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "pad([40, 47, 52, 55, 59], back, LONG, LONG, 1100, 0.03)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "bell(hz([76, 80, 83, 88, 83, 80][i % 6]), 1.8)",
+    "every": [
+     "payoff + 0.5",
+     "drain",
+     "0.25"
+    ],
+    "gain": "0.13 + 0.03 * (i % 2)",
+    "pan": "0.3 * ((i % 2) * 2 - 1)"
+   },
+   {
+    "add": "coin_shower(flood + 0.4, full, LONG, lambda u: 6 + 700 * u ** 2.2, 3, 0.9)"
+   },
+   {
+    "sound": "pluck(hz(64 + [0, 3, 5, 7, 10][i % 5] + 12 * (i // 10)), 0.2, 1.3)",
+    "every": [
+     "flood",
+     "full - 0.4",
+     "0.125"
+    ],
+    "gain": "0.04 + 0.08 * ((h - flood) / (full - flood))",
+    "pan": "0.25 * ((i % 2) * 2 - 1)"
+   },
+   {
+    "sound": "press_chunk(40 + i, 0.55)",
+    "every": [
+     "flood",
+     "flood + 2.0",
+     "0.25"
+    ],
+    "gain": 0.22
+   },
+   {
+    "sound": "press_chunk(60 + i, 0.4)",
+    "every": [
+     "flood + 2.0",
+     "flood + 3.5",
+     "0.125"
+    ],
+    "gain": 0.14
+   },
+   {
+    "add": "coin_shower(toss, toss + 1.4, LONG, lambda u: 120 + 900 * (1 - u), 5, 0.7, 1.15)"
+   },
+   {
+    "add": "coin_shower(rain, landed, LONG, lambda u: 500 + 500 * (1 - u), 6, 1.0)"
+   },
+   {
+    "add": "coin_shower(payoff, payoff + 1.6, LONG, lambda u: 260 * (1 - u) ** 1.5 + 5, 7, 0.8, 1.2)"
+   },
+   {
+    "add": "coin_shower(drain, drain + 1.6, LONG, lambda u: 400 * (1 - u) + 20, 8, 0.7, 0.85)"
+   },
+   {
+    "sound": "coin_clink(100, hz(79), 1.0)",
+    "at": 1.22,
+    "gain": 0.4,
+    "pan": -0.45
+   },
+   {
+    "sound": "coin_clink(101, hz(76), 1.0)",
+    "at": 1.93,
+    "gain": 0.4,
+    "pan": -0.6
+   },
+   {
+    "sound": "coin_clink(102, hz(83), 1.0)",
+    "at": 2.352,
+    "gain": 0.4,
+    "pan": -0.15
+   },
+   {
+    "sound": "coin_clink(103, hz(83), 1.0)",
+    "at": 2.852,
+    "gain": 0.4,
+    "pan": -0.15
+   },
+   {
+    "sound": "coin_clink(104, hz(81), 1.0)",
+    "at": 3.088,
+    "gain": 0.4,
+    "pan": -0.3
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.0,
+    0.1
+   ],
+   "b_reverb": [
+    1.5,
+    0.13
+   ],
+   "a_drive": 1.08,
+   "b_drive": 1.12
+  }
+ }
+}

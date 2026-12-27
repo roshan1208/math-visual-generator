@@ -1,0 +1,197 @@
+{
+ "name": "pizza_size",
+ "kind": "plan",
+ "look": "late_order",
+ "look_note": "New preset core/looks/late_order.json (looks.py pick offered only orbit_window, which reels/iss_falling holds). It drives the 3D hero's light and grade: dark walnut table, one warm pendant lamp, navy night window. The 2D Manim body follows identity.json (midnight palette, stars texture kept very faint, Constantia/Corbel, rockwell_caps captions, kinetic camera, light hits, hard cuts).",
+ "colours": {
+  "AMBER": "(#FFB13B, the accent) the answer / the big pizza: the 18-inch, its counter, the 28 leftover squares, the 9 blocks, 'more pizza'",
+  "ICE": "the small pizzas and their numbers: 12-inch, 113, 226, the 8 blocks",
+  "ROSE": "the wrong intuition and losses: the '24 > 18' stamp, the crust ring, the shrink, 'Not quite'",
+  "LIME": "money only: price per square inch on the menu card",
+  "INK/DIM": "labels, grid lines, dimension marks"
+ },
+ "device": "THE TILE PILE (new; checked SERIES.md + earlier scenes): every pizza is cut into one-inch squares (party/tavern cut) and the squares are physical tokens. They count up on a counter, lift off, fly and stack onto another pizza, and leave glowing empties where they run out. The same idea scales up to 6-inch box blocks (2x2 vs 3x3) for the why. One device carries the what (squares) and the why (blocks).",
+ "world": "One table seen from straight above in 2D (the 3D hero's top view, same pizzas, same positions): two 12-inch pizzas on the left (ICE rims), one 18-inch on the right (AMBER rim). Crackers, boxes, the counter card and the menu card slide onto this same table, so the viewer never leaves it. Kinetic camera: quick eased push-ins on each new idea.",
+ "geometry": "videos/pizza_size/pizza_geom.py (chat B): exact unit-square cells inside a circle of diameter d (cells fully inside + partial cells as clipped slivers, so the count animates to round(pi r^2) honestly: 113 / 254); square-to-square pile mapping (the 226 small cells assigned to 226 of the 254 big cells, the 28 unassigned cells clustered at the rim then regrouped into a quarter-disc of a 12-inch). Export build/pizza_geom.json for scene + 3D.",
+ "real": "Photoreal 3D pizzas (no real footage). Not a real event, so no SIMULATION note. Menu prices labelled 'EXAMPLE PRICES'.",
+ "hits": [
+  "big:over",
+  "reveal:against"
+ ],
+ "music_hits_note": "script.json 'hit' keys (over, how, Four, against, Not) are the steady solver's music cuts. Scene hits (identity 'light': soft flash + ring, no sparks) only on big:over and reveal:against; double:Four gets a calm hit(sparks=False, punch=False); wonder:how and notquite:Not are music-only (no scene hit on an unchanged frame).",
+ "transitions": {
+  "kind": "none (identity): hard cuts, motivated by motion (match cuts), never on a hit word",
+  "at": [
+   "count:Cut (3D hero top-down camera -> 2D top view of the same table; match cut on the pizza positions)",
+   "double:Start (table -> cracker close-up; the pizza slides out, a cracker slides in)",
+   "boxes:So (cracker -> pizza drops into its box on the table)",
+   "ending:Back (2D table -> 3D hero, same top view, camera tilts back to the opening angle)"
+  ]
+ },
+ "notes_corner": [
+  "count/big: 'COUNTING PARTIAL SQUARES AS PIECES'",
+  "crust/toppings: 'ASSUMES A 1-INCH CRUST'",
+  "menu: 'EXAMPLE PRICES'"
+ ],
+ "camera": "kinetic (identity): drift 0.6, quick push-ins (0.4-0.6 s) on each new idea, punch only on the two scene hits.",
+ "plan": [
+  {
+   "section": "hook",
+   "template": "custom",
+   "custom": "3D hero pizza_table (three/src/shots/pizza_table.tsx, adapter in kit/heroes.tsx): a dark walnut table, warm pendant pool of light, two 12-inch pizzas and one 18-inch (glossy cheese, basil, pepperoni, charred crust, soft steam), photoreal.",
+   "params": {
+    "open": "0:00 already moving: the camera glides low across the table toward the three pizzas, steam rising; thumbnail framing (big pizza vs two small) by ~0:03",
+    "wrong": "opening 5: on 'twenty-four inches' a measuring-tape line runs across the two small pizzas, '12 + 12 = 24 > 18' writes in; on 'Eighteen is less' it holds, then a ROSE stamp 'WRONG' hits it just before 'So' (stamp on the cut, not on a hit word)",
+    "flash": "<= 1 s at ~0:07: a glimpse of the 18-inch with a few AMBER leftover squares glowing at its rim, unexplained"
+   }
+  },
+  {
+   "section": "bet",
+   "template": "custom 3D + text",
+   "params": {
+    "beats": "camera rises to three-quarter top; 'One big pizza' the 18-inch's rim glows AMBER; 'two smaller ones' the 12s glow ICE; 'Pause and pick a side' two soft labels 'BIG' / 'TWO SMALL' under each side; during [0.9] a slow push toward the gap between them; 'Let's check' camera goes straight down (sets up the match cut)"
+   }
+  },
+  {
+   "section": "count",
+   "template": "custom (tile pile) + counter",
+   "params": {
+    "beats": "match cut to the 2D top view; 'one-inch squares' a cutter line sweeps rows and columns across the first 12-inch (grid drawn as segments(), clipped to the disc); 'count them' cells pulse in a fast wave; ICE counter under it 0 -> 113 on 'hundred and thirteen'; second 12-inch fills at once, a combined ICE counter -> 226 on 'two hundred and twenty-six'"
+   }
+  },
+  {
+   "section": "big",
+   "template": "custom (tile pile) + counter",
+   "params": {
+    "beats": "'eighteen-inch' push-in; grid sweeps the 18-inch; 'Watch the counter' AMBER counter races 0 -> 254 (lands on the word); 'Pile both small pizzas onto it' the 226 ICE cells lift off in waves and fly onto the big pizza, filling from the centre out (eased arcs, staggered); 'They run out' the last cells land; 'left over' 28 empty cells at the rim glow AMBER + scene hit (light); counter readout '254 - 226 = 28'"
+   }
+  },
+  {
+   "section": "quarter",
+   "template": "custom (tile pile)",
+   "params": {
+    "beats": "the 28 glowing cells slide together into a quarter-slice shape beside a ghost 12-inch, which shows exactly one quarter filled; '2 x 12\" + 1/4' tag on the big pizza"
+   }
+  },
+  {
+   "section": "wonder",
+   "template": "shot",
+   "params": {
+    "beats": "music drops out ('how'); during [1.3] slow push on the big pizza, nothing new; 'more width' a tape line runs across the two 12s (ICE, 24) and across the 18 (AMBER, 18), lengths side by side, the ICE line visibly longer; 'extra pizza' the 28 leftover cells pulse once"
+   }
+  },
+  {
+   "section": "double",
+   "template": "custom (cracker blocks)",
+   "params": {
+    "beats": "hard cut: the pizza slides out, one square cracker (3D-shaded, golden, docking holes) slides in; 'twice as wide' a cracker twice as wide grows from it with a width arrow; 'How many' a ghost of the small cracker; [1.0] hold; 'Not two' two small crackers drop in, leaving the top row empty (ROSE outline of the gap); 'Four' two more drop in, calm hit; 'twice as tall' a height arrow joins the width arrow"
+   }
+  },
+  {
+   "section": "triple",
+   "template": "custom (cracker blocks) + counter",
+   "params": {
+    "beats": "a 3x-wide cracker; crackers drop in row by row, a small counter 1..9; 'three times three' the width arrow (x3) and height arrow (x3) multiply into '3 x 3 = 9'"
+   }
+  },
+  {
+   "section": "secret",
+   "template": "shot + text",
+   "params": {
+    "beats": "the cracker grows smoothly from 1x to 3x, arrows growing on both sides at once; 'width, times the width' one line 'area = width x width' writes in; 'Your eye watches one direction' a single horizontal arrow glows, the vertical dims; 'two at once' both glow"
+   }
+  },
+  {
+   "section": "test",
+   "template": "custom (tile pile)",
+   "params": {
+    "beats": "a 16-inch pizza (AMBER rim) and two 8-inch pizzas (ICE) beside it; [1.0] the two 8s slide onto the 16 and clearly leave half of it uncovered; 'four times' two more 8s drop in (circles in a 2x2, gaps visible but the cell counts tick to 4 x 50 = 201 vs 201); 'four eight-inch pizzas' tag '16\" = 4 x 8\"'"
+   }
+  },
+  {
+   "section": "boxes",
+   "template": "custom 3D still + 2D",
+   "params": {
+    "beats": "'put each one in its box' a cardboard pizza box (3D still, lid open) frames each pizza; the four corners outside the circle shade DIM; 'same share' the 12-inch and 18-inch boxes scale to the same size on screen and match exactly; 'Just over three quarters' a small '~ 3/4+' tag"
+   }
+  },
+  {
+   "section": "blocks",
+   "template": "custom (box blocks)",
+   "params": {
+    "beats": "6-inch rulers along the box edges; 'two steps wide' the 12-inch box splits into 2x2 ICE blocks, count 1..4; 'three steps wide' the 18-inch box splits into 3x3 AMBER blocks, count 1..9; the pizzas stay visible under translucent blocks"
+   }
+  },
+  {
+   "section": "reveal",
+   "template": "custom (box blocks) - PAYOFF",
+   "params": {
+    "beats": "biggest visual moment: the two small boxes' 8 ICE blocks lift and slide onto the big box's 9 AMBER blocks, one per block; one AMBER block is left uncovered and glows (the same leftover glow as the squares); 'against' scene hit (light) + music full; '8 < 9' large; [1.2] held beat, slow push on the lone block; 'No pi, no calculator' tag 'NINE BEATS EIGHT'"
+   }
+  },
+  {
+   "section": "counter",
+   "template": "text + counter",
+   "params": {
+    "beats": "a pizza-shop counter card slides onto the table; '12 x 12 = 144' writes, 'x 2 = 288' (ICE); '18 x 18 = 324' (AMBER); the bigger number lifts; numbers animate in, one at a time on the word"
+   }
+  },
+  {
+   "section": "fourteen",
+   "template": "custom (tile pile) + text",
+   "params": {
+    "beats": "10-inch (ICE) and 14-inch (AMBER); '100' and '196' animate in; two 10-inch cell piles fly onto the 14 and almost exactly fill it: a thin rim of 4 cells shows ICE overflow off to the side; tag '14\" ~ 2 x 10\"'"
+   }
+  },
+  {
+   "section": "crust",
+   "template": "custom 3D still + 2D",
+   "params": {
+    "beats": "'real gap is bigger' the 8 vs 9 blocks shrink to a corner tag; 'Look at the crust' push-in on a crust edge (3D still close-up: charred, puffy rim); 'one-inch rim' a ROSE ring of width 1 inch traces round a 12-inch and the 18-inch, the same width on both"
+   }
+  },
+  {
+   "section": "toppings",
+   "template": "custom (tile pile) + counters",
+   "params": {
+    "beats": "crust cells turn ROSE: '30%' on the 12-inch, '21%' (about a fifth) on the 18-inch; 'only the part with toppings' crust cells fade, two ICE topping counters (79 each, 157) vs AMBER 201; '+28%' bar compare, the 8 vs 9 tag in the corner for scale"
+   }
+  },
+  {
+   "section": "shrink",
+   "template": "custom (tile pile)",
+   "params": {
+    "beats": "a 12-inch quietly shrinks to 11 (ghost outline stays); a width bar ticks '-8%'; the lost ring of cells turns ROSE and peels off, area bar '-16%' (twice as long as the width bar)"
+   }
+  },
+  {
+   "section": "eye",
+   "template": "shot + arrow",
+   "params": {
+    "beats": "two pizzas side by side, a ruler slides across their widths only (horizontal arrow bright), the vertical dimension stays DIM; 'don't adjust enough' a small vertical arrow tries to grow and stops short"
+   }
+  },
+  {
+   "section": "notquite",
+   "template": "text",
+   "params": {
+    "beats": "'always order the biggest?' a tag 'ALWAYS GO BIG?' on the 18; [1.0] hold; 'Not quite' music cut, the tag's '?' turns ROSE (no scene hit: same frame); 'two mediums for less' a second deal tag slides in"
+   }
+  },
+  {
+   "section": "menu",
+   "template": "text + counter",
+   "params": {
+    "beats": "menu card with 'EXAMPLE PRICES' corner note: '2 x 12\"  $16' (ICE) and '1 x 18\"  $20' (AMBER); 'Per square inch' each line gets a LIME price-per-square-inch counter: 7.1 cents vs 7.9 cents; '~10% less' on the two small; 'Compare price per square inch' one line 'price / area'"
+   }
+  },
+  {
+   "section": "ending",
+   "template": "custom 3D",
+   "params": {
+    "beats": "ending 2 (callback): cut to the 3D table from the same top view, camera tilts back to the opening angle; the '24 > 18' line returns, now crossed out, and 8 ICE and 9 AMBER faint block outlines sit on the pizzas; 'Nine beats eight' music resolves, hold 2-3 s on the opening composition; the closing line plays over the end screen (Fold Paper 42 Times + subscribe)"
+   }
+  }
+ ],
+ "stills_first": "Chat B opens with peek.py + still3d.py key frames on one sheet: hook 0:02, wrong stamp, big:left over (28 glowing), quarter, double:Four, blocks, reveal:against (payoff), toppings, menu, ending hold. User approves before full render."
+}

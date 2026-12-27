@@ -1,0 +1,100 @@
+{
+ "identity": {
+  "palette": "plum",
+  "texture": "felt",
+  "fonts": "Bodoni MT / Franklin Gothic Medium",
+  "captions": "verdana_box_caps",
+  "transition": "wipe_up",
+  "camera": "kinetic",
+  "hits": "ring",
+  "structure": "classic_cold_open",
+  "opening": 2,
+  "ending": 0,
+  "grade": 2,
+  "story": "race",
+  "narration": "deadpan",
+  "voice": "kokoro:af_heart",
+  "music": "YouTube Audio Library - Thunderstorm.mp3",
+  "trailer": "under"
+ },
+ "brief": {
+  "camera": "Energetic: drift 0.6, quick push-ins (dur 0.4-0.6) on every new idea, punches on hits.",
+  "hits": "hit(sparks=False, flash=False): crisp shockwave rings only, plus punch.",
+  "transitions": "Default transition: wipe_up (2-4 per video).",
+  "structure": "Classic solver with song.cold_open: the voice alone until the anchor word.",
+  "opening": "An object already in motion at frame 0 (falling, spinning, racing); the narration catches up.",
+  "ending": "Seamless loop: the last frame is the first frame.",
+  "story": "Story shape: race. Narration style: deadpan. Both are defined in videos/cards/SCRIPT_CARD.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "note": "Changed from assigned: hits flash->ring, camera locked->kinetic, trailer poster->under. The assigned set was TOO CLOSE to why_three/chaos_pendulum; every hits option alone still collided (screen_yellow, infinite_jar, card_shuffle...); ring+kinetic is the only fix that passes. Opening 2 kept: the race is in motion at frame 0; kinetic push-ins suit a race."
+ },
+ "script_patch": {
+  "voice": "kokoro:af_heart",
+  "style": {
+   "palette": {
+    "BG": "#160C1C",
+    "INK": "#F2E8F5",
+    "DIM": "#9A87A6",
+    "GRID": "#26162F",
+    "AXIS": "#4A2E5A",
+    "AMBER": "#FF5FA8",
+    "ICE": "#B49BFF",
+    "ROSE": "#FF8E6B",
+    "LIME": "#8CE7C4"
+   },
+   "math_font": "Bodoni MT",
+   "mono_font": "Franklin Gothic Medium",
+   "bg_texture": "felt",
+   "bg_inner": [
+    42,
+    20,
+    54
+   ],
+   "bg_outer": [
+    9,
+    4,
+    12
+   ],
+   "bg_center": [
+    0.52,
+    0.4
+   ],
+   "bg_spread": 0.93,
+   "dust": false,
+   "camera_drift": 0.6,
+   "bg_grid": [
+    16,
+    10,
+    19
+   ],
+   "transition": "wipe_up"
+  },
+  "grade": {
+   "bloom": 0.35,
+   "threshold": 0.5,
+   "vignette": 0.35,
+   "grain": 2,
+   "eq": "eq=contrast=1.05"
+  },
+  "captions": {
+   "font": "Verdana",
+   "bold": -1,
+   "size": 46,
+   "upper": true,
+   "box": true,
+   "pop": 106,
+   "outline_w": 7,
+   "highlight": "#FF5FA8",
+   "color": "#F2E8F5",
+   "outline": "#160C1C"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/verdanab.ttf"
+  ],
+  "music": "../../music/YouTube Audio Library - Thunderstorm.mp3",
+  "trailer": {
+   "layout": "under"
+  }
+ }
+}

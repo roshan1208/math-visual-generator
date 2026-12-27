@@ -1,0 +1,5 @@
+[
+ {"file": "real/noon_grass_2k.hdr -> three/public/pt_env.hdr (sky light and reflections)", "source": "https://polyhaven.com/a/noon_grass", "author": "Greg Zaal (Poly Haven)", "licence": "CC0", "checked": "2026-12-27"},
+ {"file": "real/noon_grass_tonemapped.jpg -> three/public/pt_sky.jpg (the sky, tree line and far field behind the set)", "source": "https://polyhaven.com/a/noon_grass (tonemapped 8k JPG)", "author": "Greg Zaal (Poly Haven)", "licence": "CC0", "checked": "2026-12-27"},
+ {"file": "the plane, the belt (pt_belt_c/n.png), rollers, hangars (pt_hangar_n.png), windsock, edge lights, grass blades and ground", "source": "procedural (assets.py, plane_treadmill_reel.tsx)", "author": "own", "licence": "own", "checked": "2026-12-27"}
+]

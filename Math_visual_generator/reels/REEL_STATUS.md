@@ -35,23 +35,31 @@ Post in this order (re-ranked 2026-12-22 after saturn_float flopped; mute test j
 | # | Reel | Folder | Famous claim? | Mute test |
 |---|---|---|---|---|
 | 1 | coin_rotation | videos/coin_rotation/reel | yes (the famous test question) | pass, seen: two big coins, one counter 0 → 1 → 2 |
-| 2 | antipodes | videos/antipodes/reel | yes ("dig to China") | v2 2026-12-22: post `antipodes_reel_15s.mp4` (ends on "ARGENTINA CAN!", map ending cut; headers + labels pass the text test) |
-| 3 | moving_sofa | videos/moving_sofa/reel (re-check Baek's proof status before upload) | no | partial, seen: the bite is clear, but the hallway is small, dark and keeps rotating |
-| 4 | iss_falling | reels/iss_falling | yes ("no gravity in space") | partial, seen: big apple at first, then thin throw arcs on a huge Earth |
-| 5 | square_drill (v2) | videos/square_drill/reel | no | not seen yet: check the sheet before posting |
-| 6 | magenta | videos/magenta/reel | no | not seen yet (likely partial) |
-| 7 | tv_4k | videos/tv_4k/reel | no | not seen yet (likely partial) |
-| 8 | einstein_tile (v2) | videos/einstein_tile/reel | no | fail (abstract) |
-| 9 | sunlight_age | videos/sunlight_age/reel | no | fail (abstract) |
-| 10 | card_shuffle | videos/card_shuffle/reel | yes, but the answer is a number | fail |
+| 2 | pizza_size (v2) | videos/pizza_size/reel (post after the long video is up: the open loop "When? → full video" needs it as the Related video) | yes ("two small or one big") | pass, seen: one big 18-inch fills up as the 12s pour into it, counter 0 → 44 → 89%, gold leftover ring |
+| 3 | antipodes | videos/antipodes/reel | yes ("dig to China") | v2 2026-12-22: post `antipodes_reel_15s.mp4` (ends on "ARGENTINA CAN!", map ending cut; headers + labels pass the text test) |
+| 4 | moving_sofa | videos/moving_sofa/reel (re-check Baek's proof status before upload) | no | partial, seen: the bite is clear, but the hallway is small, dark and keeps rotating |
+| 5 | iss_falling | reels/iss_falling | yes ("no gravity in space") | partial, seen: big apple at first, then thin throw arcs on a huge Earth |
+| 6 | square_drill (v2) | videos/square_drill/reel | no | not seen yet: check the sheet before posting |
+| 7 | magenta | videos/magenta/reel | no | not seen yet (likely partial) |
+| 8 | tv_4k | videos/tv_4k/reel | no | not seen yet (likely partial) |
+| 9 | einstein_tile (v2) | videos/einstein_tile/reel | no | fail (abstract) |
+| 10 | sunlight_age | videos/sunlight_age/reel | no | fail (abstract) |
+| 11 | card_shuffle | videos/card_shuffle/reel | yes, but the answer is a number | fail |
+| 12 | point_nine v2 | videos/point_nine/reel (post after the long video is up: it is the Related video) | yes ("0.999… = 1", the famous comment war) | pass, seen at feed size: one gold gap shrinks with a real object per level, the atom bounces off, one solid bar stamped 1; risk: a sceptic may still feel "so?" |
 | - | bayes_test v1 / monty_hall v1 | videos/bayes_test/reel, videos/monty_hall/reel | superseded by v2: skip | |
 The "fail" reels go last: they are built (free views), but expect baseline (~1.5k).
 ## To build: top 20 in priority (`laptop 2` rows are built on the second laptop, see /LAPTOP2.md; `/reel next` here skips them) (re-ranked 2026-12-21: famous-claim family first, after orange_stack made it 2 for 2; plans in videos/REELS_PLANS.md)
 | # | Reel | Type | Status |
 |---|---|---|---|
-| 0 | pizza_size ("Which is more pizza?") | video reel (#56) → videos/pizza_size/reel; famous claim; trending (pizza math Short 19k in 1 day) | building (plan waiting for the user's OK) |
-| 1 | jump_space | video reel (#27) → reels/jump_space; famous claim | todo |
-| 2 | all_gold | video reel (#29) → reels/all_gold; famous claim | todo |
+| 0d | benford v2 ("Which digit starts most numbers?") | video reel (#22, re-planned blind 3D 2026-12-26: coin press + 9 sorter tubes, real World Bank money, yen flip; user top priority) → videos/benford/reel | ready to post (2026-12-26; videos/benford/reel/benford_reel.mp4) |
+| 0c | minus_twelfth ("New cup order: same level?") | video reel (#61, planned blind 3D: Riemann rearrangement with juice dispensers) → videos/minus_twelfth/reel | ready to post (2026-12-24; videos/minus_twelfth/reel/minus_twelfth_reel.mp4) |
+| 0b | point_nine v2 ("Is 0.999… less than 1?") | video reel (#15, re-planned 3D) → videos/point_nine/reel | ready to post (2026-12-23; videos/point_nine/reel/point_nine_reel.mp4) |
+| 0 | pizza_size ("Which is more pizza?") | video reel (#56) → videos/pizza_size/reel; famous claim; trending (pizza math Short 19k in 1 day) | ready to post (2026-12-22; videos/pizza_size/reel/pizza_size_reel.mp4) |
+| 1 | jump_space ("Can you jump into space?") | video reel (#27) → reels/jump_space; famous claim; subscriber test 1 of 3 | ready to post (2026-12-26; reels/jump_space/jump_space_reel.mp4) |
+| 2 | all_gold ("Will all the gold ever mined fill this stadium?") | standalone winner sibling of water_ball (#29) → reels/all_gold; famous claim; subscriber test 2 of 3 | building: Reel v4 rework (2026-12-27); v1 kept as reels/all_gold/all_gold_reel_v1.mp4 and still postable |
+| 2a | australia_moon ("Is the Moon wider than Australia?") | standalone winner sibling of planets_gap (#62) → reels/australia_moon | building: Reel v4 rework (2026-12-27); v1 kept as reels/australia_moon/australia_moon_reel_v1.mp4 and still postable |
+| 2b | betelgeuse_suns ("Put Betelgeuse where the Sun is?") | standalone winner sibling of orange_stack (#63) → reels/betelgeuse_suns | building: Reel v4 rework (2026-12-27); v1 kept as reels/betelgeuse_suns/betelgeuse_suns_reel_v1.mp4 and still postable |
+| 2c | penny_double ("$1 million now, or 1¢ doubled?") | standalone winner sibling of paper_fold (#64) → reels/penny_double | building: Reel v4 rework (2026-12-27); v1 kept as reels/penny_double/penny_double_reel_v1.mp4 and still postable |
 | 3 | red_spot ("Does Earth still fit in the Great Red Spot?") | standalone → reels/red_spot (#48, new); Jupiter outlier 832k | laptop 2 (see /LAPTOP2.md) |
 | 4 | everest_trench ("Does Everest fit in the deepest ocean?") | standalone → reels/everest_trench (#49, new); 30+ days from tallest_mountain / earth_smooth | laptop 2 (see /LAPTOP2.md) |
 | 5 | great_wall ("Can you see the Great Wall from space?") | standalone → reels/great_wall (#50, new) | laptop 2 (see /LAPTOP2.md) |
@@ -70,6 +78,16 @@ The "fail" reels go last: they are built (free views), but expect baseline (~1.5
 | 18 | wagon_wheel ("Which way is it spinning?") | video reel (#7) | todo |
 | 19 | honeycomb ("Which shape uses the least wax?") | standalone → reels/honeycomb (#43); choice chips | laptop 2 (see /LAPTOP2.md) |
 | 20 | ice_glass ("Ice melts: does the glass overflow?") | standalone → reels/ice_glass (#41) | laptop 2 (see /LAPTOP2.md) |
+| 21 | moon_orbit_sun ("Does the Moon's whole orbit fit inside the Sun?") | standalone → reels/moon_orbit_sun (#65); sibling of planets_gap; ≥ 14 days from betelgeuse_suns | building (2026-12-27) |
+| 22 | galton_board ("3,000 random balls: what shape?") | standalone → reels/galton_board (#66) | building (2026-12-27) |
+| 23 | plane_treadmill ("Can a plane on a treadmill take off?") | standalone → reels/plane_treadmill (#67) | building (2026-12-27) |
+| 24 | paper_tube ("Roll one sheet tall or wide: which holds more?") | standalone → reels/paper_tube (#68) | building (2026-12-27) |
+| 25 | bullet_drop ("Fire one, drop one: which lands first?") | standalone → reels/bullet_drop (#69) | building (2026-12-27) |
+| 26 | orange_star ("Sun as an orange: where's the next star?") | standalone → reels/orange_star (#70) | todo |
+| 27 | peg_hole ("Round peg in a square hole, or square in round?") | standalone → reels/peg_hole (#71) | todo |
+| 28 | missing_square ("Same pieces: where's the hole from?") | standalone → reels/missing_square (#72); not within 14 days of pi_four | todo |
+| 29 | light_earth ("Light: how many laps of Earth in 1 s?") | standalone → reels/light_earth (#73) | todo |
+| 30 | roulette_streak ("10 blacks in a row: bet red?") | standalone → reels/roulette_streak (#74) | todo |
 After these: thunder_count (#42), fourier_draw (#8), why_three (#12), afterimage_colour, infinite_jar (#11).
 Video reels whose long video isn't built yet (orange_stack, water_ball, saturn_float, all_gold, jump_space) are built
 as standalone reels in `reels/<name>/`. If the long video is made later, it links to them.

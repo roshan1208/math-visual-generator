@@ -1,0 +1,15 @@
+{
+ "name": "moon_orbit_sun_reel_notext",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 20.0,
+ "spec": "../shots.json",
+ "props": {
+  "notext": true
+ },
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ }
+}

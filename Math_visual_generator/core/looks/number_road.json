@@ -1,0 +1,112 @@
+{
+ "name": "number_road",
+ "about": "An endless road of engraved number tiles running to a black horizon under one low, cold light; warm-white numerals, glossy black stone, real fog; one signal-red accent that only ever means -1/12.",
+ "identity": {
+  "palette": "mono_red",
+  "fonts": "Century Gothic / Century Gothic",
+  "captions": "georgia_soft",
+  "voice": "kokoro:am_michael",
+  "grade": 1
+ },
+ "palette": {
+  "bg": "#0A0A0A",
+  "main": "#F5F5F5",
+  "accent": "#FF3B30",
+  "dim": "#8A8A8A"
+ },
+ "light": {
+  "kind": "low_horizon",
+  "key": {
+   "color": "#E8EEF5",
+   "intensity": 2.2,
+   "dir": [
+    0.0,
+    0.35,
+    -1.0
+   ]
+  },
+  "rim": {
+   "color": "#FF3B30",
+   "intensity": 0.25
+  },
+  "env": "black night, faint cool sky glow at the horizon (CC0 night HDRI, very low)",
+  "shadows": "long raking shadows along the road; contact shadows under every tile"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.2,
+  "grain": 5,
+  "vignette": 0.45,
+  "paper_texture": false
+ },
+ "text": {
+  "headline": {
+   "font": "Century Gothic",
+   "weight": 700,
+   "size": 76,
+   "lineHeight": 1.05,
+   "letterSpacing": 1.5,
+   "color": "#F5F5F5",
+   "shadow": {
+    "dy": 2,
+    "blur": 10,
+    "a": 0.2,
+    "glow": 22,
+    "ga": 0.08
+   },
+   "rise": 10
+  },
+  "subline": {
+   "font": "Century Gothic",
+   "weight": 400,
+   "size": 46,
+   "lineHeight": 1.15,
+   "color": "#BDBDBD",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.9,
+    "glow": 24,
+    "ga": 0.6
+   }
+  },
+  "cta": {
+   "font": "Century Gothic",
+   "weight": 700,
+   "size": 58,
+   "letterSpacing": 2,
+   "color": "#FF3B30",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.7
+   }
+  }
+ },
+ "arrow": {
+  "color": "#F5F5F5",
+  "width": 5,
+  "head": 24
+ },
+ "note": {
+  "color": "#8A8A8A",
+  "font": "Century Gothic"
+ },
+ "sound": {
+  "bpm": 91.0,
+  "key": "from the music (Aakash Gandhi - The Rising)",
+  "palette": [
+   "stone tile clack",
+   "lamp switch click",
+   "counter tick",
+   "low fog air",
+   "glass crack (0 = 1)"
+  ],
+  "music_style": "cinematic build (The Rising): faint under the cold open, swell on the first -1/12, low under the algebra, drops out on 'It never changes', full on 'one twelfth below it'. Thunderstorm was rejected by the user: a storm/thunder bed doesn't fit a quiet night road."
+ },
+ "used_by": [
+  "minus_twelfth"
+ ]
+}

@@ -24,6 +24,8 @@ export type FrameSpec = {
   chips?: Chips | Chips[];                // one set, or several sets one after another
   mark?: boolean;
   type?: HeaderType;                      // header type treatment from the reel's world (2026-12-23 test); position and size stay fixed
+  kicker?: {text: string; out?: number};  // Subscriber test (REEL_CARD 2026-12-21): a series line above the header, e.g. "FAMOUS CLAIMS, TESTED";
+                                          // off by default; when set, the header moves down by KICK_H so the kicker sits at y
 };
 export type HeaderType = {
   font?: string;                          // CSS font-family, e.g. "'Rockwell Extra Bold', Rockwell, serif"
@@ -32,7 +34,10 @@ export type HeaderType = {
   accent?: string;                        // *word* colour and the swap glow, default the brand gold
   spacing?: number;                       // letter spacing, design px
   plate?: string;                         // optional rgba plate behind the header for contrast on busy/bright scenes
-  entrance?: 'rise' | 'stamp' | 'wipe';   // how each new step (the answer) arrives; default rise
+  entrance?: 'rise' | 'stamp' | 'wipe' | 'drift';   // how each new step (the answer) arrives; default rise; drift = floats up slowly while its letter spacing closes (weightless)
+
+  form?: 'overlay' | 'scene';             // Reel v4 §7 (2026-12-27): 'scene' = the hero draws the header/counter/chips inside its world
+                                          // (marquee, plaque, sign, HUD...); this overlay then draws only the N mark. Default 'overlay'.
 };
 
 export const GOLD = '#FFB13B';
@@ -40,7 +45,7 @@ const INK = '#FFFFFF';
 const HEAD = "'Segoe UI Black', 'Segoe UI', Arial, sans-serif";
 const LAB = "'Segoe UI Semibold', 'Segoe UI', Arial, sans-serif";
 const SHADOW = (k: number, a = 0.85) => `0 ${3 * k}px ${14 * k}px rgba(0,0,0,${a}), 0 0 ${34 * k}px rgba(0,0,0,${a * 0.55})`;
-const HEAD_PX = 82, HEAD_LH = 1.04, COUNT_PX = 72, CHIP_H = 74;
+const HEAD_PX = 82, HEAD_LH = 1.04, COUNT_PX = 72, CHIP_H = 74, KICK_PX = 44, KICK_H = 66;
 
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
 const ease = (x: number) => { const t = clamp01(x); return t * t * (3 - 2 * t); };
@@ -60,7 +65,7 @@ const stepAt = (keys: {0: number}[], t: number) => {
 };
 
 export const SignatureFrame: React.FC<{f: FrameSpec; t: number; k: number; dur: number}> = ({f, t, k, dur}) => {
-  const y0 = f.y ?? 236;
+  const yk = f.y ?? 236, y0 = yk + (f.kicker ? KICK_H : 0);
   const steps: [number, string][] = f.header ?? [[-1, f.question ?? ''], ...(f.answer ? [[f.answer.at, f.answer.text] as [number, string]] : [])];
   const lines = Math.max(...steps.map(([, s]) => s.split('\n').length));
   const headH = lines * HEAD_PX * HEAD_LH;
@@ -70,7 +75,7 @@ export const SignatureFrame: React.FC<{f: FrameSpec; t: number; k: number; dur: 
   // header: each step swaps into the same place; the old line is gone before the new one rises (no double text)
   const si = Math.max(0, stepAt(steps, t));
   const at = steps[si][0];
-  const sw = si > 0 ? clamp01((t - at) / 0.45) : 1;
+  const sw = si > 0 ? clamp01((t - at) / ((f.type?.entrance ?? 'rise') === 'drift' ? 1.1 : 0.45)) : 1;
   const prevO = si > 0 ? 1 - ease(sw / 0.3) : 0, curO = si > 0 ? ease((sw - 0.3) / 0.7) : 1;
   const flash = si > 0 && t > at ? Math.exp(-(t - at - 0.2) * 3.2) * (t > at + 0.2 ? 1 : (t - at) / 0.2) : 0;
   const ty = f.type ?? {};
@@ -80,7 +85,8 @@ export const SignatureFrame: React.FC<{f: FrameSpec; t: number; k: number; dur: 
     <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center',
       fontFamily: ty.font ?? HEAD, fontWeight: ty.weight ?? 900, letterSpacing: (ty.spacing ?? 0) * k, fontSize: HEAD_PX * k * (1 + 0.06 * fl),
       lineHeight: HEAD_LH, color: ty.color ?? INK, opacity: o, textShadow: `${SHADOW(k)}${glow(fl)}`,
-      transform: ent === 'stamp' ? `scale(${1 + 0.35 * (1 - backOut(p))})` : `translateY(${dy * k}px)`,
+      transform: ent === 'stamp' ? `scale(${1 + 0.35 * (1 - backOut(p))})` : ent === 'drift' && p < 1 ? `translateY(${46 * (1 - ease(p)) * k}px)` : `translateY(${dy * k}px)`,
+      ...(ent === 'drift' && p < 1 ? {letterSpacing: ((ty.spacing ?? 0) + 18 * (1 - ease(p))) * k, filter: `blur(${(4 * (1 - ease(p)) * k).toFixed(2)}px)`} : {}),
       clipPath: ent === 'wipe' && p < 1 ? `inset(0 ${100 * (1 - ease(p))}% 0 0)` : undefined}}><span>{rich(txt, accent)}</span></div>
   );
   const inP = si > 0 ? clamp01((sw - 0.3) / 0.7) : 1;
@@ -94,8 +100,19 @@ export const SignatureFrame: React.FC<{f: FrameSpec; t: number; k: number; dur: 
 
   // brand mark: left of the header's first line, low contrast
   const mark = f.mark !== false && (
-    <img src={staticFile('brand_mark.png')} style={{position: 'absolute', left: (L - 6) * k, top: (y0 - 64) * k, width: 52 * k, height: 52 * k,
+    <img src={staticFile('brand_mark.png')} style={{position: 'absolute', left: (L - 6) * k, top: (yk - 64) * k, width: 52 * k, height: 52 * k,
       opacity: 0.42 * hO, filter: 'grayscale(0.25)'}} />
+  );
+  // series kicker (Subscriber test): small caps line in the header's ink, thin rules either side, gone at kicker.out
+  const kO = f.kicker ? win(t, -1, f.kicker.out ?? dur + 1, 0.3) * hO : 0;
+  const kicker = f.kicker && kO > 0.002 && (
+    <div style={{position: 'absolute', left: L * k, top: yk * k, width: W * k, height: KICK_PX * 1.2 * k, display: 'flex', alignItems: 'center',
+      justifyContent: 'center', gap: 18 * k, opacity: kO}}>
+      <div style={{width: 54 * k, height: 3 * k, background: ty.color ?? INK, opacity: 0.7, boxShadow: SHADOW(k, 0.6)}} />
+      <span style={{fontFamily: ty.font ?? LAB, fontWeight: 700, fontSize: KICK_PX * k, letterSpacing: 7 * k, color: ty.color ?? INK, whiteSpace: 'nowrap',
+        textShadow: SHADOW(k)}}>{f.kicker.text}</span>
+      <div style={{width: 54 * k, height: 3 * k, background: ty.color ?? INK, opacity: 0.7, boxShadow: SHADOW(k, 0.6)}} />
+    </div>
   );
 
   // counter
@@ -148,7 +165,8 @@ export const SignatureFrame: React.FC<{f: FrameSpec; t: number; k: number; dur: 
       </div>
     );
   }
-  return <>{mark}{head}{counter}{chips}</>;
+  if (f.type?.form === 'scene') return <>{mark}</>;   // text lives in the hero's world (Reel v4 §7); frame.json keeps the steps for checks
+  return <>{mark}{kicker}{head}{counter}{chips}</>;
 };
 
 /** The overlay alone on a transparent background (for Manim / python reels): props {frame, dur}. */

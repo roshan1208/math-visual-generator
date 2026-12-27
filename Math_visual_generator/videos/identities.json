@@ -542,5 +542,23 @@
   "ending": 3,
   "story": "thought_experiment",
   "narration": "curious_friend"
+ },
+ "minus_twelfth": {
+  "palette": "mono_red",
+  "texture": "lines",
+  "fonts": "Century Gothic / Century Gothic",
+  "captions": "georgia_soft",
+  "transition": "shutter",
+  "structure": "steady",
+  "grade": 1,
+  "voice": "kokoro:af_heart",
+  "music": "Aakash Gandhi - The Rising.mp3",
+  "trailer": "stack",
+  "camera": "scale_journey",
+  "hits": "flash",
+  "opening": 4,
+  "ending": 1,
+  "story": "mystery",
+  "narration": "awe"
  }
 }

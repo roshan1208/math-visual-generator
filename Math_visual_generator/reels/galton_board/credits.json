@@ -1,0 +1,23 @@
+[
+ {
+  "file": "(fact, not an asset) the bean machine / quincunx: balls through rows of pins pile into a bell-shaped curve",
+  "source": "Francis Galton, Natural Inheritance (Macmillan, 1889), ch. V; public domain",
+  "author": "Francis Galton",
+  "licence": "public domain (published 1889); fact cited, no material reproduced",
+  "checked": "2026-12-27"
+ },
+ {
+  "file": "(fact, not an asset) binomial counts 3000 * C(12, k) / 2^12 and the normal limit (de Moivre-Laplace theorem)",
+  "source": "standard probability; recomputed in reels/galton_board/verify.py",
+  "author": "-",
+  "licence": "fact",
+  "checked": "2026-12-27"
+ },
+ {
+  "file": "everything else (gallery, walnut board, velvet, brass pegs, 3,000 chrome balls, their seeded paths, the curve, sound)",
+  "source": "procedural, made for this reel (three.js, reels/galton_board/make_spec.py, core/reel/sfx.py gb_ voices); walnut texture function shared from three/src/shots/pizza_table.tsx (our own)",
+  "author": "NUMBERSTRUCK",
+  "licence": "own work",
+  "checked": "2026-12-27"
+ }
+]

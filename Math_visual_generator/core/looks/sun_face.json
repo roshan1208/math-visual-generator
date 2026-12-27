@@ -1,0 +1,9 @@
+{
+ "name": "sun_face",
+ "about": "The real Sun's face seen from straight above at true scale: a white-gold photosphere (NASA SDO/HMI flattened continuum: a real sunspot, faculae and mottle) under a per-channel limb-darkening law, true-scale granulation grain, a thin spicule fringe and a few prominences at the limb, camera glare lifting a deep-navy sky. The Earth-Moon orbit as a thin ICE line on a dark halo (reads on both the face and the sky). Warm-white ink, ICE #8FE3FF only for the orbit, the Moon, the room to spare and the header accent; brand gold for the counter. No red, no maroon (betelgeuse_suns), no halved Sun (orange_stack), no black void or planet line-up (planets_gap). Standalone reel moon_orbit_sun.",
+ "identity": {"palette": "sun_face (reel-only look)", "fonts": "Eras Demi ITC", "captions": "none", "voice": "none", "grade": 2},
+ "palette": {"bg": "#070B18", "main": "#FFF6E0", "accent": "#8FE3FF", "dim": "#14203A"},
+ "light": {"kind": "space", "key": {"color": "#FFF4E0", "intensity": 1.0, "dir": "the Sun itself (emissive)"}, "rim": {"color": "#000000", "intensity": 0.0},
+  "env": "none (camera glare around the limb)", "shadows": "none"},
+ "grade": {"expo": 0.0, "bloom": 0.05, "grain": 3, "vignette": 0.2, "paper_texture": false}
+}

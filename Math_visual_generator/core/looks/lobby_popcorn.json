@@ -1,0 +1,112 @@
+{
+ "name": "lobby_popcorn",
+ "about": "A warm cinema-lobby counter at night: a dark glossy black-cherry counter that mirrors everything on it, a 3D red-and-gold popcorn machine glowing behind (lit glass cabinet, popcorn heap, a kettle popping kernels, chasing marquee roof); two crisp white ruled US Letter sheets / paper tubes, backlit by the machine like lanterns so the popcorn level shows through in a soft warm key with a gold rim from the machine; real-looking popcorn (instanced, varied kernels). MARQUEE GOLD #FFC23A only for the level ring, the header word and the answer.",
+ "identity": {
+  "palette": "lobby_popcorn (reel-only look)",
+  "fonts": "Gill Sans Ultra Bold Condensed / Segoe UI",
+  "captions": "none",
+  "voice": "none",
+  "grade": 2
+ },
+ "palette": {
+  "bg": "#1A0708",
+  "main": "#FFF3DA",
+  "accent": "#FFC23A",
+  "dim": "#8A5A4A"
+ },
+ "light": {
+  "kind": "lobby",
+  "key": {
+   "color": "#FFF1DC",
+   "intensity": 2.6,
+   "dir": [
+    -0.45,
+    0.75,
+    0.5
+   ]
+  },
+  "rim": {
+   "color": "#FFB45A",
+   "intensity": 2.2
+  },
+  "env": "custom PMREM: maroon room, warm machine glow behind, soft key panel front-left",
+  "shadows": "directional, soft"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.12,
+  "grain": 3,
+  "vignette": 0.3,
+  "paper_texture": false
+ },
+ "text": {
+  "headline": {
+   "font": "Gill Sans Ultra Bold Condensed",
+   "weight": 400,
+   "size": 70,
+   "lineHeight": 1.08,
+   "letterSpacing": 1,
+   "color": "#FFF3DA",
+   "shadow": {
+    "dy": 3,
+    "blur": 12,
+    "a": 0.7,
+    "glow": 24,
+    "ga": 0.35
+   },
+   "rise": 10
+  },
+  "subline": {
+   "font": "Segoe UI Semibold",
+   "weight": 600,
+   "size": 44,
+   "lineHeight": 1.15,
+   "color": "#FFF3DA",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.8,
+    "glow": 26,
+    "ga": 0.5
+   }
+  },
+  "cta": {
+   "font": "Segoe UI Semibold",
+   "weight": 600,
+   "size": 48,
+   "letterSpacing": 1,
+   "color": "#FFF3DA",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.85,
+    "glow": 30,
+    "ga": 0.6
+   }
+  }
+ },
+ "arrow": {
+  "color": "#FFC23A",
+  "width": 5,
+  "head": 24
+ },
+ "note": {
+  "color": "#E8D2B0",
+  "font": "Segoe UI Semibold"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "G major",
+  "palette": [
+   "ukulele strums and plucks (pt_uke)",
+   "whistled melody (pt_whistle)",
+   "paper rustle and roll (pt_rustle, pt_roll)",
+   "popcorn pops as the percussion, one per landing piece (pt_pop)",
+   "a held G major organ + ukulele chord at the payoff"
+  ],
+  "music_style": "sunny ukulele + whistle; popcorn pops drive the pour; lands on a held chord"
+ },
+ "used_by": [
+  "reels/paper_tube"
+ ]
+}

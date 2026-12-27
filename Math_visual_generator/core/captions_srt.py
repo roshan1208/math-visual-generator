@@ -58,8 +58,12 @@ def main(argv: list[str]) -> None:
     offset = float(argv[argv.index("--offset") + 1]) if "--offset" in argv else 0.0
     narr = json.loads((vd / "build" / "narration.json").read_text(encoding="utf-8"))
     out = []
-    for i, (a, b, txt) in enumerate(cues(narr, offset), 1):
-        out.append(f"{i}\n{stamp(a)} --> {stamp(b + 0.15)}\n{txt}\n")
+    cs = list(cues(narr, offset))
+    for i, (a, b, txt) in enumerate(cs, 1):
+        end = b + 0.15
+        if i < len(cs):  # never run into the next cue: overlapping cues stack on YouTube
+            end = max(a + 0.2, min(end, cs[i][0] - 0.01))
+        out.append(f"{i}\n{stamp(a)} --> {stamp(end)}\n{txt}\n")
     dst = vd / f"{vd.name}.en.srt"
     dst.write_text("\n".join(out), encoding="utf-8")
     print(f"wrote {dst} ({len(out)} cues)")

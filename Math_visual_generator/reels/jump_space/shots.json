@@ -1,0 +1,388 @@
+{
+ "name": "jump_space_reel",
+ "kind": "reel",
+ "look": "zero_g",
+ "about": "Can you jump into space? The same 3 m/s standing jump (46 cm on Earth) on the Moon (2.8 m), Ceres (16 m), Deimos (2.5 km, an hour up and down, then it lands: the fake-out) and Bennu, where it never comes back (escape speed 20 cm/s). Physics: bake.py. REELS_PLANS #27, standalone.",
+ "dur": 20.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#000000",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "moon_jump"
+  ],
+  [
+   2.5,
+   "ceres"
+  ],
+  [
+   3.0,
+   "ceres_jump"
+  ],
+  [
+   5.5,
+   "deimos"
+  ],
+  [
+   6.0,
+   "deimos_jump"
+  ],
+  [
+   7.5,
+   "peak"
+  ],
+  [
+   8.5,
+   "deimos_fall"
+  ],
+  [
+   10.0,
+   "bennu"
+  ],
+  [
+   10.5,
+   "bennu_jump"
+  ],
+  [
+   12.0,
+   "gone"
+  ],
+  [
+   14.0,
+   "payoff"
+  ],
+  [
+   16.0,
+   "why"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "shots": [
+  {
+   "template": "hero:jump_space_reel",
+   "custom": "three/src/shots/jump_space_reel.tsx",
+   "note": "the suited jumper on four worlds, one hard sun; height bar; Bennu = the real OSIRIS-REx shape model",
+   "params": {}
+  }
+ ],
+ "sound": {
+  "tail": 0.8,
+  "cuts": {
+   "bet": [
+    [
+     "tick(59, 1.4)",
+     0.22
+    ],
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "regolith_crunch(1, 0.6)",
+     0.5,
+     -0.1
+    ],
+    [
+     "suit_breath(1.4, 1)",
+     0.22
+    ]
+   ],
+   "moon_jump": [
+    [
+     "tick(60, 1.4)",
+     0.22
+    ],
+    [
+     "regolith_crunch(2, 1.0)",
+     0.7
+    ],
+    [
+     "whoosh(0.6, 2, True)",
+     0.32
+    ],
+    [
+     "kick(3, 0.6)",
+     0.35
+    ]
+   ],
+   "ceres": [
+    [
+     "whoosh(0.35, 4, False)",
+     0.4
+    ],
+    [
+     "tick(5, 1.3)",
+     0.3
+    ]
+   ],
+   "ceres_jump": [
+    [
+     "tick(61, 1.4)",
+     0.22
+    ],
+    [
+     "regolith_crunch(6, 1.0)",
+     0.7
+    ],
+    [
+     "whoosh(0.8, 6, True)",
+     0.36
+    ],
+    [
+     "kick(7, 0.7)",
+     0.4
+    ]
+   ],
+   "deimos": [
+    [
+     "whoosh(0.35, 8, False)",
+     0.4
+    ],
+    [
+     "tick(9, 1.3)",
+     0.3
+    ]
+   ],
+   "deimos_jump": [
+    [
+     "tick(62, 1.4)",
+     0.22
+    ],
+    [
+     "regolith_crunch(10, 1.1)",
+     0.75
+    ],
+    [
+     "whoosh(1.6, 10, True)",
+     0.45
+    ],
+    [
+     "kick(11, 0.8)",
+     0.45
+    ]
+   ],
+   "peak": [
+    [
+     "tick(63, 1.4)",
+     0.22
+    ],
+    [
+     "held_breath(1.0, 12)",
+     0.4
+    ],
+    [
+     "glass_tone(hz(81), 1.6, 0.02)",
+     0.12
+    ]
+   ],
+   "deimos_fall": [
+    [
+     "tick(64, 1.4)",
+     0.22
+    ],
+    [
+     "whoosh(1.0, 13, False)",
+     0.4
+    ]
+   ],
+   "bennu": [
+    [
+     "whoosh(0.35, 14, False)",
+     0.4
+    ],
+    [
+     "tick(15, 1.3)",
+     0.3
+    ]
+   ],
+   "bennu_jump": [
+    [
+     "tick(65, 1.4)",
+     0.22
+    ],
+    [
+     "regolith_crunch(16, 1.0)",
+     0.7
+    ],
+    [
+     "whoosh(1.4, 16, True)",
+     0.45
+    ],
+    [
+     "kick(17, 0.7)",
+     0.4
+    ]
+   ],
+   "gone": [
+    [
+     "tick(66, 1.4)",
+     0.22
+    ],
+    [
+     "glass_tone(hz(69), 3.0, 0.4)",
+     0.16
+    ]
+   ],
+   "payoff": [
+    [
+     "tick(67, 1.4)",
+     0.22
+    ],
+    [
+     "logo_chime()",
+     0.85
+    ],
+    [
+     "sub_drop(3.5)",
+     0.5
+    ],
+    [
+     "bell(hz(57), 4.0)",
+     0.3
+    ],
+    [
+     "bell(hz(64), 4.0)",
+     0.22,
+     -0.2
+    ],
+    [
+     "bell(hz(69), 4.0)",
+     0.2,
+     0.2
+    ]
+   ],
+   "why": [
+    [
+     "tick(68, 1.4)",
+     0.22
+    ],
+    [
+     "glass_tone(hz(76), 2.4, 0.05)",
+     0.18
+    ],
+    [
+     "bell(hz(69), 3.5)",
+     0.16
+    ]
+   ],
+   "*": []
+  },
+  "bed": [
+   {
+    "sound": "kick(200 + i, 0.32)",
+    "every": [
+     "0.0",
+     "14.0 - 0.01",
+     "0.5"
+    ],
+    "gain": 0.16,
+    "avoid_cuts": 0.03
+   },
+   {
+    "sound": "pluck(hz([57, 60, 64, 69, 72, 69, 64, 60][i % 8] + [0, 2, 5, 7, 12][min(4, int(h // 2.5))]), 0.45, 1.5)",
+    "every": [
+     "0.0",
+     "14.0 - 0.01",
+     "0.25"
+    ],
+    "gain": "0.05 + 0.03 * (i % 2 == 0)",
+    "pan": "0.3 * ((i % 2) * 2 - 1)"
+   },
+   {
+    "sound": "pad([45, 52, 57, 60, 64], 0.0, payoff, payoff + 0.6, 900, 0.03)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "pad([45, 52, 57, 61, 64, 69], payoff, LONG, LONG, 1600, 0.065)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "add": "drone(10.5, 14.0, 33, None, LONG)"
+   },
+   {
+    "sound": "riser(2.0, 3, 0.8)",
+    "at": 12.0,
+    "gain": 0.3
+   },
+   {
+    "sound": "glass_tone(hz([76, 81, 83, 88][i % 4]), 2.2, 0.08)",
+    "every": [
+     "14.0 + 0.5",
+     "DUR - 0.6",
+     "1.0"
+    ],
+    "gain": 0.11,
+    "pan": "0.35 * ((i % 2) * 2 - 1)"
+   },
+   {
+    "sound": "regolith_crunch(40, 0.8)",
+    "at": 2.35,
+    "gain": 0.55
+   },
+   {
+    "sound": "kick(41, 0.5)",
+    "at": 2.35,
+    "gain": 0.3
+   },
+   {
+    "sound": "regolith_crunch(42, 0.9)",
+    "at": 5.25,
+    "gain": 0.6
+   },
+   {
+    "sound": "kick(43, 0.6)",
+    "at": 5.25,
+    "gain": 0.35
+   },
+   {
+    "sound": "regolith_crunch(44, 1.2)",
+    "at": 9.5,
+    "gain": 0.7
+   },
+   {
+    "sound": "kick(45, 0.9)",
+    "at": 9.5,
+    "gain": 0.5
+   },
+   {
+    "sound": "rumble(1.2, 46)",
+    "at": 9.5,
+    "gain": 0.25
+   },
+   {
+    "sound": "suit_breath(1.6, 50 + i)",
+    "every": [
+     "2.5",
+     "14.0",
+     "2.5"
+    ],
+    "gain": 0.12
+   }
+  ],
+  "master": {
+   "b_reverb": [
+    2.6,
+    0.22
+   ]
+  }
+ }
+}

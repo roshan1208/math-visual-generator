@@ -1,0 +1,544 @@
+{
+ "name": "minus_twelfth_reel",
+ "kind": "reel",
+ "look": "juice_bar",
+ "about": "'New cup order: same level?' Two glass juice dispensers on a sunlit café counter, each fed by an endless queue of ever-smaller cups (1, 1/2, 1/3 ...): full cups pour in at the top, empty cups draw out at the spigot. The right queue hops into a new order (full, empty, empty). 8 cups on the beat, a fast-forward to a million: the left jar settles at ln 2, the right at exactly half. Then a pull-back: two more jars with target lines; their queues reshuffle and the same cups land on any line (Riemann 1854). Hard cut to frame 0.",
+ "dur": 19.5,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#EFE6D6",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "tags"
+  ],
+  [
+   1.25,
+   "go"
+  ],
+  [
+   5.25,
+   "ff"
+  ],
+  [
+   8.0,
+   "lock"
+  ],
+  [
+   8.5,
+   "half"
+  ],
+  [
+   8.75,
+   "ghost"
+  ],
+  [
+   10.5,
+   "bet2"
+  ],
+  [
+   11.5,
+   "rings"
+  ],
+  [
+   11.75,
+   "shuf2"
+  ],
+  [
+   12.5,
+   "go2"
+  ],
+  [
+   14.5,
+   "ff2"
+  ],
+  [
+   16.0,
+   "payoff"
+  ],
+  [
+   18.5,
+   "cta"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "shots": [
+  {
+   "template": "hero:minus_twelfth_reel",
+   "custom": "three/src/shots/minus_twelfth_reel.tsx",
+   "note": "3D hero: café counter, juice dispensers, endless cup queues, shuffles, fast-forward, half-level ghost, target-line row",
+   "params": {}
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "cta",
+    "x": 50,
+    "y": 1415,
+    "w": 870,
+    "text": "Why it works → full video"
+   },
+   "in": "cta",
+   "out": "dur + 1",
+   "fade": 0.3
+  }
+ ],
+ "sound": {
+  "tail": 0.7,
+  "cuts": {
+   "bet": [
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "kick(1, 0.9)",
+     0.4
+    ],
+    [
+     "tick(60, 1.5)",
+     0.25
+    ],
+    [
+     "tile_tap(0, 1.0)",
+     0.18,
+     0.4
+    ]
+   ],
+   "tags": [
+    [
+     "tick(64, 1.5)",
+     0.25
+    ]
+   ],
+   "go": [
+    [
+     "tick(61, 1.4)",
+     0.2
+    ]
+   ],
+   "ff": [
+    [
+     "whoosh(1.2, 3, True)",
+     0.45
+    ],
+    [
+     "riser(2.8, 11, 0.8)",
+     0.5
+    ],
+    [
+     "tick(62, 1.5)",
+     0.25
+    ]
+   ],
+   "lock": [
+    [
+     "held_breath(0.5, 4)",
+     0.25
+    ],
+    [
+     "tick(63, 1.5)",
+     0.3
+    ]
+   ],
+   "half": [
+    [
+     "drop_hit()",
+     0.6
+    ],
+    [
+     "bell(hz(81), 2.0)",
+     0.35
+    ],
+    [
+     "sub_drop(1.8)",
+     0.3
+    ],
+    [
+     "bell(hz(69), 2.4)",
+     0.3
+    ],
+    [
+     "tick(70, 1.5)",
+     0.3
+    ]
+   ],
+   "ghost": [
+    [
+     "glass_tone(hz(81), 1.6, 0.05)",
+     0.2
+    ],
+    [
+     "tick(72, 1.6)",
+     0.6
+    ]
+   ],
+   "bet2": [
+    [
+     "whoosh(1.4, 14, False)",
+     0.4
+    ],
+    [
+     "kick(68, 0.6)",
+     0.3
+    ],
+    [
+     "tick(67, 1.5)",
+     0.25
+    ]
+   ],
+   "rings": [
+    [
+     "glass_tone(hz(88), 1.2, 0.02)",
+     0.18
+    ],
+    [
+     "glass_tone(hz(93), 1.2, 0.02)",
+     0.14
+    ],
+    [
+     "tick(73, 1.5)",
+     0.3
+    ]
+   ],
+   "shuf2": [
+    [
+     "tick(69, 1.5)",
+     0.2
+    ]
+   ],
+   "ff2": [
+    [
+     "whoosh(1.0, 5, True)",
+     0.4
+    ],
+    [
+     "riser(1.9, 12, 0.9)",
+     0.55
+    ],
+    [
+     "tick(74, 1.5)",
+     0.3
+    ]
+   ],
+   "payoff": [
+    [
+     "drop_hit()",
+     0.85
+    ],
+    [
+     "sub_drop(2.6)",
+     0.4
+    ],
+    [
+     "logo_chime()",
+     0.9
+    ],
+    [
+     "organ([45, 52, 57, 61, 64, 69], 4.5, 0.06, 0.5)",
+     0.55
+    ],
+    [
+     "tick(71, 1.5)",
+     0.3
+    ]
+   ],
+   "cta": [
+    [
+     "glass(19, 3300)",
+     0.14
+    ],
+    [
+     "tick(75, 1.3)",
+     0.25
+    ]
+   ],
+   "*": [
+    [
+     "tick(65, 1.3)",
+     0.15
+    ]
+   ]
+  },
+  "bed": [
+   {
+    "sound": "pluck(hz([33, 40, 33, 40, 31, 38, 33, 40][i % 8]), 0.6, 0.6)",
+    "every": [
+     "0.0",
+     "LONG",
+     "1.0"
+    ],
+    "gain": 0.2,
+    "pan": -0.1,
+    "avoid_cuts": 0.03
+   },
+   {
+    "sound": "pluck(hz([57, 60, 64][i % 3] + (1 if (h >= half and i % 3 == 1) else 0)), 0.32, 1.1)",
+    "every": [
+     "0.75",
+     "LONG",
+     "1.5"
+    ],
+    "gain": 0.11,
+    "pan": 0.2
+   },
+   {
+    "sound": "pluck(hz([60, 64, 69][i % 3] + (1 if (h >= half and i % 3 == 0) else 0)), 0.3, 1.0)",
+    "every": [
+     "1.25",
+     "LONG",
+     "2.0"
+    ],
+    "gain": 0.09,
+    "pan": -0.25
+   },
+   {
+    "sound": "tick(300 + i, 0.6)",
+    "every": [
+     "0.0",
+     "LONG",
+     "0.25"
+    ],
+    "gain": "0.05 if i % 2 else 0.08",
+    "pan": 0.3
+   },
+   {
+    "sound": "pad([45, 52, 57, 60], 0.0, half, half + 0.6, 900, 0.025)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "pad([45, 52, 57, 61, 64], half, LONG, LONG, 1300, 0.03)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "pad([57, 61, 64, 69, 73], payoff, LONG, LONG, 2200, 0.06)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "bell(hz([69, 73, 76, 81, 76, 73][i % 6]), 1.8)",
+    "every": [
+     "payoff + 0.5",
+     "LONG",
+     "0.25"
+    ],
+    "gain": "0.16 + 0.04 * (i % 2)",
+    "pan": "0.3 * ((i % 2) * 2 - 1)"
+   },
+   {
+    "sounds": [
+     [
+      "pluck(hz(57), 1.2, 1.2)",
+      0.3,
+      -0.2
+     ],
+     [
+      "pluck(hz(61), 1.2, 1.2)",
+      0.26,
+      0.0
+     ],
+     [
+      "pluck(hz(64), 1.2, 1.2)",
+      0.24,
+      0.2
+     ],
+     [
+      "pluck(hz(69), 1.2, 1.3)",
+      0.22,
+      0.3
+     ]
+    ],
+    "every": [
+     "payoff + 1.0",
+     "LONG",
+     "1.0"
+    ]
+   },
+   {
+    "sound": "pluck(hz(57 + [0, 2, 4, 7, 9][i % 5] + 12 * (i // 5)), 0.22, 1.3)",
+    "every": [
+     "ff",
+     "lock - 0.1",
+     "0.125"
+    ],
+    "gain": "0.05 + 0.1 * ((h - ff) / (lock - ff))",
+    "pan": "0.25 * ((i % 2) * 2 - 1)"
+   },
+   {
+    "sound": "pluck(hz(61 + [0, 3, 7, 8, 12][i % 5] + 12 * (i // 10)), 0.2, 1.3)",
+    "every": [
+     "ff2",
+     "payoff - 0.6",
+     "0.125"
+    ],
+    "gain": "0.05 + 0.1 * ((h - ff2) / (payoff - 0.6 - ff2))",
+    "pan": "0.25 * ((i % 2) * 2 - 1)"
+   },
+   {
+    "add": "0.35 * patter(ff, lock, LONG, lambda u: 4 + 40 * u * u, 7, 0.6, 1.5)"
+   },
+   {
+    "add": "0.35 * patter(ff2, ff2 + 1.5, LONG, lambda u: 8 + 40 * u, 8, 0.6, 1.7)"
+   },
+   {
+    "sound": "glug(20, 150.0)",
+    "at": 1.75,
+    "gain": 0.5,
+    "pan": -0.3
+   },
+   {
+    "sound": "glug(21, 168.0)",
+    "at": 2.75,
+    "gain": 0.5,
+    "pan": -0.3
+   },
+   {
+    "sound": "glug(22, 188.2)",
+    "at": 3.75,
+    "gain": 0.5,
+    "pan": -0.3
+   },
+   {
+    "sound": "glug(23, 210.7)",
+    "at": 4.75,
+    "gain": 0.5,
+    "pan": -0.3
+   },
+   {
+    "sound": "drip(40, 900.0)",
+    "at": 1.3,
+    "gain": 0.4,
+    "pan": -0.3
+   },
+   {
+    "sound": "drip(41, 990.0)",
+    "at": 2.3,
+    "gain": 0.4,
+    "pan": -0.3
+   },
+   {
+    "sound": "drip(42, 1089.0)",
+    "at": 3.3,
+    "gain": 0.4,
+    "pan": -0.3
+   },
+   {
+    "sound": "drip(43, 1197.9)",
+    "at": 4.3,
+    "gain": 0.4,
+    "pan": -0.3
+   },
+   {
+    "sound": "glug(60, 160.0)",
+    "at": 2.27,
+    "gain": 0.45,
+    "pan": 0.3
+   },
+   {
+    "sound": "glug(61, 179.2)",
+    "at": 3.77,
+    "gain": 0.45,
+    "pan": 0.3
+   },
+   {
+    "sound": "drip(80, 960.0)",
+    "at": 1.32,
+    "gain": 0.36,
+    "pan": 0.3
+   },
+   {
+    "sound": "drip(81, 1056.0)",
+    "at": 1.82,
+    "gain": 0.36,
+    "pan": 0.3
+   },
+   {
+    "sound": "drip(82, 1161.6)",
+    "at": 2.82,
+    "gain": 0.36,
+    "pan": 0.3
+   },
+   {
+    "sound": "drip(83, 1277.8)",
+    "at": 3.32,
+    "gain": 0.36,
+    "pan": 0.3
+   },
+   {
+    "sound": "drip(84, 1405.5)",
+    "at": 4.32,
+    "gain": 0.36,
+    "pan": 0.3
+   },
+   {
+    "sound": "drip(85, 1546.1)",
+    "at": 4.82,
+    "gain": 0.36,
+    "pan": 0.3
+   },
+   {
+    "sound": "drip(100 + j, 1200 * 1.06 ** j)",
+    "each": [
+     12.5,
+     12.625,
+     12.75,
+     12.875,
+     13.0,
+     13.125,
+     13.25,
+     13.375,
+     13.5,
+     13.625,
+     13.75,
+     13.875,
+     14.0,
+     14.125,
+     14.25,
+     14.375
+    ],
+    "at": "n",
+    "gain": 0.3,
+    "pan": "0.4 * ((j % 2) * 2 - 1)"
+   },
+   {
+    "sound": "bell(hz([76, 81, 85, 88][j % 4]), 2.2)",
+    "each": [
+     15.217,
+     15.3
+    ],
+    "at": "n",
+    "gain": 0.28
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.2,
+    0.12
+   ],
+   "b_reverb": [
+    1.8,
+    0.16
+   ],
+   "a_drive": 1.08,
+   "b_drive": 1.12
+  }
+ }
+}

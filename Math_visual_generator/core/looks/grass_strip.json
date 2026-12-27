@@ -1,0 +1,9 @@
+{
+ "name": "grass_strip",
+ "about": "A bright noon grass airfield under a clear blue sky (Poly Haven 'Noon Grass' HDR + its panorama, CC0): mown grass with mower stripes, a far tree line, grey arched hangars in the haze, an orange windsock, yellow edge-light stalks and orange/white boundary boards. A giant black rubber conveyor belt with chevron cleats on yellow steel frames and spinning idler rollers. One generic white high-wing plane with a navy cheatline and a lime pinstripe, no registration or brand. LIME #A6F04D only for the wheel needle, the header accent and the answer; brand gold for the counter. Standalone reel plane_treadmill.",
+ "identity": {"palette": "grass_strip (reel-only look)", "fonts": "Stencil (header, labels), Bahnschrift (readouts)", "captions": "none", "voice": "none", "grade": 1},
+ "palette": {"bg": "#9CC0E8", "main": "#FFFDF5", "accent": "#A6F04D", "dim": "#1E3A6B"},
+ "light": {"kind": "daylight", "key": {"color": "#FFF3E0", "intensity": 3.2, "dir": [0.82, 0.5, -0.2]}, "rim": {"color": "#000000", "intensity": 0.0},
+  "env": "noon_grass 2k HDR (PMREM), panorama background", "shadows": "directional, soft (PCF)"},
+ "grade": {"expo": 0.0, "bloom": 0.0, "grain": 2, "vignette": 0.2, "paper_texture": false}
+}

@@ -27,7 +27,7 @@ for part in spec.split(";"):
     for t in ts:
         f = max(0, min(round((t - t0) * fps), round((t1 - t0) * fps) - 1)); p = tmp / f"s{k}_{t:07.2f}.png"
         r = subprocess.run([npx, "remotion", "still", str(tmp / "bundle"), s["comp"].replace("_", "-"), str(p), f"--props={pf}", f"--frame={f}",
-                            "--gl=angle", "--log=error"], cwd=THREE, env=env, capture_output=True, text=True)
+                            "--gl=angle", "--timeout=120000", "--log=error"], cwd=THREE, env=env, capture_output=True, text=True)
         if r.returncode: print(f"FAIL shot {k} t={t}: {r.stderr[-600:]}"); continue
         pngs.append((t, p))
     if not pngs: continue

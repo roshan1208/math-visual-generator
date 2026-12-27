@@ -1,0 +1,363 @@
+{
+ "name": "galton_board_reel",
+ "kind": "reel",
+ "look": "museum_board",
+ "about": "'3,000 random balls: what shape?' (Reel v4: A bet -> build -> payoff, engraved plaque, colour drains to mono.) A tall walnut-and-glass probability machine in a dim science-museum gallery; 3,000 chrome ball bearings (8 mm) wait in a glass hopper. Three lead balls drop one at a time, each leaving a strobe trail of its zig-zag through 12 rows of brass pegs (each peg a seeded coin, p = 0.5, real ballistic arcs) into three different bins. The gate opens and the flood fills the board; the colour drains as the pile builds. The formula curve (3000 C(12,k)/2^12) traces over the pile and locks: the colour floods back from the curve, the plaque flips to the answer. Resolution: a slow pull-back to the whole machine on a held chord; hard cut back to the full hopper.",
+ "dur": 19.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#1E140D",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "second"
+  ],
+  [
+   1.0,
+   "third"
+  ],
+  [
+   3.0,
+   "gate"
+  ],
+  [
+   4.5,
+   "wave"
+  ],
+  [
+   6.0,
+   "bins"
+  ],
+  [
+   7.5,
+   "mid"
+  ],
+  [
+   10.0,
+   "last"
+  ],
+  [
+   11.5,
+   "settle"
+  ],
+  [
+   12.0,
+   "curve"
+  ],
+  [
+   13.0,
+   "payoff"
+  ],
+  [
+   15.0,
+   "hold"
+  ],
+  [
+   16.0,
+   "pull"
+  ],
+  [
+   18.0,
+   "rest"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "safe_scenery": [
+  [
+   220,
+   1500
+  ]
+ ],
+ "safe_floor": [
+  [
+   0.0,
+   19.0
+  ]
+ ],
+ "shots": [
+  {
+   "template": "hero:galton_board_reel",
+   "custom": "three/src/shots/galton_board_reel.tsx",
+   "note": "3D hero: museum gallery, walnut-and-glass board, glass hopper + brass gate, 12 rows of brass pegs, 13 bins, 3,000 instanced chrome balls, strobe trails, formula curve, engraved brass plaque with a counter wheel, mono drain + colour flood",
+   "params": {}
+  }
+ ],
+ "sound": {
+  "tail": 0.7,
+  "cuts": {
+   "bet": [
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "kick(1, 0.7)",
+     0.3
+    ],
+    [
+     "whoosh(0.5, 2, False)",
+     0.2
+    ]
+   ],
+   "second": [
+    [
+     "glass(5, 3600)",
+     0.18
+    ],
+    [
+     "tick(61, 1.5)",
+     0.2
+    ]
+   ],
+   "third": [
+    [
+     "glass(6, 3900)",
+     0.2
+    ],
+    [
+     "tick(62, 1.5)",
+     0.2
+    ]
+   ],
+   "gate": [
+    [
+     "gb_gate(3)",
+     0.6
+    ],
+    [
+     "kick(3, 0.8)",
+     0.35
+    ],
+    [
+     "whoosh(1.0, 3, True)",
+     0.35
+    ],
+    [
+     "riser(8.5, 11, 0.7)",
+     0.3
+    ]
+   ],
+   "wave": [
+    [
+     "whoosh(0.8, 4, False)",
+     0.25
+    ],
+    [
+     "tick(63, 1.3)",
+     0.15
+    ]
+   ],
+   "bins": [
+    [
+     "glass_tone(hz(68), 1.4, 0.02)",
+     0.12
+    ],
+    [
+     "tick(64, 1.3)",
+     0.15
+    ]
+   ],
+   "mid": [
+    [
+     "glass_tone(hz(73), 1.4, 0.02)",
+     0.14
+    ],
+    [
+     "tick(64, 1.3)",
+     0.15
+    ]
+   ],
+   "last": [
+    [
+     "gb_ping(9, hz(85), 1.0)",
+     0.3
+    ],
+    [
+     "tick(65, 1.3)",
+     0.15
+    ]
+   ],
+   "settle": [
+    [
+     "held_breath(1.4, 4)",
+     0.2
+    ],
+    [
+     "tick(66, 1.3)",
+     0.12
+    ]
+   ],
+   "curve": [
+    [
+     "riser(1.0, 12, 0.9)",
+     0.35
+    ],
+    [
+     "lift_whine(1.0, 220, 660)",
+     0.12
+    ]
+   ],
+   "payoff": [
+    [
+     "drop_hit()",
+     0.8
+    ],
+    [
+     "sub_drop(2.6)",
+     0.35
+    ],
+    [
+     "logo_chime()",
+     0.9
+    ],
+    [
+     "gb_vibes_chord([49, 56, 61, 65, 68, 73], 6.7)",
+     0.6
+    ],
+    [
+     "tick(71, 1.5)",
+     0.3
+    ]
+   ],
+   "hold": [
+    [
+     "glass(19, 3300)",
+     0.12
+    ],
+    [
+     "tick(75, 1.3)",
+     0.15
+    ]
+   ],
+   "pull": [
+    [
+     "whoosh(1.6, 9, False)",
+     0.22
+    ],
+    [
+     "tick(76, 1.3)",
+     0.12
+    ]
+   ],
+   "rest": [
+    [
+     "glass_tone(hz(85), 2.0, 0.02)",
+     0.14
+    ],
+    [
+     "gb_handpan(hz(37), 3.0, 0.6)",
+     0.3
+    ]
+   ],
+   "*": [
+    [
+     "tick(65, 1.3)",
+     0.15
+    ]
+   ]
+  },
+  "bed": [
+   {
+    "add": "gb_rain('three/src/shots/data/galton_board_reel.json', LONG)"
+   },
+   {
+    "sound": "gb_handpan(hz([49, 56, 57, 59, 61, 63, 64, 66, 68][[0, 4, 6, 5, 2, 4, 7, 3][i % 8]]), 2.2)",
+    "every": [
+     "gate",
+     "payoff - 0.01",
+     "0.5"
+    ],
+    "gain": "0.16 if i % 4 == 0 else 0.1",
+    "pan": "0.35 * ((i % 2) * 2 - 1)",
+    "avoid_cuts": 0.02
+   },
+   {
+    "sound": "gb_handpan(hz([49, 56, 57, 59, 61, 63, 64, 66, 68][0] - 12), 3.0, 0.6)",
+    "every": [
+     "0.0",
+     "payoff - 0.01",
+     "2.0"
+    ],
+    "gain": 0.2
+   },
+   {
+    "sound": "gb_vibes([61, 64, 68, 71][i % 4], 1.6)",
+    "every": [
+     "gate",
+     "settle",
+     "1.0"
+    ],
+    "gain": 0.07,
+    "pan": -0.2
+   },
+   {
+    "sound": "pad([37, 44, 49, 52, 56], 0.0, curve, curve + 0.6, 700, 0.025)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "pad([37, 44, 49, 53, 56, 61], payoff, LONG, LONG, 1800, 0.04)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "gb_handpan(hz([61, 65, 68, 73, 68, 65][i % 6]), 2.6)",
+    "every": [
+     "payoff + 0.5",
+     "pull",
+     "0.25"
+    ],
+    "gain": "0.12 + 0.03 * (i % 2)",
+    "pan": "0.3 * ((i % 2) * 2 - 1)"
+   },
+   {
+    "sound": "gb_handpan(hz([49, 56, 61, 65][i % 4]), 3.0)",
+    "every": [
+     "pull",
+     "rest",
+     "0.5"
+    ],
+    "gain": 0.11,
+    "pan": "0.3 * ((i % 2) * 2 - 1)"
+   },
+   {
+    "sound": "tick(300 + i, 1.0)",
+    "every": [
+     "gate",
+     "settle",
+     "0.25"
+    ],
+    "gain": 0.04,
+    "pan": 0.3
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.2,
+    0.1
+   ],
+   "b_reverb": [
+    1.8,
+    0.14
+   ],
+   "a_drive": 1.08,
+   "b_drive": 1.1
+  }
+ }
+}

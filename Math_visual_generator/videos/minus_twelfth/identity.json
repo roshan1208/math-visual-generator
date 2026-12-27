@@ -1,0 +1,100 @@
+{
+ "identity": {
+  "palette": "mono_red",
+  "texture": "lines",
+  "fonts": "Century Gothic / Century Gothic",
+  "captions": "georgia_soft",
+  "transition": "shutter",
+  "camera": "scale_journey",
+  "hits": "flash",
+  "structure": "classic",
+  "opening": 4,
+  "ending": 1,
+  "grade": 1,
+  "story": "mystery",
+  "narration": "awe",
+  "voice": "kokoro:af_heart",
+  "music": "Aakash Gandhi - The Rising.mp3",
+  "trailer": "stack"
+ },
+ "brief": {
+  "camera": "One continuous zoom through scale (micro to cosmic or back); the zoom IS the explanation.",
+  "hits": "hit(sparks=False, ring=False): a bloom of light and a shake; no geometry.",
+  "transitions": "Default transition: shutter (2-4 per video).",
+  "structure": "Classic solver: pre-drop → drop → suspense → reveal → finale.",
+  "opening": "A counter racing upward from frame 0, stopping on the shocking number.",
+  "ending": "Pull out to reveal the whole picture the video was built on, then hold.",
+  "story": "Story shape: mystery. Narration style: awe. Both are defined in videos/cards/SCRIPT_CARD.md; apply them on top of the guide's spine, and pass its script gate.",
+  "light_palette": "",
+  "also": "Invent a central visual device unique to this topic; check SERIES.md and the earlier scene.py files so no device repeats.",
+  "note": "Changed from assigned: music 'Deck the Halls B' (Christmas carol) -> 'Thunderstorm' -> 'The Rising' (user rejected the Thunderstorm storm bed on the 480p draft and picked The Rising from 3 auditions, 2026-12-24; outside the last-10 rule, no unused library track fit). camera locked -> scale_journey (locked was TOO CLOSE to benford/screen_yellow/paper_fold; scale_journey is the only camera that passes; fits travelling down the endless number road). structure steady (long video). Voice am_michael -> af_heart (user request, 2026-12-24). Transition dip -> shutter (2026-12-24): with The Rising the video shared 5 axes with infinite_hotel; shutter = two plates closing, fits the Casimir plates; shutter alone then shared 5 with paper_fold, so texture mottled -> lines (faint scanlines, near-invisible on the black ground)."
+ },
+ "script_patch": {
+  "voice": "kokoro:af_heart",
+  "style": {
+   "palette": {
+    "BG": "#0A0A0A",
+    "INK": "#F5F5F5",
+    "DIM": "#8A8A8A",
+    "GRID": "#1A1A1A",
+    "AXIS": "#333333",
+    "AMBER": "#FF3B30",
+    "ICE": "#D9D9D9",
+    "ROSE": "#FF3B30",
+    "LIME": "#FFFFFF"
+   },
+   "math_font": "Century Gothic",
+   "mono_font": "Century Gothic",
+   "bg_texture": "lines",
+   "bg_inner": [
+    28,
+    28,
+    28
+   ],
+   "bg_outer": [
+    4,
+    4,
+    4
+   ],
+   "bg_center": [
+    0.56,
+    0.45
+   ],
+   "bg_spread": 0.78,
+   "dust": true,
+   "camera_drift": 0.4,
+   "bg_grid": [
+    16,
+    16,
+    16
+   ],
+   "transition": "shutter"
+  },
+  "grade": {
+   "bloom": 0.22,
+   "threshold": 0.62,
+   "vignette": 0.62,
+   "grain": 6,
+   "eq": "eq=saturation=1.06"
+  },
+  "captions": {
+   "font": "Georgia",
+   "size": 50,
+   "pop": 105,
+   "fade_in": 160,
+   "rise": 12,
+   "shadow": 2.2,
+   "highlight": "#FF3B30",
+   "color": "#F5F5F5",
+   "outline": "#0A0A0A"
+  },
+  "caption_font_files": [
+   "C:/Windows/Fonts/georgia.ttf",
+   "C:/Windows/Fonts/georgiab.ttf"
+  ],
+  "music": "../../music/Aakash Gandhi - The Rising.mp3",
+  "trailer": {
+   "layout": "stack"
+  }
+ }
+}

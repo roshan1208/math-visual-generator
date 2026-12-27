@@ -1,0 +1,9 @@
+{
+ "name": "night_stadium",
+ "about": "An empty floodlit football stadium at night: striped green pitch at real size (105 x 68 m), burgundy seat tiers, four corner floodlight towers with glare, navy night sky with a light-pollution haze. One hero in real gold (metalness 1, measured reflectance, brushed bars) catching the floodlights; the twist cuts to Earth at night (Black Marble city lights) cut open to a gold-glowing core. GOLD #FFD54A only for the header accent and the answer; brand orange for the counter. Standalone reel all_gold.",
+ "identity": {"palette": "night_stadium (reel-only look)", "fonts": "Copperplate Gothic Bold", "captions": "none", "voice": "none", "grade": 2},
+ "palette": {"bg": "#050913", "main": "#F6D58A", "accent": "#FFD54A", "dim": "#1B2333"},
+ "light": {"kind": "night stadium", "key": {"color": "#F4F1FF", "intensity": 1.0, "dir": [0.6, 0.7, 0.4]}, "rim": {"color": "#F4F1FF", "intensity": 1.0},
+  "env": "live cube-camera capture of the stadium for the gold; four shadowed floodlight spots", "shadows": "four soft spot shadows (one per tower)"},
+ "grade": {"expo": 0.0, "bloom": 0.08, "grain": 3, "vignette": 0.3, "paper_texture": false}
+}

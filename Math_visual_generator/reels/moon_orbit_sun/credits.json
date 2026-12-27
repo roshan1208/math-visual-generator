@@ -1,0 +1,32 @@
+[
+ {
+  "file": "three/public/moon_orbit_sun/mo_sun.jpg (from videos/sunlight_age/real/sdo_latest_4096_HMIIF.jpg via bake.py: limb fitted, disc cropped, intensity normalised)",
+  "source": "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_4096_HMIIF.jpg (HMI flattened continuum, frame 2026-12-15 05:45 UT)",
+  "author": "NASA/SDO and the HMI science team",
+  "licence": "Not copyrighted (US government, SDO data rules); attribution requested",
+  "credit": "Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.",
+  "rules": "https://sdo.gsfc.nasa.gov/data/rules.php",
+  "checked": "2026-12-27 (reused from sunlight_age, checked there 2026-12-15)"
+ },
+ {
+  "file": "three/public/moon_orbit_sun/mo_earth.png (bake.py: orthographic globe from reels/australia_moon/real/world.topo.bathy.200407.3x5400x2700.jpg)",
+  "source": "NASA Earth Observatory, Blue Marble Next Generation with topography and bathymetry, July 2004",
+  "author": "NASA Earth Observatory (Reto Stöckli)",
+  "licence": "public domain",
+  "checked": "2026-12-27 (reused from australia_moon)"
+ },
+ {
+  "file": "three/public/sf_clouds.jpg (clouds on mo_earth.png)",
+  "source": "https://www.solarsystemscope.com/textures/",
+  "author": "Solar System Scope, based on NASA mission imagery",
+  "licence": "CC BY 4.0",
+  "checked": "2026-12-27 (reused from saturn_float)"
+ },
+ {
+  "file": "three/public/moon_orbit_sun/mo_moon.png (bake.py, from three/public/pf_moon.jpg)",
+  "source": "NASA SVS CGI Moon Kit, LRO LROC colour map",
+  "author": "NASA/GSFC/Arizona State University",
+  "licence": "public domain",
+  "checked": "2026-12-27 (reused from paper_fold)"
+ }
+]

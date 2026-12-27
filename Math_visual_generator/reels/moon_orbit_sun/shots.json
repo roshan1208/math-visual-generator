@@ -1,0 +1,335 @@
+{
+ "name": "moon_orbit_sun_reel",
+ "kind": "reel",
+ "look": "sun_face",
+ "about": "Does the Moon's whole orbit fit inside the Sun? Reel v4: on the brink, one unbroken top-down shot at true scale. The real Sun (R 695,700 km, NASA SDO/HMI image) rises over the Earth-Moon system while the Moon laps Earth; a dive rides with the Moon as the wall nearly catches it (7,000 km), the wall stalls short of the far side, then swallows the Moon: the orbit (r 384,400 km) is 100% inside, at 0.553 of the radius, 311,300 km to spare. REELS_PLANS #65.",
+ "dur": 20.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#070B18",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "land"
+  ],
+  [
+   1.5,
+   "near"
+  ],
+  [
+   2.5,
+   "touch"
+  ],
+  [
+   4.5,
+   "surge"
+  ],
+  [
+   6.0,
+   "earth"
+  ],
+  [
+   7.0,
+   "dive"
+  ],
+  [
+   8.5,
+   "ride"
+  ],
+  [
+   9.5,
+   "climb"
+  ],
+  [
+   10.5,
+   "brink"
+  ],
+  [
+   12.0,
+   "payoff"
+  ],
+  [
+   14.5,
+   "spare"
+  ],
+  [
+   17.5,
+   "retract"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "safe_scenery": [
+  [
+   220,
+   1500
+  ]
+ ],
+ "safe_floor": [
+  [
+   0.0,
+   20.0
+  ]
+ ],
+ "shots": [
+  {
+   "template": "hero:moon_orbit_sun_reel",
+   "custom": "three/src/shots/moon_orbit_sun_reel.tsx",
+   "note": "true-scale Sun face (NASA SDO/HMI) rising over the true-scale Earth-Moon orbit; one unbroken camera (dive onto the Moon, brink push, crane-out); mission-display text drawn in the scene",
+   "params": {}
+  }
+ ],
+ "sound": {
+  "tail": 0.8,
+  "cuts": {
+   "bet": [
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "mo_flare(1, 1.0)",
+     0.55
+    ],
+    [
+     "mo_gliss(51, 75, 0.45, 1)",
+     0.35
+    ]
+   ],
+   "land": [
+    [
+     "mo_thud(2, 0.8)",
+     0.6
+    ],
+    [
+     "mo_harp(hz(63), 1.6)",
+     0.3
+    ]
+   ],
+   "near": [
+    [
+     "mo_gliss(58, 70, 0.35, 3, False)",
+     0.3
+    ],
+    [
+     "mo_harp(hz(66), 1.4)",
+     0.25
+    ]
+   ],
+   "touch": [
+    [
+     "mo_flare(4, 0.9)",
+     0.6
+    ],
+    [
+     "mo_harp(hz(70), 2.0)",
+     0.4
+    ],
+    [
+     "mo_thud(4, 0.6)",
+     0.45
+    ]
+   ],
+   "surge": [
+    [
+     "mo_gliss(55, 79, 0.5, 5)",
+     0.35
+    ],
+    [
+     "mo_thud(5, 0.6)",
+     0.45
+    ]
+   ],
+   "earth": [
+    [
+     "mo_swallow(6, 1.0)",
+     0.75
+    ],
+    [
+     "mo_harp(hz(75), 2.2)",
+     0.4
+    ],
+    [
+     "mo_thud(6, 0.9)",
+     0.5
+    ]
+   ],
+   "dive": [
+    [
+     "whoosh(0.9, 7, True)",
+     0.45
+    ],
+    [
+     "mo_gliss(63, 87, 0.7, 7)",
+     0.3
+    ]
+   ],
+   "ride": [
+    [
+     "mo_flare(8, 1.2)",
+     0.7
+    ],
+    [
+     "mo_thud(8, 1.0)",
+     0.55
+    ],
+    [
+     "mo_harp(hz(78), 2.0)",
+     0.3
+    ]
+   ],
+   "climb": [
+    [
+     "whoosh(0.8, 9, False)",
+     0.4
+    ],
+    [
+     "mo_harp(hz(75), 2.0)",
+     0.3
+    ]
+   ],
+   "brink": [
+    [
+     "held_breath(1.4, 10)",
+     0.4
+    ],
+    [
+     "mo_harp(hz(77), 1.8)",
+     0.28
+    ]
+   ],
+   "payoff": [
+    [
+     "logo_chime()",
+     0.9
+    ],
+    [
+     "mo_swallow(11, 1.4)",
+     0.8
+    ],
+    [
+     "drop_hit()",
+     0.7
+    ],
+    [
+     "mo_gliss(51, 87, 0.8, 11, True, True)",
+     0.4
+    ],
+    [
+     "bell(hz(63), 4.0)",
+     0.26
+    ],
+    [
+     "bell(hz(67), 4.0)",
+     0.22,
+     -0.2
+    ],
+    [
+     "bell(hz(70), 4.0)",
+     0.22,
+     0.2
+    ]
+   ],
+   "spare": [
+    [
+     "mo_gliss(63, 82, 0.6, 12, True, True)",
+     0.32
+    ],
+    [
+     "mo_harp(hz(82), 2.4)",
+     0.3
+    ]
+   ],
+   "retract": [
+    [
+     "whoosh(2.0, 13, False)",
+     0.3
+    ],
+    [
+     "mo_harp(hz(70), 2.4)",
+     0.22
+    ]
+   ],
+   "*": []
+  },
+  "bed": [
+   {
+    "sound": "mo_rumble(payoff + 0.3, 21, 0.35, 1.0)",
+    "at": 0,
+    "gain": 0.5
+   },
+   {
+    "sound": "mo_rumble(DUR - payoff + 1.0, 22, 1.0, 0.45)",
+    "at": "payoff",
+    "gain": 0.35
+   },
+   {
+    "sound": "mo_strings([39, 46, 51, 54], 0.0, payoff, payoff + 0.8, 0.05)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "mo_strings([39, 46, 51, 55, 58], payoff, LONG, LONG, 0.06)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "mo_harp(hz([51, 58, 63, 66, 70, 75, 70, 66][i % 8] + (0 if h < touch else 2 if h < earth else 3 if h < brink else 5)), 1.2, 0.8)",
+    "every": [
+     "0.25",
+     "brink + 0.7",
+     "0.25"
+    ],
+    "gain": "0.05 + 0.03 * (i % 4 == 0)",
+    "pan": "0.35 * np.sin(i * 0.9)"
+   },
+   {
+    "sound": "mo_harp(hz([63, 67, 70, 75, 79, 82, 79, 75][i % 8]), 1.8, 0.7)",
+    "every": [
+     "payoff + 0.25",
+     "DUR - 0.4",
+     "0.25"
+    ],
+    "gain": "0.05 + 0.02 * (i % 4 == 0)",
+    "pan": "0.35 * np.sin(i * 1.3)"
+   },
+   {
+    "sound": "riser(1.3, 3, 0.9)",
+    "at": "payoff - 1.3",
+    "gain": 0.32
+   },
+   {
+    "sound": "sub_drop(3.0)",
+    "at": "payoff",
+    "gain": 0.45
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.6,
+    0.16
+   ],
+   "b_reverb": [
+    2.8,
+    0.24
+   ],
+   "a_drive": 1.15,
+   "b_drive": 1.15
+  }
+ }
+}

@@ -98,11 +98,13 @@ def check_loudness(vid, target, tol=1.0):
     return check(abs(i - target) <= tol, f"loudness {i:.1f} LUFS (target {target}) [{Path(vid).name}]")
 
 
-def check_safe(vid, step=0.25, limit=70, scenery=()):
+def check_safe(vid, step=0.25, limit=70, scenery=(), floor=()):
     """Generic Shorts safe-zone check (from black_hole/reel/verify.py): nothing sharp and bright in the top 220 px,
     the bottom 420 px or the right 140 px of a 1080x1920 frame, every `step` s. A 7x7 minimum filter drops point
     stars/glints, subtracting the 81-px local mean drops soft glows: what is left is text or a hard-edged subject.
-    scenery: (y0, y1) bands of the right strip to skip (scenery meant to run off the edge, e.g. a disk)."""
+    scenery: (y0, y1) bands of the right strip to skip (scenery meant to run off the edge, e.g. a disk).
+    floor: (t0, t1) windows where the top/bottom bands hold only ground or sky scenery (terrain, boulders running off the
+    frame, e.g. jump_space's asteroid surface); the hero and text are still checked by eye on the peek frames."""
     from scipy.ndimage import minimum_filter, uniform_filter
     p = probe(vid)
     worst = {"top": 0.0, "bottom": 0.0, "right": 0.0}
@@ -111,8 +113,9 @@ def check_safe(vid, step=0.25, limit=70, scenery=()):
                               "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
         f = np.frombuffer(raw, np.uint8)[:1080 * 1920].reshape(1920, 1080).astype(float)
         g = minimum_filter(f, 7) - uniform_filter(f, 81)
-        worst["top"] = max(worst["top"], g[:220].max())
-        worst["bottom"] = max(worst["bottom"], g[1500:].max())
+        if not any(a <= t < b for a, b in floor):
+            worst["top"] = max(worst["top"], g[:220].max())
+            worst["bottom"] = max(worst["bottom"], g[1500:].max())
         right = g[220:1500, 940:].copy()
         for y0, y1 in scenery:
             right[max(0, y0 - 220):max(0, y1 - 220)] = 0

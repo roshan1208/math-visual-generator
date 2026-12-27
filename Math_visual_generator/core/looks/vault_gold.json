@@ -1,0 +1,112 @@
+{
+ "name": "vault_gold",
+ "about": "A dark steel bank vault: one warm softbox overhead, cool side strips, a round vault door in the dark behind; mirror-gold plates (linear 1.00, 0.77, 0.34) in a gunmetal rack on a black marble plinth; CYAN #56E6FF only for the gap and what sits in it; payoff floods warm light through the opened door.",
+ "identity": {
+  "palette": "vault_gold (reel-only look)",
+  "fonts": "Bahnschrift / Segoe UI",
+  "captions": "none",
+  "voice": "none",
+  "grade": 4
+ },
+ "palette": {
+  "bg": "#06080C",
+  "main": "#F4F1EA",
+  "accent": "#56E6FF",
+  "dim": "#6B7380"
+ },
+ "light": {
+  "kind": "vault",
+  "key": {
+   "color": "#ffe4bc",
+   "intensity": 2.6,
+   "dir": [
+    -0.35,
+    0.85,
+    0.45
+   ]
+  },
+  "rim": {
+   "color": "#8EC7FF",
+   "intensity": 0.55
+  },
+  "env": "procedural vault PMREM: overhead warm softbox, cool strips",
+  "shadows": "directional, soft"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.15,
+  "grain": 4,
+  "vignette": 0.3,
+  "paper_texture": false
+ },
+ "text": {
+  "headline": {
+   "font": "Bahnschrift",
+   "weight": 700,
+   "size": 70,
+   "lineHeight": 1.08,
+   "letterSpacing": 0.5,
+   "color": "#F4F1EA",
+   "shadow": {
+    "dy": 2,
+    "blur": 10,
+    "a": 0.12,
+    "glow": 24,
+    "ga": 0.08
+   },
+   "rise": 10
+  },
+  "subline": {
+   "font": "Bahnschrift",
+   "weight": 500,
+   "size": 44,
+   "lineHeight": 1.15,
+   "color": "#C9CDD4",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.7
+   }
+  },
+  "cta": {
+   "font": "Bahnschrift",
+   "weight": 600,
+   "size": 52,
+   "letterSpacing": 2,
+   "color": "#FFC65A",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.7
+   }
+  }
+ },
+ "arrow": {
+  "color": "#56E6FF",
+  "width": 5,
+  "head": 24
+ },
+ "note": {
+  "color": "#6B7380",
+  "font": "Bahnschrift"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "D minor -> D major",
+  "palette": [
+   "gold plate clinks rising as they shrink",
+   "pizzicato cello",
+   "vault-dial ticks",
+   "vault door boom",
+   "brass"
+  ],
+  "music_style": "heist ostinato; riser on the pull-back; brass D major on the payoff"
+ },
+ "used_by": [
+  "point_nine/reel"
+ ]
+}

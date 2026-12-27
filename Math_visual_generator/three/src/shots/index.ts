@@ -30,6 +30,7 @@ import {ThumbBirthday} from './thumb_birthday';
 import {ThumbCardShuffle} from './thumb_card_shuffle';
 import {ThumbGravityTunnel} from './thumb_gravity_tunnel';
 import {ThumbPointNine} from './thumb_point_nine';
+import {ThumbMinusTwelfth} from './thumb_minus_twelfth';
 import {ThumbInfiniteJar} from './thumb_infinite_jar';
 import {ThumbAntipodes} from './thumb_antipodes';
 import {ThumbBenford} from './thumb_benford';
@@ -72,11 +73,16 @@ import {MagentaFinale} from './magenta_finale';
 import {SunlightAgeHook} from './sunlight_age_hook';
 import {Tv4kRoom} from './tv4k_room';
 import {ThumbTv4k} from './thumb_tv4k';
+import {ThumbPizzaSize} from './thumb_pizza_size';
 import {SunlightAgeCut} from './sunlight_age_cut';
 import {SunlightAgeTank} from './sunlight_age_tank';
 import {FoucaultGlobe} from './foucault_globe';
 import {FoucaultReal} from './foucault_real';
 import {MovingSofaHall} from './moving_sofa_hall';
+import {PizzaTable} from './pizza_table';
+import {MinusTwelfthRoad} from './minus_twelfth_road';
+import {MinusTwelfthLamp} from './minus_twelfth_lamp';
+import {MinusTwelfthPlates} from './minus_twelfth_plates';
 // spec-driven shots (core/SPEC.md): one component renders any shots.json
 import {SpecShot} from '../kit/SpecShot';
 import {SignatureFrameComp} from '../kit/frame';
@@ -95,11 +101,16 @@ export const SHOTS = {
   sunlight_age_hook: SunlightAgeHook,
   tv4k_room: Tv4kRoom,
   thumb_tv4k: ThumbTv4k,
+  thumb_pizza_size: ThumbPizzaSize,
   sunlight_age_cut: SunlightAgeCut,
   sunlight_age_tank: SunlightAgeTank,
   foucault_globe: FoucaultGlobe,
   foucault_real: FoucaultReal,
   moving_sofa_hall: MovingSofaHall,
+  pizza_table: PizzaTable,
+  minus_twelfth_road: MinusTwelfthRoad,
+  minus_twelfth_lamp: MinusTwelfthLamp,
+  minus_twelfth_plates: MinusTwelfthPlates,
   einstein_tile_hook: EinsteinTileHook,
   einstein_tile_flip: EinsteinTileFlip,
   einstein_tile_spectre: EinsteinTileSpectre,
@@ -135,6 +146,7 @@ export const SHOTS = {
   thumb_card_shuffle: ThumbCardShuffle,
   thumb_gravity_tunnel: ThumbGravityTunnel,
   thumb_point_nine: ThumbPointNine,
+  thumb_minus_twelfth: ThumbMinusTwelfth,
   thumb_infinite_jar: ThumbInfiniteJar,
   thumb_antipodes: ThumbAntipodes,
   thumb_benford: ThumbBenford,

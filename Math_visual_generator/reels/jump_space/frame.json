@@ -1,0 +1,1108 @@
+{
+ "kicker": {
+  "text": "FAMOUS CLAIMS, TESTED",
+  "out": 14.0
+ },
+ "header": [
+  [
+   0.0,
+   "CAN YOU JUMP\nINTO SPACE?"
+  ],
+  [
+   14.0,
+   "YOU CAN,\nFROM *BENNU*!"
+  ]
+ ],
+ "counter": {
+  "label": "ON EARTH",
+  "in": -1,
+  "out": 21.0,
+  "keys": [
+   [
+    0.0,
+    "46 cm",
+    "ON EARTH"
+   ],
+   [
+    0.5,
+    "0 cm",
+    "ON THE MOON"
+   ],
+   [
+    0.567,
+    "22 cm",
+    "ON THE MOON"
+   ],
+   [
+    0.633,
+    "48 cm",
+    "ON THE MOON"
+   ],
+   [
+    0.7,
+    "77 cm",
+    "ON THE MOON"
+   ],
+   [
+    0.767,
+    "1.1 m",
+    "ON THE MOON"
+   ],
+   [
+    0.833,
+    "1.4 m",
+    "ON THE MOON"
+   ],
+   [
+    0.9,
+    "1.7 m",
+    "ON THE MOON"
+   ],
+   [
+    0.967,
+    "2.0 m",
+    "ON THE MOON"
+   ],
+   [
+    1.033,
+    "2.2 m",
+    "ON THE MOON"
+   ],
+   [
+    1.1,
+    "2.4 m",
+    "ON THE MOON"
+   ],
+   [
+    1.167,
+    "2.5 m",
+    "ON THE MOON"
+   ],
+   [
+    1.233,
+    "2.6 m",
+    "ON THE MOON"
+   ],
+   [
+    1.3,
+    "2.7 m",
+    "ON THE MOON"
+   ],
+   [
+    1.367,
+    "2.8 m",
+    "ON THE MOON"
+   ],
+   [
+    2.5,
+    "0 cm",
+    "ON CERES"
+   ],
+   [
+    2.98,
+    "0 cm",
+    "ON CERES"
+   ],
+   [
+    3.0,
+    "0 cm",
+    "ON CERES"
+   ],
+   [
+    3.067,
+    "42 cm",
+    "ON CERES"
+   ],
+   [
+    3.133,
+    "1.3 m",
+    "ON CERES"
+   ],
+   [
+    3.2,
+    "2.5 m",
+    "ON CERES"
+   ],
+   [
+    3.267,
+    "4.1 m",
+    "ON CERES"
+   ],
+   [
+    3.333,
+    "5.9 m",
+    "ON CERES"
+   ],
+   [
+    3.4,
+    "7.6 m",
+    "ON CERES"
+   ],
+   [
+    3.467,
+    "9.1 m",
+    "ON CERES"
+   ],
+   [
+    3.533,
+    "10 m",
+    "ON CERES"
+   ],
+   [
+    3.6,
+    "12 m",
+    "ON CERES"
+   ],
+   [
+    3.667,
+    "13 m",
+    "ON CERES"
+   ],
+   [
+    3.733,
+    "14 m",
+    "ON CERES"
+   ],
+   [
+    3.8,
+    "15 m",
+    "ON CERES"
+   ],
+   [
+    3.9,
+    "16 m",
+    "ON CERES"
+   ],
+   [
+    5.5,
+    "0 cm",
+    "ON DEIMOS"
+   ],
+   [
+    5.98,
+    "0 cm",
+    "ON DEIMOS"
+   ],
+   [
+    6.0,
+    "0 cm",
+    "ON DEIMOS"
+   ],
+   [
+    6.067,
+    "25 m",
+    "ON DEIMOS"
+   ],
+   [
+    6.133,
+    "99 m",
+    "ON DEIMOS"
+   ],
+   [
+    6.2,
+    "218 m",
+    "ON DEIMOS"
+   ],
+   [
+    6.267,
+    "379 m",
+    "ON DEIMOS"
+   ],
+   [
+    6.333,
+    "568 m",
+    "ON DEIMOS"
+   ],
+   [
+    6.4,
+    "750 m",
+    "ON DEIMOS"
+   ],
+   [
+    6.467,
+    "921 m",
+    "ON DEIMOS"
+   ],
+   [
+    6.533,
+    "1.1 km",
+    "ON DEIMOS"
+   ],
+   [
+    6.6,
+    "1.2 km",
+    "ON DEIMOS"
+   ],
+   [
+    6.667,
+    "1.4 km",
+    "ON DEIMOS"
+   ],
+   [
+    6.733,
+    "1.5 km",
+    "ON DEIMOS"
+   ],
+   [
+    6.8,
+    "1.6 km",
+    "ON DEIMOS"
+   ],
+   [
+    6.867,
+    "1.7 km",
+    "ON DEIMOS"
+   ],
+   [
+    6.933,
+    "1.8 km",
+    "ON DEIMOS"
+   ],
+   [
+    7.0,
+    "1.9 km",
+    "ON DEIMOS"
+   ],
+   [
+    7.067,
+    "2.0 km",
+    "ON DEIMOS"
+   ],
+   [
+    7.133,
+    "2.1 km",
+    "ON DEIMOS"
+   ],
+   [
+    7.2,
+    "2.2 km",
+    "ON DEIMOS"
+   ],
+   [
+    7.317,
+    "2.3 km",
+    "ON DEIMOS"
+   ],
+   [
+    7.483,
+    "2.4 km",
+    "ON DEIMOS"
+   ],
+   [
+    8.417,
+    "2.0 km",
+    "ON DEIMOS"
+   ],
+   [
+    8.483,
+    "1.9 km",
+    "ON DEIMOS"
+   ],
+   [
+    8.567,
+    "1.8 km",
+    "ON DEIMOS"
+   ],
+   [
+    8.633,
+    "1.7 km",
+    "ON DEIMOS"
+   ],
+   [
+    8.7,
+    "1.6 km",
+    "ON DEIMOS"
+   ],
+   [
+    8.767,
+    "1.5 km",
+    "ON DEIMOS"
+   ],
+   [
+    8.833,
+    "1.4 km",
+    "ON DEIMOS"
+   ],
+   [
+    8.9,
+    "1.2 km",
+    "ON DEIMOS"
+   ],
+   [
+    8.967,
+    "1.1 km",
+    "ON DEIMOS"
+   ],
+   [
+    9.033,
+    "921 m",
+    "ON DEIMOS"
+   ],
+   [
+    9.1,
+    "750 m",
+    "ON DEIMOS"
+   ],
+   [
+    9.167,
+    "568 m",
+    "ON DEIMOS"
+   ],
+   [
+    9.233,
+    "378 m",
+    "ON DEIMOS"
+   ],
+   [
+    9.3,
+    "218 m",
+    "ON DEIMOS"
+   ],
+   [
+    9.367,
+    "99 m",
+    "ON DEIMOS"
+   ],
+   [
+    9.433,
+    "25 m",
+    "ON DEIMOS"
+   ],
+   [
+    9.5,
+    "0 cm",
+    "ON DEIMOS"
+   ],
+   [
+    10.0,
+    "0 cm",
+    "ON BENNU"
+   ],
+   [
+    10.48,
+    "0 cm",
+    "ON BENNU"
+   ],
+   [
+    10.5,
+    "0 cm",
+    "ON BENNU"
+   ],
+   [
+    10.567,
+    "3 cm",
+    "ON BENNU"
+   ],
+   [
+    10.633,
+    "13 cm",
+    "ON BENNU"
+   ],
+   [
+    10.7,
+    "29 cm",
+    "ON BENNU"
+   ],
+   [
+    10.767,
+    "51 cm",
+    "ON BENNU"
+   ],
+   [
+    10.833,
+    "79 cm",
+    "ON BENNU"
+   ],
+   [
+    10.9,
+    "1.1 m",
+    "ON BENNU"
+   ],
+   [
+    10.967,
+    "1.6 m",
+    "ON BENNU"
+   ],
+   [
+    11.033,
+    "2.1 m",
+    "ON BENNU"
+   ],
+   [
+    11.1,
+    "3.2 m",
+    "ON BENNU"
+   ],
+   [
+    11.167,
+    "5.1 m",
+    "ON BENNU"
+   ],
+   [
+    11.233,
+    "8.0 m",
+    "ON BENNU"
+   ],
+   [
+    11.3,
+    "12 m",
+    "ON BENNU"
+   ],
+   [
+    11.367,
+    "19 m",
+    "ON BENNU"
+   ],
+   [
+    11.433,
+    "27 m",
+    "ON BENNU"
+   ],
+   [
+    11.5,
+    "36 m",
+    "ABOVE BENNU"
+   ],
+   [
+    11.567,
+    "47 m",
+    "ABOVE BENNU"
+   ],
+   [
+    11.633,
+    "60 m",
+    "ABOVE BENNU"
+   ],
+   [
+    11.7,
+    "77 m",
+    "ABOVE BENNU"
+   ],
+   [
+    11.767,
+    "99 m",
+    "ABOVE BENNU"
+   ],
+   [
+    11.833,
+    "125 m",
+    "ABOVE BENNU"
+   ],
+   [
+    11.9,
+    "158 m",
+    "ABOVE BENNU"
+   ],
+   [
+    11.967,
+    "198 m",
+    "ABOVE BENNU"
+   ],
+   [
+    12.033,
+    "247 m",
+    "ABOVE BENNU"
+   ],
+   [
+    12.1,
+    "305 m",
+    "ABOVE BENNU"
+   ],
+   [
+    12.167,
+    "374 m",
+    "ABOVE BENNU"
+   ],
+   [
+    12.233,
+    "455 m",
+    "ABOVE BENNU"
+   ],
+   [
+    12.3,
+    "548 m",
+    "ABOVE BENNU"
+   ],
+   [
+    12.367,
+    "653 m",
+    "ABOVE BENNU"
+   ],
+   [
+    12.433,
+    "771 m",
+    "ABOVE BENNU"
+   ],
+   [
+    12.5,
+    "899 m",
+    "ABOVE BENNU"
+   ],
+   [
+    12.567,
+    "1.0 km",
+    "ABOVE BENNU"
+   ],
+   [
+    12.633,
+    "1.2 km",
+    "ABOVE BENNU"
+   ],
+   [
+    12.7,
+    "1.4 km",
+    "ABOVE BENNU"
+   ],
+   [
+    12.767,
+    "1.6 km",
+    "ABOVE BENNU"
+   ],
+   [
+    12.833,
+    "1.8 km",
+    "ABOVE BENNU"
+   ],
+   [
+    12.9,
+    "2.1 km",
+    "ABOVE BENNU"
+   ],
+   [
+    12.967,
+    "2.4 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.033,
+    "2.7 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.1,
+    "3.1 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.167,
+    "3.5 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.233,
+    "3.9 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.3,
+    "4.3 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.367,
+    "4.8 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.433,
+    "5.4 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.5,
+    "5.9 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.567,
+    "6.5 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.633,
+    "7.2 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.7,
+    "7.8 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.767,
+    "8.5 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.833,
+    "9.1 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.9,
+    "9.8 km",
+    "ABOVE BENNU"
+   ],
+   [
+    13.967,
+    "10.5 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.0,
+    "10.8 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.067,
+    "11.4 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.133,
+    "12.1 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.2,
+    "12.9 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.267,
+    "13.7 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.333,
+    "14.5 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.4,
+    "15.3 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.467,
+    "16.2 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.533,
+    "17.2 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.6,
+    "18.2 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.667,
+    "19.3 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.733,
+    "20.4 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.8,
+    "21.5 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.867,
+    "22.8 km",
+    "ABOVE BENNU"
+   ],
+   [
+    14.933,
+    "24.1 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.0,
+    "25.4 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.067,
+    "26.8 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.133,
+    "28.3 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.2,
+    "29.8 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.267,
+    "31.4 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.333,
+    "33.1 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.4,
+    "34.9 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.467,
+    "36.7 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.533,
+    "38.7 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.6,
+    "40.7 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.667,
+    "42.7 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.733,
+    "44.9 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.8,
+    "47.2 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.867,
+    "49.5 km",
+    "ABOVE BENNU"
+   ],
+   [
+    15.933,
+    "51.9 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.0,
+    "54.4 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.067,
+    "57.0 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.133,
+    "59.8 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.2,
+    "62.5 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.267,
+    "65.4 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.333,
+    "68.4 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.4,
+    "71.5 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.467,
+    "74.7 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.533,
+    "77.9 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.6,
+    "81.3 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.667,
+    "84.7 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.733,
+    "88.3 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.8,
+    "91.9 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.867,
+    "95.6 km",
+    "ABOVE BENNU"
+   ],
+   [
+    16.933,
+    "99.4 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.0,
+    "103 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.067,
+    "107 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.133,
+    "111 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.2,
+    "115 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.267,
+    "120 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.333,
+    "124 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.4,
+    "128 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.467,
+    "133 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.533,
+    "137 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.6,
+    "142 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.667,
+    "146 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.733,
+    "151 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.8,
+    "155 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.867,
+    "160 km",
+    "ABOVE BENNU"
+   ],
+   [
+    17.933,
+    "164 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.0,
+    "169 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.067,
+    "174 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.133,
+    "178 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.2,
+    "183 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.267,
+    "187 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.333,
+    "192 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.4,
+    "196 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.467,
+    "200 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.533,
+    "205 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.6,
+    "209 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.667,
+    "213 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.733,
+    "217 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.8,
+    "221 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.867,
+    "225 km",
+    "ABOVE BENNU"
+   ],
+   [
+    18.933,
+    "228 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.0,
+    "232 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.067,
+    "235 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.133,
+    "238 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.2,
+    "241 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.267,
+    "244 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.333,
+    "246 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.4,
+    "248 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.467,
+    "251 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.533,
+    "252 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.6,
+    "254 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.667,
+    "255 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.733,
+    "257 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.8,
+    "258 km",
+    "ABOVE BENNU"
+   ],
+   [
+    19.917,
+    "259 km",
+    "ABOVE BENNU"
+   ]
+  ]
+ },
+ "type": {
+  "font": "'Century Gothic', 'Segoe UI', sans-serif",
+  "weight": 700,
+  "color": "#EEF6FF",
+  "accent": "#8FE3FF",
+  "spacing": 3,
+  "plate": "rgba(4,8,16,0.38)",
+  "entrance": "drift"
+ },
+ "mark": true
+}

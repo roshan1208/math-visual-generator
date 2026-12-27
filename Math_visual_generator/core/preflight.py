@@ -133,7 +133,12 @@ def reel(d: Path, video: Path | None, out: Path):
         checks.check_loudness(video, -14.0)
         if (d / "cuts.json").exists() and (d / "build" / "audio_a.wav").exists():
             checks.check_onsets(d / "build" / "audio_a.wav", json.loads((d / "cuts.json").read_text())["cuts"], roll=0.5)
-        checks.check_safe(video)
+        # reel.json "safe_scenery": [[y0, y1], ...] right-strip bands where scenery is meant to run off the edge (as verify.py's check_safe)
+        # reel.json "safe_floor": [[t0, t1], ...] windows where the top/bottom bands hold only scenery (verify.py's check_safe floor=);
+        # optional, off by default (e.g. australia_moon: a full-bleed globe; its verify.py checks every overlay's position instead)
+        rj = d / "reel.json"
+        rc = json.loads(rj.read_text()) if rj.exists() else {}
+        checks.check_safe(video, scenery=[tuple(b) for b in rc.get("safe_scenery", [])], floor=[tuple(b) for b in rc.get("safe_floor", [])])
     for l in buf.getvalue().splitlines():
         if l.startswith(("PASS", "FAIL")):
             add(l[:4], "kit", l[5:])

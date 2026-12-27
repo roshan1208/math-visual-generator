@@ -1,0 +1,112 @@
+{
+ "name": "late_order",
+ "about": "Late-night pizza order: a dark walnut table under one warm pendant lamp, a navy night window behind; cheese-amber accent, basil-lime and tomato-rose supports; steam and glossy cheese catch the light.",
+ "identity": {
+  "palette": "midnight",
+  "fonts": "Constantia / Corbel",
+  "captions": "rockwell_caps",
+  "voice": "kokoro:am_michael",
+  "grade": 4
+ },
+ "palette": {
+  "bg": "#0B0E14",
+  "main": "#ECE8E1",
+  "accent": "#FFB13B",
+  "dim": "#6F7889"
+ },
+ "light": {
+  "kind": "pendant",
+  "key": {
+   "color": "#ffd9a0",
+   "intensity": 2.6,
+   "dir": [
+    0.1,
+    1.0,
+    0.25
+   ]
+  },
+  "rim": {
+   "color": "#7FD8FF",
+   "intensity": 0.45
+  },
+  "env": "warm room, navy window fill",
+  "shadows": "contact, soft; pool of lamp light on the table"
+ },
+ "grade": {
+  "expo": 0.05,
+  "bloom": 0.15,
+  "grain": 4,
+  "vignette": 0.25,
+  "paper_texture": false
+ },
+ "text": {
+  "headline": {
+   "font": "Constantia",
+   "weight": 700,
+   "size": 70,
+   "lineHeight": 1.08,
+   "letterSpacing": 0.5,
+   "color": "#ECE8E1",
+   "shadow": {
+    "dy": 2,
+    "blur": 10,
+    "a": 0.12,
+    "glow": 24,
+    "ga": 0.08
+   },
+   "rise": 10
+  },
+  "subline": {
+   "font": "Corbel",
+   "weight": 500,
+   "size": 44,
+   "lineHeight": 1.15,
+   "color": "#C9C4BA",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.9,
+    "glow": 26,
+    "ga": 0.7
+   }
+  },
+  "cta": {
+   "font": "Constantia",
+   "weight": 700,
+   "size": 55,
+   "letterSpacing": 2,
+   "color": "#FFB13B",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.7
+   }
+  }
+ },
+ "arrow": {
+  "color": "#FFB13B",
+  "width": 5,
+  "head": 24
+ },
+ "note": {
+  "color": "#6F7889",
+  "font": "Corbel"
+ },
+ "sound": {
+  "bpm": 75,
+  "key": "D minor -> D major",
+  "palette": [
+   "box lid thump",
+   "pizza-cutter roll",
+   "counter tick",
+   "oven whoosh",
+   "bell"
+  ],
+  "music_style": "suspense pulse; drops out on the wonder beat; resolves major on 'Nine beats eight'"
+ },
+ "used_by": [
+  "pizza_size"
+ ]
+}

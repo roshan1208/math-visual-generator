@@ -604,6 +604,14 @@ def main():
         out.append({"id": i, "start": round(tl["starts"][i], 4), "voice_at": round(a, 4), "text": cfg["sections"][n]["text"],
                     "words": [{"text": w["text"], "start": round(a + w["start"], 3), "end": round(a + w["end"], 3)} for w in words]})
 
+    # song.marks: extra level changes inside a part, on a word ({"at": "section:Word[:k]", "gain": g, "fade": s, "shift": dt})
+    levels = list(tl.get("levels", []))
+    for m in cfg["song"].get("marks", []):
+        sid, word, *k = m["at"].split(":")
+        w = word_at(next(p for p in out if p["id"] == sid)["words"], word, int(k[0]) if k else 1)
+        levels.append([round(w["start"] + m.get("shift", 0.0), 4), m["gain"], m.get("fade", 0.6)])
+    tl["levels"] = sorted(levels, key=lambda lv: lv[0])
+
     sf.write(build / "narration.wav", track[: int(tl["end"] * SR)], SR)
     (build / "narration.json").write_text(json.dumps({
         "end": round(tl["end"], 4), "bpm": cfg["bpm"], "anchor": tl["anchor"], "suspense_bars": tl["suspense_bars"],

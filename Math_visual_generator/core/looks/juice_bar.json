@@ -1,0 +1,114 @@
+{
+ "name": "juice_bar",
+ "about": "A sunlit café juice bar in the morning: cream terrazzo counter, white glazed tile wall with window light falling across it, two glass juice dispensers on oak risers, bright orange juice; MINT #3FE0C5 only for the target lines and the answer words; the first light reel since einstein_tile/coin_rotation.",
+ "identity": {
+  "palette": "juice_bar (reel-only look)",
+  "fonts": "Rockwell Extra Bold / Segoe UI",
+  "captions": "none",
+  "voice": "none",
+  "grade": 2
+ },
+ "palette": {
+  "bg": "#EFE6D6",
+  "main": "#FFFFFF",
+  "accent": "#3FE0C5",
+  "dim": "#8A7B6A"
+ },
+ "light": {
+  "kind": "window",
+  "key": {
+   "color": "#FFE7C2",
+   "intensity": 3.0,
+   "dir": [
+    -0.6,
+    0.55,
+    0.4
+   ]
+  },
+  "rim": {
+   "color": "#CFE8FF",
+   "intensity": 0.5
+  },
+  "env": "RoomEnvironment PMREM (bright)",
+  "shadows": "directional, soft"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.08,
+  "grain": 3,
+  "vignette": 0.18,
+  "paper_texture": false
+ },
+ "text": {
+  "headline": {
+   "font": "Rockwell Extra Bold",
+   "weight": 800,
+   "size": 70,
+   "lineHeight": 1.08,
+   "letterSpacing": 0.5,
+   "color": "#FFFFFF",
+   "shadow": {
+    "dy": 3,
+    "blur": 12,
+    "a": 0.6,
+    "glow": 24,
+    "ga": 0.3
+   },
+   "rise": 10
+  },
+  "subline": {
+   "font": "Segoe UI Semibold",
+   "weight": 600,
+   "size": 44,
+   "lineHeight": 1.15,
+   "color": "#FFFFFF",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.8,
+    "glow": 26,
+    "ga": 0.5
+   }
+  },
+  "cta": {
+   "font": "Rockwell",
+   "weight": 700,
+   "size": 52,
+   "letterSpacing": 1,
+   "color": "#FFFFFF",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.85,
+    "glow": 30,
+    "ga": 0.6
+   }
+  }
+ },
+ "arrow": {
+  "color": "#3FE0C5",
+  "width": 5,
+  "head": 24
+ },
+ "note": {
+  "color": "#5A4A3A",
+  "font": "Segoe UI Semibold"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "A minor -> A major",
+  "palette": [
+   "nylon-guitar bossa comping (plucks)",
+   "shaker + rim clicks",
+   "juice glugs (pour in)",
+   "spigot drips (draw out)",
+   "a rising plucked run in the fast-forward",
+   "a bell per level that locks on its line",
+   "A major organ + bells"
+  ],
+  "music_style": "café bossa; whoosh into the fast-forward; A minor turns A major at the first payoff"
+ },
+ "used_by": [
+  "minus_twelfth/reel"
+ ]
+}

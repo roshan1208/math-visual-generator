@@ -1,0 +1,231 @@
+{
+ "name": "minus_twelfth",
+ "kind": "plan",
+ "look": "number_road",
+ "look_note": "New preset core/looks/number_road.json (looks.py pick offered only orbit_window, held by reels/iss_falling). It drives the 3D heroes' light and grade. The 2D Manim body follows identity.json (mono_red palette, mottled texture very faint, Century Gothic, georgia_soft captions, scale_journey camera, flash hits, dip transitions).",
+ "colours": {
+  "AMBER/ROSE (#FF3B30, the only accent)": "−1/12 and nothing else: the flipped counter, the proof's result card, the red gap bracket, the fingerprint, the letter's −1/12; plus 1/120 in plates (its cousin)",
+  "INK (#F5F5F5)": "positive / forward moves, tiles, counters, the curve, TRUE/FALSE",
+  "DIM (#8A8A8A) outlined": "negative / backward moves (outlined grey tiles), the backward tower",
+  "GRID/AXIS": "number lines, lanes, graph axes"
+ },
+ "device": "THE TILE ROAD (new; checked earlier script reviews and SERIES.md): every number is a physical engraved tile on one endless road to the horizon. The same road carries every act: rows of tiles lift off it for the proof (slide, add, subtract), it becomes the racetrack (hop arcs above/below the lane), fog rolls over it for the honest −1/12 (far tiles fade by the fog weight), and the ending pulls up above the whole road. Numbers live ON tiles, so labels are engravings, not floating text.",
+ "world": "One night landscape: the road, black stone, a low cold light at the horizon. The camera's scale_journey is the road itself: Act 1 zooms down into the tiles, Act 2 travels further along it, Act 3 rises above it into the fog, the ending pulls out to see all of it. 3D (Remotion/three) for the road, lamp, letter and plates; flat Manim for tile rows, lanes and the graph, match-cut from the 3D road's top view (same tile shape, numerals, colours).",
+ "type_form": "Own type form (text test 2026-12-22): numbers are engraved on tiles (never floating labels); big moments are a centred Century Gothic card with a thin red rule (−1/12 cards red, others white), the picture dimmed behind, held ≥ 2 s; captions georgia_soft, bottom, no box, soft shadow; ≤ 3 text items besides the caption; footnotes small caps grey (ILLUSTRATION, NOT TO SCALE, ANY SMOOTH FOG, RIEMANN 1850s).",
+ "data": "videos/minus_twelfth/fog_data.py (chat B): bake three/src/shots/data/minus_twelfth_fog.json: per fog shape (exp, gauss, sech) and N on a log grid: the total sum n·eta(n/N), the curve C·N², the gap (→ −1/12, from verify.py's formulas); per-tile weights eta(n/N) for the 3D road. Racer paths (1 − ½ + ⅓ …, one-forward-two-back, Riemann recipe to 2, −1, π) computed in scene.py from the same functions as verify.py.",
+ "real": "One real photo: Srinivasa Ramanujan, c. 1913 (public domain; chat B checks the licence on the item page, credits.json). The letter is an illustration (corner note). 3D lamp and plates are photoreal props, not footage of a real event: no SIMULATION label needed.",
+ "hits": [
+  "cold:twelfth",
+  "subtract:twelfth",
+  "zero_one:Zero",
+  "road:twelfth"
+ ],
+ "music_hits_note": "script.json 'hit' keys (cold twelfth, subtract twelfth, zero_one Zero, shuffle half, road twelfth) are the steady solver's 5 music cuts → 6 song.parts. Scene hits (identity 'flash': bloom + shake, no geometry) on the four above; shuffle:half is music-only (calm).",
+ "transitions": {
+  "kind": "dip (identity), 3 in the video, never on a hit word",
+  "at": [
+   "doubt:So (Act 2 lanes → Ramanujan photo)",
+   "plates:And (fingerprint road → lab plates)",
+   "ending:So (plates → road)"
+  ]
+ },
+ "notes_corner": [
+  "doubt: 'ILLUSTRATION' on the letter",
+  "any_fog: 'ANY SMOOTH FOG'",
+  "plates: 'NOT TO SCALE · GAP ~1 µm'"
+ ],
+ "camera": "scale_journey (identity): the road is the zoom. Dive into the tiles for Act 1, travel along it for Act 2, rise above the fog for Act 3, crane out for the ending. Inside a section: eased push-ins only, no drift on the graph or the equations.",
+ "hero_shots": [
+  {
+   "name": "minus_twelfth_road",
+   "file": "three/src/shots/minus_twelfth_road.tsx",
+   "kind": "shot",
+   "sections": [
+    "cold",
+    "impossible",
+    "road",
+    "any_fog",
+    "fingerprint",
+    "ending"
+   ],
+   "note": "instanced tiles (cull off-camera instances; einstein_tile lesson), real fog, data-driven numeral dimming; the thumbnail is this road with the red −1/12."
+  },
+  {
+   "name": "minus_twelfth_lamp",
+   "file": "three/src/shots/minus_twelfth_lamp.tsx",
+   "kind": "shot",
+   "sections": [
+    "lamp",
+    "doubt"
+   ],
+   "note": "desk lamp on the road's stone; reused for the 1913 letter scene."
+  },
+  {
+   "name": "minus_twelfth_plates",
+   "file": "three/src/shots/minus_twelfth_plates.tsx",
+   "kind": "shot",
+   "sections": [
+    "plates"
+   ],
+   "note": "two metal plates, standing-wave modes inside, dense waves outside, fog rolls over the outside."
+  }
+ ],
+ "plan": [
+  {
+   "section": "cold",
+   "template": "custom 3D hero road + counter",
+   "custom": "three/src/shots/minus_twelfth_road.tsx",
+   "params": {
+    "beats": "opening 4, frame 0 already moving: low camera (35 mm, 40 cm above the tiles) glides forward along the endless TILE ROAD (1, 2, 3, ... engraved warm-white numerals on glossy black stone slabs, receding to a black horizon, contact shadows, faint cold horizon glow). A big white counter floats above the road and races with each tile the camera passes: 1, 3, 6, 10, 15, 21 ... then accelerating (5,050 ... 1,000,000 ... a blur of digits). On 'minus one twelfth' the camera stops dead, the digits collapse and the counter flips to a RED '−1/12' (the only red so far) + scene hit (flash). Thumbnail framing (road to horizon, red −1/12 above it) at ~0:03 and again at the flip."
+   }
+  },
+  {
+   "section": "impossible",
+   "template": "custom 3D road + counter",
+   "custom": "three/src/shots/minus_twelfth_road.tsx",
+   "params": {
+    "beats": "'Every number you add is positive' tiles ahead brighten one by one (a + engraved before each numeral); 'past a million' the counter (white again, red −1/12 shrinks to a small chip top-right) climbs 1,000,000 → 'anything you can name' digits run off the frame; 'below zero?' camera tilts down so the road's edge becomes a white number line: 0 marked, the red −1/12 chip drops to just left of 0. Two text items max: counter + chip."
+   }
+  },
+  {
+   "section": "stakes",
+   "template": "card",
+   "params": {
+    "beats": "designed card (big moment): the frame dims; TRUE (left) and FALSE (right) in Century Gothic 120 px, white, a thin red rule between them; 'Pick one' both pulse once; during [1.0] they hold; 'half right' each word fills exactly half (left half of TRUE lit, right half of FALSE lit). Cards stay as small chips in the top corners until 'lamp' and return in the ending."
+   }
+  },
+  {
+   "section": "lamp",
+   "template": "custom 3D hero lamp → match cut to 2D tiles",
+   "custom": "three/src/shots/minus_twelfth_lamp.tsx",
+   "params": {
+    "beats": "photoreal desk lamp (brushed steel arm, matte black shade, warm bulb, real switch) on the black stone of the road, its pool of light on the tiles. 'on, off, on, off' the lamp flicks on each word (bulb emissive 0/1, light pool follows); a row of tiles slides in under it engraved 1, −1, 1, −1 (negatives as outlined grey tiles = backward/negative all video); 'forever' the flicking speeds up into a flicker; 'on or off?' [1.0] freeze mid-flicker; 'half the time' the bulb settles to exactly half brightness, a tile '½' slides in at the row's end. 3D only 0–8 s of the section; then match cut on the tile row into the 2D Manim tile rows (same tile shape, numerals, colours)."
+   }
+  },
+  {
+   "section": "slide",
+   "template": "2D tile rows (custom Manim helper tiles())",
+   "params": {
+    "beats": "row A: 1, −2, 3, −4, 5, −6 … fades into darkness at the right (endless); 'Write it twice' row B copies below; 'slide' row B slides one tile right (eased, clack SFX); 'add the columns' each column's two tiles merge downward into one result tile: 1, −1, 1, −1 (cued word by word); 'the lamp again' a small lamp icon glows at half over the result row → '½'; 'two copies make a half' rows A+B bracket = ½; 'one copy is worth a quarter' row A gets a white tag '¼'. ≤ 3 text items: tags only, numbers live on tiles."
+   }
+  },
+  {
+   "section": "subtract",
+   "template": "2D tile rows + designed card",
+   "params": {
+    "beats": "top row 1 2 3 4 5 6 … tagged 'S'; 'quarter sum underneath' row 1 −2 3 −4 5 −6 tagged '¼'; 'Subtract' columns collapse one by one into results 0, 4, 0, 8, 0, 12 (cued to each word, zeros dim away); 'Four, eight, twelve' the three tiles lift and regroup as 4 × (1, 2, 3) with the S tag; then equations one line at a time centred: 'S − ¼ = 4S' → '−¼ = 3S' → (on 'Divide by three' [0.8]) the final card: '−1/12' in RED, 140 px, centred, everything else dimmed + scene hit (flash), held ≥ 2 s."
+   }
+  },
+  {
+   "section": "suspect",
+   "template": "2D recap",
+   "params": {
+    "beats": "one-picture recap: the three steps as three small thumbnails in a row (lamp ½, slid rows ¼, subtraction −1/12), each glows as 'each one fair'; 'where's the catch?' a slow push toward the middle (sliding) thumbnail; [1.2] hold; 'a sum nobody argues about' the thumbnails slide away."
+   }
+  },
+  {
+   "section": "zero_one",
+   "template": "2D tile rows",
+   "params": {
+    "beats": "row of 1 tiles to the right edge, tag 'T'; 'Slide a copy over' copy below slides one place (same move and SFX as step two, deliberately identical); 'Top row: T' tag; 'Bottom row: a one, then all of T' the first tile of the lower row lights, then a bracket over the rest tagged T; 'T is one plus T' line 'T = 1 + T'; 'Take T away' both T's fade; [0.8] '0 = 1' card (white, 140 px) appears and a crack runs through the '=' + scene hit (flash + shake). Not red: red is only −1/12."
+   }
+  },
+  {
+   "section": "broken",
+   "template": "2D",
+   "params": {
+    "beats": "'T is infinite' the row of 1s streams off to the right, a ∞ forms at the end; 'Exactly.' hold; 'step three did the same thing' cut back to the subtraction rows, the S row streams to ∞ the same way; 'lists that end' a short finite row (3 + 5) sits calm; 'never settles' the S row's counter climbs again 1, 3, 6, 10 …; 'As a sum, it's infinite.' designed card: 'AS A SUM: ∞' centred, white, the TRUE/FALSE chips return and FALSE lights fully for a moment."
+   }
+  },
+  {
+   "section": "turn",
+   "template": "2D, scale_journey move",
+   "params": {
+    "beats": "recap-turn: the camera travels further down the road (2D top view of the same tiles); the tiles re-engrave as fractions 1, ½, ⅓, ¼ …; 'Watch.' a single lane line draws along the road."
+   }
+  },
+  {
+   "section": "race",
+   "template": "custom 2D racer lanes (custom Manim helper lane())",
+   "params": {
+    "beats": "the moves as tiles on the lane edge: +1, −½, +⅓, −¼ (positive white, negative outlined grey); a glowing white puck hops: forward hops arc ABOVE the lane, backward hops arc BELOW (arc height ∝ hop length), each hop eased 0.35 s and cued to the word; position readout on the puck: 1, .5, .83, .58 spoken one by one; 'swings shrink' 20 more hops fast, arcs shrinking into a dense braid; 'settles here' a white flag drops at 0.693 with the number. Number line ticks 0, 0.5, 1 only."
+   }
+  },
+  {
+   "section": "shuffle",
+   "template": "racer lanes",
+   "params": {
+    "beats": "second lane slides in below; the SAME tiles re-order visibly (tiles lift and swap places) into +1, −½, −¼, +⅓, −⅙, −⅛; 'Nothing left out. Nothing used twice.' each tile in lane 1 draws a thin line to its twin in lane 2 (one-to-one), then the lines fade; puck 2 hops (one arc up, two down); [0.8] it settles; a flag drops at 0.347; 'Exactly half' a bracket from 0 to 0.693 on lane 1 halves onto lane 2's flag. Music hit only (calm, no scene hit)."
+   }
+  },
+  {
+   "section": "why_half",
+   "template": "racer lanes",
+   "params": {
+    "beats": "lane 2's moves group in threes (soft brackets); 'Forward one, back a half' the +1 arc and the −½ arc merge into one shorter arc labelled ½ (on the tile); 'Forward a third, back a sixth' → ⅙; 'loses exactly half' each pair's leftover glows; 'whole trip shrinks' lane 1's entire braid scales to 50% horizontally (anchored at 0) and slides down onto lane 2, landing exactly on its flag; 'Half of point six nine three' the two flags' numbers stack: 0.693 ÷ 2 = 0.347."
+   }
+  },
+  {
+   "section": "riemann",
+   "template": "racer lanes + piles",
+   "params": {
+    "beats": "a third lane, a white flag planted at 2; 'Take forward moves until it passes two' puck 3 hops forward only (arcs up) and crosses the flag; 'backward moves until it drops below' arcs down; 'forward again' — 3 crossings at readable speed, then fast, the misses shrinking around the flag; 'Minus one' / 'pi' two more lanes slide in, their flags planted at −1 and π, the pucks zigzag in at 3x speed (two lanes at once); 'Bernhard Riemann' small footnote 'RIEMANN, 1850s' (one text item); 'forward moves alone add up to infinity' the forward tiles fly off the lanes and stack into a white tower on the left that grows off the top of the frame; 'So do the backward ones' grey tower on the right, same; 'pulling against each other' a rope between the towers, the knot sliding as the towers pull; 'the order decides who wins' the knot snaps toward one side, then the other."
+   }
+  },
+  {
+   "section": "lesson",
+   "template": "2D",
+   "params": {
+    "beats": "a short shopping receipt (5 lines, a total) slides in left, calm and finished; the endless road on the right streams to the horizon; 'earned again' the receipt's total ticks, the road's total stays a '?'"
+   }
+  },
+  {
+   "section": "doubt",
+   "template": "real photo + 3D lamp scene + corner note",
+   "params": {
+    "beats": "dip transition on 'So is'. 'In 1913, a young clerk in India' real public-domain photo of Srinivasa Ramanujan (c. 1913, Wikimedia Commons PD; licence checked in chat B, credits.json) with a slow push, graded to the palette, small name footnote 'S. RAMANUJAN'; 'mailed it to a professor in Cambridge' the photo's light dissolves into the desk-lamp 3D scene from step one: an old letter on the stone under the lamp, our own handwriting font, the line '1 + 2 + 3 + 4 + ··· = −1/12' readable, the −1/12 in RED; corner note 'ILLUSTRATION' (never a replica of the real letter); 'took him seriously' a second envelope with a Cambridge postmark lands on it (no real crest); 'physics books, … real experiment' cut to two plates silhouetted (sets up 'plates'); 'Here's how to find it' the camera rises off the letter onto the road at night (scale_journey move into Act 3)."
+   }
+  },
+  {
+   "section": "road",
+   "template": "custom 3D hero road + fog, then 2D graph beside it",
+   "custom": "three/src/shots/minus_twelfth_road.tsx",
+   "params": {
+    "beats": "THE PROOF SHOT (biggest visual, ~68% runtime). 3D road from a high three-quarter view; 'roll in some fog' real volumetric-style fog flows in from the horizon; each tile's numeral dims by the fog weight (data-baked: eta(n/N)); 'Near tiles count fully' near numerals full white; 'far ones count for almost nothing' far numerals fade to ghosts; a total counter hovers (white), finite; 'Thin the fog' the fog draws back (N grows): the counter climbs; 'faster' climbs faster; 'No fog at all' fog gone, counter blurs to ∞. Split-screen push: the road shrinks left, a clean 2D graph slides in right (x = how thin the fog is, y = total): the white dots of the total trace up a white parabola-like curve (the growing part); 'Watch the gap' camera pushes into the graph so the gap between dots and curve fills the screen: a RED bracket between them; [1.0] the fog thins further, the curve and dots shoot up together, the red bracket rides along unchanged (music drops out); 'It never changes' hold; 'exactly one twelfth below it' the bracket's label resolves to '1/12' and then the designed card '−1/12' (red, centred, 160 px, the road dimmed behind) + scene hit (flash), music full; hold ≥ 2.5 s."
+   }
+  },
+  {
+   "section": "any_fog",
+   "template": "3D road + 2D graph",
+   "custom": "three/src/shots/minus_twelfth_road.tsx",
+   "params": {
+    "beats": "three fog profiles shown as small curves over the road (even fade, lingers-then-drops, slow fade); each one in turn reshapes the fog on the road; on the graph each draws a DIFFERENT white curve (C·N² with C = 1, ½, 1.83) — 'The curve changes every time'; 'The leftover never does' three red brackets, all the same length, line up side by side; 'Every fog. Every time.' they merge into one red '−1/12'; footnote 'ANY SMOOTH FOG'."
+   }
+  },
+  {
+   "section": "fingerprint",
+   "template": "3D road",
+   "custom": "three/src/shots/minus_twelfth_road.tsx",
+   "params": {
+    "beats": "'peel the infinity away' the road's numerals lift away like a sheet into the sky (the infinity) and below, pressed into the stone, a red −1/12 glows in fingerprint-like ridges (concentric whorl texture around the numerals, subtle, readable); 'belongs to this sum alone' slow orbit 20° around it."
+   }
+  },
+  {
+   "section": "plates",
+   "template": "custom 3D hero plates + corner note",
+   "custom": "three/src/shots/minus_twelfth_plates.tsx",
+   "params": {
+    "beats": "dip transition. Two polished metal plates (metalness 1, aluminium, clearcoat), face to face, edge-on to camera, gap glowing faintly; 'empty space hums with waves' standing waves (thin white sine lines, modes n = 1..12) fit between the plates, and many more, denser waves fill the space outside; 'every wave' each mode ticks into a counter → ∞; 'Peel the infinity away with the same fog trick' the same fog from the road rolls across the plates' outside waves; 'a tiny number is left' red '1/120' on a tile; 'a real pull' the plates edge together a hair (exaggerated), red arrows inward; '1948' / '1997' as two small dates on tiles; corner note 'NOT TO SCALE' and 'GAP ~1 µm'."
+   }
+  },
+  {
+   "section": "ending",
+   "template": "custom 3D hero road, pull out",
+   "custom": "three/src/shots/minus_twelfth_road.tsx",
+   "params": {
+    "beats": "ending 1: dip to the road. 'true or false?' the TRUE/FALSE chips return; 'As a sum, false' FALSE half lights; 'under that infinity sits one number' camera cranes up: the endless road from above, fog at the horizon, the lamp's pool of light at tile 1, the faint racer arcs on a side lane, the red −1/12 fingerprint at the centre — the whole picture in one frame; 'you were half right' TRUE's other half lights so both are half lit; 'Its fingerprint is minus one twelfth' final card over the held wide shot: '1 + 2 + 3 + ··· = ∞' (white) above 'fingerprint: −1/12' (red); music resolves; hold 2–3 s; the point_nine line plays over the end screen (point_nine + subscribe)."
+   }
+  }
+ ],
+ "stills_first": "Chat B opens with peek.py + still3d.py key frames on one sheet: hook 0:03 (road + racing counter), cold flip (red −1/12), lamp at half, subtract result card, 0 = 1 crack, racers with two flags, Riemann towers, letter under the lamp, road fog + graph with the red gap (payoff), any_fog three brackets, fingerprint, plates, ending wide. User approves before the full render."
+}

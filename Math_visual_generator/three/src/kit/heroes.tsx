@@ -19,6 +19,20 @@ import {SaturnFloatReel} from '../shots/saturn_float_reel';
 import {AntipodesReel} from '../shots/antipodes_reel';
 import {IssFallingReel} from '../shots/iss_falling_reel';
 import {MovingSofaReel} from '../shots/moving_sofa_reel';
+import {PizzaSizeReel} from '../shots/pizza_size_reel';
+import {PointNineReel} from '../shots/point_nine_reel';
+import {MinusTwelfthReel} from '../shots/minus_twelfth_reel';
+import {BenfordReel} from '../shots/benford_reel';
+import {JumpSpaceReel} from '../shots/jump_space_reel';
+import {AustraliaMoonReel} from '../shots/australia_moon_reel';
+import {BetelgeuseSunsReel} from '../shots/betelgeuse_suns_reel';
+import {PennyDoubleReel} from '../shots/penny_double_reel';
+import {AllGoldReel} from '../shots/all_gold_reel';
+import {PaperTubeReel} from '../shots/paper_tube_reel';
+import {PlaneTreadmillReel} from '../shots/plane_treadmill_reel';
+import {MoonOrbitSunReel} from '../shots/moon_orbit_sun_reel';
+import {GaltonBoardReel} from '../shots/galton_board_reel';
+import {BulletDropReel} from '../shots/bullet_drop_reel';
 
 export type HeroParams = {camera?: Record<string, Curve>; switches?: Record<string, string | [Num, Num]>; at?: [Num, Num]; [k: string]: unknown};
 export type HeroCtx = {p: ShotProps; t: number; k: number; vars: Vars; hp: HeroParams; W: number; H: number};
@@ -86,5 +100,47 @@ const IssFallingHero: Hero = {Comp: (c) => <IssFallingReel {...c} />};
 // ---- moving_sofa_reel: "Can this sofa turn the corner?" (custom: shots/moving_sofa_reel.tsx); beats from the events ----
 const MovingSofaReelHero: Hero = {Comp: (c) => <MovingSofaReel {...c} />};
 
-export const HEROES: Record<string, Hero> = {moving_sofa_reel: MovingSofaReelHero, iss_falling: IssFallingHero, antipodes_reel: AntipodesHero, saturn_float: SaturnFloatHero, water_ball: WaterBallHero, coin_rotation: CoinRotationHero, orange_stack: OrangeStackHero, black_hole_disk: BlackHoleDisk, sunlight_reel: SunlightReelHero, magenta_reel: MagentaReelHero,
+// ---- pizza_size_reel: "Which is more pizza?" two 12-inch vs one 18-inch (custom: shots/pizza_size_reel.tsx); beats from the events ----
+const PizzaSizeReelHero: Hero = {Comp: (c) => <PizzaSizeReel {...c} />};
+
+// ---- point_nine_reel: "Is 0.999… less than 1?" gold plates fill the gap to 1 (custom: shots/point_nine_reel.tsx); beats from the events ----
+const PointNineReelHero: Hero = {Comp: (c) => <PointNineReel {...c} />};
+
+// ---- minus_twelfth_reel: "New cup order: same level?" juice dispensers + endless cup queues (custom: shots/minus_twelfth_reel.tsx) ----
+const MinusTwelfthReelHero: Hero = {Comp: (c) => <MinusTwelfthReel {...c} />};
+
+// ---- benford_reel: "Which digit starts most numbers?" coin press + 9 sorter tubes (custom: shots/benford_reel.tsx) ----
+const BenfordReelHero: Hero = {Comp: (c) => <BenfordReel {...c} />};
+
+// ---- jump_space_reel: "Can you jump into space?" the same jump on four worlds (custom: shots/jump_space_reel.tsx) ----
+const JumpSpaceReelHero: Hero = {Comp: (c) => <JumpSpaceReel {...c} />};
+
+// ---- australia_moon_reel: winner sibling (custom: shots/australia_moon_reel.tsx) ----
+const AustraliaMoonReelHero: Hero = {Comp: (c) => <AustraliaMoonReel {...c} />};
+
+// ---- betelgeuse_suns_reel: winner sibling (custom: shots/betelgeuse_suns_reel.tsx) ----
+const BetelgeuseSunsReelHero: Hero = {Comp: (c) => <BetelgeuseSunsReel {...c} />};
+
+// ---- penny_double_reel: winner sibling (custom: shots/penny_double_reel.tsx) ----
+const PennyDoubleReelHero: Hero = {Comp: (c) => <PennyDoubleReel {...c} />};
+
+// ---- all_gold_reel: winner sibling (custom: shots/all_gold_reel.tsx) ----
+const AllGoldReelHero: Hero = {Comp: (c) => <AllGoldReel {...c} />};
+
+// ---- moon_orbit_sun_reel: "Does the Moon's whole orbit fit inside the Sun?" (custom: shots/moon_orbit_sun_reel.tsx) ----
+const MoonOrbitSunReelHero: Hero = {Comp: (c) => <MoonOrbitSunReel {...c} />};
+
+// ---- galton_board_reel: "3,000 random balls: what shape?" museum probability machine (custom: shots/galton_board_reel.tsx) ----
+const GaltonBoardReelHero: Hero = {Comp: (c) => <GaltonBoardReel {...c} />};
+
+// ---- plane_treadmill_reel: mixed five (custom: shots/plane_treadmill_reel.tsx) ----
+const PlaneTreadmillReelHero: Hero = {Comp: (c) => <PlaneTreadmillReel {...c} />};
+
+// ---- bullet_drop_reel: mixed five, "Fired or dropped: which lands first?" (custom: shots/bullet_drop_reel.tsx) ----
+const BulletDropReelHero: Hero = {Comp: (c) => <BulletDropReel {...c} />};
+
+// ---- paper_tube_reel: "Same paper: which tube holds more?" sheets roll into tubes, popcorn pour (custom: shots/paper_tube_reel.tsx) ----
+const PaperTubeReelHero: Hero = {Comp: (c) => <PaperTubeReel {...c} />};
+
+export const HEROES: Record<string, Hero> = {paper_tube_reel: PaperTubeReelHero, bullet_drop_reel: BulletDropReelHero,plane_treadmill_reel: PlaneTreadmillReelHero, galton_board_reel: GaltonBoardReelHero,australia_moon_reel: AustraliaMoonReelHero, betelgeuse_suns_reel: BetelgeuseSunsReelHero, penny_double_reel: PennyDoubleReelHero, all_gold_reel: AllGoldReelHero, moon_orbit_sun_reel: MoonOrbitSunReelHero,jump_space_reel: JumpSpaceReelHero, benford_reel: BenfordReelHero, minus_twelfth_reel: MinusTwelfthReelHero, point_nine_reel: PointNineReelHero, pizza_size_reel: PizzaSizeReelHero, moving_sofa_reel: MovingSofaReelHero, iss_falling: IssFallingHero, antipodes_reel: AntipodesHero, saturn_float: SaturnFloatHero, water_ball: WaterBallHero, coin_rotation: CoinRotationHero, orange_stack: OrangeStackHero, black_hole_disk: BlackHoleDisk, sunlight_reel: SunlightReelHero, magenta_reel: MagentaReelHero,
   bayes_positive: BayesPositiveHero, monty_doors: MontyDoorsHero, tv4k_reel: Tv4kReelHero, none: None};

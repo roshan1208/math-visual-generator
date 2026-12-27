@@ -1,0 +1,20 @@
+{
+ "header": [
+  [
+   0.0,
+   "WHICH HOLDS MORE:\nTALL OR WIDE?"
+  ],
+  [
+   10.25,
+   "WIDE HOLDS\n*29%* MORE!"
+  ]
+ ],
+ "type": {
+  "form": "scene",
+  "font": "'Ink Free' (question, marker on the sheet) / 'Gill Sans Ultra Bold Condensed' (answer, red stamp)",
+  "color": "#1C2A5A",
+  "accent": "#C4161C",
+  "entrance": "stamp"
+ },
+ "mark": true
+}

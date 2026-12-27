@@ -1,0 +1,6 @@
+[
+ {"file": "three/public/sf_earth.jpg (from gtr_earth.jpg)", "source": "NASA Earth Observatory, Blue Marble Next Generation", "author": "NASA Earth Observatory (Reto Stöckli)", "licence": "public domain", "checked": "2026-12-27 (reused from saturn_float / gravity_tunnel)"},
+ {"file": "three/public/sf_clouds.jpg", "source": "https://www.solarsystemscope.com/textures/", "author": "Solar System Scope, based on NASA mission imagery", "licence": "CC BY 4.0", "checked": "2026-12-27 (reused from saturn_float)"},
+ {"file": "three/public/pf_cloud.png", "source": "procedural (videos/paper_fold, our own code)", "author": "own", "licence": "own", "checked": "2026-12-27"},
+ {"file": "everything else (kitchen, briefcase, bills, coins, calendar, house)", "source": "procedural canvas textures and geometry in three/src/shots/penny_double_reel.tsx", "author": "own", "licence": "own", "checked": "2026-12-27"}
+]

@@ -1,0 +1,313 @@
+{
+ "name": "plane_treadmill_reel",
+ "kind": "reel",
+ "look": "grass_strip",
+ "about": "Can planes take off on treadmills? A generic 1,000 kg high-wing plane on a belt that runs backwards at its ground speed: the propeller pushes the air, the wheels just spin twice as fast, lift-off at 55 kt after 243 m (1% longer than on a runway). Physics: bake.py. REELS_PLANS #67, standalone.",
+ "dur": 20.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#9CC0E8",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "setup"
+  ],
+  [
+   2.5,
+   "wash"
+  ],
+  [
+   3.5,
+   "wheels"
+  ],
+  [
+   5.5,
+   "side"
+  ],
+  [
+   8.0,
+   "wheel_close"
+  ],
+  [
+   10.0,
+   "half"
+  ],
+  [
+   12.0,
+   "rotate"
+  ],
+  [
+   13.0,
+   "liftoff"
+  ],
+  [
+   14.0,
+   "payoff"
+  ],
+  [
+   16.5,
+   "why"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "safe_floor": [
+  [
+   0.0,
+   20.0
+  ]
+ ],
+ "shots": [
+  {
+   "template": "hero:plane_treadmill_reel",
+   "custom": "three/src/shots/plane_treadmill_reel.tsx",
+   "note": "generic light plane on a giant backward belt, grass airfield, prop-wash streaks, WHEELS dial",
+   "params": {}
+  }
+ ],
+ "sound": {
+  "tail": 0.3,
+  "cuts": {
+   "bet": [
+    [
+     "tick(70, 1.4)",
+     0.22
+    ],
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "whoosh(0.5, 71, False)",
+     0.25
+    ]
+   ],
+   "setup": [
+    [
+     "tick(72, 1.3)",
+     0.25
+    ]
+   ],
+   "wash": [
+    [
+     "tick(73, 1.3)",
+     0.25
+    ],
+    [
+     "whoosh(0.9, 73, True)",
+     0.35
+    ]
+   ],
+   "wheels": [
+    [
+     "tick(74, 1.5)",
+     0.3
+    ],
+    [
+     "pluck(hz(70), 0.4, 1.4)",
+     0.12
+    ]
+   ],
+   "side": [
+    [
+     "tick(75, 1.3)",
+     0.25
+    ],
+    [
+     "whoosh(1.1, 75, True)",
+     0.38
+    ]
+   ],
+   "wheel_close": [
+    [
+     "whoosh(0.4, 76, False)",
+     0.45
+    ],
+    [
+     "kick(77, 0.7)",
+     0.35
+    ]
+   ],
+   "half": [
+    [
+     "whoosh(0.4, 78, False)",
+     0.45
+    ],
+    [
+     "kick(79, 0.7)",
+     0.35
+    ]
+   ],
+   "rotate": [
+    [
+     "tick(80, 1.4)",
+     0.25
+    ]
+   ],
+   "liftoff": [
+    [
+     "tick(86, 1.5)",
+     0.3
+    ],
+    [
+     "whoosh(0.8, 85, True)",
+     0.4
+    ],
+    [
+     "kick(87, 0.6)",
+     0.3
+    ]
+   ],
+   "payoff": [
+    [
+     "logo_chime()",
+     0.85
+    ],
+    [
+     "brass([46, 58, 62, 65, 70], 4.5, 0.02, 1.1, 3)",
+     0.6
+    ],
+    [
+     "pt_crash(81)",
+     0.5
+    ],
+    [
+     "sub_drop(3.0)",
+     0.45
+    ],
+    [
+     "kick(82, 1.0)",
+     0.5
+    ]
+   ],
+   "why": [
+    [
+     "tick(83, 1.3)",
+     0.22
+    ],
+    [
+     "bell(hz(77), 3.0)",
+     0.12
+    ]
+   ],
+   "*": []
+  },
+  "bed": [
+   {
+    "sound": "pt_engine(LONG, [0, 12.0, 13.0, DUR], [2330, 2470, 2520, 2580], 5)",
+    "at": 0,
+    "gain": 0.3
+   },
+   {
+    "sound": "pt_belt(LONG, [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0, 9.5, 10.0, 10.5, 11.0, 11.5, 12.0, 12.5, 13.0, 13.5, 14.0, 14.5, 15.0, 15.5, 16.0, 16.5, 17.0, 17.5, 18.0, 18.5, 19.0, 19.5, 20.0], [6.24, 7.24, 8.24, 9.22, 10.19, 11.15, 12.09, 13.03, 13.95, 14.85, 15.75, 16.63, 17.5, 18.36, 19.2, 20.03, 20.85, 21.65, 22.44, 23.22, 23.98, 24.73, 25.47, 26.19, 26.9, 27.62, 28.35, 21.25, 15.79, 11.62, 8.54, 6.28, 4.61, 3.39, 2.49, 1.83, 1.34, 0.99, 0.72, 0.53, 0.39], 6)",
+    "at": 0,
+    "gain": 0.34
+   },
+   {
+    "sound": "kick(300 + i, 0.55)",
+    "every": [
+     "0.0",
+     "11.0",
+     "1.0"
+    ],
+    "gain": 0.24,
+    "avoid_cuts": 0.05
+   },
+   {
+    "sound": "snare(400 + i, 0.25)",
+    "every": [
+     "0.5",
+     "11.0",
+     "1.0"
+    ],
+    "gain": 0.16
+   },
+   {
+    "sound": "pt_tuba(hz([34, 41, 34, 41, 39, 41, 34, 29][i % 8]), 0.32)",
+    "every": [
+     "0.0",
+     "11.0",
+     "0.5"
+    ],
+    "gain": 0.2
+   },
+   {
+    "sound": "pt_snare_roll(3.0, 7)",
+    "at": 11.0,
+    "gain": 0.2
+   },
+   {
+    "sound": "riser(3.0, 8, 0.8)",
+    "at": 11.0,
+    "gain": 0.16
+   },
+   {
+    "sound": "kick(500 + i, 0.5)",
+    "every": [
+     "16.0",
+     "DUR - 1.6",
+     "1.0"
+    ],
+    "gain": 0.18
+   },
+   {
+    "sound": "snare(600 + i, 0.22)",
+    "every": [
+     "16.5",
+     "DUR - 1.6",
+     "1.0"
+    ],
+    "gain": 0.12
+   },
+   {
+    "sound": "pt_tuba(hz([34, 41, 39, 41][i % 4]), 0.3)",
+    "every": [
+     "16.0",
+     "DUR - 1.6",
+     "0.5"
+    ],
+    "gain": 0.16
+   },
+   {
+    "sound": "brass([[58, 62, 65], [60, 63, 67], [58, 62, 65]][i % 3], 1.2, 0.03, 0.9, 10 + i)",
+    "every": [
+     "16.0",
+     "DUR - 2.0",
+     "2.0"
+    ],
+    "gain": 0.2
+   },
+   {
+    "sound": "brass([46, 58, 62, 65, 70], 2.2, 0.03, 1.0, 20)",
+    "at": "DUR - 1.5",
+    "gain": 0.42
+   },
+   {
+    "sound": "pt_crash(84, 2.0)",
+    "at": "DUR - 1.5",
+    "gain": 0.25
+   }
+  ],
+  "master": {
+   "b_reverb": [
+    1.8,
+    0.16
+   ]
+  }
+ }
+}

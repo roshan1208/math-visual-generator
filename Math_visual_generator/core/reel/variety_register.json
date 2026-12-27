@@ -1,0 +1,272 @@
+[
+ {
+  "reel": "moon_orbit_sun",
+  "structure": "D On the brink (fill to the limit: fit or overflow?)",
+  "form": "mission display",
+  "wildcard": "one unbroken shot, no cuts",
+  "wows": [
+   "light change on the beat",
+   "impossible camera"
+  ],
+  "fits": [
+   "A",
+   "D",
+   "E",
+   "I"
+  ],
+  "form_fits": [
+   "mission display",
+   "floating type (no plate)",
+   "projected light"
+  ],
+  "wow_fits": [
+   "scale jump",
+   "true-scale surprise",
+   "light change on the beat",
+   "impossible camera"
+  ],
+  "rolls": 0,
+  "claimed": true,
+  "date": "2026-12-27"
+ },
+ {
+  "reel": "galton_board",
+  "structure": "A Bet -> build -> payoff",
+  "form": "engraved plaque",
+  "wildcard": "colour drains to mono, the answer returns the colour",
+  "wows": [
+   "chain reaction",
+   "strobe / ghost trail"
+  ],
+  "fits": [
+   "A",
+   "D"
+  ],
+  "form_fits": [
+   "engraved plaque",
+   "scoreboard",
+   "paper label / tag"
+  ],
+  "wow_fits": [
+   "chain reaction",
+   "strobe / ghost trail",
+   "perfect fit / click",
+   "impossible camera"
+  ],
+  "rolls": 0,
+  "claimed": true,
+  "date": "2026-12-27"
+ },
+ {
+  "reel": "plane_treadmill",
+  "structure": "C Fake-out (obvious answer wins ~35%, then reversal)",
+  "form": "stencilled sign",
+  "wildcard": "top-down only",
+  "wows": [
+   "strobe / ghost trail",
+   "light change on the beat"
+  ],
+  "fits": [
+   "A",
+   "C"
+  ],
+  "form_fits": [
+   "stencilled sign",
+   "scoreboard",
+   "camera overlay (REC/timecode)"
+  ],
+  "wow_fits": [
+   "impossible camera",
+   "strobe / ghost trail",
+   "split -> merge",
+   "light change on the beat"
+  ],
+  "rolls": 0,
+  "claimed": true,
+  "date": "2026-12-27"
+ },
+ {
+  "reel": "paper_tube",
+  "structure": "F Transformation (one object becomes the other)",
+  "form": "printed on the hero object",
+  "wildcard": "the answer arrives on the off-beat, not the downbeat",
+  "wows": [
+   "transformation",
+   "bullet-time"
+  ],
+  "fits": [
+   "A",
+   "C",
+   "D",
+   "F"
+  ],
+  "form_fits": [
+   "marquee letter board",
+   "paper label / tag",
+   "printed on the hero object"
+  ],
+  "wow_fits": [
+   "transformation",
+   "perfect fit / click",
+   "cutaway / x-ray",
+   "bullet-time"
+  ],
+  "rolls": 0,
+  "claimed": true,
+  "date": "2026-12-27"
+ },
+ {
+  "reel": "bullet_drop",
+  "structure": "H Slow-mo dissection (real speed, then slow-motion truth)",
+  "form": "floating type (no plate)",
+  "wildcard": "no header for the first 2 s (the picture asks alone)",
+  "wows": [
+   "split -> merge",
+   "strobe / ghost trail"
+  ],
+  "fits": [
+   "B",
+   "H"
+  ],
+  "form_fits": [
+   "camera overlay (REC/timecode)",
+   "floating type (no plate)",
+   "projected light"
+  ],
+  "wow_fits": [
+   "strobe / ghost trail",
+   "bullet-time",
+   "split -> merge"
+  ],
+  "rolls": 1,
+  "claimed": true,
+  "date": "2026-12-27"
+ },
+ {
+  "reel": "australia_moon",
+  "structure": "A Bet -> build -> payoff",
+  "form": "projected light",
+  "wildcard": "split screen as the main view",
+  "wows": [
+   "impossible camera",
+   "scale jump"
+  ],
+  "fits": [
+   "A",
+   "D",
+   "E",
+   "G"
+  ],
+  "form_fits": [
+   "floating type (no plate)",
+   "projected light",
+   "printed on the hero object",
+   "paper label / tag"
+  ],
+  "wow_fits": [
+   "true-scale surprise",
+   "impossible camera",
+   "light change on the beat",
+   "perfect fit / click",
+   "scale jump"
+  ],
+  "rolls": 1,
+  "claimed": true,
+  "date": "2026-12-27"
+ },
+ {
+  "reel": "betelgeuse_suns",
+  "structure": "E Reveal pull-back (mystery detail -> scale reveal is the answer)",
+  "form": "neon sign",
+  "wildcard": "hand-made prop look (paper, clay, wood) instead of glossy CG",
+  "wows": [
+   "chain reaction",
+   "light change on the beat"
+  ],
+  "fits": [
+   "A",
+   "D",
+   "E",
+   "G"
+  ],
+  "form_fits": [
+   "floating type (no plate)",
+   "mission display",
+   "projected light",
+   "neon sign"
+  ],
+  "wow_fits": [
+   "scale jump",
+   "light change on the beat",
+   "impossible camera",
+   "true-scale surprise",
+   "chain reaction"
+  ],
+  "rolls": 1,
+  "claimed": true,
+  "date": "2026-12-27"
+ },
+ {
+  "reel": "penny_double",
+  "structure": "C Fake-out (obvious answer wins ~35%, then reversal)",
+  "form": "paper label / tag",
+  "wildcard": "top-down only",
+  "wows": [
+   "perfect fit / click",
+   "transformation"
+  ],
+  "fits": [
+   "B",
+   "C",
+   "D"
+  ],
+  "form_fits": [
+   "printed on the hero object",
+   "paper label / tag",
+   "chalk / handwritten",
+   "scoreboard"
+  ],
+  "wow_fits": [
+   "scale jump",
+   "transformation",
+   "true-scale surprise",
+   "chain reaction",
+   "perfect fit / click"
+  ],
+  "rolls": 1,
+  "claimed": true,
+  "date": "2026-12-27"
+ },
+ {
+  "reel": "all_gold",
+  "structure": "D On the brink (fill to the limit: fit or overflow?)",
+  "form": "stencilled sign",
+  "wildcard": "macro lens throughout (tiny depth of field)",
+  "wows": [
+   "true-scale surprise",
+   "cutaway / x-ray"
+  ],
+  "fits": [
+   "A",
+   "C",
+   "D",
+   "E"
+  ],
+  "form_fits": [
+   "scoreboard",
+   "stencilled sign",
+   "neon sign",
+   "projected light"
+  ],
+  "wow_fits": [
+   "true-scale surprise",
+   "light change on the beat",
+   "scale jump",
+   "cutaway / x-ray",
+   "perfect fit / click"
+  ],
+  "rolls": 1,
+  "claimed": true,
+  "date": "2026-12-27"
+ }
+]

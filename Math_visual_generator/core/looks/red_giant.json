@@ -1,0 +1,9 @@
+{
+ "name": "red_giant",
+ "about": "Deep space lit red: Orion in the real night sky, then a true-scale inner solar system where Betelgeuse takes the Sun's place. Near-black maroon space, a red-orange star with boiling convection cells and limb darkening, thin cool-white true-scale orbit rings, Earth's ring in blue; RED #FF5A36 only for the header accent and the answer; brand gold for the counter. Standalone reel betelgeuse_suns.",
+ "identity": {"palette": "red_giant (reel-only look)", "fonts": "Agency FB Bold", "captions": "none", "voice": "none", "grade": 2},
+ "palette": {"bg": "#070102", "main": "#FFF1E6", "accent": "#FF5A36", "dim": "#2A0D08"},
+ "light": {"kind": "space", "key": {"color": "#FF8A4A", "intensity": 3.0, "dir": [0, 0, 0]}, "rim": {"color": "#000000", "intensity": 0.0},
+  "env": "none (the star is the only light)", "shadows": "none"},
+ "grade": {"expo": 0.0, "bloom": 0.08, "grain": 3, "vignette": 0.3, "paper_texture": false}
+}

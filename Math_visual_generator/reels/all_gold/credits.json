@@ -1,0 +1,23 @@
+[
+ {
+  "file": "three/public/if_night.jpg (reused from iss_falling)",
+  "source": "https://wvs.earthdata.nasa.gov (NASA Worldview snapshot: VIIRS Black Marble, 2016)",
+  "author": "NASA Earth Observatory / NASA GSFC (Black Marble)",
+  "licence": "public domain (NASA data)",
+  "checked": "2026-12-27"
+ },
+ {
+  "file": "(fact, not an asset) total above-ground stock 224,200 t, end-Q3 2026; 'around two-thirds mined since 1950'; 'cube ... around 22.6 metres'",
+  "source": "https://www.gold.org/goldhub/data/how-much-gold",
+  "author": "World Gold Council (Metals Focus, Refinitiv GFMS), page dated 3 Nov 2026",
+  "licence": "fact cited, no material reproduced",
+  "checked": "2026-12-27"
+ },
+ {
+  "file": "everything else (stadium, pitch, gold, Earth layers, sound)",
+  "source": "procedural, made for this reel (three.js / core/reel/sfx.py)",
+  "author": "NUMBERSTRUCK",
+  "licence": "own work",
+  "checked": "2026-12-27"
+ }
+]

@@ -1,0 +1,19 @@
+{
+ "name": "point_nine_reel",
+ "engine": "remotion",
+ "comp": "spec-shot",
+ "dur": 18.5,
+ "spec": "shots.json",
+ "props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "safe_scenery": [
+  [
+   950,
+   1330
+  ]
+ ]
+}

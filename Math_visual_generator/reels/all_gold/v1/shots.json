@@ -1,0 +1,388 @@
+{
+ "name": "all_gold_reel",
+ "kind": "reel",
+ "look": "night_stadium",
+ "about": "All mined gold: fill a stadium? 224,200 t (World Gold Council, end-Q3 2026) as one gold cube on the centre spot of an empty floodlit stadium, era by era (before 1848 ~10,000 t est., by 1950 ~one third, today). It stops at 22.6 m: it covers just the centre circle. Then a dive to the core (estimated > 99% of Earth's gold). REELS_PLANS #29, standalone winner sibling of water_ball.",
+ "dur": 21.0,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#050913",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   1.5,
+   "land"
+  ],
+  [
+   2.0,
+   "rain"
+  ],
+  [
+   4.5,
+   "rush"
+  ],
+  [
+   6.5,
+   "arrive"
+  ],
+  [
+   8.5,
+   "surge"
+  ],
+  [
+   10.5,
+   "storeys"
+  ],
+  [
+   12.5,
+   "payoff"
+  ],
+  [
+   14.5,
+   "glint"
+  ],
+  [
+   15.5,
+   "dive"
+  ],
+  [
+   17.5,
+   "core"
+  ],
+  [
+   19.5,
+   "coda"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "shots": [
+  {
+   "template": "hero:all_gold_reel",
+   "custom": "three/src/shots/all_gold_reel.tsx",
+   "note": "night stadium (procedural, real pitch size), the first bar, the gold cube at true scale per era, the dive to the core",
+   "params": {}
+  }
+ ],
+ "sound": {
+  "tail": 0.8,
+  "cuts": {
+   "bet": [
+    [
+     "tick(58, 1.5)",
+     0.3
+    ],
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "whoosh(1.5, 1, False)",
+     0.45
+    ],
+    [
+     "bar_glint(2)",
+     0.3
+    ]
+   ],
+   "land": [
+    [
+     "bar_clink(3, 1.0, 1.0)",
+     0.95
+    ],
+    [
+     "kick(4, 0.6)",
+     0.4
+    ],
+    [
+     "stomp(5, 0.6)",
+     0.25
+    ]
+   ],
+   "rain": [
+    [
+     "stomp(6, 0.8)",
+     0.6
+    ],
+    [
+     "bar_clink(7, 1.06, 0.8)",
+     0.5
+    ]
+   ],
+   "rush": [
+    [
+     "stomp(8, 0.9)",
+     0.65
+    ],
+    [
+     "bar_clink(9, 1.12, 0.9)",
+     0.55
+    ],
+    [
+     "whoosh(0.8, 10, True)",
+     0.3
+    ]
+   ],
+   "arrive": [
+    [
+     "tick(11, 1.3)",
+     0.3
+    ],
+    [
+     "bar_clink(12, 1.19, 0.8)",
+     0.45
+    ],
+    [
+     "arena_clap(13)",
+     0.45
+    ]
+   ],
+   "surge": [
+    [
+     "kick(14, 1.0)",
+     0.7
+    ],
+    [
+     "stomp(15, 1.1)",
+     0.7
+    ],
+    [
+     "bar_clink(16, 1.26, 1.0)",
+     0.55
+    ]
+   ],
+   "storeys": [
+    [
+     "stomp(17, 1.1)",
+     0.7
+    ],
+    [
+     "bar_clink(18, 1.33, 1.0)",
+     0.55
+    ],
+    [
+     "arena_clap(19)",
+     0.5
+    ]
+   ],
+   "payoff": [
+    [
+     "logo_chime()",
+     0.85
+    ],
+    [
+     "gong_thunk(hz(31), 7.0)",
+     1.0
+    ],
+    [
+     "sub_drop(3.5)",
+     0.55
+    ],
+    [
+     "bar_clink(20, 0.8, 1.2)",
+     0.6
+    ]
+   ],
+   "glint": [
+    [
+     "tick(26, 1.4)",
+     0.3
+    ],
+    [
+     "bar_clink(27, 1.5, 0.6)",
+     0.35
+    ],
+    [
+     "bar_glint(21)",
+     0.35
+    ],
+    [
+     "glass_tone(hz(79), 2.2, 0.02)",
+     0.16
+    ]
+   ],
+   "dive": [
+    [
+     "whoosh(1.1, 22, False)",
+     0.6
+    ],
+    [
+     "rumble(1.8, 23)",
+     0.5
+    ],
+    [
+     "tick(24, 1.2)",
+     0.3
+    ]
+   ],
+   "core": [
+    [
+     "sub_drop(2.5)",
+     0.35
+    ],
+    [
+     "bell(hz(67), 3.5)",
+     0.22
+    ],
+    [
+     "glass_tone(hz(74), 3.0, 0.05)",
+     0.18
+    ],
+    [
+     "bar_glint(25)",
+     0.25
+    ]
+   ],
+   "coda": [
+    [
+     "bell(hz(74), 3.5)",
+     0.18
+    ],
+    [
+     "glass_tone(hz(83), 2.4, 0.05)",
+     0.12
+    ]
+   ],
+   "*": []
+  },
+  "bed": [
+   {
+    "sound": "stomp(100 + i, 0.8)",
+    "every": [
+     "rain",
+     "payoff - 0.01",
+     "1.0"
+    ],
+    "offsets": [
+     [
+      0.0,
+      0.42
+     ],
+     [
+      0.25,
+      0.38
+     ]
+    ],
+    "gain": "g * (0.65 + 0.35 * (h >= surge))",
+    "avoid_cuts": 0.03
+   },
+   {
+    "sound": "arena_clap(300 + i)",
+    "every": [
+     "rain",
+     "payoff - 0.01",
+     "1.0"
+    ],
+    "offsets": [
+     [
+      0.5,
+      0.42
+     ]
+    ],
+    "gain": "g * (0.65 + 0.35 * (h >= surge))"
+   },
+   {
+    "sound": "bar_clink(500 + i, 1.0 + 0.45 * (b - rain) / (payoff - rain), 0.55)",
+    "every": [
+     "rain + 0.5",
+     "payoff - 0.01",
+     "0.5"
+    ],
+    "gain": 0.16,
+    "pan": "0.35 * ((i % 2) * 2 - 1)",
+    "avoid_cuts": 0.1
+   },
+   {
+    "sound": "pour_hiss(rush - rain, 30, 0.45)",
+    "at": "rain",
+    "gain": 0.22
+   },
+   {
+    "sound": "pour_hiss(surge - rush, 31, 0.7)",
+    "at": "rush",
+    "gain": 0.28
+   },
+   {
+    "sound": "pour_hiss(payoff - surge, 32, 1.0)",
+    "at": "surge",
+    "gain": 0.36
+   },
+   {
+    "sound": "bowed_metal(hz(43), payoff + 0.4, 40)",
+    "at": 0,
+    "gain": 0.5
+   },
+   {
+    "sound": "pad([43, 50, 55, 58], 0, payoff, payoff + 0.6, 800, 0.028)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "choir([55, 58, 62], payoff - surge + 0.4, 1.6, 0.05)",
+    "at": "surge",
+    "gain": 0.8
+   },
+   {
+    "sound": "riser(payoff - surge, 41, 0.8)",
+    "at": "surge",
+    "gain": 0.32
+   },
+   {
+    "sound": "choir([43, 55, 59, 62, 67], DUR - payoff + 0.8, 0.12, 0.06)",
+    "at": "payoff",
+    "gain": 1.0
+   },
+   {
+    "sound": "bowed_metal(hz(55), DUR - payoff + 0.8, 42)",
+    "at": "payoff",
+    "gain": 0.45
+   },
+   {
+    "sound": "bowed_metal(hz(59), DUR - payoff + 0.8, 43)",
+    "at": "payoff + 0.05",
+    "gain": 0.3
+   },
+   {
+    "sound": "pad([43, 50, 55, 59, 62], payoff, LONG, LONG, 1600, 0.045)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "glass_tone(hz([79, 83, 86, 91][i % 4]), 2.2, 0.08)",
+    "every": [
+     "core + 0.5",
+     "DUR - 0.6",
+     "1.0"
+    ],
+    "gain": 0.08,
+    "pan": "0.35 * ((i % 2) * 2 - 1)"
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.6,
+    0.12
+   ],
+   "b_reverb": [
+    3.6,
+    0.3
+   ],
+   "a_drive": 1.15,
+   "b_drive": 1.2
+  }
+ }
+}

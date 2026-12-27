@@ -1,0 +1,9 @@
+{
+ "name": "retro_kitchen",
+ "about": "A sunlit retro kitchen cut away like a dollhouse: mint cabinets, cream-and-mint checker floor, warm oak table, a red-topped wall calendar, a butter-yellow house on a lawn under a blue sky; a leather briefcase of plain green-banded bills; copper coins (US-cent size, generic face). COPPER ACCENT #F08A4B for the header word and the answer; brand gold for the counter. Payoff: the copper column's top coin in orbit over a real Blue Marble Earth. Standalone reel penny_double.",
+ "identity": {"palette": "retro_kitchen (reel-only look)", "fonts": "Gill Sans Ultra Bold Condensed", "captions": "none", "voice": "none", "grade": 2},
+ "palette": {"bg": "#EFE3CF", "main": "#FFF8EC", "accent": "#F08A4B", "dim": "#163A30"},
+ "light": {"kind": "daylight", "key": {"color": "#FFE2BC", "intensity": 3.3, "dir": [0.5, 0.82, 0.35]}, "rim": {"color": "#FFF1DA", "intensity": 1.1},
+  "env": "RoomEnvironment 0.55 + sky hemisphere", "shadows": "directional, soft (PCF)"},
+ "grade": {"expo": 0.0, "bloom": 0.0, "grain": 0, "vignette": 0.3, "paper_texture": false}
+}

@@ -1,0 +1,113 @@
+{
+ "name": "museum_board",
+ "about": "A warm, dim science-museum gallery (spot-lit exhibits, soft bokeh behind); a tall lacquered walnut-and-glass probability machine with an ivory back panel, brass pegs and brass bin dividers; 3,000 chrome ball bearings; ELECTRIC BLUE only for the formula curve and the answer word; standalone reel galton_board.",
+ "identity": {
+  "palette": "museum_board (reel-only look)",
+  "fonts": "Franklin Gothic Heavy / Franklin Gothic Demi",
+  "captions": "none",
+  "voice": "none",
+  "grade": 2
+ },
+ "palette": {
+  "bg": "#1E140D",
+  "main": "#FFF4E2",
+  "accent": "#5CCBFF",
+  "dim": "#3A2416"
+ },
+ "light": {
+  "kind": "gallery spot",
+  "key": {
+   "color": "#FFD9A6",
+   "intensity": 3.0,
+   "dir": [
+    -0.15,
+    0.6,
+    0.78
+   ]
+  },
+  "rim": {
+   "color": "#9FC4FF",
+   "intensity": 0.25
+  },
+  "env": "RoomEnvironment PMREM (dim)",
+  "shadows": "spot, soft"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.1,
+  "grain": 3,
+  "vignette": 0.3,
+  "paper_texture": false
+ },
+ "text": {
+  "headline": {
+   "font": "Franklin Gothic Heavy",
+   "weight": 400,
+   "size": 70,
+   "lineHeight": 1.08,
+   "letterSpacing": 1,
+   "color": "#FFF4E2",
+   "shadow": {
+    "dy": 3,
+    "blur": 12,
+    "a": 0.7,
+    "glow": 24,
+    "ga": 0.35
+   },
+   "rise": 10
+  },
+  "subline": {
+   "font": "Franklin Gothic Demi",
+   "weight": 400,
+   "size": 48,
+   "lineHeight": 1.15,
+   "color": "#FFF4E2",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.85,
+    "glow": 26,
+    "ga": 0.5
+   }
+  },
+  "cta": {
+   "font": "Franklin Gothic Demi",
+   "weight": 400,
+   "size": 50,
+   "letterSpacing": 1,
+   "color": "#FFF4E2",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.65
+   }
+  }
+ },
+ "arrow": {
+  "color": "#5CCBFF",
+  "width": 5,
+  "head": 24
+ },
+ "note": {
+  "color": "#3A2416",
+  "font": "Franklin Gothic Demi"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "C# minor -> C# major",
+  "palette": [
+   "ball-bearing rain: a pitched ping per real peg strike (C# Kurd scale by peg column), density-driven",
+   "landing clacks on the pile",
+   "hand-pan (C# Kurd) ostinato on 8ths, low C# on the bar",
+   "soft vibraphone through the pour",
+   "a brass bin-gate clunk and a draining rush",
+   "vibraphone + pad C# major chord at the payoff"
+  ],
+  "music_style": "museum rain: hand-pan and vibes under a steady ball-bearing rain; C# minor turns C# major when the curve locks"
+ },
+ "used_by": [
+  "reels/galton_board"
+ ]
+}

@@ -18,7 +18,7 @@ CORE = Path(__file__).resolve().parent
 LOOKS = CORE / "looks"
 ROOT = CORE.parent
 TEMPLATES = {"text", "arrow", "note", "pin"}          # three/src/kit/SpecShot.tsx
-HEROES = {"black_hole_disk", "sunlight_reel", "magenta_reel", "bayes_positive", "monty_doors", "tv4k_reel", "orange_stack", "coin_rotation", "water_ball", "saturn_float", "antipodes_reel", "iss_falling", "moving_sofa_reel", "none"}                   # three/src/kit/heroes.tsx
+HEROES = {"paper_tube_reel", "bullet_drop_reel", "galton_board_reel", "black_hole_disk","sunlight_reel", "magenta_reel", "bayes_positive", "monty_doors", "tv4k_reel", "orange_stack", "coin_rotation", "water_ball", "saturn_float", "antipodes_reel", "iss_falling", "moving_sofa_reel", "pizza_size_reel", "point_nine_reel", "minus_twelfth_reel", "benford_reel", "jump_space_reel", "betelgeuse_suns_reel", "australia_moon_reel", "moon_orbit_sun_reel", "all_gold_reel", "penny_double_reel", "plane_treadmill_reel", "none"}                   # three/src/kit/heroes.tsx
 SAFE = {"top": 220, "bottom": 1500, "right": 940}      # 1080x1920: top 220, bottom 420, right 140 px stay clear
 
 
@@ -120,7 +120,7 @@ def check(d: Path) -> bool:
         worst = max((sum(1 for a, b, *_ in texts if a + 0.25 <= t < b - 0.25) for t in [k / 20 for k in range(int(dur * 20))]), default=0)
         say("PASS" if worst <= 3 else "FAIL", f"at most {worst} text items at once (card: <= 3)")
         first = [x for x in texts if x[0] <= 0 < x[1]]
-        words = len(re.findall(r"\d+(?:[.,]\d+)*|\w+", first[0][3])) if first else 0   # "1.3" and "1,300,000" are one word
+        words = len(re.findall(r"\d+(?:[.,]\d+)*(?:-\w+)*|\w+(?:['’]\w+)?(?:-\w+)*", first[0][3])) if first else 0   # "1.3", "1,300,000", "12-inch", "MOON'S" are one word
         cap = 6 if fr else 5                               # the signature frame's question: 3-6 words (REEL_CARD)
         say("PASS" if first and words <= cap else "FAIL", f"frame-0 bet on screen ({words} words, card: <= {cap})" if first else "no text at frame 0")
     if reel and "sound" not in spec and not (d / "audio.py").exists():
@@ -138,6 +138,10 @@ def timeline(d: Path):
                bpm=spec.get("bpm", 120.0), kinds=[k for _, k in spec["events"]])
     cfg = {"name": spec["name"], "engine": "remotion", "comp": "spec-shot", "dur": spec["dur"], "spec": "shots.json",
            "props": spec.get("hero_props", {}), "remotion_flags": spec.get("remotion_flags", {})}
+    if spec.get("safe_scenery"):
+        cfg["safe_scenery"] = spec["safe_scenery"]       # right-strip scenery bands for the safe-zone check (core/preflight.py)
+    if spec.get("safe_floor"):
+        cfg["safe_floor"] = spec["safe_floor"]           # time windows where top/bottom bands hold only scenery (core/preflight.py)
     (d / "reel.json").write_text(json.dumps(cfg, indent=1) + "\n", encoding="utf-8")
     for t, k in spec["events"]:
         print(f"{t:5.1f} s  {k}")

@@ -1,0 +1,113 @@
+{
+ "name": "mint_floor",
+ "about": "A bright daylit mint hall: pale polished concrete floor, cream brick wall with a band of tall steel-framed windows, a machine-green coin press, brass plates and fittings, 9 deep glass coin tubes on a green plinth with brass digit plaques; nickel-silver coins, GOLD only for coins that start with 1 (and the answer); standalone-style reel for benford (v2).",
+ "identity": {
+  "palette": "mint_floor (reel-only look)",
+  "fonts": "Copperplate Gothic Bold / Bahnschrift",
+  "captions": "none",
+  "voice": "none",
+  "grade": 2
+ },
+ "palette": {
+  "bg": "#E6E1D8",
+  "main": "#F7F1E3",
+  "accent": "#FFC93C",
+  "dim": "#2F5D50"
+ },
+ "light": {
+  "kind": "window",
+  "key": {
+   "color": "#FFE2B8",
+   "intensity": 3.2,
+   "dir": [
+    -0.45,
+    0.8,
+    -0.35
+   ]
+  },
+  "rim": {
+   "color": "#DCE8FF",
+   "intensity": 0.9
+  },
+  "env": "RoomEnvironment PMREM (bright)",
+  "shadows": "directional, soft"
+ },
+ "grade": {
+  "expo": 0.0,
+  "bloom": 0.08,
+  "grain": 3,
+  "vignette": 0.2,
+  "paper_texture": false
+ },
+ "text": {
+  "headline": {
+   "font": "Copperplate Gothic Bold",
+   "weight": 700,
+   "size": 70,
+   "lineHeight": 1.08,
+   "letterSpacing": 1,
+   "color": "#F7F1E3",
+   "shadow": {
+    "dy": 3,
+    "blur": 12,
+    "a": 0.7,
+    "glow": 24,
+    "ga": 0.35
+   },
+   "rise": 10
+  },
+  "subline": {
+   "font": "Copperplate Gothic Bold",
+   "weight": 700,
+   "size": 48,
+   "lineHeight": 1.15,
+   "color": "#F7F1E3",
+   "shadow": {
+    "dy": 2,
+    "blur": 12,
+    "a": 0.85,
+    "glow": 26,
+    "ga": 0.5
+   }
+  },
+  "cta": {
+   "font": "Bahnschrift",
+   "weight": 700,
+   "size": 50,
+   "letterSpacing": 1,
+   "color": "#F7F1E3",
+   "shadow": {
+    "dy": 2,
+    "blur": 14,
+    "a": 0.9,
+    "glow": 30,
+    "ga": 0.65
+   }
+  }
+ },
+ "arrow": {
+  "color": "#FFC93C",
+  "width": 5,
+  "head": 24
+ },
+ "note": {
+  "color": "#2F5D50",
+  "font": "Bahnschrift"
+ },
+ "sound": {
+  "bpm": 120,
+  "key": "E minor -> E major",
+  "palette": [
+   "hydraulic coin-press chunks",
+   "coin clinks tuned per tube (E minor pentatonic)",
+   "coin showers (flood, toss, rain, drain)",
+   "slap bass 8ths",
+   "claps on 2 and 4, 16th hats",
+   "brass E major + bells at the payoff"
+  ],
+  "music_style": "mint funk; the press hammers faster into the flood; a toss whoosh + riser; E minor turns E major at the payoff"
+ },
+ "used_by": [
+  "benford/reel"
+ ]
+}

@@ -1,0 +1,632 @@
+{
+ "name": "point_nine_reel",
+ "kind": "reel",
+ "look": "vault_gold",
+ "about": "v2 (2026-12-23, planned blind, 3D): 'Is 0.999… less than 1?' A steel rack between bookends 0 and 1 in a bank vault, nine gold plates in it (0.9), the last tenth glowing cyan. Each nine drops 9 plates 10x thinner into the gap; the camera dives x10 into the last slot each time; a real object sits in each gap (pencil, sand grain, hair, red blood cell, bacterium, virus) until the plates squeeze it out. Near 1 nm the gold is atoms; the plates after that are light (maths, not metal) and a gold atom can't fit the last gap. Long pull-back while the nines stream; the seams melt; one solid gold bar stamped 1; the vault door swings open. Hard cut to frame 0.",
+ "dur": 18.5,
+ "bpm": 120.0,
+ "design": [
+  1080,
+  1920
+ ],
+ "bg": "#06080C",
+ "beat_source": "own 120 BPM grid (no trend sound)",
+ "events": [
+  [
+   0.0,
+   "bet"
+  ],
+  [
+   0.5,
+   "tag"
+  ],
+  [
+   1.0,
+   "dive"
+  ],
+  [
+   2.0,
+   "c2"
+  ],
+  [
+   3.25,
+   "c3"
+  ],
+  [
+   4.5,
+   "c4"
+  ],
+  [
+   5.75,
+   "c5"
+  ],
+  [
+   7.0,
+   "c6"
+  ],
+  [
+   8.25,
+   "c7"
+  ],
+  [
+   9.5,
+   "c8"
+  ],
+  [
+   10.0,
+   "c9"
+  ],
+  [
+   10.75,
+   "c10"
+  ],
+  [
+   11.0,
+   "atom"
+  ],
+  [
+   12.5,
+   "back"
+  ],
+  [
+   14.5,
+   "payoff"
+  ],
+  [
+   16.5,
+   "full"
+  ]
+ ],
+ "payoff": "payoff",
+ "ranges": {},
+ "vars": {},
+ "hero_props": {},
+ "safe_scenery": [
+  [
+   950,
+   1330
+  ]
+ ],
+ "remotion_flags": {
+  "concurrency": "2",
+  "scale": "2",
+  "gl": "angle"
+ },
+ "shots": [
+  {
+   "template": "hero:point_nine_reel",
+   "custom": "three/src/shots/point_nine_reel.tsx",
+   "note": "3D hero: vault, rack 0..1, gold plate cascades x10 per level, objects in the gaps, atoms, pull-back, fused bar + stamp, vault door",
+   "params": {}
+  },
+  {
+   "template": "text",
+   "params": {
+    "style": "cta",
+    "x": 50,
+    "y": 1415,
+    "w": 870,
+    "text": "Why it's true → full video"
+   },
+   "in": "full",
+   "out": "dur + 1",
+   "fade": 0.3
+  }
+ ],
+ "sound": {
+  "tail": 0.7,
+  "cuts": {
+   "bet": [
+    [
+     "logo_sting()",
+     0.9
+    ],
+    [
+     "door_slam(1, 0.55, 1.2)",
+     0.6
+    ],
+    [
+     "kick(1, 1.0)",
+     0.45
+    ],
+    [
+     "tick(60, 1.5)",
+     0.3
+    ]
+   ],
+   "tag": [
+    [
+     "tick(64, 1.5)",
+     0.3
+    ],
+    [
+     "pluck(hz(62), 0.5, 1.2)",
+     0.3,
+     -0.3
+    ],
+    [
+     "pluck(hz(69), 0.5, 1.2)",
+     0.3,
+     0.3
+    ]
+   ],
+   "dive": [
+    [
+     "whoosh(1.0, 3, True)",
+     0.45
+    ],
+    [
+     "tick(61, 1.5)",
+     0.3
+    ]
+   ],
+   "atom": [
+    [
+     "glass_tone(hz(81), 2.0, 0.08)",
+     0.22
+    ],
+    [
+     "glass_tone(hz(86), 2.0, 0.08)",
+     0.16
+    ],
+    [
+     "held_breath(1.4, 4)",
+     0.3
+    ],
+    [
+     "tick(66, 1.5)",
+     0.3
+    ]
+   ],
+   "back": [
+    [
+     "riser(2.0, 13, 1.0)",
+     0.95
+    ],
+    [
+     "whoosh(1.8, 14, False)",
+     0.4
+    ],
+    [
+     "tick(67, 1.5)",
+     0.3
+    ],
+    [
+     "kick(68, 0.6)",
+     0.3
+    ]
+   ],
+   "payoff": [
+    [
+     "drop_hit()",
+     0.85
+    ],
+    [
+     "sub_drop(2.6)",
+     0.4
+    ],
+    [
+     "logo_chime()",
+     0.9
+    ],
+    [
+     "door_slam(2, 0.45, 1.4)",
+     0.55
+    ],
+    [
+     "rumble(2.2, 5)",
+     0.35
+    ],
+    [
+     "brass([50, 57, 62, 66, 69], 3.2, 0.03, 1.0, 1)",
+     0.6
+    ],
+    [
+     "tick(71, 1.5)",
+     0.3
+    ]
+   ],
+   "full": [
+    [
+     "glass(19, 3300)",
+     0.16
+    ]
+   ],
+   "*": [
+    [
+     "tick(65, 1.3)",
+     0.18
+    ]
+   ]
+  },
+  "bed": [
+   {
+    "sound": "pluck(hz([38, 45, 50, 45, 41, 45, 50, 53][i % 8] + (0 if b < c6 else 2 if b < c9 else 4)), 0.42, 0.7)",
+    "every": [
+     "0.0",
+     "back",
+     "0.25"
+    ],
+    "gain": "0.16 if i % 2 == 0 else 0.09",
+    "pan": -0.12,
+    "avoid_cuts": 0.03
+   },
+   {
+    "sound": "tick(200 + i, 0.8)",
+    "every": [
+     "0.25",
+     "back",
+     "0.5"
+    ],
+    "gain": 0.12,
+    "pan": 0.25
+   },
+   {
+    "sound": "pad([38, 50, 53, 57], 0.0, back + 0.3, back + 1.5, 700, 0.03)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "organ([50, 57, 62, 66, 69, 74], DUR - payoff + 1.5, 0.12, 0.55)",
+    "at": "payoff",
+    "gain": 0.55
+   },
+   {
+    "sound": "pluck(hz([62, 66, 69, 74, 69, 66][i % 6]), 0.5, 1.2)",
+    "every": [
+     "payoff + 1.0",
+     "LONG",
+     "0.5"
+    ],
+    "gain": 0.2,
+    "pan": 0.15
+   },
+   {
+    "sound": "pad([50, 57, 62, 66, 69], payoff, LONG, LONG, 1400, 0.05)",
+    "at": 0,
+    "gain": 1.0
+   },
+   {
+    "sound": "snare(800 + i, 0.12)",
+    "every": [
+     "back",
+     "payoff - 0.05",
+     "0.125"
+    ],
+    "gain": "0.04 + 0.3 * ((h - back) / (payoff - back)) ** 2",
+    "pan": "0.2 * ((i % 2) * 2 - 1)"
+   },
+   {
+    "sound": "pluck(hz(62 + [0, 2, 4, 5, 7, 9, 11, 12][i % 8] + 12 * (i // 8)), 0.25, 1.4)",
+    "every": [
+     "back",
+     "payoff - 0.05",
+     "0.125"
+    ],
+    "gain": 0.14,
+    "pan": 0.1
+   },
+   {
+    "sound": "glass(300 + 1 * 10 + j, 420.0 * (1 + 0.025 * j), 1.0 + 0.05 * 1)",
+    "each": [
+     0.0
+    ],
+    "at": "n",
+    "gain": 0.34,
+    "pan": "0.25 * ((j % 3) - 1)"
+   },
+   {
+    "sound": "kick(401, 0.94)",
+    "each": [
+     0.0
+    ],
+    "at": "n",
+    "gain": 0.32
+   },
+   {
+    "sound": "glass(300 + 2 * 10 + j, 533.4 * (1 + 0.025 * j), 1.0 + 0.05 * 2)",
+    "each": [
+     2.0,
+     2.055,
+     2.11,
+     2.165,
+     2.22,
+     2.275,
+     2.33,
+     2.385,
+     2.44
+    ],
+    "at": "n",
+    "gain": 0.34,
+    "pan": "0.25 * ((j % 3) - 1)"
+   },
+   {
+    "sound": "kick(402, 0.88)",
+    "each": [
+     2.44
+    ],
+    "at": "n",
+    "gain": 0.32
+   },
+   {
+    "sound": "glass(300 + 3 * 10 + j, 677.4 * (1 + 0.025 * j), 1.0 + 0.05 * 3)",
+    "each": [
+     3.25,
+     3.305,
+     3.36,
+     3.415,
+     3.47,
+     3.525,
+     3.58,
+     3.635,
+     3.69
+    ],
+    "at": "n",
+    "gain": 0.34,
+    "pan": "0.25 * ((j % 3) - 1)"
+   },
+   {
+    "sound": "kick(403, 0.82)",
+    "each": [
+     3.69
+    ],
+    "at": "n",
+    "gain": 0.32
+   },
+   {
+    "sound": "glass(300 + 4 * 10 + j, 860.3 * (1 + 0.025 * j), 1.0 + 0.05 * 4)",
+    "each": [
+     4.5,
+     4.555,
+     4.61,
+     4.665,
+     4.72,
+     4.775,
+     4.83,
+     4.885,
+     4.94
+    ],
+    "at": "n",
+    "gain": 0.34,
+    "pan": "0.25 * ((j % 3) - 1)"
+   },
+   {
+    "sound": "kick(404, 0.76)",
+    "each": [
+     4.94
+    ],
+    "at": "n",
+    "gain": 0.32
+   },
+   {
+    "sound": "glass(300 + 5 * 10 + j, 1092.6 * (1 + 0.025 * j), 1.0 + 0.05 * 5)",
+    "each": [
+     5.75,
+     5.805,
+     5.86,
+     5.915,
+     5.97,
+     6.025,
+     6.08,
+     6.135,
+     6.19
+    ],
+    "at": "n",
+    "gain": 0.34,
+    "pan": "0.25 * ((j % 3) - 1)"
+   },
+   {
+    "sound": "kick(405, 0.7)",
+    "each": [
+     6.19
+    ],
+    "at": "n",
+    "gain": 0.32
+   },
+   {
+    "sound": "glass(300 + 6 * 10 + j, 1387.6 * (1 + 0.025 * j), 1.0 + 0.05 * 6)",
+    "each": [
+     7.0,
+     7.055,
+     7.11,
+     7.165,
+     7.22,
+     7.275,
+     7.33,
+     7.385,
+     7.44
+    ],
+    "at": "n",
+    "gain": 0.34,
+    "pan": "0.25 * ((j % 3) - 1)"
+   },
+   {
+    "sound": "kick(406, 0.64)",
+    "each": [
+     7.44
+    ],
+    "at": "n",
+    "gain": 0.32
+   },
+   {
+    "sound": "glass(300 + 7 * 10 + j, 1762.3 * (1 + 0.025 * j), 1.0 + 0.05 * 7)",
+    "each": [
+     8.25,
+     8.305,
+     8.36,
+     8.415,
+     8.47,
+     8.525,
+     8.58,
+     8.635,
+     8.69
+    ],
+    "at": "n",
+    "gain": 0.34,
+    "pan": "0.25 * ((j % 3) - 1)"
+   },
+   {
+    "sound": "kick(407, 0.58)",
+    "each": [
+     8.69
+    ],
+    "at": "n",
+    "gain": 0.32
+   },
+   {
+    "sound": "glass(300 + 8 * 10 + j, 2238.1 * (1 + 0.025 * j), 1.0 + 0.05 * 8)",
+    "each": [
+     9.5,
+     9.555,
+     9.61,
+     9.665,
+     9.72,
+     9.775,
+     9.83,
+     9.885,
+     9.94
+    ],
+    "at": "n",
+    "gain": 0.34,
+    "pan": "0.25 * ((j % 3) - 1)"
+   },
+   {
+    "sound": "kick(408, 0.52)",
+    "each": [
+     9.94
+    ],
+    "at": "n",
+    "gain": 0.32
+   },
+   {
+    "sound": "glass(300 + 9 * 10 + j, 2842.4 * (1 + 0.025 * j), 1.0 + 0.05 * 9)",
+    "each": [
+     10.0,
+     10.055,
+     10.11,
+     10.165,
+     10.22,
+     10.275,
+     10.33,
+     10.385,
+     10.44
+    ],
+    "at": "n",
+    "gain": 0.34,
+    "pan": "0.25 * ((j % 3) - 1)"
+   },
+   {
+    "sound": "kick(409, 0.46)",
+    "each": [
+     10.44
+    ],
+    "at": "n",
+    "gain": 0.32
+   },
+   {
+    "sound": "glass(300 + 10 * 10 + j, 3609.8 * (1 + 0.025 * j), 1.0 + 0.05 * 10)",
+    "each": [
+     10.75,
+     10.805,
+     10.86,
+     10.915,
+     10.97,
+     11.025,
+     11.08,
+     11.135,
+     11.19
+    ],
+    "at": "n",
+    "gain": 0.22,
+    "pan": "0.25 * ((j % 3) - 1)"
+   },
+   {
+    "sound": "glass(500 + j, 2600 * 1.03 ** j, 1.3)",
+    "each": [
+     12.5,
+     12.625,
+     12.75,
+     12.875,
+     13.0,
+     13.125,
+     13.25,
+     13.375,
+     13.5,
+     13.625,
+     13.75,
+     13.875,
+     14.0,
+     14.125,
+     14.25,
+     14.375
+    ],
+    "at": "n",
+    "gain": 0.24,
+    "pan": "0.3 * ((j % 2) * 2 - 1)"
+   },
+   {
+    "sound": "whoosh(0.35, 600, True)",
+    "at": 3.4,
+    "gain": 0.22,
+    "pan": 0.2
+   },
+   {
+    "sound": "whoosh(0.35, 601, True)",
+    "at": 4.65,
+    "gain": 0.22,
+    "pan": 0.2
+   },
+   {
+    "sound": "whoosh(0.35, 602, True)",
+    "at": 5.9,
+    "gain": 0.22,
+    "pan": 0.2
+   },
+   {
+    "sound": "whoosh(0.35, 603, True)",
+    "at": 7.15,
+    "gain": 0.22,
+    "pan": 0.2
+   },
+   {
+    "sound": "whoosh(0.35, 604, True)",
+    "at": 8.4,
+    "gain": 0.22,
+    "pan": 0.2
+   },
+   {
+    "sound": "whoosh(0.35, 605, True)",
+    "at": 9.65,
+    "gain": 0.22,
+    "pan": 0.2
+   },
+   {
+    "sound": "marble(701, 1.25, 1.0)",
+    "at": "atom + 0.5",
+    "gain": 0.4
+   },
+   {
+    "sound": "marble(702, 1.35, 0.6)",
+    "at": "atom + 0.78",
+    "gain": 0.3
+   },
+   {
+    "sound": "marble(703, 1.45, 0.35)",
+    "at": "atom + 0.94",
+    "gain": 0.2
+   }
+  ],
+  "master": {
+   "a_reverb": [
+    1.4,
+    0.12
+   ],
+   "b_reverb": [
+    2.0,
+    0.18
+   ],
+   "a_drive": 1.1,
+   "b_drive": 1.15
+  }
+ }
+}

@@ -1,0 +1,314 @@
+{
+ "title": "One 18-inch pizza has more pizza than two 12-inch ones",
+ "scene_class": "PizzaSize",
+ "output": "pizza_size.mp4",
+ "rate": "-4%",
+ "caption_italic": [],
+ "caption_subs": {},
+ "structure": "steady",
+ "sections": [
+  {
+   "id": "hook",
+   "voice_at": 0.5,
+   "lead": 0.0,
+   "text": "One eighteen-inch pizza has more pizza than two twelve-inch pizzas. [0.4] That sounds wrong. Twelve plus twelve is twenty-four inches of pizza. [0.3] Eighteen is less."
+  },
+  {
+   "id": "bet",
+   "gap": 0.8,
+   "lead": 0.3,
+   "text": "So here's your bet. Same toppings, same table. [0.3] One big pizza, or two smaller ones: which is more pizza? [0.4] Pause and pick a side. [0.9] Got it? Let's check."
+  },
+  {
+   "id": "count",
+   "gap": 0.7,
+   "lead": 0.3,
+   "text": "Cut every pizza into one-inch squares, edge bits included, and count them. [0.4] Each twelve-inch pizza: about a hundred and thirteen squares. [0.4] Two of them: two hundred and twenty-six."
+  },
+  {
+   "id": "big",
+   "gap": 0.7,
+   "lead": 0.3,
+   "hit": "over",
+   "text": "Now the eighteen-inch. Watch the counter. [0.5] Two hundred and fifty-four. [0.5] Move every small-pizza square onto it. [0.3] The small squares run out first. [0.4] Twenty-eight spots are left over."
+  },
+  {
+   "id": "quarter",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Twenty-eight squares is a quarter of a twelve-inch pizza. [0.4] So it isn't close. The big one is two small pizzas, plus a free quarter."
+  },
+  {
+   "id": "wonder",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "But how? [1.3] The small ones have more width. Twenty-four inches against eighteen. [0.4] So where does all that extra pizza come from?",
+   "hit": "how"
+  },
+  {
+   "id": "double",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Start with something easier: a square cracker. [0.3] Make one twice as wide. [0.4] How many small crackers fit inside it? [1.0] Not two. [0.3] Four. [0.4] It's twice as wide, and also twice as tall.",
+   "hit": "Four"
+  },
+  {
+   "id": "triple",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Three times as wide? [0.4] Three rows of three. Nine crackers. [0.4] The width grew three times. The floor it covers grew three times three."
+  },
+  {
+   "id": "secret",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "That's the whole secret. [0.3] Area grows with the width, times the width. [0.4] Your eye watches one direction. The pizza grows in two at once."
+  },
+  {
+   "id": "test",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Quick test. How many eight-inch pizzas make one sixteen-inch? [1.0] It's twice as wide, so it holds four times the pizza. [0.4] It takes four eight-inch pizzas, not two."
+  },
+  {
+   "id": "boxes",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "But pizzas aren't square. [0.4] So put each one in the square box it comes in. [0.3] A round pizza fills the same share of its box, whatever the size. Just over three quarters."
+  },
+  {
+   "id": "blocks",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Now cut both boxes into six-inch blocks. Six fits both: twelve is two sixes, eighteen is three. [0.4] The twelve-inch box: two by two, four blocks. [0.5] The eighteen-inch box: three by three, nine blocks."
+  },
+  {
+   "id": "reveal",
+   "gap": 1.1,
+   "lead": 0.4,
+   "hit": "against",
+   "text": "So the two small boxes cover four plus four. [0.4] The big box covers nine. [0.6] Eight against nine. [0.6] Every box holds the same share of pizza, so the big pizza wins. [1.2] No pi, no calculator. Nine beats eight."
+  },
+  {
+   "id": "counter",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "You can do this at the counter. [0.3] Square each width. Twelve times twelve is a hundred and forty-four. Two of those: two eighty-eight. [0.4] Eighteen times eighteen: three twenty-four. [0.4] Bigger number, more pizza."
+  },
+  {
+   "id": "fourteen",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Try a ten and a fourteen. [0.4] Ten squared is a hundred. Fourteen squared is a hundred and ninety-six. [0.4] One fourteen-inch holds almost two ten-inch pizzas."
+  },
+  {
+   "id": "crust",
+   "gap": 1.3,
+   "lead": 0.4,
+   "text": "And for the part you actually want, the gap is even bigger. [0.4] Look at the crust. [0.4] Say every pizza has a one-inch rim of crust, whatever its size."
+  },
+  {
+   "id": "toppings",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "On a twelve-inch pizza, that rim is about thirty percent of the pizza. On the eighteen, about a fifth. [0.5] Count only the part with toppings, and the big pizza has more than a quarter more than the two small ones."
+  },
+  {
+   "id": "shrink",
+   "gap": 1.2,
+   "lead": 0.4,
+   "text": "The same rule can work against you. [0.4] Picture a twelve-inch pizza, quietly made one inch smaller. [0.4] The width shrinks by about eight percent. [0.4] The pizza shrinks by about sixteen."
+  },
+  {
+   "id": "eye",
+   "gap": 1.1,
+   "lead": 0.4,
+   "text": "And we're bad at seeing it. [0.3] A 2001 study of how people compare pizza sizes found we judge mostly by one direction, the width, [0.3] and don't adjust enough for the other."
+  },
+  {
+   "id": "notquite",
+   "gap": 1.2,
+   "lead": 0.4,
+   "hit": "Not",
+   "text": "So, always order the biggest? [1.0] Not quite. [0.4] Some menus sell two mediums for less than one large."
+  },
+  {
+   "id": "menu",
+   "gap": 1.0,
+   "lead": 0.4,
+   "text": "Here's a made-up menu. Two twelve-inch pizzas for sixteen dollars, or one eighteen for twenty. [0.5] Divide each price by the pizza you get. [0.3] Per square inch, the two small ones now cost about ten percent less. [0.4] So don't compare widths. Compare price per square inch."
+  },
+  {
+   "id": "ending",
+   "gap": 1.3,
+   "lead": 0.4,
+   "tail": 3.0,
+   "text": "Back to the table. [0.4] Twenty-four inches of width, against eighteen. [0.4] Less width, more pizza, because a pizza grows both ways. [0.8] One eighteen beats two twelves. Nine beats eight. [2.4] Squaring fools your eye. Doubling fools it more: fold paper forty-two times, and it reaches the Moon.",
+   "hit": "Nine"
+  }
+ ],
+ "voice": "kokoro:am_michael",
+ "style": {
+  "palette": {
+   "BG": "#0B0E14",
+   "INK": "#ECE8E1",
+   "DIM": "#6F7889",
+   "GRID": "#1A2230",
+   "AXIS": "#3A4558",
+   "AMBER": "#FFB13B",
+   "ICE": "#7FD8FF",
+   "ROSE": "#FF5D73",
+   "LIME": "#B5E86A"
+  },
+  "math_font": "Constantia",
+  "mono_font": "Corbel",
+  "bg_texture": "stars",
+  "bg_inner": [
+   22,
+   27,
+   38
+  ],
+  "bg_outer": [
+   6,
+   7,
+   11
+  ],
+  "bg_center": [
+   0.43,
+   0.42
+  ],
+  "bg_spread": 0.94,
+  "dust": false,
+  "camera_drift": 0.6,
+  "bg_grid": [
+   15,
+   20,
+   28
+  ]
+ },
+ "grade": {
+  "bloom": 0.15,
+  "threshold": 0.7,
+  "vignette": 0.25,
+  "grain": 8,
+  "eq": "eq=saturation=0.9"
+ },
+ "captions": {
+  "font": "Rockwell",
+  "bold": -1,
+  "size": 50,
+  "upper": true,
+  "spacing": 1.0,
+  "pop": 114,
+  "highlight": "#FFB13B",
+  "color": "#ECE8E1",
+  "outline": "#0B0E14"
+ },
+ "caption_font_files": [
+  "C:/Windows/Fonts/ROCKB.TTF",
+  "C:/Windows/Fonts/ROCK.TTF"
+ ],
+ "music": "../../music/YouTube Audio Library - Suspense Builder.mp3",
+ "trailer": {
+  "layout": "stack"
+ },
+ "song": {
+  "start_at": 0.0,
+  "parts": [
+   {
+    "src": 7.0,
+    "loop": [
+     7.0,
+     19.8
+    ],
+    "gain": 0.45
+   },
+   {
+    "src": 7.0,
+    "loop": [
+     7.0,
+     19.8
+    ],
+    "gain": 0.8
+   },
+   {
+    "src": 7.0,
+    "loop": [
+     7.0,
+     19.8
+    ],
+    "gain": 0.12,
+    "fade": 1.2
+   },
+   {
+    "src": 7.0,
+    "loop": [
+     7.0,
+     19.8
+    ],
+    "gain": 0.3,
+    "fade": 1.0
+   },
+   {
+    "src": 13.4,
+    "loop": [
+     7.0,
+     19.8
+    ],
+    "gain": 1.0
+   },
+   {
+    "src": 7.0,
+    "loop": [
+     7.0,
+     19.8
+    ],
+    "gain": 0.5,
+    "fade": 1.2
+   },
+   {
+    "end_at": 19.8,
+    "gain": 0.8
+   }
+  ]
+ },
+ "bpm": 74.98,
+ "shots3d": [
+  {
+   "comp": "pizza_table",
+   "start": 0,
+   "end": "count:Cut",
+   "fade": [
+    0,
+    0
+   ],
+   "props": {
+    "mode": "open"
+   }
+  },
+  {
+   "comp": "pizza_table",
+   "start": "crust:Look",
+   "end": "crust:Say",
+   "fade": [
+    0.3,
+    0.3
+   ],
+   "props": {
+    "mode": "crust"
+   }
+  },
+  {
+   "comp": "pizza_table",
+   "start": "ending:Back",
+   "end": 307.28,
+   "fade": [
+    0,
+    0
+   ],
+   "props": {
+    "mode": "ending"
+   }
+  }
+ ]
+}

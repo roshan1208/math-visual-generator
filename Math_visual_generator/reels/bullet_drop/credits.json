@@ -1,0 +1,23 @@
+[
+ {
+  "file": "(fact, not an asset) MythBusters 'Bullet Drop' test: a fired and a dropped bullet hit the ground within ~40 ms",
+  "source": "MythBusters, episode 'Bullet Baloney' / 'Bullet Drop', Discovery Channel, 2009 (cited as the source in UPLOAD.md; no footage or material used)",
+  "author": "Discovery Channel / Beyond Productions",
+  "licence": "fact cited, no material reproduced",
+  "checked": "2026-12-27"
+ },
+ {
+  "file": "three/public/bullet_drop/bd_franklin.ttf, bd_consolas.ttf",
+  "source": "C:/Windows/Fonts (Franklin Gothic Demi Cond, Consolas Bold), loaded for local rendering only, as earlier reels did",
+  "author": "Microsoft (fonts shipped with Windows)",
+  "licence": "system fonts, used to render text into the video",
+  "checked": "2026-12-27"
+ },
+ {
+  "file": "everything else (salt flat, dawn sky, mountains, bench, plain rifle silhouette, hand, bullets, dust, sound)",
+  "source": "procedural, made for this reel (three.js / core/reel/sfx.py)",
+  "author": "NUMBERSTRUCK",
+  "licence": "own work",
+  "checked": "2026-12-27"
+ }
+]
