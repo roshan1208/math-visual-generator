@@ -87,8 +87,9 @@ video is never re-rendered just to dodge a repeat.
 ## Your part (the pipeline can't do these)
 1. **Music:** 50 videos need about 25 more tracks in `music/`. YouTube Studio > Audio Library is safe for
    monetization; keep credits in UPLOAD.md.
-2. **Cadence:** a full video every other day, its vertical Short on the day between. Go daily only while 5+
-   finished videos are waiting. Never upload a batch at once.
+2. **Cadence (2027-01-02):** finished long videos go out on alternate days (daily uploads shrank each video's
+   home-feed test: 1.6k → 156 → 252 impressions). New v3 videos: 1–2 a week, each one the best we can make. Reels daily
+   when good ones exist. Never upload a batch at once.
 3. **One Short per video: its reel** (since 2026-12-14; trailers are no longer made for new videos). Don't cut the same video into several Shorts.
 4. **Be present:** pin the question from UPLOAD.md and reply to comments yourself in the first days.
 5. **About section** (paste, edit freely; `channel/CHANNEL.md` has the full channel description built around it):

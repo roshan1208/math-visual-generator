@@ -36,3 +36,4 @@
 - [reel v4 picture first](reel-v4-picture-first.md) — 2026-12-27: no-text test, wows, structure menu, text in scene, seeded variety_draw.py; "not the same template"
 - [YouTube API report](youtube-api-report.md) — channel/yt_report.py read-only stats; pick NUMBERSTRUCK at sign-in; SUBSCRIBER = browse; check before posting advice
 - [YPP / AI policy](ypp-ai-policy.md) — July 2026 rules: AI ok, repetitive/widely-available not; original-angle line, SIMULATION label, YPP checklist in AUTHENTICITY.md
+- [long-form v3](longform-v3-definitive.md) — 2027-01-02: definitive video: packaging first, coverage map, 10–20 min flagships, wow map, 3 reviews, 4 chats

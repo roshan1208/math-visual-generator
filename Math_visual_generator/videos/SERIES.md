@@ -25,6 +25,8 @@ planned as a standalone idea (REEL_CARD rule 3, 2026-12-22); otherwise the video
 `reels/<name>/`, adds it to `reels/REEL_STATUS.md`, and moves on to the next entry.
 
 Done: ~~`tv_4k`~~ built (Your phone is lying to you, ep 1) · ~~`minus_twelfth`~~ built 2026-12-24 (Infinite sums ep 2, after point_nine; pure-maths list in IDEAS_NEXT15.md) · ~~`afterimage_colour`~~ reel only (colour-resolution layer moves to `jpeg_missing`).
+**Re-gate under Long-form v3 (2027-01-02):** every topic below passes chat A0 (coverage map of 8–15 searched questions + packaging at CTR level) before its script; flagship (10–20 min) or focused (6–9 min) is decided there. A topic that can't fill the map is folded, made a reel, or dropped.
+
 **Next up (2026-12-25): build these first, in this order** (all scored ≥ 8/10, rows in IDEAS_NEXT15.md "After point_nine",
 "Pure maths five" and "tv_4k-level maths"). Everyday tv_4k-style claims alternate with pure-maths wonders; probability topics
 are kept apart; each chat A copies the row's Watch notes into script_review.md.

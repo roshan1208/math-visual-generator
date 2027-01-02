@@ -107,3 +107,7 @@ Related: [[trend-reels]], [[channel-retention-rules]].
 **Header type test (2026-12-23):** user saw every reel's text as the same template (true: signature frame). Winners and flops share it, so not a views cause. Test on the next 3 reels: header font/colour/entrance follow the reel's world; position, size ≥ 90 px, ≤ 6 words, answer swap stay fixed. Compare stayed % after 3, keep or revert.
 
 **2026-12-27 API check:** reels 15–25 s (all 39–58 s Shorts flopped, partly because they were the earliest posts); ≥ 100% average viewed is NOT a predictor (birthday 108.9% got 759 views); 3.4k Shorts views came from search, so titles = the search query; reels send < 1% of long-video views. Details in channel/DATA_LOG.md.
+
+**2027-01-02 (week later):** daily views fell 9.9k → 2.4k; 12 new reels averaged ~1.2k (best everest_trench and wagon_wheel at 2.4k); winner siblings 0 of 4, so no more siblings; the subscriber kicker is heading for "drop" (verdict 7 Jan); long videos after point_nine stuck at 29–285 views, so get CTR from Studio.
+
+**2027-01-02 Studio CTR:** long videos live or die on home-feed impressions, which CTR decides (point_nine 5.0% → 10.6k impressions; minus_twelfth 3.8% → 1.6k; wagon_wheel 2.6% → 156). betelgeuse_suns 38% stayed → 98 views (dark frame 0). Queue moved to alternate days as a test.

@@ -230,3 +230,44 @@ Another agent checked the full dump; I re-ran its numbers against the JSON.
 - **Missed by the checker:** YPP needs 1,000 subscribers as well as 4,000 long-form hours; at 59, subscribers are the bigger gap.
 - **Changed:** REEL_CARD: 15–25 s (never over 30); titles written as the search query; ≥ 1 scale-question reel a day; the
   ≥ 100% note marked "not a predictor". REELS_PLANS #65–74 added (5 maths, 3 physics, 2 space), all 15–25 s.
+
+## 2027-01-02: one week later (yt_reports/2027-01-02.md, _FULL.md; analytics to ~30 Dec, Data API live)
+- Channel: 62 subscribers (+3 in 6 days), 111.7k lifetime views (+17.2k, ≈ 2.9k/day).
+- **Daily views fell for 10 days straight:** 9.9k (20 Dec) → 7.5k (24 Dec) → 3.5k (27 Dec) → 2.4k (29–30 Dec). The
+  27–30 Dec total is 60% below 20–23 Dec. The old winners have stopped (water_ball +63 this week, planets_gap +1),
+  no new reel broke out, and it's the holiday week (a possible confound we can't separate yet).
+- **Reels posted 27 Dec–2 Jan (12):** everest_trench 2,423 (91% avg viewed), wagon_wheel 2,386 (87%), australia_moon 1,884
+  (78%), moving_sofa 1,250 (83%), why_three 1,204 (1 day), galton_board 1,004 (95%), fourth_dimension 984 (hours),
+  square_drill 920 (1 day), plane_treadmill 890 (69%), all_gold 826 (63%), penny_double 714 (80%), betelgeuse_suns 97
+  (2 days: check Studio for a restriction). Average ≈ 1.2k; best 2.4k; none near the 5–17k winners.
+- **Winner siblings: 0 of 4.** australia_moon 1.9k, all_gold 0.8k, penny_double 0.7k, betelgeuse_suns 0.1k, vs parents
+  planets_gap 16.7k, water_ball 10k, paper_fold 4.1k, orange_stack 7.3k. A near-copy of a winner doesn't inherit its reach.
+- **Best this week:** a famous place or phenomenon with a visible answer (everest_trench, wagon_wheel).
+- **Subscriber-test kicker (preliminary; the rule's verdict is due 7 Jan):** jump_space 1,904 views, +1 subscriber;
+  all_gold 826, +0; red_spot 5,572, +1. That's ≈ 0.24 per 1,000 vs the ≈ 1 per 1,000 baseline: heading for "drop".
+- **Long videos stalled after point_nine:** minus_twelfth 279 (6 days, 31% avg viewed, 65% stayed at 30 s, 88% browse),
+  tv_4k 285, pizza_size 228, square_drill 117 (1 day), why_three 72, moving_sofa 49, sunlight_age 34, wagon_wheel 29.
+  Browse is still the source, so YouTube is testing them on the home feed and not widening. The likely cause is CTR
+  (impressions and CTR are Studio-only); point_nine +28 this week.
+- **Reels still don't feed long videos:** the wagon_wheel reel got 2,386 views; its long video got 29.
+- **Data fix:** the 12-27 report missed 5 older Shorts (paper_fold reel 4.1k, black_hole 2.1k, solar_motion 1.5k,
+  infinite_hotel 1.5k, a 18 s 886,000 km/h Short 1.35k), which explains its 8.5k gap. They're in this report.
+- **Changed:** no more winner-sibling reels (REEL_CARD, REELS_PLANS). Nothing else changes on one holiday week.
+
+## 2027-01-02 (later): Studio screenshots, the missing CTR data (since published)
+| Video | Impressions | CTR | Views | Avg viewed | Stayed 30 s | Notes |
+|---|---|---|---|---|---|---|
+| point_nine | 10.6k | 5.0% | 2.0k | 30% | 65.4% | 95% browse; A/B done: "0.999… Isn't Almost 1. It IS 1." 54.3% vs "Why Some Numbers Have Two Names" 45.7% |
+| minus_twelfth | 1.6k | 3.8% | 278 | 32% | 66.3% | 87.5% browse; likes 75% (1 dislike); A/B running (question vs "Is False. It's Also True.") |
+| moving_sofa | 252 | 4.4% | 51 | 26% | – | steep early drop; A/B running |
+| wagon_wheel | 156 | 2.6% | 29 | – | – | thumbnail "WHICH WAY?"; A/B running |
+| square_drill | – | – | 1 day | AVD 1:07 | – | |
+- **The long-video gate is impressions, and CTR decides them.** The same 65–66% opening hold got point_nine 10.6k impressions
+  at 5.0% CTR and minus_twelfth only 1.6k at 3.8%; wagon_wheel (2.6%) got 156 and moving_sofa (4.4%) 252. YouTube gives each
+  new video a small home-feed test and widens only for a strong click rate. 4 videos: a strong sign, not proof.
+- **Impressions shrank as daily uploads continued** (1.6k → 156 → 252 for the 27, 28 and 29 Dec videos). Whether daily posting
+  splits the small test pool can't be proven from this, but it's now possible. Test: alternate days for the rest of the queue.
+- **betelgeuse_suns isn't restricted:** 38.2% stayed to watch, 61.8% swiped away, against a typical ~1.5k in 48 h. It failed
+  frame 0 (dark brown frame, small text). Dec data: ≥ 69% stayed → pushed; 49–57% → stopped at ~1.5k. 38% is the worst yet.
+- The wagon_wheel reel's question "Why do car wheels spin backwards on camera?" got 2,386 views; the long video's title
+  and thumbnail got 2.6% CTR. Test the reel's words as the long video's title.
